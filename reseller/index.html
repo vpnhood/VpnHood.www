@@ -20,18 +20,17 @@ nav_active: reseller
             <div class="com-content-article item-page">
               <div class="com-content-article__body">
 
-                <div class="text-center position-relative">
-                  <div class="star-effect w-50 h-100 mx-auto">
-                    <div>&nbsp;</div>
-                    <div>&nbsp;</div>
-                    <div>&nbsp;</div>
-                  </div>
-                  <div class="section-start-text" data-aos="fade-up" data-aos-duration="1000">
+                {% comment %} Our guardian and her teammate at a table with two merchants, their guests, over a
+                   "VpnHood! PARTNER" contract: a faded layer under and behind the title, as on the home page.
+                   Decorative, so a CSS background with no words for a screen reader. {% endcomment %}
+                {% comment %} No rising stars here: over the scene they meant nothing (owner, 2026-11-28). {% endcomment %}
+                <div class="vh-partner-table text-center position-relative">
+                  <div class="section-start-text vh-partner-table-text" data-aos="fade-up" data-aos-duration="1000">
                     <h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
-                    <p class="section-desc mb-5">{{ t.page_desc }}</p>
+                    <p class="section-desc mb-0">{{ t.page_desc }}</p>
                   </div>
-                  <div class="vh-reseller-hero-art" data-aos="fade-up" data-aos-duration="1000">
-                    <img src="/assets/images/reseller/hero-routes.svg" alt="{{ t.hero_alt }}" width="900" height="380" loading="eager" />
+                  <div class="vh-partner-table-art" data-aos="fade" data-aos-duration="1800" data-aos-delay="200">
+                    <div class="vh-partner-table-pic"></div>
                   </div>
                 </div>
 

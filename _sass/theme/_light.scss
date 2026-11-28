@@ -380,6 +380,27 @@
 // keys (owner, 2026-11-27: "slowly with gradient go to the completely white"), so here she is not masked. She is
 // still faded as a whole, so she stays behind the words ("I don't want that image be a prominent image of the
 // screen. It should be something on back").
+// The reseller hub's table scene, in its snow version: its long fade into white is baked into the picture
+// (tools/make-reseller-table.py), so here it is faded as a whole but not masked, as the authorized hero below.
+[data-theme="light"] .vh-partner-table-pic{
+    background-image: -webkit-image-set(url("/assets/images/reseller/partner-table-light-1400.webp") 1x, url("/assets/images/reseller/partner-table-light.webp") 1.5x);
+    background-image: image-set(url("/assets/images/reseller/partner-table-light-1400.webp") 1x, url("/assets/images/reseller/partner-table-light.webp") 1.5x);
+    opacity: .6;
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+@media (max-width: 991.98px){
+    [data-theme="light"] .vh-partner-table-pic{
+        background-image: -webkit-image-set(url("/assets/images/reseller/partner-table-light-960.webp") 1x, url("/assets/images/reseller/partner-table-light-1400.webp") 2x);
+        background-image: image-set(url("/assets/images/reseller/partner-table-light-960.webp") 1x, url("/assets/images/reseller/partner-table-light-1400.webp") 2x);
+    }
+}
+@media (max-width: 575.98px){
+    [data-theme="light"] .vh-partner-table-pic{
+        background-image: -webkit-image-set(url("/assets/images/reseller/partner-table-light-960.webp") 2x, url("/assets/images/reseller/partner-table-light-1400.webp") 3x);
+        background-image: image-set(url("/assets/images/reseller/partner-table-light-960.webp") 2x, url("/assets/images/reseller/partner-table-light-1400.webp") 3x);
+    }
+}
 // The same widths as the dark one (_custom.scss, .vh-authorized-hero-pic).
 [data-theme="light"] .vh-authorized-hero-pic{
     background-image: -webkit-image-set(url("/assets/images/reseller/authorized-guardian-light-820.webp") 1x, url("/assets/images/reseller/authorized-guardian-light-1240.webp") 1.5x, url("/assets/images/reseller/authorized-guardian-light.webp") 2x);
