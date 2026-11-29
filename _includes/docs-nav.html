@@ -21,7 +21,11 @@
       {%- unless vh_dn_label -%}{%- assign vh_dn_label = vh_nl_en[vh_dn_key] -%}{%- endunless -%}
       {%- unless vh_dn_label -%}{%- assign vh_dn_label = vh_dn_key | replace: "-", " " | capitalize -%}{%- endunless %}
     {%- comment -%} The current page is text, not a link, as in the breadcrumb: a link to the page you are on is a dead end (tools/check-self-links.py). {%- endcomment %}
+    {%- if vh_dn_page.url contains "://" %}
+    <li><a href="{{ vh_dn_page.url }}">{{ vh_dn_label }}</a></li>
+    {%- else %}
     <li>{% if vh_dn_page.url == vh_base_url %}<span aria-current="page">{{ vh_dn_label }}</span>{% else %}<a href="{{ vh_base }}{{ vh_dn_page.url }}"{% if vh_base_url contains vh_dn_page.url %} aria-current="true"{% endif %}>{{ vh_dn_label }}</a>{% endif %}</li>
+    {%- endif %}
     {%- endfor %}
   </ul>
   {%- endfor %}

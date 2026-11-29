@@ -4,7 +4,7 @@
 # label defaults to the last segment of its URL, so the sidebar and the
 # breadcrumb always call a page the same thing. The section's docs index lists
 # the same pages. List only pages that exist: the link check fails on anything
-# else.
+# else. A full https:// URL is a page on another site, linked as it is.
 self-hosted-vpn:
   - group: start-here
     pages:
@@ -19,6 +19,12 @@ self-hosted-vpn:
         label: vpnhood-manager
       - url: /vpnhood-client/docs/
         label: vpnhood-client
+  # Another site: its summary is a key in this section's page text, as it has no page here.
+  - group: for-developers
+    pages:
+      - url: https://developer.vpnhood.com/
+        label: developer-docs
+        summary: developer_docs_summary
 vpnhood-server:
   - group: getting-started
     pages:

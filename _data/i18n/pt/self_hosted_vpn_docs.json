@@ -2,5 +2,6 @@
   "meta_title": "Documentação da VPN auto-alojada | VpnHood!",
   "meta_description": "Como ter a sua VPN com o VpnHood: como funciona, o VpnHood! SERVER no Linux ou em Docker e o VpnHood! MANAGER, o painel web que distribui os utilizadores pelos seus servidores e emite as chaves de acesso.",
   "title": "Documentação do VpnHood!",
-  "lead": "Tudo o que precisa para ter a sua própria VPN a funcionar. O VpnHood! SERVER transporta o tráfego dos seus utilizadores, e o VpnHood! MANAGER, o painel web que distribui os utilizadores pelos seus servidores, pode geri-los por si. Os seus utilizadores ligam-se com a app <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a> e uma chave de acesso que lhes dá."
+  "lead": "Tudo o que precisa para ter a sua própria VPN a funcionar. O VpnHood! SERVER transporta o tráfego dos seus utilizadores, e o VpnHood! MANAGER, o painel web que distribui os utilizadores pelos seus servidores, pode geri-los por si. Os seus utilizadores ligam-se com a app <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a> e uma chave de acesso que lhes dá.",
+  "developer_docs_summary": "Crie a sua própria aplicação ou serviço de VPN com as bibliotecas do VpnHood: guias, exemplos de código e a referência da API."
 }

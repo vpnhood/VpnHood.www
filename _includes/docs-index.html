@@ -11,6 +11,16 @@
 <h2>{{ vh_di_nl[vh_di_group.group] | default: vh_di_nl_en[vh_di_group.group] }}</h2>
 <ul class="vh-docs-index">
   {%- for vh_di_page in vh_di_group.pages %}
+  {%- if vh_di_page.url contains "://" %}
+  {%- comment -%} Another site: its label, and a summary from this page's own text. {%- endcomment -%}
+  {%- assign vh_di_t = site.data.i18n[vh_lang][page.i18n] -%}
+  {%- assign vh_di_t_en = site.data.i18n.en[page.i18n] %}
+  <li>
+    <a href="{{ vh_di_page.url }}">{{ vh_di_nl[vh_di_page.label] | default: vh_di_nl_en[vh_di_page.label] }}</a>
+    <p>{{ vh_di_t[vh_di_page.summary] | default: vh_di_t_en[vh_di_page.summary] }}</p>
+  </li>
+  {%- continue -%}
+  {%- endif -%}
   {%- assign vh_di_src = site.pages | where: "url", vh_di_page.url | first -%}
   {%- assign vh_di_t = site.data.i18n[vh_lang][vh_di_src.i18n] -%}
   {%- assign vh_di_t_en = site.data.i18n.en[vh_di_src.i18n] %}
