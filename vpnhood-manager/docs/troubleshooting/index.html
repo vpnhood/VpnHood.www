@@ -25,7 +25,7 @@ extra_css:
   sudo, the Login Password given on sudo's input (SshUtils.GetRootAccess). The call answers once
   it has, and fails "Installation failed: ..." when that takes over 2 minutes; the installer then
   runs in the background (SshInstallJob): stopped on the machine after 6 minutes without output,
-  left to run after 20, its state and output at servers/{id}/install/status. The console's dialog
+  or at 20 in all, its state and output at servers/{id}/install/status. The console's dialog
   closes when the call answers and reads no status yet, so a failed installer shows as a server
   that never connects. An install command stays valid: the server's
   authorization changes only when it is deleted. A farm whose token cannot be built keeps its old
