@@ -511,7 +511,7 @@
     box-shadow: 0 16px 40px rgba(23, 18, 58, 0.16);
 }
 
-// The About Us daylight scene is a separately drawn photographic original.
+// The About Us daylight scene is a separately drawn photographic original, written by tools/make-about-team.py.
 // Keep natural daylight and hidden guardian eyes; no inversion or per-image filter.
 [data-theme="light"] .vh-about-hero-art {
     background-image: url('/assets/images/about/about-team-daylight.webp');
