@@ -30,7 +30,7 @@ without it Chrome splits a label that starts with a number.
 The diagram states two facts and no more: **direction** (every arrow points the way the
 connection is opened) and **cardinality** (one optional panel, many servers, many
 clients). The MANAGER box and its arrow are dashed because a server runs standalone on
-`FileAccessManager` — see `docs/topology.md` in the VpnHood repo.
+`FileAccessManager` — see `IAccessManager`'s remarks in the VpnHood repo.
 
 Run from the repo root:  python tools/make-topology-diagram.py
 """
