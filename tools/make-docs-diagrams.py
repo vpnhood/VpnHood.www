@@ -52,7 +52,9 @@ as often as on a desk:
     icons, and an inherited `direction: rtl` would flip `start` and `end` and push them
     across. Persian and Arabic text still runs right to left inside each label: on those
     pages each translated label sits in a right-to-left isolate (`vh_bidi_in`, `vh_bidi_out`),
-    or a Latin word in it would swap the parts of the sentence on either side of it.
+    or a Latin word in it would swap the parts of the sentence on either side of it. The
+    isolate opens with a right-to-left mark: without it Chrome splits a label that starts
+    with a number ("۳۰ دقیقه" came out with its 3 and 0 around the word).
 
 Nodes are icons, not boxes: two people for your users, a rack for your server, a globe for
 websites, a cloud - the docs heroes' cloud, `tools/make-docs-heroes.py` - for a reverse
@@ -340,7 +342,7 @@ def render(out: str, data_file: str, en_var: str, w: int, h: int, uid: str, part
      falling back to English so a not-yet-translated language never renders blank. -->
 {{%- assign {EN} = site.data.i18n.en.{DATA} -%}}
 {{%- assign vh_bidi_in = "" -%}}{{%- assign vh_bidi_out = "" -%}}
-{{%- if vh_dir == "rtl" -%}}{{%- assign vh_bidi_in = "&#x2067;" -%}}{{%- assign vh_bidi_out = "&#x2069;" -%}}{{%- endif -%}}
+{{%- if vh_dir == "rtl" -%}}{{%- assign vh_bidi_in = "&#x2067;&#x200F;" -%}}{{%- assign vh_bidi_out = "&#x2069;" -%}}{{%- endif -%}}
 <svg class="vh-topology-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" direction="ltr"
      role="img" aria-labelledby="{UID}Title {UID}Desc" preserveAspectRatio="xMidYMid meet">
   <title id="{UID}Title">{TITLE}</title>

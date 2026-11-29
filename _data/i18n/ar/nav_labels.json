@@ -31,6 +31,7 @@
   "dynamic-ip": "IP ديناميكي",
   "access-points": "نقاط الوصول",
   "server-profiles": "ملفات تعريف الخوادم",
+  "policies": "السياسات",
   "farms": "مزارع الخوادم",
   "farm-token": "رمز المزرعة",
   "roles": "الأدوار",

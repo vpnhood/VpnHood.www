@@ -31,6 +31,7 @@
   "dynamic-ip": "Dinamik IP",
   "access-points": "Erişim noktaları",
   "server-profiles": "Sunucu profilleri",
+  "policies": "Politikalar",
   "farms": "Sunucu çiftlikleri",
   "farm-token": "Çiftlik token'ı",
   "roles": "Roller",

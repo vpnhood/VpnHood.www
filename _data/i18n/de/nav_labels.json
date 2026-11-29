@@ -31,6 +31,7 @@
   "dynamic-ip": "Dynamische IP",
   "access-points": "Access Points",
   "server-profiles": "Serverprofile",
+  "policies": "Richtlinien",
   "farms": "Serverfarmen",
   "farm-token": "Farm-Token",
   "roles": "Rollen",

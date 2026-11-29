@@ -3,7 +3,7 @@
      falling back to English so a not-yet-translated language never renders blank. -->
 {%- assign vh_farmtoken_en = site.data.i18n.en.vpnhood_manager_docs_farm_token -%}
 {%- assign vh_bidi_in = "" -%}{%- assign vh_bidi_out = "" -%}
-{%- if vh_dir == "rtl" -%}{%- assign vh_bidi_in = "&#x2067;" -%}{%- assign vh_bidi_out = "&#x2069;" -%}{%- endif -%}
+{%- if vh_dir == "rtl" -%}{%- assign vh_bidi_in = "&#x2067;&#x200F;" -%}{%- assign vh_bidi_out = "&#x2069;" -%}{%- endif -%}
 <svg class="vh-topology-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 452" direction="ltr"
      role="img" aria-labelledby="vhFarmTokenNewTitle vhFarmTokenNewDesc" preserveAspectRatio="xMidYMid meet">
   <title id="vhFarmTokenNewTitle">{{ t.diagram_new_title | default: vh_farmtoken_en.diagram_new_title }}</title>

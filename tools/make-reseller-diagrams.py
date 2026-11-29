@@ -104,7 +104,7 @@ def render(out: str, data_file: str, en_var: str, w: int, h: int, uid: str, part
      falling back to English so a not-yet-translated language never renders blank. -->
 {{%- assign {EN} = site.data.i18n.en.{DATA} -%}}
 {{%- assign vh_bidi_in = "" -%}}{{%- assign vh_bidi_out = "" -%}}
-{{%- if vh_dir == "rtl" -%}}{{%- assign vh_bidi_in = "&#x2067;" -%}}{{%- assign vh_bidi_out = "&#x2069;" -%}}{{%- endif -%}}
+{{%- if vh_dir == "rtl" -%}}{{%- assign vh_bidi_in = "&#x2067;&#x200F;" -%}}{{%- assign vh_bidi_out = "&#x2069;" -%}}{{%- endif -%}}
 <svg class="vh-topology-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" direction="ltr"
      role="img" aria-labelledby="{UID}Title {UID}Desc" preserveAspectRatio="xMidYMid meet">
   <title id="{UID}Title">{TITLE}</title>
