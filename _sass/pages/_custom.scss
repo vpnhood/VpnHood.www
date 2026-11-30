@@ -745,6 +745,40 @@
 }
 
 /*-------------- VpnHood! MANAGER page --------------*/
+
+.vh-manager-hero {
+    display: grid;
+    align-items: center;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    max-width: 38rem;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.vh-manager-hero-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.65;
+    object-fit: cover;
+    object-position: 82% center;
+    border-radius: 1rem;
+}
+
+@media (max-width: 991.98px) {
+    .vh-manager-hero-art {
+        grid-row: 1;
+    }
+}
+
+@media (min-width: 992px) {
+    .vh-manager-hero {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        max-width: none;
+        text-align: start;
+    }
+}
+
 // Feature grid, moved here from the home page (it used to be home's
 // `#vpnHoodManager` section). The bottom padding leaves room for the backdrop
 // image and for `#selfSetupButtons`, which is pulled up into it.
