@@ -56,7 +56,7 @@ extra_css:
 
 <h2 id="standalone">{{ t.linux_title }}</h2>
 <p>{% include copy.html s=t.step_linux_run %}</p>
-{% capture vh_install_cmd %}sudo bash -c 'u=https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-linux.sh; s=$(wget -qO- $u 2>/dev/null) || s=$(curl -fsSL $u) && bash -c "$s" --'{% endcapture %}
+{% capture vh_install_cmd %}sudo bash -c 'u=https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-linux.sh; if command -v curl >/dev/null; then s=$(curl -fsSL $u); else s=$(wget -qO- $u); fi || { echo "Could not download $u" >&2; exit 1; }; bash -c "$s" vpnhood-install'{% endcapture %}
 {% include terminal.html cmd=vh_install_cmd %}
 <p>{% include copy.html s=t.step_linux_options %}</p>
 
