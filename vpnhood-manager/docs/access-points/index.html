@@ -30,7 +30,10 @@ extra_css:
   trusts to name a user's address are its server profile's settings, set as server-profiles/
   shows; MANAGER applies no default of its own, so a profile that leaves them out trusts
   Cloudflare, the server's default (the server release after v9.0.859, and a MANAGER on its
-  packages, which drops a setting its package lacks). The screenshots are real app UI, so they
+  packages, which drops a setting its package lacks). A port of 0 or less, and a UDP or QUIC
+  port the server profile turns off ([] in its UdpEndPoints or QuicEndPoints, which wins over
+  every access point), show Off in the table, with a line under it naming the profile; the edit
+  dialog keeps the port (VpnHood.Manager.UI 9653826). The screenshots are real app UI, so they
   have no light variant: MANAGER's own dark theme, a test server's Access Points card 800px
   wide, captured at 2x and cropped below the switch; the second has its addresses set to
   Private, with numbered markers matching the steps above it (owner, 2026-10-19). How to
@@ -57,6 +60,7 @@ extra_css:
   <li>{% include copy.html s=t.set_listen %}</li>
 </ul>
 <p>{% include copy.html s=t.set_ports %}</p>
+<p>{% include copy.html s=t.set_profile_off %}</p>
 <p>{% include copy.html s=t.set_udp_open %}</p>
 
 <h2 id="private-addresses">{{ t.nat_title }}</h2>

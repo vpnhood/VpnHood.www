@@ -15,7 +15,7 @@ extra_css:
   read from both sources: Server Profiles sits under Settings in the project menu; every
   project gets a default profile, which a new farm takes unless given another, and which
   can be neither renamed nor deleted; a profile a farm uses can't be deleted; a farm's card
-  names its profile, links to it and changes it; a profile's card sets General, Network
+  names its profile, links to it and changes it; a profile's card sets General, Protocols, Network
   Filter and Tracking, and Advanced edit shows its ServerConfig as JSON, with OK and Cancel;
   the console and MANAGER both read it into their package's ServerConfig, so a setting the
   package lacks, or a misspelled one, is dropped; ServerProfileService refuses the settings
@@ -26,7 +26,7 @@ extra_css:
   reverse proxies are trusted by the server's own default, as MANAGER applies none.
   The screenshot is real app UI, so it has no light variant: the docs test project's default
   profile (Vh/.user/docs/manager-test-projects.md), its Server Profile card 800px wide in
-  MANAGER's dark theme at 2x, Network Filter and Tracking folded in the page only, Advanced edit
+  MANAGER's dark theme at 2x, Protocols, Network Filter and Tracking folded in the page only, Advanced edit
   marked (owner, 2026-11-23: "should we add some screen shot of manager server profile, mention
   its advanced button"), and the protocol warning MANAGER shows below protocol 15 taken out of
   the page before the capture, as no docs picture shows it (owner, the same day: "make sure we
@@ -36,6 +36,15 @@ extra_css:
   help from ServerProfileCard.razor and Resource.resx (Block SMTP adds port 25 to Block TCP Ports or takes it
   out; the kernel ranges' warning). Each row names the setting it sets and links to its row on
   /vpnhood-server/docs/configuration/, which explains it; the field labels in the table are markup. The settings' meanings link to /vpnhood-server/docs/configuration/.
+  DPI resistance (#censored-network, its id kept for the links to it; "Settings for a censored network" until
+  2026-11-30, owner: "better name for restricted network maybe is DPI resistance"): the console's Protocols panel
+  (VpnHood.Manager.UI 9653826), three Yes/No fields and Apply DPI Resistance above them, a one-way preset with its
+  own dialog that sets UdpEndPoints [], AllowTcpPacket false and AllowQuicPacket false and nothing else (owner:
+  "This is just a shortcut"; a Yes/No switch that reset the fields was dropped). QUIC to the servers stays on, as a
+  website's (owner, 2026-11-29: "we should leave QUIC open because it acts as a standard"), and has no field
+  ("Advanced user can do it through advanced settings"). Its picture is the panel alone, the others folded, 768 px
+  wide at 2x, Apply DPI Resistance marked, taken from a local build of the console before production had it, with
+  the docs test project's default profile in its defaults written into the page (.tmp/item42/shots.mjs).
   MANAGER's screen text is a placeholder from _data/code.yml, filled in by copy.html. No
   links to the GitHub wiki.
 {%- endcomment -%}
@@ -49,7 +58,7 @@ extra_css:
 <h2 id="settings">{{ t.settings_title }}</h2>
 <p>{% include copy.html s=t.settings_card %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/server-profile.webp" alt="{{ t.shot_alt }}" width="800" height="555" loading="lazy">
+  <img src="/assets/images/vpnhood-manager/docs/server-profile.webp" alt="{{ t.shot_alt }}" width="800" height="620" loading="lazy">
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 <p>{{ t.settings_send }}</p>
@@ -79,14 +88,19 @@ extra_css:
 
 <h2 id="censored-network">{{ t.censored_title }}</h2>
 <p>{% include copy.html s=t.censored_desc %}</p>
-{% include terminal.html caption=t.caption_censored code='{
-  "Session": {
-    "AllowTcpPacket": false,
-    "AllowQuicPacket": false
-  },
-  "UdpEndPoints": [],
-  "QuicEndPoints": []
-}' %}
+<figure class="vh-docs-shot">
+  <img src="/assets/images/vpnhood-manager/docs/server-profile-protocols.webp" alt="{{ t.protocols_alt }}" width="768" height="245" loading="lazy">
+  <figcaption>{% include copy.html s=t.protocols_caption %}</figcaption>
+</figure>
+<p>{% include copy.html s=t.censored_apply %}</p>
+<table class="vh-docs-prose-table vh-docs-settings">
+  <thead><tr><th>{{ t.th_field }}</th><th>{{ t.th_effect }}</th></tr></thead>
+  <tbody>
+    <tr><td><b>Allow UDP Connections</b></td><td>{% include copy.html s=t.pr_udp %}</td></tr>
+    <tr><td><b>Force Cloak Mode</b></td><td>{% include copy.html s=t.pr_cloak %}</td></tr>
+    <tr><td><b>Allow User QUIC Traffic</b></td><td>{% include copy.html s=t.pr_quic %}</td></tr>
+  </tbody>
+</table>
 <p>{% include copy.html s=t.censored_refused %}</p>
 <p>{% include copy.html s=t.censored_minimum %}</p>
 

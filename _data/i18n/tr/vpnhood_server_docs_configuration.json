@@ -80,7 +80,7 @@
   "r_net_scan_timeout": "Bir adresin <a href=\"#netscanlimit\"><code>[setting_net_scan_limit]</code></a> sınırına ne kadar süre sayıldığı.",
   "tunnel_title": "Trafik nasıl taşınır?",
   "r_allow_forwarding": "TCP'nin iletme yoluyla taşınmasına izin verir: Uygulama her bağlantıyı cihazda sonlandırır ve sunucu hedefe yeni bir bağlantı açar. Sunucu, bu ayarın ve <a href=\"#allowtcppacket\"><code>[setting_allow_tcp_packet]</code></a> ayarının ikisinin birden kapatılmasını reddeder, çünkü bu TCP'ye hiçbir geçiş yolu bırakmaz; Docker'da olduğu gibi VPN adaptörü olmayan bir sunucu ise bu ayarın tek başına kapatılmasını da reddeder.",
-  "r_allow_tcp_packet": "TCP'nin tünel içinde uçtan uca paketler halinde taşınmasına izin verir. Ne zaman kapatılacağını <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">Sansürlü bir ağ için ayarlar</a> bölümü açıklar.",
+  "r_allow_tcp_packet": "TCP'nin tünel içinde uçtan uca paketler halinde taşınmasına izin verir. Ne zaman kapatılacağını <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">DPI'a dayanıklılık</a> bölümü açıklar.",
   "r_allow_udp_packet": "Kullanıcılarınızın kendi UDP trafiğinin, DNS dışında, geçmesine izin verir. Sunucu bunu yalnızca <code>[setting_allow_tcp_packet]</code> kapalıyken uygular.",
   "r_allow_quic_packet": "Kullanıcılarınızın kendi QUIC trafiğinin geçmesine izin verir. Sunucu bunu yalnızca <code>[setting_allow_tcp_packet]</code> kapalıyken uygular.",
   "d_min_protocol": "Sunucunun asgari değeri",

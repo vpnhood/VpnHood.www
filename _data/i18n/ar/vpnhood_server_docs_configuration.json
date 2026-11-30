@@ -80,7 +80,7 @@
   "r_net_scan_timeout": "المدة التي يُحتسب فيها العنوان ضمن <a href=\"#netscanlimit\"><code>[setting_net_scan_limit]</code></a>.",
   "tunnel_title": "كيف تنتقل حركة المرور",
   "r_allow_forwarding": "يتيح نقل TCP بالتمرير: يُنهي التطبيق كل اتصال على الجهاز، ويفتح الخادم اتصالًا جديدًا إلى الوجهة. يرفض الخادم إيقاف هذا الإعداد و<a href=\"#allowtcppacket\"><code>[setting_allow_tcp_packet]</code></a> معًا، لأن ذلك لا يترك لحركة TCP أي طريق للعبور، أما الخادم الذي لا يملك محوّل VPN، كما في Docker، فيرفض إيقاف هذا الإعداد أصلًا.",
-  "r_allow_tcp_packet": "يتيح نقل TCP كحزم داخل النفق، من طرف إلى طرف. يوضح قسم <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">إعدادات لشبكة خاضعة للرقابة</a> متى تعطّله.",
+  "r_allow_tcp_packet": "يتيح نقل TCP كحزم داخل النفق، من طرف إلى طرف. يوضح قسم <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">مقاومة DPI</a> متى تعطّله.",
   "r_allow_udp_packet": "يسمح بمرور حركة UDP الخاصة بمستخدميك، باستثناء DNS. لا يفرضه الخادم إلا عندما يكون <code>[setting_allow_tcp_packet]</code> معطّلًا.",
   "r_allow_quic_packet": "يسمح بمرور حركة QUIC الخاصة بمستخدميك. لا يفرضه الخادم إلا عندما يكون <code>[setting_allow_tcp_packet]</code> معطّلًا.",
   "d_min_protocol": "الحد الأدنى للخادم نفسه",

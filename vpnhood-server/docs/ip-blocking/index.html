@@ -21,10 +21,12 @@ extra_css:
   trusted certificate, not as a way past a blocked IP: it leads to the same address, and
   only a reverse proxy puts another one in front (owner, 2026-10-19). There is no advice
   to keep local sites off the server: a censor can watch from servers it runs abroad
-  (owner, 2026-10-19). The censored-network settings are the server's, enforced on every
+  (owner, 2026-10-19). The DPI resistance settings (#censored-network, "Settings for a
+  censored network" until 2026-11-30) are the server's, enforced on every
   user: without Cloak Mode the server ignores AllowQuicPacket and AllowUdpPacket, the
-  users' QUIC and UDP, which are not the server's own UDP and QUIC that the empty lists
-  turn off. A trusted
+  users' QUIC and UDP, which are not the server's own UDP that the empty list turns off.
+  The server's QUIC stays on, as a website's (owner, 2026-11-29: "we should leave QUIC open
+  because it acts as a standard"); QuicEndPoints [] is named for whoever wants it off. A trusted
   certificate's host name hints at no VPN, as certificate logs are public, and is never
   a wildcard, which MANAGER refuses. Linux and Docker only:
   Windows servers are rare. The minimum client protocol is a section of its own, outside
@@ -119,8 +121,7 @@ extra_css:
     "AllowTcpPacket": false,
     "AllowQuicPacket": false
   },
-  "UdpEndPoints": [],
-  "QuicEndPoints": []
+  "UdpEndPoints": []
 }' %}
 
 {% include docs-managed.html href="/vpnhood-manager/docs/server-profiles/#censored-network" %}

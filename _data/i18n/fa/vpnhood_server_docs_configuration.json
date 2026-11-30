@@ -80,7 +80,7 @@
   "r_net_scan_timeout": "مدت زمانی که یک آدرس در شمارش <a href=\"#netscanlimit\"><code>[setting_net_scan_limit]</code></a> حساب می‌شود.",
   "tunnel_title": "نحوه انتقال ترافیک",
   "r_allow_forwarding": "اجازه می‌دهد TCP با روش فوروارد منتقل شود: اپلیکیشن هر اتصال را روی خود دستگاه خاتمه می‌دهد و سرور اتصال جدیدی به مقصد باز می‌کند. سرور خاموش بودن هم‌زمان این تنظیم و <a href=\"#allowtcppacket\"><code>[setting_allow_tcp_packet]</code></a> را نمی‌پذیرد، چون در این حالت هیچ راهی برای عبور TCP باقی نمی‌ماند؛ سروری هم که آداپتور VPN ندارد، مانند سرور در داکر، اصلاً خاموش بودن این تنظیم را نمی‌پذیرد.",
-  "r_allow_tcp_packet": "اجازه می‌دهد TCP به‌صورت بسته و سرتاسری در تونل منتقل شود. بخش <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">تنظیمات مناسب شبکه‌های تحت سانسور</a> می‌گوید چه زمانی آن را خاموش کنید.",
+  "r_allow_tcp_packet": "اجازه می‌دهد TCP به‌صورت بسته و سرتاسری در تونل منتقل شود. بخش <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">مقاومت در برابر DPI</a> می‌گوید چه زمانی آن را خاموش کنید.",
   "r_allow_udp_packet": "اجازه عبور ترافیک UDP خود کاربرانتان را، به‌جز DNS، می‌دهد. سرور این تنظیم را فقط وقتی <code>[setting_allow_tcp_packet]</code> خاموش است اعمال می‌کند.",
   "r_allow_quic_packet": "اجازه عبور ترافیک QUIC خود کاربرانتان را می‌دهد. سرور این تنظیم را فقط وقتی <code>[setting_allow_tcp_packet]</code> خاموش است اعمال می‌کند.",
   "d_min_protocol": "حداقل خود سرور",
