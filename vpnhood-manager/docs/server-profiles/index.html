@@ -36,7 +36,7 @@ extra_css:
   help from ServerProfileCard.razor and Resource.resx (Block SMTP adds port 25 to Block TCP Ports or takes it
   out; the kernel ranges' warning). Each row names the setting it sets and links to its row on
   /vpnhood-server/docs/configuration/, which explains it; the field labels in the table are markup. The settings' meanings link to /vpnhood-server/docs/configuration/.
-  DPI resistance (#censored-network, its id kept for the links to it; "Settings for a censored network" until
+  DPI resistance (#dpi-resistance; #censored-network and "Settings for a censored network" until
   2026-11-30, owner: "better name for restricted network maybe is DPI resistance"): the console's Protocols panel
   (VpnHood.Manager.UI 9653826), three Yes/No fields and Apply DPI Resistance above them, a one-way preset with its
   own dialog that sets UdpEndPoints [], AllowTcpPacket false and AllowQuicPacket false and nothing else (owner:
@@ -86,7 +86,7 @@ extra_css:
   </tbody>
 </table>
 
-<h2 id="censored-network">{{ t.censored_title }}</h2>
+<h2 id="dpi-resistance">{{ t.censored_title }}</h2>
 <p>{% include copy.html s=t.censored_desc %}</p>
 <figure class="vh-docs-shot">
   <img src="/assets/images/vpnhood-manager/docs/server-profile-protocols.webp" alt="{{ t.protocols_alt }}" width="768" height="245" loading="lazy">

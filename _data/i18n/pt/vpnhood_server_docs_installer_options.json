@@ -11,7 +11,7 @@
   "opt_no_autostart": "Responde não à primeira pergunta: o servidor não inicia no arranque. Uma nova instalação fica então sem serviço, por isso terá de <a href=\"/vpnhood-server/docs/install/linux/#manage\">iniciar o servidor manualmente</a>.",
   "opt_no_autoupdate": "Responde não à segunda pergunta: o servidor não se atualiza automaticamente.",
   "opt_osupdate": "Responde sim à terceira pergunta: o sistema operativo instala as suas correções de segurança todas as noites e reinicia quando uma delas o exige. Consulte <a href=\"#os-updates\">Atualizações do sistema operativo</a>.",
-  "opt_min_protocol": "Responde à quarta pergunta com um número de <code>[min_protocol_default]</code> a <code>[min_protocol_proof]</code>: o protocolo de app mais antigo que o servidor aceita. <a href=\"/vpnhood-server/docs/ip-blocking/#probes\">Recuse as sondagens</a> indica quando definir <code>[min_protocol_proof]</code>. Um servidor gerido obtém o mínimo do respetivo <a href=\"/vpnhood-manager/docs/server-profiles/#censored-network\">perfil de servidor</a>.",
+  "opt_min_protocol": "Responde à quarta pergunta com um número de <code>[min_protocol_default]</code> a <code>[min_protocol_proof]</code>: o protocolo de app mais antigo que o servidor aceita. <a href=\"/vpnhood-server/docs/ip-blocking/#probes\">Recuse as sondagens</a> indica quando definir <code>[min_protocol_proof]</code>. Um servidor gerido obtém o mínimo do respetivo <a href=\"/vpnhood-manager/docs/server-profiles/#dpi-resistance\">perfil de servidor</a>.",
   "opt_help": "Lista as opções disponíveis e não instala nada.",
   "linux_add": "As opções devem ser inseridas no final do comando de instalação, dentro das aspas.",
   "caption_linux": "Por exemplo, num script, sem perguntas",

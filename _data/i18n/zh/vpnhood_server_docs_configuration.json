@@ -80,7 +80,7 @@
   "r_net_scan_timeout": "一个地址计入 <a href=\"#netscanlimit\"><code>[setting_net_scan_limit]</code></a> 的时长。",
   "tunnel_title": "流量的传输方式",
   "r_allow_forwarding": "允许 TCP 以转发方式传输：应用在设备上终止每个连接，服务器再向目标建立新连接。服务器不接受将此项与 <a href=\"#allowtcppacket\"><code>[setting_allow_tcp_packet]</code></a> 同时关闭，因为这样 TCP 将无路可走；没有 VPN 适配器的服务器（例如在 Docker 中）则不接受关闭此项。",
-  "r_allow_tcp_packet": "允许 TCP 以数据包形式在隧道中端到端传输。<a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">抗 DPI</a> 一节说明了何时应关闭此项。",
+  "r_allow_tcp_packet": "允许 TCP 以数据包形式在隧道中端到端传输。<a href=\"/vpnhood-server/docs/ip-blocking/#dpi-resistance\">抗 DPI</a> 一节说明了何时应关闭此项。",
   "r_allow_udp_packet": "放行用户自己的 UDP 流量（DNS 除外）。仅在 <code>[setting_allow_tcp_packet]</code> 关闭时，服务器才会强制执行此项。",
   "r_allow_quic_packet": "放行用户自己的 QUIC 流量。仅在 <code>[setting_allow_tcp_packet]</code> 关闭时，服务器才会强制执行此项。",
   "d_min_protocol": "服务器自身的最低版本",

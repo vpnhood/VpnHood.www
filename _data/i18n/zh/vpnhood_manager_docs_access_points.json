@@ -16,7 +16,7 @@
   "set_mode": "<b>[manager_mode]</b> 用于指定哪些客户端可获取该地址。<b>[manager_public_in_token]</b> 会将其写入服务器集群的所有访问密钥中。<b>[manager_public]</b> 则不会将其写入密钥，仅在 MANAGER 将应用路由到该服务器时才下发。<b>[manager_private]</b> 则绝不下发给客户端应用。",
   "set_listen": "<b>[manager_listen]</b> 决定服务器是否监听该地址。仅当云服务商将该地址路由至本机时，才应设为 <b>[manager_yes]</b>：在 Linux 上，如果本机尚未绑定该监听地址，服务器会自动将其添加至网络。",
   "set_ports": "<b>[manager_udp_port]</b> 与 <b>[manager_quic_port]</b> 为选填项，填入 <code>[port_off]</code> 可关闭对应端口：此时表格中显示 <b>[manager_off]</b>。",
-  "set_profile_off": "<a href=\"/vpnhood-manager/docs/server-profiles/#censored-network\">服务器配置方案</a>可以关闭其所有服务器上的 UDP 或 QUIC，无论这些服务器的接入点如何设置。此时表格会在该端口处显示 <b>[manager_off]</b>，并在其下方注明该配置方案；接入点仍会保留其端口，以便配置方案重新开启该端口时使用。",
+  "set_profile_off": "<a href=\"/vpnhood-manager/docs/server-profiles/#dpi-resistance\">服务器配置方案</a>可以关闭其所有服务器上的 UDP 或 QUIC，无论这些服务器的接入点如何设置。此时表格会在该端口处显示 <b>[manager_off]</b>，并在其下方注明该配置方案；接入点仍会保留其端口，以便配置方案重新开启该端口时使用。",
   "set_udp_open": "设置为 UDP 模式的设备，还需要在服务器本机防火墙以及云服务商安全组中放行 <b>[manager_udp_port]</b>。",
   "shot_alt": "VpnHood! MANAGER 中的服务器接入点界面，已关闭自动配置",
   "shot_caption": "新地址 <code>[ip_connection_example]</code> 已写入密钥。旧地址 <code>[ip_outgoing_example]</code> 已从密钥中移除，但服务器仍会对其保持监听，以支持使用旧密钥的应用。",

@@ -31,7 +31,7 @@
     "nf_include": "The only destinations the servers route. Sets <a href=\"/vpnhood-server/docs/configuration/#includeipranges\"><code>[setting_include_ip_ranges]</code></a>.",
     "nf_exclude": "Destinations the servers do not route. Sets <a href=\"/vpnhood-server/docs/configuration/#excludeipranges\"><code>[setting_exclude_ip_ranges]</code></a>.",
     "censored_title": "DPI resistance",
-    "censored_desc": "On a network that inspects traffic to find and block VPN servers, the <b>[manager_protocols]</b> panel gives all the servers of a farm the settings that resist it. <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">Keep your server's IP address from being blocked</a> explains each, and what it costs your users.",
+    "censored_desc": "On a network that inspects traffic to find and block VPN servers, the <b>[manager_protocols]</b> panel gives all the servers of a farm the settings that resist it. <a href=\"/vpnhood-server/docs/ip-blocking/#dpi-resistance\">Keep your server's IP address from being blocked</a> explains each, and what it costs your users.",
     "protocols_alt": "VpnHood! MANAGER's Protocols panel: Apply DPI Resistance marked above Allow UDP Connections, Force Cloak Mode and Allow User QUIC Traffic",
     "protocols_caption": "A profile's Protocols panel with its defaults, and <b>[manager_apply_dpi_resistance]</b> above the fields it presets",
     "censored_apply": "Select <b>[manager_apply_dpi_resistance]</b>, then <b>[manager_apply]</b>. It is not a setting of its own: it sets the three fields below as the table says and changes nothing else. The servers' QUIC stays on, as a website's does. Change any field later with its pencil.",

@@ -80,7 +80,7 @@
   "r_net_scan_timeout": "कोई पता कितनी देर तक <a href=\"#netscanlimit\"><code>[setting_net_scan_limit]</code></a> में गिना जाता है।",
   "tunnel_title": "ट्रैफ़िक कैसे जाता है",
   "r_allow_forwarding": "TCP को फ़ॉरवर्डिंग के ज़रिए जाने देता है: ऐप हर कनेक्शन को डिवाइस पर ही समाप्त करता है, और सर्वर डेस्टिनेशन तक एक नया कनेक्शन खोलता है। सर्वर इसे और <a href=\"#allowtcppacket\"><code>[setting_allow_tcp_packet]</code></a> दोनों को बंद करना स्वीकार नहीं करता, क्योंकि इससे TCP के लिए कोई रास्ता नहीं बचता, और बिना VPN अडैप्टर वाला सर्वर, जैसे Docker में, इसे बंद करना ही स्वीकार नहीं करता।",
-  "r_allow_tcp_packet": "TCP को टनल में पैकेट्स के रूप में, एंड-टू-एंड, जाने देता है। इसे कब बंद करना है, यह <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">DPI से बचाव</a> में बताया गया है।",
+  "r_allow_tcp_packet": "TCP को टनल में पैकेट्स के रूप में, एंड-टू-एंड, जाने देता है। इसे कब बंद करना है, यह <a href=\"/vpnhood-server/docs/ip-blocking/#dpi-resistance\">DPI से बचाव</a> में बताया गया है।",
   "r_allow_udp_packet": "DNS को छोड़कर, आपके यूज़र्स के अपने UDP को जाने देता है। सर्वर इसे सिर्फ़ तभी लागू करता है जब <code>[setting_allow_tcp_packet]</code> बंद हो।",
   "r_allow_quic_packet": "आपके यूज़र्स के अपने QUIC को जाने देता है। सर्वर इसे सिर्फ़ तभी लागू करता है जब <code>[setting_allow_tcp_packet]</code> बंद हो।",
   "d_min_protocol": "सर्वर का अपना न्यूनतम",

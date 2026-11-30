@@ -29,7 +29,7 @@
   "nf_include": "الوجهات الوحيدة التي توجّه الخوادم حركة المرور إليها. يضبط الإعداد <a href=\"/vpnhood-server/docs/configuration/#includeipranges\"><code>[setting_include_ip_ranges]</code></a>.",
   "nf_exclude": "الوجهات التي لا توجّه الخوادم حركة المرور إليها. يضبط الإعداد <a href=\"/vpnhood-server/docs/configuration/#excludeipranges\"><code>[setting_exclude_ip_ranges]</code></a>.",
   "censored_title": "مقاومة DPI",
-  "censored_desc": "في شبكة تفحص حركة المرور لتكتشف خوادم VPN وتحظرها، تمنح لوحة <b>[manager_protocols]</b> جميع خوادم المزرعة الإعدادات التي تقاوم هذا الفحص. يشرح دليل <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">احمِ عنوان IP الخاص بخادمك من الحظر</a> كل إعداد منها، وما يكلّف مستخدميك.",
+  "censored_desc": "في شبكة تفحص حركة المرور لتكتشف خوادم VPN وتحظرها، تمنح لوحة <b>[manager_protocols]</b> جميع خوادم المزرعة الإعدادات التي تقاوم هذا الفحص. يشرح دليل <a href=\"/vpnhood-server/docs/ip-blocking/#dpi-resistance\">احمِ عنوان IP الخاص بخادمك من الحظر</a> كل إعداد منها، وما يكلّف مستخدميك.",
   "protocols_alt": "لوحة Protocols في VpnHood! MANAGER: زر Apply DPI Resistance مميّز فوق حقول Allow UDP Connections وForce Cloak Mode وAllow User QUIC Traffic",
   "protocols_caption": "لوحة Protocols لملف تعريف بقيمها الافتراضية، و<b>[manager_apply_dpi_resistance]</b> فوق الحقول التي يضبطها مسبقًا",
   "censored_apply": "اختر <b>[manager_apply_dpi_resistance]</b>، ثم اضغط <b>[manager_apply]</b>. هذا الزر ليس إعدادًا قائمًا بذاته: فهو يضبط الحقول الثلاثة أدناه كما يبيّن الجدول، ولا يغيّر شيئًا آخر. ويبقى QUIC مفعّلًا على الخوادم، كما هو الحال في أي موقع إلكتروني. ويمكنك لاحقًا تغيير أي حقل بقلم التعديل الخاص به.",

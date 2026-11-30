@@ -13,7 +13,7 @@ extra_css:
   and has no setting for one, so the outgoing IP is the operating system's. Setting the
   two addresses is its own task, on /vpnhood-server/docs/ip-addresses/; this page says why
   and links there. A managed server comes first, before a standalone one, wherever both
-  appear, and MANAGER's steps live in MANAGER's docs: the censored-network settings' on
+  appear, and MANAGER's steps live in MANAGER's docs: the DPI resistance settings' on
   /vpnhood-manager/docs/server-profiles/, which the MANAGER promo before the standalone
   steps links to (owner, 2026-10-22 and 2026-10-27). A probe that sends no name gets a
   server's first certificate: MANAGER sends the validated ones first, and a standalone
@@ -21,8 +21,8 @@ extra_css:
   trusted certificate, not as a way past a blocked IP: it leads to the same address, and
   only a reverse proxy puts another one in front (owner, 2026-10-19). There is no advice
   to keep local sites off the server: a censor can watch from servers it runs abroad
-  (owner, 2026-10-19). The DPI resistance settings (#censored-network, "Settings for a
-  censored network" until 2026-11-30) are the server's, enforced on every
+  (owner, 2026-10-19). The DPI resistance settings (#dpi-resistance; #censored-network and
+  "Settings for a censored network" until 2026-11-30) are the server's, enforced on every
   user: without Cloak Mode the server ignores AllowQuicPacket and AllowUdpPacket, the
   users' QUIC and UDP, which are not the server's own UDP that the empty list turns off.
   The server's QUIC stays on, as a website's (owner, 2026-11-29: "we should leave QUIC open
@@ -30,7 +30,7 @@ extra_css:
   certificate's host name hints at no VPN, as certificate logs are public, and is never
   a wildcard, which MANAGER refuses. Linux and Docker only:
   Windows servers are rare. The minimum client protocol is a section of its own, outside
-  the censored-network snippet, as it locks out older apps, and the default stays 8 (owner,
+  the DPI resistance snippet, as it locks out older apps, and the default stays 8 (owner,
   2026-11-01). It is the first step, as users have to update anyway (owner, 2026-11-04), so
   it says where to set it itself. The server shows no website, custom or not: the host name
   is one host of a domain, as an API's is, and www stays free for any site (owner, 2026-11-05,
@@ -109,7 +109,7 @@ extra_css:
 <p>{% include copy.html s=t.name_limit %}</p>
 <p>{% include copy.html s=t.name_how %}</p>
 
-<h2 id="censored-network">{{ t.censored_title }}</h2>
+<h2 id="dpi-resistance">{{ t.censored_title }}</h2>
 <p>{{ t.censored_desc }}</p>
 <ul>
   <li>{% include copy.html s=t.censored_cloak %}</li>
@@ -124,7 +124,7 @@ extra_css:
   "UdpEndPoints": []
 }' %}
 
-{% include docs-managed.html href="/vpnhood-manager/docs/server-profiles/#censored-network" %}
+{% include docs-managed.html href="/vpnhood-manager/docs/server-profiles/#dpi-resistance" %}
 
 <h2 id="standalone">{{ t.file_title }}</h2>
 <p>{% include copy.html s=t.censored_standalone %}</p>

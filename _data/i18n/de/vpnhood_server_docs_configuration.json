@@ -80,7 +80,7 @@
   "r_net_scan_timeout": "Wie lange eine Adresse für <a href=\"#netscanlimit\"><code>[setting_net_scan_limit]</code></a> mitzählt.",
   "tunnel_title": "Wie der Datenverkehr übertragen wird",
   "r_allow_forwarding": "Erlaubt TCP die Übertragung per Weiterleitung: Die App beendet jede Verbindung auf dem Gerät, und der Server öffnet eine neue zum Ziel. Der Server lehnt es ab, diese Einstellung und <a href=\"#allowtcppacket\"><code>[setting_allow_tcp_packet]</code></a> beide auszuschalten, denn dann bliebe für TCP kein Weg hindurch, und ein Server ohne VPN-Adapter, wie in Docker, lehnt es schon ab, nur diese auszuschalten.",
-  "r_allow_tcp_packet": "Erlaubt TCP die Übertragung als Pakete im Tunnel, von Ende zu Ende. Der Abschnitt <a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">DPI-Resistenz</a> erklärt, wann Sie diese Einstellung ausschalten.",
+  "r_allow_tcp_packet": "Erlaubt TCP die Übertragung als Pakete im Tunnel, von Ende zu Ende. Der Abschnitt <a href=\"/vpnhood-server/docs/ip-blocking/#dpi-resistance\">DPI-Resistenz</a> erklärt, wann Sie diese Einstellung ausschalten.",
   "r_allow_udp_packet": "Lässt das eigene UDP Ihrer Nutzer durch, abgesehen von DNS. Der Server setzt das nur durch, wenn <code>[setting_allow_tcp_packet]</code> aus ist.",
   "r_allow_quic_packet": "Lässt das eigene QUIC Ihrer Nutzer durch. Der Server setzt das nur durch, wenn <code>[setting_allow_tcp_packet]</code> aus ist.",
   "d_min_protocol": "Das eigene Minimum des Servers",

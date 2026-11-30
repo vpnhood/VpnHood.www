@@ -29,7 +29,7 @@
   "nf_include": "服务器仅路由这些目标。对应 <a href=\"/vpnhood-server/docs/configuration/#includeipranges\"><code>[setting_include_ip_ranges]</code></a> 设置。",
   "nf_exclude": "服务器不路由的目标。对应 <a href=\"/vpnhood-server/docs/configuration/#excludeipranges\"><code>[setting_exclude_ip_ranges]</code></a> 设置。",
   "censored_title": "抗 DPI",
-  "censored_desc": "在通过检查流量来发现并封锁 VPN 服务器的网络中，<b>[manager_protocols]</b> 面板可为集群的所有服务器提供抵御这种检查的设置。<a href=\"/vpnhood-server/docs/ip-blocking/#censored-network\">防止服务器 IP 地址被封锁</a>逐一说明了每项设置，以及它会让用户付出的代价。",
+  "censored_desc": "在通过检查流量来发现并封锁 VPN 服务器的网络中，<b>[manager_protocols]</b> 面板可为集群的所有服务器提供抵御这种检查的设置。<a href=\"/vpnhood-server/docs/ip-blocking/#dpi-resistance\">防止服务器 IP 地址被封锁</a>逐一说明了每项设置，以及它会让用户付出的代价。",
   "protocols_alt": "VpnHood! MANAGER 中的 Protocols 面板：Allow UDP Connections、Force Cloak Mode 和 Allow User QUIC Traffic 上方标出了 Apply DPI Resistance 按钮",
   "protocols_caption": "某配置方案的 Protocols 面板及其默认值；<b>[manager_apply_dpi_resistance]</b> 位于它所预设的字段上方",
   "censored_apply": "选择 <b>[manager_apply_dpi_resistance]</b>，然后选择 <b>[manager_apply]</b>。它本身并不是一项独立的设置：它只会按下表所示设定这三个字段，不会更改其他任何内容。服务器的 QUIC 仍保持开启，就像网站一样。之后可随时通过字段旁的铅笔图标修改任一字段。",
