@@ -32,7 +32,7 @@
   "diagram_proxy_caption": "Un proxy passe aussi, mais peut être lu et bloqué",
   "proxy_relay": "Un relais se passe de toute requête. Vos utilisateurs s'y connectent comme ils le feraient à votre serveur : toute personne sur le chemin ne voit donc que le tunnel.",
   "satellite_title": "Un relais sur une liaison satellite",
-  "satellite_desc": "Un relais dont l'accès à Internet passe par une liaison satellite, comme Starlink, n'a besoin d'aucun passage à travers le pare-feu : son trafic monte vers le satellite puis redescend vers votre serveur, sans jamais croiser le pare-feu. Vos utilisateurs joignent le relais par le réseau local.",
+  "satellite_desc": "Un relais dont l'accès à Internet passe par une liaison satellite n'a besoin d'aucun passage à travers le pare-feu : son trafic monte vers le satellite puis redescend vers votre serveur, sans jamais croiser le pare-feu. Vos utilisateurs joignent le relais par le réseau local.",
   "diagram_sat_title": "Un relais qui envoie les tunnels par une liaison satellite",
   "diagram_sat_desc": "Le chemin direct vers l'adresse de votre serveur est bloqué au pare-feu. Les utilisateurs joignent le relais par le réseau local, et le relais envoie leurs tunnels vers un satellite puis vers votre serveur, au-dessus du pare-feu.",
   "diagram_sat_local": "Réseau local",

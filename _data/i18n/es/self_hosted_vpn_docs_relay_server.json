@@ -32,7 +32,7 @@
   "diagram_proxy_caption": "Un proxy también pasa, pero se puede leer y bloquear",
   "proxy_relay": "Un repetidor no pide nada. Tus usuarios se conectan a él como lo harían a tu servidor, así que cualquiera en el camino solo ve el túnel.",
   "satellite_title": "Un repetidor con enlace por satélite",
-  "satellite_desc": "Un repetidor cuya propia conexión a internet llega mediante un enlace por satélite, como Starlink, no necesita ningún paso por el cortafuegos: su tráfico sube al satélite y baja hasta tu servidor, y nunca pasa por el cortafuegos. Tus usuarios llegan al repetidor por la red local.",
+  "satellite_desc": "Un repetidor cuya propia conexión a internet llega mediante un enlace por satélite no necesita ningún paso por el cortafuegos: su tráfico sube al satélite y baja hasta tu servidor, y nunca pasa por el cortafuegos. Tus usuarios llegan al repetidor por la red local.",
   "diagram_sat_title": "Un repetidor que envía los túneles mediante un enlace por satélite",
   "diagram_sat_desc": "La conexión directa a la dirección de tu servidor se bloquea en el cortafuegos. Los usuarios llegan al repetidor por la red local, y el repetidor sube sus túneles a un satélite y los baja hasta tu servidor, por encima del cortafuegos.",
   "diagram_sat_local": "Red local",

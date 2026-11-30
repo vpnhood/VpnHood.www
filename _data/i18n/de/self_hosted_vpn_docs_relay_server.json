@@ -32,7 +32,7 @@
   "diagram_proxy_caption": "Ein Proxy kommt auch durch, ist aber lesbar und blockierbar",
   "proxy_relay": "Ein Relay kommt ohne Anfrage aus. Ihre Nutzer verbinden sich damit wie mit Ihrem Server, daher sieht jeder auf dem Weg nur den Tunnel.",
   "satellite_title": "Ein Relay mit Satellitenverbindung",
-  "satellite_desc": "Ein Relay, dessen eigener Internetzugang über eine Satellitenverbindung wie Starlink läuft, braucht keinen Weg durch die Firewall: Sein Datenverkehr geht hinauf zum Satelliten und hinunter zu Ihrem Server und trifft nie auf die Firewall. Ihre Nutzer erreichen das Relay über das lokale Netzwerk.",
+  "satellite_desc": "Ein Relay, dessen eigener Internetzugang über eine Satellitenverbindung läuft, braucht keinen Weg durch die Firewall: Sein Datenverkehr geht hinauf zum Satelliten und hinunter zu Ihrem Server und trifft nie auf die Firewall. Ihre Nutzer erreichen das Relay über das lokale Netzwerk.",
   "diagram_sat_title": "Ein Relay, das die Tunnel über eine Satellitenverbindung sendet",
   "diagram_sat_desc": "Der direkte Weg zur Adresse Ihres Servers wird an der Firewall blockiert. Die Nutzer erreichen das Relay über das lokale Netzwerk, und das Relay sendet ihre Tunnel hinauf zu einem Satelliten und hinunter zu Ihrem Server, über die Firewall hinweg.",
   "diagram_sat_local": "Lokales Netzwerk",

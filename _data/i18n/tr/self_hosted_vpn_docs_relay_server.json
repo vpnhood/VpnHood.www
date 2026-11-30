@@ -32,7 +32,7 @@
   "diagram_proxy_caption": "Proxy de geçer, ama okunabilir ve engellenebilir",
   "proxy_relay": "Aktarıcının bir isteğe ihtiyacı yoktur. Kullanıcılarınız ona tıpkı sunucunuza bağlanır gibi bağlanır; bu yüzden yoldaki herkes yalnızca tüneli görür.",
   "satellite_title": "Uydu bağlantılı bir aktarıcı",
-  "satellite_desc": "İnternete kendisi bir uydu bağlantısıyla, örneğin Starlink ile çıkan bir aktarıcının güvenlik duvarından geçmesine gerek yoktur: trafiği uyduya çıkar, oradan sunucunuza iner ve güvenlik duvarıyla hiç karşılaşmaz. Kullanıcılarınız aktarıcıya yerel ağ üzerinden ulaşır.",
+  "satellite_desc": "İnternete kendisi bir uydu bağlantısıyla çıkan bir aktarıcının güvenlik duvarından geçmesine gerek yoktur: trafiği uyduya çıkar, oradan sunucunuza iner ve güvenlik duvarıyla hiç karşılaşmaz. Kullanıcılarınız aktarıcıya yerel ağ üzerinden ulaşır.",
   "diagram_sat_title": "Tünelleri uydu bağlantısıyla gönderen bir aktarıcı",
   "diagram_sat_desc": "Sunucunuzun adresine giden doğrudan yol güvenlik duvarında engellenir. Kullanıcılar aktarıcıya yerel ağ üzerinden ulaşır; aktarıcı da onların tünellerini uyduya, oradan da güvenlik duvarının üzerinden sunucunuza gönderir.",
   "diagram_sat_local": "Yerel ağ",

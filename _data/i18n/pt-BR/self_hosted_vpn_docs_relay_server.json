@@ -32,7 +32,7 @@
   "diagram_proxy_caption": "Um proxy também passa, mas pode ser lido e bloqueado",
   "proxy_relay": "Um retransmissor não precisa de nenhuma solicitação. Seus usuários se conectam a ele como se conectariam ao seu servidor, então qualquer pessoa no caminho vê apenas o túnel.",
   "satellite_title": "Um retransmissor em uma conexão via satélite",
-  "satellite_desc": "Um retransmissor cuja própria internet chega por uma conexão via satélite, como a Starlink, não precisa de passagem pelo firewall: o tráfego dele sobe até o satélite e desce até o seu servidor, sem nunca cruzar o firewall. Seus usuários acessam o retransmissor pela rede local.",
+  "satellite_desc": "Um retransmissor cuja própria internet chega por uma conexão via satélite não precisa de passagem pelo firewall: o tráfego dele sobe até o satélite e desce até o seu servidor, sem nunca cruzar o firewall. Seus usuários acessam o retransmissor pela rede local.",
   "diagram_sat_title": "Um retransmissor que envia os túneis por uma conexão via satélite",
   "diagram_sat_desc": "O acesso direto ao endereço do seu servidor é bloqueado no firewall. Os usuários acessam o retransmissor pela rede local, e o retransmissor envia os túneis deles para um satélite e de lá para o seu servidor, por cima do firewall.",
   "diagram_sat_local": "Rede local",
