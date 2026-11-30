@@ -16,9 +16,17 @@ nav_active: resources
 					<div class="sp-column">
 						<div class="com-content-article item-page">
 							<div class="com-content-article__body">
-								<div class="section-start-text mb-5 pb-5" data-aos="fade-up" data-aos-duration="1000">
-									<h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
-									<p class="section-desc">{{ t.page_desc }}</p>
+								{% comment %} The guardian reading a letter is a layer of the hero, behind the words, as on the
+								   authorized-reseller pages: faded and melting into the page. Decorative, so a CSS background
+								   with no words for a screen reader; the stylesheets pick her picture by theme and screen. {% endcomment %}
+								<div class="vh-contact-hero">
+									<div class="vh-contact-hero-art" data-aos="fade" data-aos-duration="1800" data-aos-delay="200">
+										<div class="vh-contact-hero-pic"></div>
+									</div>
+									<div class="vh-contact-hero-text" data-aos="fade-right" data-aos-duration="1000">
+										<h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
+										<p class="section-desc mb-0">{{ t.page_desc }}</p>
+									</div>
 								</div>
 
 								<div class="row align-items-center g-4 g-lg-5">

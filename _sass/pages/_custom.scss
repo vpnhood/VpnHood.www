@@ -609,6 +609,81 @@
 .contact-form .form-label{
     letter-spacing: calc(.04em * var(--vh-tracking));
 }
+// The hero (contact-us/index.html): the guardian reading a letter is a layer of it, behind the words, laid out
+// as the authorized-reseller hero (.vh-authorized-hero): faded as a whole and masked on every side, she melts
+// into the page; on a phone she comes under the words. No transform on .vh-contact-hero-art: AOS animates it.
+.vh-contact-hero{
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 420px;
+    margin-bottom: 2rem;
+}
+.vh-contact-hero-text{
+    position: relative;
+    z-index: 1;
+    max-width: 560px;
+}
+.vh-contact-hero-art{
+    position: absolute;
+    z-index: 0;
+    inset-block: -4rem;
+    inset-inline-end: -3%;
+    width: min(60%, 720px);
+    display: flex;
+    align-items: center;
+    pointer-events: none;
+}
+// A background, not an <img>, so only the picture of the page's theme is downloaded (the light one is in
+// _light.scss). Each screen takes the smallest width tools/make-contact-guardian.py writes that still gives it
+// every pixel; the -webkit- copies are for Chrome before 113 and 120.
+.vh-contact-hero-pic{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: no-repeat center / 100%;
+    background-image: -webkit-image-set(url("/assets/images/contact-us/guardian-reading-720.webp") 1x, url("/assets/images/contact-us/guardian-reading-1080.webp") 1.5x, url("/assets/images/contact-us/guardian-reading.webp") 2x);
+    background-image: image-set(url("/assets/images/contact-us/guardian-reading-720.webp") 1x, url("/assets/images/contact-us/guardian-reading-1080.webp") 1.5x, url("/assets/images/contact-us/guardian-reading.webp") 2x);
+    opacity: .6;
+    // Faded further than the reseller hero (owner, 2026-11-29: "make it more fade"): long soft fades at every side,
+    // met at the corners; her face, her hands and the letter stay clear.
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0, var(--vh-page-bg) 22%, var(--vh-page-bg) 76%, transparent 100%),
+        linear-gradient(to bottom, transparent 0, var(--vh-page-bg) 12%, var(--vh-page-bg) 64%, transparent 96%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent 0, var(--vh-page-bg) 22%, var(--vh-page-bg) 76%, transparent 100%),
+        linear-gradient(to bottom, transparent 0, var(--vh-page-bg) 12%, var(--vh-page-bg) 64%, transparent 96%);
+    mask-composite: intersect;
+    // She turns to the inline end: mirrored on a left-to-right page, so she faces the words, as in right-to-left.
+    transform: scaleX(-1);
+}
+[dir="rtl"] .vh-contact-hero-pic{
+    transform: none;
+}
+@media (max-width: 991.98px){
+    .vh-contact-hero{
+        flex-direction: column;
+        align-items: stretch;
+        min-height: 0;
+        margin-bottom: 0;
+    }
+    .vh-contact-hero-art{
+        position: relative;
+        order: 1;
+        inset: auto;
+        width: 100%;
+        max-width: 640px;
+        margin: 0 auto -.5rem;
+    }
+}
+// On a phone she is under 560 CSS px wide: the 1080 one fills a 2x screen, the 1440 one a 3x.
+@media (max-width: 575.98px){
+    .vh-contact-hero-pic{
+        background-image: -webkit-image-set(url("/assets/images/contact-us/guardian-reading-1080.webp") 2x, url("/assets/images/contact-us/guardian-reading.webp") 3x);
+        background-image: image-set(url("/assets/images/contact-us/guardian-reading-1080.webp") 2x, url("/assets/images/contact-us/guardian-reading.webp") 3x);
+    }
+}
 
 // ---- Feature / step cards (reseller; reusable on any content page) ----
 // Equal-height cards in a row-cols grid: the column stretches, the card fills it.

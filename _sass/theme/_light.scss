@@ -415,6 +415,21 @@
         background-image: image-set(url("/assets/images/reseller/authorized-guardian-light-820.webp") 2x, url("/assets/images/reseller/authorized-guardian-light-1240.webp") 3x);
     }
 }
+// The Contact Us guardian's snow version, its fades baked in by tools/make-contact-guardian.py, so no mask; the same
+// widths as the dark one (_custom.scss, .vh-contact-hero-pic).
+[data-theme="light"] .vh-contact-hero-pic{
+    background-image: -webkit-image-set(url("/assets/images/contact-us/guardian-reading-light-720.webp") 1x, url("/assets/images/contact-us/guardian-reading-light-1080.webp") 1.5x, url("/assets/images/contact-us/guardian-reading-light.webp") 2x);
+    background-image: image-set(url("/assets/images/contact-us/guardian-reading-light-720.webp") 1x, url("/assets/images/contact-us/guardian-reading-light-1080.webp") 1.5x, url("/assets/images/contact-us/guardian-reading-light.webp") 2x);
+    opacity: .5;
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+@media (max-width: 575.98px){
+    [data-theme="light"] .vh-contact-hero-pic{
+        background-image: -webkit-image-set(url("/assets/images/contact-us/guardian-reading-light-1080.webp") 2x, url("/assets/images/contact-us/guardian-reading-light.webp") 3x);
+        background-image: image-set(url("/assets/images/contact-us/guardian-reading-light-1080.webp") 2x, url("/assets/images/contact-us/guardian-reading-light.webp") 3x);
+    }
+}
 [data-theme="light"] #bannerCardBlur{
     background-color: rgba(var(--purple-700-rgb), 0.86);
 }
