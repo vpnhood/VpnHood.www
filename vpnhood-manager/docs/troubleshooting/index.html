@@ -25,9 +25,12 @@ extra_css:
   sudo, the Login Password given on sudo's input (SshUtils.GetRootAccess). The call answers once
   it has, and fails "Installation failed: ..." when that takes over 2 minutes; the installer then
   runs in the background (SshInstallJob): stopped on the machine after 6 minutes without output,
-  or at 20 in all, its state and output at servers/{id}/install/status. The console's dialog
-  closes when the call answers and reads no status yet, so a failed installer shows as a server
-  that never connects. An install command stays valid: the server's
+  or at 20 in all, its state and output at servers/{id}/install/status, which the console's
+  install dialog reads every 2 s and shows again when reopened (Manager.UI's ServerInstallDialog).
+  The first install over SSH keeps the machine's SSH host key (Servers.SshHostKey); a later one
+  that meets another stops before signing in (SshHostKeyChangedException), unless the install
+  trusts the new key (trustNewHostKey), which the console always sends: a key changes when its
+  machine is rebuilt or replaced, so the console never asks. An install command stays valid: the server's
   authorization changes only when it is deleted. A farm whose token cannot be built keeps its old
   one and shows FarmTokenBuilder's message under its name; a farm that never had one gives every
   key "The server farm token has not been initialized properly." (GetRequiredServerToken): both
@@ -76,6 +79,8 @@ extra_css:
   <li>{% include copy.html s=t.ssh_password %}</li>
   <li>{% include copy.html s=t.ssh_root %}</li>
   <li>{% include copy.html s=t.ssh_failed %}</li>
+  <li>{% include copy.html s=t.ssh_exit %}</li>
+  <li>{% include copy.html s=t.ssh_stopped %}</li>
 </ul>
 
 <h2 id="never-connects" class="vh-docs-problem"><img src="/assets/images/vpnhood-manager/docs/trouble-never-connects.svg" alt="" width="48" height="48" loading="lazy">{{ t.never_title }}</h2>

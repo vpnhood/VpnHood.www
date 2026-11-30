@@ -17,7 +17,9 @@ extra_css:
   the settings the third option shows. VpnHoodServer.docker.sh takes the same three, so
   the Linux command installs a managed container once its script name is changed. The
   screenshot is real app UI, so it has no light variant: MANAGER's own dark theme, a test
-  server's INSTALL dialog, captured at 2x (Vh/.user/docs/manager-test-projects.md). MANAGER's
+  server's INSTALL dialog, captured at 2x (Vh/.user/docs/manager-test-projects.md). The second,
+  an install over SSH as it runs, is a local build of the console (2026-11-29) installing on a
+  Docker test machine, in the same theme at 2x. MANAGER's
   screen text is a placeholder from _data/code.yml, filled in by copy.html. No links to the
   GitHub wiki.
 {%- endcomment -%}
@@ -43,6 +45,10 @@ extra_css:
   <li>{% include copy.html s=t.opt_windows %}</li>
   <li>{% include copy.html s=t.opt_manual %}</li>
 </ul>
+<p>{% include copy.html s=t.ssh_progress %}</p>
+<figure class="vh-docs-shot">
+  <img src="/assets/images/vpnhood-manager/docs/install-ssh-progress.webp" alt="{{ t.shot_progress_alt }}" width="600" height="546" loading="lazy">
+</figure>
 
 <h2 id="docker">{{ t.docker_title }}</h2>
 <p>{% include copy.html s=t.docker_command %}</p>
