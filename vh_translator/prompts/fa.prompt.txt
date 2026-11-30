@@ -43,6 +43,7 @@ access key's other names, the English aside "also called a server key" = (به �
 premium code = کد ویژه (plural کدهای ویژه; never کد دسترسی)
 standalone = مستقل · managed = مدیریت‌شده · web panel = پنل وب
 server profile = پروفایل سرور (plural پروفایل‌های سرور)
+policy set = مجموعه خط‌مشی (plural مجموعه‌های خط‌مشی; a policy alone = خط‌مشی, not سیاست)
 public IP address = IP عمومی (the technical term, against آدرس خصوصی; public is not ثابت)
 shared address (CGNAT) = آدرس اشتراکی · the address to ask a provider for instead = آدرس اختصاصی (never عمومی there: it reads as shared with everyone, the opposite)
 dynamic DNS / a dynamic DNS name = DDNS (never DNS پویا, never نام DDNS)

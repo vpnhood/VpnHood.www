@@ -31,6 +31,7 @@ premium code = código Premium (never código de acceso)
 firewall = cortafuegos (never firewall)
 standalone = independiente · managed = administrado (never gestionado) · web panel = panel web
 server profile = perfil de servidor (plural perfiles de servidor)
+policy set = conjunto de políticas (plural conjuntos de políticas)
 public IP address = dirección IP pública (public is not estática)
 
 PROSE — preferred wording in running text; a preference, not a ban.

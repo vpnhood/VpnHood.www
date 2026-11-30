@@ -32,6 +32,7 @@ premium code = премиум-код (never код доступа)
 firewall = брандмауэр (never файрвол / фаервол)
 standalone = автономный · managed = управляемый · web panel = веб-панель
 server profile = профиль сервера (plural профили серверов)
+policy set = набор политик (plural наборы политик)
 public IP address = публичный IP-адрес (never общий: that means shared; public is not статический)
 
 PROSE — preferred wording in running text; a preference, not a ban.

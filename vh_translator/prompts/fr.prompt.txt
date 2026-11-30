@@ -31,6 +31,7 @@ access key = clé d'accès · certificate = certificat · container = conteneur 
 premium code = code Premium (never code d'accès)
 standalone = autonome · managed = géré · web panel = interface web (never panneau web)
 server profile = profil de serveur (plural profils de serveur)
+policy set = ensemble de règles (plural ensembles de règles)
 public IP address = adresse IP publique (public is not statique)
 
 PROSE — preferred wording in running text; a preference, not a ban.

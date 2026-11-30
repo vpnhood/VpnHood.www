@@ -31,7 +31,7 @@
   "dynamic-ip": "Динамический IP",
   "access-points": "Точки доступа",
   "server-profiles": "Профили серверов",
-  "policies": "Политики",
+  "policies": "Наборы политик",
   "farms": "Фермы серверов",
   "farm-token": "Токен фермы",
   "roles": "Роли",

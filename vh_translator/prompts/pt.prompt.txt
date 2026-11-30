@@ -38,6 +38,7 @@ access key = chave de acesso · certificate = certificado · trusted certificate
 premium code = código Premium (never código de acesso)
 standalone = independente (never autónomo, never avulso) · managed = gerido · management = gestão · web panel = painel web
 server profile = perfil de servidor (plural perfis de servidor)
+policy set = conjunto de políticas (plural conjuntos de políticas)
 public IP address = endereço IP público (public is not estático)
 host (verb) = alojar · hosting = alojamento · run (a server, a command) = executar
 connection = ligação · connect / disconnect (in prose) = ligar-se / desligar-se

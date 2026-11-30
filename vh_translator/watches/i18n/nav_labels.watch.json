@@ -33,7 +33,7 @@
     "dynamic-ip": "Dynamic IP",
     "access-points": "Access points",
     "server-profiles": "Server profiles",
-    "policies": "Policies",
+    "policies": "Policy sets",
     "farms": "Server farms",
     "farm-token": "Farm token",
     "roles": "Roles",

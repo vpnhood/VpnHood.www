@@ -33,6 +33,7 @@ container = konteyner (never kapsayıcı)
 standalone = bağımsız · managed = yönetilen · web panel = web paneli
 installer = yükleyici (never kurulum aracı)
 server profile = sunucu profili (plural sunucu profilleri)
+policy set = ilke kümesi (plural ilke kümeleri; a policy = ilke)
 public IP address = genel IP adresi (keep the IP: a bare genel adres reads as a general address; public is not statik)
 
 PROSE — preferred wording in running text; a preference, not a ban.

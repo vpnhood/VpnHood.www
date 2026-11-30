@@ -12,17 +12,22 @@ extra_css:
   2026-11-25, on the developer site's connection-options page: "What's the use of this page? Who can use this?",
   then "do your best" on splitting it by reader: the settings here, the API on the developer site's "Your own
   screens over the app's logic", the premium-mark rule in VpnHood's docs).
-  Written for the MANAGER and app of 2026-11-25, from both sources: Access Key Profiles sits under Access Keys in
-  the project menu (ProjectNavMenu.razor); a profile's card edits Policies as JSON in camelCase (the console
-  client's ClientPolicy), from a sample when it has none (AccessTokenProfileCard.razor). The tower picks the policy
-  of the device's country by its IP, else "*", else connects ordinarily with no limit (ClientPolicyCalculator); a
-  key of a profile that is not public is premium; a plain connection's ad comes from the profile's Ad Requirement.
-  A rewarded ad during a plain free connection buys premium, PremiumByRewardedAd's minutes, and during one a
-  rewarded ad started adds NormalByRewardedAd's again (RewardedAdSessionPolicy, RewardedAdService). The app shows
-  free choices only at locations with free servers and the trial and premium for an ad only at ones with premium
-  servers, an ad's choice only where it shows rewarded ads, a purchase only where it sells premium, and asks when a
-  trial or a rewarded ad is on offer (ServerLocationItemBuilder, PromoteView); it gets changed policies with the
-  key the hello reply carries, which only a farm that pushes its token sends (SessionService.BuildFarmAccessKey).
+  Rewritten around MANAGER 5.0's policy sets (owner, 2026-11-30: "ok go" on the console's labels in place of the
+  JSON names, the four pictures, and the address kept, as the console's "?" opens it: UiPath.PolicySetsDocs). Policy
+  Sets sits under Settings in the project menu (ProjectNavMenu.razor); Add starts a set from www's two setups or
+  empty (PolicySetAddDialog.razor); a set's page is PolicySetCard and PolicySetPoliciesCard, each setting's choices
+  PolicyChoices.cs, the rows' and chips' words Resource.resx; a profile picks its set on AccessTokenProfileCard.razor.
+  The tower picks the policy of the device's country by its IP, else "*", else connects ordinarily with no limit,
+  as a profile with no set does (ClientPolicyCalculator); a key of a profile that is not public is premium; a plain
+  connection's ad comes from the profile's Ad Requirement. A rewarded ad started connection lasts Free Server by Ad's
+  minutes, and an ad during it adds them again; More Free Time needs a Free Server connection; an ad during a free
+  connection never gives premium (RewardedAdSessionPolicy, RewardedAdService). The app shows free choices only at
+  locations with free servers and the trial and premium for an ad only at ones with premium servers, an ad's choice
+  only where it shows rewarded ads, a purchase only where it sells premium, and asks when a trial or a rewarded ad is
+  on offer (ServerLocationItemBuilder, PromoteView); it gets changed policies with the key the hello reply carries,
+  which only a farm that pushes its token sends (SessionService.BuildFarmAccessKey).
+  The pictures come from production's console, the docs test project's set "Free, with ads" and its Public Profile,
+  800 px wide at 2x in the dark scheme (www/.tmp/policies-doc/shots.js; .user/docs/manager-test-projects.md).
   The diagram is tools/make-docs-diagrams.py's policies_options; its labels are the app's own (en.json). AdMob's
   rule: https://support.google.com/admob/answer/7313578. No links to the GitHub wiki.
 {%- endcomment -%}
@@ -31,20 +36,30 @@ extra_css:
 
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_desc %}</p>
-<p>{% include copy.html s=t.where_json %}</p>
-{% include terminal.html caption=t.caption_json code='[
-  {
-    "clientCountries": [ "BR", "MX" ],
-    "normal": 30,
-    "normalByRewardedAd": 120
-  },
-  {
-    "clientCountries": [ "*" ],
-    "normal": 30,
-    "premiumByRewardedAd": 60,
-    "premiumByPurchase": true
-  }
-]' %}
+<figure class="vh-docs-shot">
+  <img src="/assets/images/vpnhood-manager/docs/policy-sets.webp" alt="{{ t.list_alt }}" width="800" height="267" loading="lazy">
+  <figcaption>{{ t.list_caption }}</figcaption>
+</figure>
+
+<h2 id="policies">{{ t.set_title }}</h2>
+<p>{% include copy.html s=t.set_desc %}</p>
+<figure class="vh-docs-shot">
+  <img src="/assets/images/vpnhood-manager/docs/policy-set.webp" alt="{{ t.set_alt }}" width="800" height="548" loading="lazy">
+  <figcaption>{{ t.set_caption }}</figcaption>
+</figure>
+<p>{% include copy.html s=t.set_add %}</p>
+<p>{% include copy.html s=t.choice_desc %}</p>
+<figure class="vh-docs-shot">
+  <img src="/assets/images/vpnhood-manager/docs/policy-choice.webp" alt="{{ t.choice_alt }}" width="520" height="413" loading="lazy">
+  <figcaption>{{ t.choice_caption }}</figcaption>
+</figure>
+
+<h2 id="profile">{{ t.profile_title }}</h2>
+<p>{% include copy.html s=t.profile_desc %}</p>
+<figure class="vh-docs-shot">
+  <img src="/assets/images/vpnhood-manager/docs/profile-policy-set.webp" alt="{{ t.profile_alt }}" width="800" height="706" loading="lazy">
+  <figcaption>{% include copy.html s=t.profile_caption %}</figcaption>
+</figure>
 <p>{% include copy.html s=t.where_apply %}</p>
 
 <h2 id="offered">{{ t.decide_title }}</h2>
@@ -64,23 +79,22 @@ extra_css:
 <p>{% include copy.html s=t.decide_private %}</p>
 
 <h2 id="settings">{{ t.settings_title }}</h2>
-<p>{% include copy.html s=t.settings_desc %}</p>
+<p>{{ t.settings_desc }}</p>
 <table class="vh-docs-prose-table vh-docs-settings">
   <thead><tr><th>{{ t.th_setting }}</th><th>{{ t.th_effect }}</th></tr></thead>
   <tbody>
-    <tr id="clientcountries"><td><code>clientCountries</code></td><td>{% include copy.html s=t.r_countries %}</td></tr>
-    <tr id="normal"><td><code>normal</code></td><td>{% include copy.html s=t.r_normal %}</td></tr>
-    <tr id="normalbyrewardedad"><td><code>normalBy<wbr>RewardedAd</code></td><td>{% include copy.html s=t.r_normal_ad %}</td></tr>
-    <tr id="normalextendbyrewardedad"><td><code>normalExtend<wbr>ByRewardedAd</code></td><td>{% include copy.html s=t.r_normal_extend_ad %}</td></tr>
-    <tr id="premiumbytrial"><td><code>premiumByTrial</code></td><td>{% include copy.html s=t.r_trial %}</td></tr>
-    <tr id="premiumbytrialdailylimit"><td><code>premiumByTrial<wbr>DailyLimit</code></td><td>{% include copy.html s=t.r_trial_limit %}</td></tr>
-    <tr id="premiumbyrewardedad"><td><code>premiumBy<wbr>RewardedAd</code></td><td>{% include copy.html s=t.r_premium_ad %}</td></tr>
-    <tr id="premiumbypurchase"><td><code>premiumBy<wbr>Purchase</code></td><td>{% include copy.html s=t.r_purchase %}</td></tr>
-    <tr id="purchaseurl"><td><code>purchaseUrl</code></td><td>{% include copy.html s=t.r_purchase_url %}</td></tr>
-    <tr id="premiumbycode"><td><code>premiumByCode</code></td><td>{% include copy.html s=t.r_code %}</td></tr>
-    <tr id="freelocations"><td><code>freeLocations</code></td><td>{% include copy.html s=t.r_free_locations %}</td></tr>
-    <tr id="autolocationonly"><td><code>autoLocation<wbr>Only</code></td><td>{% include copy.html s=t.r_auto_only %}</td></tr>
-    <tr id="unblockableonly"><td><code>unblockable<wbr>Only</code></td><td>{% include copy.html s=t.r_unblockable_only %}</td></tr>
+    <tr id="countries"><td><b>Countries</b></td><td>{% include copy.html s=t.r_countries %}</td></tr>
+    <tr id="free-locations"><td><b>Free Locations</b></td><td>{% include copy.html s=t.r_free_locations %}</td></tr>
+    <tr id="free-server"><td><b>Free Server</b></td><td>{% include copy.html s=t.r_normal %}</td></tr>
+    <tr id="free-server-by-ad"><td><b>Free Server by Ad</b></td><td>{% include copy.html s=t.r_normal_ad %}</td></tr>
+    <tr id="more-free-time"><td><b>More Free Time, for an ad</b></td><td>{% include copy.html s=t.r_normal_extend_ad %}</td></tr>
+    <tr id="try-premium"><td><b>Try Premium</b></td><td>{% include copy.html s=t.r_trial %}</td></tr>
+    <tr id="trial-daily-limit"><td><b>Try Premium: daily limit</b></td><td>{% include copy.html s=t.r_trial_limit %}</td></tr>
+    <tr id="watch-ad"><td><b>Watch Ad, for premium</b></td><td>{% include copy.html s=t.r_premium_ad %}</td></tr>
+    <tr id="go-premium-buy"><td><b>Go Premium: buy it</b></td><td>{% include copy.html s=t.r_purchase %}</td></tr>
+    <tr id="go-premium-code"><td><b>Go Premium: a code</b></td><td>{% include copy.html s=t.r_code %}</td></tr>
+    <tr id="auto-location-only"><td><b>Auto Location Only</b></td><td>{% include copy.html s=t.r_auto_only %}</td></tr>
+    <tr id="unblockable-locations-only"><td><b>Unblockable Locations Only</b></td><td>{% include copy.html s=t.r_unblockable_only %}</td></tr>
   </tbody>
 </table>
 

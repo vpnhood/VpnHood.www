@@ -31,7 +31,7 @@
   "dynamic-ip": "动态 IP",
   "access-points": "接入点",
   "server-profiles": "服务器配置方案",
-  "policies": "策略",
+  "policies": "策略集",
   "farms": "服务器集群",
   "farm-token": "集群 Token",
   "roles": "角色",
