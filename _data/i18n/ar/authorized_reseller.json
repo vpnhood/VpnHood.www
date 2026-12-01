@@ -31,5 +31,6 @@
   "check_label": "تحقّق من البائع",
   "check_title": "كيف تعرف أن البائع معتمد",
   "check_desc": "لكل موزّع معتمد صفحة مثل هذه على موقعنا، بعنوان مبني على عنوان موقعه، فعنوان صفحة [store] هو <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code>. وإن لم تكن للبائع صفحة كهذه، فهو غير معتمد.",
+  "check_desc_name": "لكل موزّع معتمد صفحة مثل هذه على موقعنا. وعنوان صفحة [store] هو <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code>. وإن لم تكن للبائع صفحة كهذه، فهو غير معتمد.",
   "checked": "آخر تحقق: [checked]"
 }

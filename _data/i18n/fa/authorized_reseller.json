@@ -31,5 +31,6 @@
   "check_label": "بررسی فروشنده",
   "check_title": "از کجا بدانید یک فروشنده مجاز است",
   "check_desc": "هر نماینده فروش مجاز صفحه‌ای مانند همین صفحه در وب‌سایت ما دارد، با نشانی‌ای که از دامنه خودش ساخته می‌شود؛ برای [store]: <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code>. اگر فروشنده‌ای چنین صفحه‌ای ندارد، مجاز نیست.",
+  "check_desc_name": "هر نماینده فروش مجاز صفحه‌ای مانند همین صفحه در وب‌سایت ما دارد. نشانی صفحه [store] این است: <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code>. اگر فروشنده‌ای چنین صفحه‌ای ندارد، مجاز نیست.",
   "checked": "آخرین بررسی: [checked]"
 }

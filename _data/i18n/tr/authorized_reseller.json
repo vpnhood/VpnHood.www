@@ -31,5 +31,6 @@
   "check_label": "Satıcı doğrulama",
   "check_title": "Bir satıcının yetkili olduğunu nasıl anlarsınız?",
   "check_desc": "Her yetkili bayinin web sitemizde, kendi adresinden türetilmiş bir adreste buna benzer bir sayfası vardır: [store] için bu adres <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code> şeklindedir. Bir satıcının böyle bir sayfası yoksa o satıcı yetkili değildir.",
+  "check_desc_name": "Her yetkili bayinin web sitemizde buna benzer bir sayfası vardır. [store] için bu sayfanın adresi <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code> şeklindedir. Bir satıcının böyle bir sayfası yoksa o satıcı yetkili değildir.",
   "checked": "Son kontrol: [checked]"
 }

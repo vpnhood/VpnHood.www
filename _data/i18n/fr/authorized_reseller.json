@@ -31,5 +31,6 @@
   "check_label": "Vérifier un vendeur",
   "check_title": "Comment savoir si un vendeur est agréé",
   "check_desc": "Chaque revendeur agréé a une page comme celle-ci sur notre site web, à une adresse formée à partir de la sienne : <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code> pour [store]. Si un vendeur n'a pas de page de ce type, il n'est pas agréé.",
+  "check_desc_name": "Chaque revendeur agréé a une page comme celle-ci sur notre site web. Celle de [store] se trouve à l'adresse <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code>. Si un vendeur n'a pas de page de ce type, il n'est pas agréé.",
   "checked": "Dernière vérification : [checked]"
 }

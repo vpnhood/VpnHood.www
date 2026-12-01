@@ -31,5 +31,6 @@
   "check_label": "核实卖家",
   "check_title": "如何确认卖家已获授权",
   "check_desc": "每家授权分销商在我们的网站上都有一个类似本页的页面，其网址由它自己的域名构成：[store] 的页面是 <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code>。如果某个卖家没有这样的页面，就说明它未获授权。",
+  "check_desc_name": "每家授权分销商在我们的网站上都有一个类似本页的页面。[store] 的页面是 <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code>。如果某个卖家没有这样的页面，就说明它未获授权。",
   "checked": "最近核查：[checked]"
 }

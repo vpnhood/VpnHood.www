@@ -31,5 +31,6 @@
   "check_label": "सेलर की जांच करें",
   "check_title": "कैसे जानें कि कोई सेलर अधिकृत है",
   "check_desc": "हर अधिकृत रीसेलर का हमारी वेबसाइट पर इसी तरह का एक पेज होता है, जिसका पता उसके अपने डोमेन से बनता है: [store] के लिए <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code>। अगर किसी सेलर का ऐसा कोई पेज नहीं है, तो वह अधिकृत नहीं है।",
+  "check_desc_name": "हर अधिकृत रीसेलर का हमारी वेबसाइट पर इसी तरह का एक पेज होता है। [store] का पेज <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code> पर है। अगर किसी सेलर का ऐसा कोई पेज नहीं है, तो वह अधिकृत नहीं है।",
   "checked": "अंतिम जांच: [checked]"
 }

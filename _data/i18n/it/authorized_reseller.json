@@ -31,5 +31,6 @@
   "check_label": "Verifica un venditore",
   "check_title": "Come capire se un venditore è autorizzato",
   "check_desc": "Ogni rivenditore autorizzato ha una pagina come questa sul nostro sito web, a un indirizzo ricavato dal suo: <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code> per [store]. Se un venditore non ha una pagina così, non è autorizzato.",
+  "check_desc_name": "Ogni rivenditore autorizzato ha una pagina come questa sul nostro sito web. Quella di [store] si trova all'indirizzo <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code>. Se un venditore non ha una pagina così, non è autorizzato.",
   "checked": "Ultima verifica: [checked]"
 }

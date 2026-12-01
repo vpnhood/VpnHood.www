@@ -4,14 +4,19 @@
     i18n_vars: store (its name), domain (its website, as in the address), since (a year),
                checked (the date of our last monthly check, YYYY-MM-DD)
     reseller_url: its store's address;  reseller_logo: optional, else a monogram of its name
+  A reseller that sells on many websites gets a page by name instead, /authorized-reseller/<name>/,
+  with no domain and no reseller_url: any of its sites may link to it.
   The pages are unlisted on purpose: noindex, out of the sitemap, and no page links to them.
 {% endcomment %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {% assign t_en = site.data.i18n.en[page.i18n] %}
 {% assign v = page.i18n_vars %}
-{% comment %} In a heading the name never breaks at its own hyphen ("C-" / "Hood" on a phone). {% endcomment %}
-{% capture store_nb %}<span class="text-nowrap">{{ v.store }}</span>{% endcapture %}
+{% comment %} The page's own folder: the domain, or the name of a page by name. {% endcomment %}
+{% assign vh_address = page.url | split: '/' | last %}
+{% comment %} In a heading the name never breaks at its own hyphen ("C-" / "Hood" on a phone), only between its words:
+   a long name kept whole runs off a phone's screen. {% endcomment %}
+{% capture store_nb %}<span class="text-nowrap">{{ v.store | split: ' ' | join: '</span> <span class="text-nowrap">' }}</span>{% endcapture %}
 {% capture page_title %}{{ t.page_title | default: t_en.page_title | replace: '[store]', store_nb }}{% endcapture %}
 {% capture page_desc %}{{ t.page_desc | default: t_en.page_desc | replace: '[store]', v.store | replace: '[since]', v.since }}{% endcapture %}
 {% capture logo_alt %}{{ t.logo_alt | default: t_en.logo_alt | replace: '[store]', v.store }}{% endcapture %}
@@ -25,7 +30,11 @@
 {% capture terms_renewal %}{{ t.terms_renewal | default: t_en.terms_renewal | replace: '[store]', v.store }}{% endcapture %}
 {% capture terms_reversal %}{{ t.terms_reversal | default: t_en.terms_reversal | replace: '[store]', v.store }}{% endcapture %}
 {% capture terms_details %}{{ t.terms_details | default: t_en.terms_details | replace: '[store]', v.store }}{% endcapture %}
+{% if v.domain %}
 {% capture check_desc %}{{ t.check_desc | default: t_en.check_desc | replace: '[store]', v.store | replace: '[domain]', v.domain }}{% endcapture %}
+{% else %}
+{% capture check_desc %}{{ t.check_desc_name | default: t_en.check_desc_name | replace: '[store]', v.store | replace: '[address]', vh_address }}{% endcapture %}
+{% endif %}
 {% capture app_shot_alt %}{{ t.app_shot_alt | default: t_en.app_shot_alt }}{% endcapture %}
 {% capture checked %}{{ t.checked | default: t_en.checked | replace: '[checked]', v.checked }}{% endcapture %}
 <main id="sp-main-body">
@@ -61,14 +70,16 @@
                       {% else %}
                       <span class="vh-reseller-logo vh-reseller-monogram" aria-hidden="true">{{ v.store | slice: 0 }}</span>
                       {% endif %}
+                      {% if v.domain %}
                       <span class="vh-reseller-domain" dir="ltr">{{ v.domain }}</span>
+                      {% endif %}
                     </div>
                     <h1 class="section-title vh-txt-grad-purple-400">{{ page_title }}</h1>
                     <p class="section-desc mb-0">{{ page_desc }}</p>
                     <div class="d-flex flex-wrap gap-3 mt-4">
                       {% if page.sample %}
                       <span class="vh-btn vh-btn-primary vh-btn-sample" role="link" aria-disabled="true">{{ visit }}</span>
-                      {% else %}
+                      {% elsif page.reseller_url %}
                       <a class="vh-btn vh-btn-primary" href="{{ page.reseller_url }}" target="_blank" rel="nofollow noopener">{{ visit }}<span class="visually-hidden"> {{ tc.new_tab }}</span></a>
                       {% endif %}
                       <a class="vh-btn vh-btn-secondary" href="{{ vh_base }}/free-vpn/download/">{{ t.get_app | default: t_en.get_app }}</a>
@@ -166,7 +177,7 @@
                     <div class="vh-browser" aria-hidden="true">
                       <div class="vh-browser-bar">
                         <span class="vh-browser-dots"><i></i><i></i><i></i></span>
-                        <span class="vh-browser-url" dir="ltr">{% include icons/lock.svg %}<span>www.vpnhood.com/authorized-reseller/<b>{{ v.domain }}</b>/</span></span>
+                        <span class="vh-browser-url" dir="ltr">{% include icons/lock.svg %}<span>www.vpnhood.com/authorized-reseller/<b>{{ vh_address }}</b>/</span></span>
                       </div>
                       <div class="vh-browser-body">
                         {% if page.reseller_logo %}

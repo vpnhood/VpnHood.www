@@ -31,5 +31,6 @@
   "check_label": "Check a seller",
   "check_title": "How to know a seller is authorized",
   "check_desc": "Every authorized reseller has a page like this one on our website, at an address made from its own: <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code> for [store]. If a seller has no such page, it is not authorized.",
+  "check_desc_name": "Every authorized reseller has a page like this one on our website. [store]'s is at <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code>. If a seller has no such page, it is not authorized.",
   "checked": "Last checked: [checked]"
 }

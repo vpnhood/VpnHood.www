@@ -31,5 +31,6 @@
   "check_label": "Verkäufer prüfen",
   "check_title": "So erkennen Sie einen autorisierten Verkäufer",
   "check_desc": "Jeder autorisierte Reseller hat auf unserer Website eine Seite wie diese, unter einer Adresse, die aus seiner eigenen gebildet ist: <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[domain]/</code> für [store]. Hat ein Verkäufer keine solche Seite, ist er nicht autorisiert.",
+  "check_desc_name": "Jeder autorisierte Reseller hat auf unserer Website eine Seite wie diese. Die Seite von [store] steht unter <code dir=\"ltr\">www.vpnhood.com/authorized-reseller/[address]/</code>. Hat ein Verkäufer keine solche Seite, ist er nicht autorisiert.",
   "checked": "Zuletzt geprüft: [checked]"
 }
