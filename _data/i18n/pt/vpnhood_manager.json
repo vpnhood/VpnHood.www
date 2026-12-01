@@ -23,7 +23,7 @@
   "f_live_title": "Acompanhe tudo em tempo real",
   "f_live_desc": "Veja quais os servidores ativos, quem está online neste momento, a velocidade do tráfego, os países de origem e para onde foi cada gigabyte.",
   "f_team_title": "Traga a sua equipa ou o seu código",
-  "f_team_desc": "Convide pessoas e atribua a cada uma a função que escolher. Ou dê uma chave de API a um bot: cada ecrã do painel é a mesma <a href=\"https://developer.vpnhood.com/manager-api/\">API REST</a> sobre a qual pode construir.",
+  "f_team_desc": "Convide pessoas e atribua a cada uma a função que escolher: cada uma trabalha na sua língua, pois o painel fala 13. Ou dê uma chave de API a um bot: cada ecrã do painel é a mesma <a href=\"https://developer.vpnhood.com/manager-api/\">API REST</a> sobre a qual pode construir.",
   "why_title": "Preciso mesmo dele?",
   "why_desc": "Não. O VpnHood! SERVER inclui um pequeno gestor de acessos integrado, baseado em ficheiros, por isso pode executar um servidor por conta própria sem qualquer painel. O MANAGER é o que acrescenta quando um servidor passa a vários: balanceamento de carga entre eles, monitorização e relatórios, gestão de utilizadores e uma interface que pode personalizar com a sua marca.",
   "start_self_hosted": "Criar uma VPN auto-alojada",

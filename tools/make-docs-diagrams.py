@@ -388,16 +388,20 @@ def render(out: str, data_file: str, en_var: str, w: int, h: int, uid: str, part
 
     path = pathlib.Path("_includes/diagrams/%s.svg" % out)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(svg, encoding="utf-8")
+    path.write_text(svg, encoding="utf-8", newline="\n")  # LF, as git keeps it
     print("wrote %s (%d bytes)" % (path, len(svg)))
 
 
 def strings(en_var: str):
-    """The page's string `k`, falling back to English, and the code value `k`."""
+    """The page's string `k`, falling back to English, and the code value `k`; a MANAGER label is the console's
+    word in the page's language (tools/make-manager-labels.py), else the English one."""
     def t(k):
         return "{{ vh_bidi_in }}{{ t.%s | default: %s.%s }}{{ vh_bidi_out }}" % (k, en_var, k)
 
     def code(k):
+        if k.startswith("manager_"):
+            return ("{{ vh_bidi_in }}{{ site.data.manager_ui[page.lang].%s | default: site.data.code.%s }}"
+                    "{{ vh_bidi_out }}" % (k, k))
         return "{{ site.data.code.%s }}" % k
     return t, code
 

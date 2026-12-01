@@ -9,12 +9,21 @@
 
   The copy keeps the <code> tags around the placeholder; a value is inserted as
   HTML. A [name] that is not in code.yml (a price page's [percent]) is left for
-  the page's own replace.
+  the page's own replace. A MANAGER label ([manager_settings]) comes first from
+  _data/manager_ui/<lang>.json, the console's own word in the page's language
+  (tools/make-manager-labels.py).
 {%- endcomment -%}
 {%- assign vh_copy = include.s | replace: 'href="/', vh_href_lang -%}
 {%- capture vh_copy_legal %}href="{{ vh_base }}/legal/{% endcapture -%}
 {%- assign vh_copy = vh_copy | replace: vh_copy_legal, 'href="/legal/' -%}
 {%- if vh_copy contains '[' -%}
+  {%- assign vh_copy_labels = site.data.manager_ui[page.lang] -%}
+  {%- if vh_copy_labels and vh_copy contains '[manager_' -%}
+    {%- for vh_label in vh_copy_labels -%}
+      {%- assign vh_copy_token = '[' | append: vh_label[0] | append: ']' -%}
+      {%- assign vh_copy = vh_copy | replace: vh_copy_token, vh_label[1] -%}
+    {%- endfor -%}
+  {%- endif -%}
   {%- for vh_code in site.data.code -%}
     {%- assign vh_copy_token = '[' | append: vh_code[0] | append: ']' -%}
     {%- assign vh_copy = vh_copy | replace: vh_copy_token, vh_code[1] -%}
