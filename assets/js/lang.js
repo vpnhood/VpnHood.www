@@ -37,21 +37,25 @@
     if (link) setStored(link.getAttribute("data-vh-lang"));
   });
 
+  // English pages say "en-us" (site.lang): only ever switch away from the default language
   var pageLang = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
-  if (pageLang !== "en") return; // only ever switch away from the default language
+  if (pageLang.split("-")[0] !== "en") return;
 
   var override = new URLSearchParams(location.search).get("vh_lang");
-  var preferred =
-    override ||
-    getStored() ||
-    (navigator.language || "").toLowerCase().split("-")[0];
-  if (!preferred || preferred === "en") return;
+  var preferred = (override || getStored() || navigator.language || "").toLowerCase();
+  var base = preferred.split("-")[0];
+  if (!base || base === "en") return;
 
-  var alternate = document.querySelector(
-    'link[rel="alternate"][hreflang="' + preferred + '"]'
-  );
+  // The whole tag first, as pt-BR has its own pages, then the language alone (zh-TW reads zh)
+  var links = document.querySelectorAll('link[rel="alternate"][hreflang]');
+  var alternate = null;
+  [preferred, base].some(function (want) {
+    for (var i = 0; i < links.length; i++)
+      if (links[i].getAttribute("hreflang").toLowerCase() === want) return (alternate = links[i]);
+    return false;
+  });
   if (!alternate || !alternate.href) return;
 
-  setStored(preferred); // remember, so the switch happens at most once per visitor
+  setStored(alternate.getAttribute("hreflang")); // remember, so the switch happens at most once per visitor
   location.replace(alternate.href);
 })();
