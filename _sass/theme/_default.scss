@@ -458,13 +458,13 @@ button.vh-mega-toggle{
     color: var(--vh-text);
     transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
 }
-// The selector is a pill (globe + code + caret); the toggle is the same box squared off
+// The selector is a pill (icon + code + caret); the toggle is the same box squared off
 // into a circle.
 .vh-lang-menu .dropdown-toggle{
     gap: 0.4rem;
     padding: 0 0.75rem;
 }
-// In the desktop header the pill is globe + caret only: the two-letter code cost ~30px
+// In the desktop header the pill is icon + caret only: the two-letter code cost ~30px
 // that the longer languages (German, French) need to keep the header on one row. The
 // off-canvas copy keeps the code, and the dropdown marks the current language anyway.
 #sp-header .vh-lang-menu .text-uppercase{
