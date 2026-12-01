@@ -2338,6 +2338,22 @@ a.vh-feature-chip:hover{
     background: var(--vh-surface-raised);
     border: 1px solid var(--vh-border);
 }
+// A seller's own logo is shown much larger than the monogram (owner, 2026-12-01: "make it much bigger").
+img.vh-reseller-logo{
+    width: 176px;
+    height: 176px;
+    border-radius: 32px;
+    @media (max-width: 575.98px){
+        width: 128px;
+        height: 128px;
+        border-radius: 24px;
+    }
+}
+.vh-browser-body img.vh-reseller-logo{
+    width: 136px;
+    height: 136px;
+    border-radius: 26px;
+}
 .vh-reseller-monogram{
     display: grid;
     place-items: center;
