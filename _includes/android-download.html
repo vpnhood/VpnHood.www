@@ -1,13 +1,15 @@
 {%- comment -%}
   The Android card's ways to install, on both download pages (owner, 2026-11-06): Google Play,
-  and Direct Link, which opens a panel to choose the APK, so nobody has to find the universal
-  version in a note. Only people without Google Play pay the extra click.
+  Galaxy Store (owner, 2026-12-01: the same as Google Play), and Direct Link, which opens a panel
+  to choose the APK, so nobody has to find the universal version in a note. Only people without
+  either store pay the extra click.
 
-    {% include android-download.html id="client" play="com.vpnhood.client.android" play_class="blue-bg" repo="VpnHood" file="VpnHoodClient" %}
+    {% include android-download.html id="client" play="com.vpnhood.client.android" play_class="blue-bg" galaxy="com.vpnhood.client.android" repo="VpnHood" file="VpnHoodClient" %}
 
   id names the app: GTM reads <id>GoogleAndroid, <id>WebAndroid (the ARM64 file) and
-  <id>WebAndroidUniversal, so keep them. Reads the page's t. Its panel says "smaller" and no
-  size, as the sizes change with every release.
+  <id>WebAndroidUniversal, so keep them; Galaxy Store's button sends its own event
+  (data-vh-track). galaxy is the app's Galaxy Store package, which may differ from Play's. Reads
+  the page's t. Its panel says "smaller" and no size, as the sizes change with every release.
 {%- endcomment -%}
 {%- capture vh_ad_apk %}https://github.com/vpnhood/{{ include.repo }}/releases/latest/download/{{ include.file }}-android-web{% endcapture -%}
 <div>
@@ -17,6 +19,13 @@
       <span class="fs-5">{{ t.google_play }}</span>
       <span class="visually-hidden"> {{ t.new_tab }}</span>
     </a>
+    {%- if include.galaxy %}
+    <a id="{{ include.id }}GalaxyAndroid" class="vh-btn vh-btn-secondary gap-2" href="https://galaxystore.samsung.com/detail/{{ include.galaxy }}" target="_blank" rel="noopener" data-vh-track="download-android-galaxy">
+      <span class="text-uppercase small vh-txt-purple-100 lh-1">{{ t.get_it_on }}</span>
+      <span class="fs-5">{{ t.galaxy_store }}</span>
+      <span class="visually-hidden"> {{ t.new_tab }}</span>
+    </a>
+    {%- endif %}
     <button class="vh-btn vh-btn-secondary vh-android-toggle gap-2" type="button" data-bs-toggle="collapse" data-bs-target="#{{ include.id }}AndroidDirect" aria-expanded="false" aria-controls="{{ include.id }}AndroidDirect" data-vh-track="download-android-direct">
       <span class="text-uppercase small vh-txt-purple-100 lh-1">{{ t.get_it_via }}</span>
       <span class="fs-5">{{ t.direct_link }}</span>
