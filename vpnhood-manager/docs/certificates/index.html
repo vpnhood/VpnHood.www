@@ -43,7 +43,7 @@ extra_css:
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_card %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/certificates-card.webp" alt="{{ t.shot_card_alt }}" width="600" height="270" loading="lazy">
+  {% include manager-shot.html name="certificates-card" alt=t.shot_card_alt %}
   <figcaption>{{ t.shot_card_caption }}</figcaption>
 </figure>
 <p>{{ t.where_new }}</p>
@@ -63,7 +63,7 @@ extra_css:
   <li>{% include copy.html s=t.domain_token %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/certificate-autosign.webp" alt="{{ t.shot_domain_alt }}" width="600" height="573" loading="lazy">
+  {% include manager-shot.html name="certificate-autosign" alt=t.shot_domain_alt %}
   <figcaption>{{ t.shot_domain_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.domain_keys %}</p>
@@ -73,7 +73,7 @@ extra_css:
 <h2 id="settings">{{ t.settings_title }}</h2>
 <p>{{ t.settings_open }}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/certificate-dialog.webp" alt="{{ t.shot_dialog_alt }}" width="600" height="573" loading="lazy">
+  {% include manager-shot.html name="certificate-dialog" alt=t.shot_dialog_alt %}
   <figcaption>{{ t.shot_dialog_caption }}</figcaption>
 </figure>
 <ul>

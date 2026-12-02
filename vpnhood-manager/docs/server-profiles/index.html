@@ -58,7 +58,7 @@ extra_css:
 <h2 id="settings">{{ t.settings_title }}</h2>
 <p>{% include copy.html s=t.settings_card %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/server-profile.webp" alt="{{ t.shot_alt }}" width="800" height="620" loading="lazy">
+  {% include manager-shot.html name="server-profile" alt=t.shot_alt %}
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 <p>{{ t.settings_send }}</p>
@@ -68,7 +68,7 @@ extra_css:
 <h2 id="network-filter">{{ t.netfilter_title }}</h2>
 <p>{% include copy.html s=t.netfilter_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/server-profile-network-filter.webp" alt="{{ t.netfilter_alt }}" width="768" height="500" loading="lazy">
+  {% include manager-shot.html name="server-profile-network-filter" alt=t.netfilter_alt %}
   <figcaption>{{ t.netfilter_caption }}</figcaption>
 </figure>
 <table class="vh-docs-prose-table vh-docs-settings">
@@ -89,7 +89,7 @@ extra_css:
 <h2 id="dpi-resistance">{{ t.censored_title }}</h2>
 <p>{% include copy.html s=t.censored_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/server-profile-protocols.webp" alt="{{ t.protocols_alt }}" width="768" height="245" loading="lazy">
+  {% include manager-shot.html name="server-profile-protocols" alt=t.protocols_alt %}
   <figcaption>{% include copy.html s=t.protocols_caption %}</figcaption>
 </figure>
 <p>{% include copy.html s=t.censored_apply %}</p>

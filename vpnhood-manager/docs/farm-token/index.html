@@ -51,7 +51,7 @@ extra_css:
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/farm-token.webp" alt="{{ t.shot_alt }}" width="600" height="428" loading="lazy">
+  {% include manager-shot.html name="farm-token" alt=t.shot_alt %}
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 

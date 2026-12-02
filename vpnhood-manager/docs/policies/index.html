@@ -37,27 +37,27 @@ extra_css:
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/policy-sets.webp" alt="{{ t.list_alt }}" width="800" height="267" loading="lazy">
+  {% include manager-shot.html name="policy-sets" alt=t.list_alt %}
   <figcaption>{{ t.list_caption }}</figcaption>
 </figure>
 
 <h2 id="policies">{{ t.set_title }}</h2>
 <p>{% include copy.html s=t.set_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/policy-set.webp" alt="{{ t.set_alt }}" width="800" height="548" loading="lazy">
+  {% include manager-shot.html name="policy-set" alt=t.set_alt %}
   <figcaption>{{ t.set_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.set_add %}</p>
 <p>{% include copy.html s=t.choice_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/policy-choice.webp" alt="{{ t.choice_alt }}" width="520" height="413" loading="lazy">
+  {% include manager-shot.html name="policy-choice" alt=t.choice_alt %}
   <figcaption>{{ t.choice_caption }}</figcaption>
 </figure>
 
 <h2 id="profile">{{ t.profile_title }}</h2>
 <p>{% include copy.html s=t.profile_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/profile-policy-set.webp" alt="{{ t.profile_alt }}" width="800" height="706" loading="lazy">
+  {% include manager-shot.html name="profile-policy-set" alt=t.profile_alt %}
   <figcaption>{% include copy.html s=t.profile_caption %}</figcaption>
 </figure>
 <p>{% include copy.html s=t.where_apply %}</p>

@@ -37,7 +37,7 @@ extra_css:
 <p>{% include copy.html s=t.where_desc %}</p>
 <p>{% include copy.html s=t.where_page %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/farm.webp" alt="{{ t.shot_alt }}" width="800" height="459" loading="lazy">
+  {% include manager-shot.html name="farm" alt=t.shot_alt %}
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 

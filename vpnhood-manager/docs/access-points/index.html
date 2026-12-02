@@ -69,7 +69,7 @@ extra_css:
 <h2 id="change">{{ t.change_title }}</h2>
 <p>{% include copy.html s=t.change_desc %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/access-points.webp" alt="{{ t.shot_alt }}" width="800" height="355" loading="lazy">
+  {% include manager-shot.html name="access-points" alt=t.shot_alt %}
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 
@@ -82,7 +82,7 @@ extra_css:
   <li>{% include copy.html s=t.proxy_step_listen %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/access-points-proxy.webp" alt="{{ t.shot_proxy_alt }}" width="800" height="355" loading="lazy">
+  {% include manager-shot.html name="access-points-proxy" alt=t.shot_proxy_alt %}
   <figcaption>{{ t.shot_proxy_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.proxy_ca %}</p>

@@ -37,7 +37,7 @@ extra_css:
 <h2 id="add">{{ t.add_title }}</h2>
 <p>{% include copy.html s=t.add_how %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/install-options.webp" alt="{{ t.shot_alt }}" width="600" height="319" loading="lazy">
+  {% include manager-shot.html name="install-options" alt=t.shot_alt %}
 </figure>
 <ul>
   <li>{% include copy.html s=t.opt_ssh %}</li>
@@ -47,7 +47,7 @@ extra_css:
 </ul>
 <p>{% include copy.html s=t.ssh_progress %}</p>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/install-ssh-progress.webp" alt="{{ t.shot_progress_alt }}" width="600" height="546" loading="lazy">
+  {% include manager-shot.html name="install-ssh-progress" alt=t.shot_progress_alt %}
 </figure>
 
 <h2 id="docker">{{ t.docker_title }}</h2>

@@ -1,0 +1,15 @@
+{%- comment -%}
+  A picture of the MANAGER console in the page's language: the console speaks the site's 13, so
+  the reader sees the words and the direction their own console shows. English pictures sit in
+  assets/images/vpnhood-manager/docs/, every other language's in a folder of its own there, each
+  drawn at twice the size it is shown. tools/manager-shot-sizes.py writes each picture's size in
+  pixels to _data/manager_shots.yml; never edit that by hand. A language with no picture of its
+  own shows the English one.
+
+  {% include manager-shot.html name="farm" alt=t.shot_alt %}
+{%- endcomment -%}
+{%- assign vh_mshot = site.data.manager_shots[include.name] -%}
+{%- assign vh_mshot_lang = vh_lang | default: 'en' -%}
+{%- unless vh_mshot[vh_mshot_lang] -%}{%- assign vh_mshot_lang = 'en' -%}{%- endunless -%}
+{%- assign vh_mshot_size = vh_mshot[vh_mshot_lang] -%}
+<img src="/assets/images/vpnhood-manager/docs/{% unless vh_mshot_lang == 'en' %}{{ vh_mshot_lang }}/{% endunless %}{{ include.name }}.webp" alt="{{ include.alt }}" width="{{ vh_mshot_size[0] | divided_by: 2 }}" height="{{ vh_mshot_size[1] | divided_by: 2 }}" loading="{{ include.loading | default: 'lazy' }}">

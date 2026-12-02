@@ -53,7 +53,7 @@ extra_css:
   <li>{% include copy.html s=t.router_forward %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/dynamic-ip-ports.webp" alt="{{ t.shot_ports_alt }}" width="800" height="355" loading="lazy">
+  {% include manager-shot.html name="dynamic-ip-ports" alt=t.shot_ports_alt %}
   <figcaption>{% include copy.html s=t.shot_ports_caption %}</figcaption>
 </figure>
 
@@ -74,7 +74,7 @@ extra_css:
   <li>{% include copy.html s=t.ddns_cert %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  <img src="/assets/images/vpnhood-manager/docs/certificate-autosign.webp" alt="{{ t.shot_cert_alt }}" width="600" height="573" loading="lazy">
+  {% include manager-shot.html name="certificate-autosign" alt=t.shot_cert_alt %}
   <figcaption>{{ t.shot_cert_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.ddns_trusted %}</p>
