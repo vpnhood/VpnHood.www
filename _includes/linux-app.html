@@ -18,7 +18,8 @@
   The install command takes wget or curl, as neither is everywhere: Ubuntu's desktop and Debian's
   default install have no curl, the base systems of Fedora's family, openSUSE and Arch no wget.
   The installers add wget, so no page mentions either (owner, 2026-11-06). The server's pages
-  use the same form.
+  use the same form. remote-access came later: built from develop (9.1.883) and tested on OpenWrt,
+  from a browser on another computer (2026-12-02), and named here ahead of its release.
 {%- endcomment -%}
 {%- assign vh_la = site.data.i18n[vh_lang].linux_app -%}
 {%- assign vh_la_app = include.app -%}
@@ -79,6 +80,7 @@
     <tr><td><code>{{ include.cmd }} premium-code</code></td><td>{% include linux-copy.html s=t.cmd_premium_code %}</td></tr>
 {%- endif %}
     <tr><td><code>{{ include.cmd }} ui</code></td><td>{{ vh_la.cmd_ui }}</td></tr>
+    <tr><td><code>{{ include.cmd }} remote-access on</code></td><td>{% include linux-copy.html s=vh_la.cmd_remote_access %}</td></tr>
     <tr><td><code>{{ include.cmd }} service status</code></td><td>{{ vh_la.cmd_service_status }}</td></tr>
     <tr><td><code>{{ include.cmd }} service log</code></td><td>{% include linux-copy.html s=vh_la.cmd_service_log %}</td></tr>
     <tr><td><code>{{ include.cmd }} service restart</code></td><td>{{ vh_la.cmd_service_restart }}</td></tr>

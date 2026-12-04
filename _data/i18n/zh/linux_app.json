@@ -14,6 +14,7 @@
   "cmd_status": "显示连接状态以及即将进行的更新。<code>[opt_watch]</code> 会持续输出这些信息。",
   "cmd_locations": "列出您可以连接的服务器位置。",
   "cmd_ui": "打开应用窗口。",
+  "cmd_remote_access": "开启远程访问并输出其地址。在同一网络下的手机或电脑浏览器中打开该地址，即可在那里使用应用，就像用手机操作电视上的应用一样。<code>[cmd] remote-access off</code> 会将其关闭。",
   "cmd_service_status": "显示服务是否正在运行。",
   "cmd_service_log": "显示服务日志。<code>[opt_follow]</code> 会持续跟踪日志。",
   "cmd_service_restart": "重启服务，这会断开 VPN 连接。需要输入您的密码。",

@@ -14,6 +14,7 @@
   "cmd_status": "Mostra la connessione e gli eventuali aggiornamenti in arrivo. <code>[opt_watch]</code> continua a mostrarli.",
   "cmd_locations": "Elenca le posizioni dei server a cui puoi connetterti.",
   "cmd_ui": "Apre la finestra dell'app.",
+  "cmd_remote_access": "Attiva l'Accesso remoto e ne stampa l'indirizzo. Aprilo in un browser su un telefono o un computer della stessa rete per usare l'app da lì, come fa un telefono con l'app su una TV. <code>[cmd] remote-access off</code> lo disattiva.",
   "cmd_service_status": "Mostra se il servizio è in esecuzione.",
   "cmd_service_log": "Mostra il log del servizio. <code>[opt_follow]</code> lo segue in tempo reale.",
   "cmd_service_restart": "Riavvia il servizio, disconnettendo la VPN. Chiede la tua password.",

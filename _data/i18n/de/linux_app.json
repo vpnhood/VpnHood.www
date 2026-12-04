@@ -14,6 +14,7 @@
   "cmd_status": "Zeigt die Verbindung und ein anstehendes Update an. <code>[opt_watch]</code> gibt beides fortlaufend aus.",
   "cmd_locations": "Listet die Serverstandorte auf, mit denen Sie sich verbinden können.",
   "cmd_ui": "Öffnet das Fenster der App.",
+  "cmd_remote_access": "Schaltet den Fernzugriff ein und gibt seine Adresse aus. Öffnen Sie sie in einem Browser auf einem Handy oder Computer im selben Netzwerk, um die App von dort aus zu bedienen, so wie ein Handy die App auf einem Fernseher bedient. <code>[cmd] remote-access off</code> schaltet ihn aus.",
   "cmd_service_status": "Zeigt an, ob der Dienst läuft.",
   "cmd_service_log": "Zeigt das Log des Dienstes an. <code>[opt_follow]</code> verfolgt es fortlaufend.",
   "cmd_service_restart": "Startet den Dienst neu, wodurch die VPN-Verbindung getrennt wird. Der Befehl fragt nach Ihrem Passwort.",
