@@ -1,0 +1,9 @@
+/* The OpenWrt feature page (features/openwrt/). Its hero is the router from the feature art's series, a transparent
+   picture that reads on both themes, held to the size the other feature pages give their screens. */
+.vh-openwrt-hero {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin: 0 auto;
+}

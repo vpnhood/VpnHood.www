@@ -1,0 +1,54 @@
+{% assign openwrt = site.data.i18n[vh_lang].openwrt_install | default: site.data.i18n.en.openwrt_install %}
+{% assign openwrt_architectures = "x86_64,aarch64_generic,aarch64_cortex-a53,aarch64_cortex-a72,aarch64_cortex-a76" | split: "," %}
+{% capture openwrt_releases %}https://github.com/vpnhood/{{ include.repo }}/releases{% endcapture %}
+{% include docs-hero.html art="features/openwrt/router.webp" %}
+
+<h2 id="requirements">{{ openwrt.requirements_title }}</h2>
+<ul>
+  <li>{% include copy.html s=t.before_need %}</li>
+  <li>{{ openwrt.requirements }}</li>
+  <li>{{ openwrt.offloading }}</li>
+</ul>
+<p>{{ t.memory_measurement }}</p>
+
+<h2 id="install">{{ openwrt.install_title }}</h2>
+<p>{{ openwrt.automatic }}</p>
+{% capture openwrt_auto_cmd %}wget -O /tmp/{{ include.package_id }}.apk "{{ openwrt_releases }}/latest/download/{{ include.package }}-openwrt-$(apk --print-arch).apk" && apk add --allow-untrusted /tmp/{{ include.package_id }}.apk && rm -f /tmp/{{ include.package_id }}.apk{% endcapture %}
+{% include terminal.html cmd=openwrt_auto_cmd %}
+<p>{% include copy.html s=openwrt.automatic_next %}</p>
+
+<h2 id="download">{{ openwrt.download_title }}</h2>
+<p>{{ openwrt.choose_arch }}</p>
+{% include terminal.html cmd="apk --print-arch" %}
+<ul>
+  {% for arch in openwrt_architectures %}
+  <li><a href="{{ openwrt_releases }}/latest/download/{{ include.package }}-openwrt-{{ arch }}.apk" dir="ltr">{{ include.package }}-openwrt-{{ arch }}.apk</a></li>
+  {% endfor %}
+</ul>
+<p>{{ openwrt.upload }}</p>
+{% capture openwrt_copy_cmd %}scp -O {{ include.package }}-openwrt-x86_64.apk root@192.168.1.1:/tmp/{% endcapture %}
+{% include terminal.html cmd=openwrt_copy_cmd %}
+<p>{{ openwrt.manual_install }}</p>
+{% capture openwrt_install_cmd %}apk add --allow-untrusted "/tmp/{{ include.package }}-openwrt-$(apk --print-arch).apk"{% endcapture %}
+{% include terminal.html cmd=openwrt_install_cmd %}
+<p>{{ openwrt.dependencies }}</p>
+
+<h2 id="connect">{{ openwrt.connect_title }}</h2>
+<p>{{ openwrt.enable }}</p>
+{% capture openwrt_enable_cmd %}vhopenwrt enable
+vhopenwrt status{% endcapture %}
+{% include terminal.html cmd=openwrt_enable_cmd %}
+<p>{{ openwrt.open_app }}</p>
+<p>{% include copy.html s=t.connect %}</p>
+
+<h2 id="password">{{ openwrt.password_title }}</h2>
+<p>{{ openwrt.password }}</p>
+{% capture openwrt_reset_cmd %}{{ include.command }} remote-access reset-password{% endcapture %}
+{% include terminal.html cmd=openwrt_reset_cmd %}
+
+<h2 id="package">{{ openwrt.package_title }}</h2>
+<p>{{ openwrt.upgrade }}</p>
+<p>{{ openwrt.remove }}</p>
+{% capture openwrt_remove_cmd %}vhopenwrt disable
+apk del {{ include.package_id }}{% endcapture %}
+{% include terminal.html cmd=openwrt_remove_cmd %}

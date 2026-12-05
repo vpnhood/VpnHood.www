@@ -83,6 +83,26 @@ sudo vhrelay enable
 sudo vhrelay uninstall{% endcapture %}
 {% include terminal.html caption=t.setup_manage cmd=vh_manage %}
 
+{% assign openwrt_relay = site.data.i18n[vh_lang].openwrt_relay | default: site.data.i18n.en.openwrt_relay %}
+<h3 id="openwrt">{{ openwrt_relay.title }}</h3>
+<p>{{ openwrt_relay.description }}</p>
+<p>{{ openwrt_relay.luci }}</p>
+{% capture openwrt_relay_cmd %}uci set firewall.vpnhood_relay=redirect
+uci set firewall.vpnhood_relay.name='VpnHood relay'
+uci set firewall.vpnhood_relay.family='ipv4'
+uci set firewall.vpnhood_relay.src='lan'
+uci set firewall.vpnhood_relay.src_dip='192.168.1.1'
+uci set firewall.vpnhood_relay.src_dport='{{ site.data.code.server_port }}'
+uci set firewall.vpnhood_relay.dest='wan'
+uci set firewall.vpnhood_relay.dest_ip='{{ vh_server_ip }}'
+uci set firewall.vpnhood_relay.dest_port='{{ site.data.code.server_port }}'
+uci set firewall.vpnhood_relay.proto='tcp udp'
+uci set firewall.vpnhood_relay.target='DNAT'
+uci commit firewall
+/etc/init.d/firewall reload{% endcapture %}
+{% include terminal.html caption=openwrt_relay.command_caption cmd=openwrt_relay_cmd %}
+<p>{{ openwrt_relay.verify }}</p>
+
 <h2 id="address">{{ t.address_title }}</h2>
 <p>{{ t.address_desc }}</p>
 

@@ -1,0 +1,30 @@
+---
+layout: none
+i18n: vpnhood_server_docs_install_openwrt
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] | default: site.data.i18n.en[page.i18n] %}
+{% capture vh_article %}
+<h1>{{ t.title }}</h1>
+<p class="lead">{{ t.lead }}</p>
+<h2 id="install">{{ t.install_title }}</h2>
+<p>{{ t.requirements }}</p>
+<p>{{ t.memory_measurement }}</p>
+<p>{{ t.download }} <a href="https://github.com/vpnhood/VpnHood.App.Server/releases">{{ t.release_link }}</a></p>
+{% capture openwrt_server_install %}apk --print-arch
+apk add --allow-untrusted /tmp/VpnHoodServer-openwrt-x86_64.apk{% endcapture %}
+{% include terminal.html caption=t.install_example cmd=openwrt_server_install %}
+<h2 id="connect">{{ t.connect_title }}</h2>
+<p>{{ t.settings }} <code>/opt/vpnhood-server/storage/appsettings.json</code>.</p>
+{% capture openwrt_server_start %}/etc/init.d/VpnHoodServer enable
+/etc/init.d/VpnHoodServer start
+vhserver gen -name OpenWrt{% endcapture %}
+{% include terminal.html cmd=openwrt_server_start %}
+<p>{{ t.connect }} <a href="{{ vh_base }}/vpnhood-client/docs/first-key/">{{ t.key_link }}</a></p>
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

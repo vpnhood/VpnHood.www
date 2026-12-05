@@ -81,6 +81,7 @@
 {%- endif %}
     <tr><td><code>{{ include.cmd }} ui</code></td><td>{{ vh_la.cmd_ui }}</td></tr>
     <tr><td><code>{{ include.cmd }} remote-access on</code></td><td>{% include linux-copy.html s=vh_la.cmd_remote_access %}</td></tr>
+    <tr><td><code>{{ include.cmd }} remote-access reset-password</code></td><td>{{ vh_la.cmd_remote_access_reset | default: site.data.i18n.en.linux_app.cmd_remote_access_reset }}</td></tr>
     <tr><td><code>{{ include.cmd }} service status</code></td><td>{{ vh_la.cmd_service_status }}</td></tr>
     <tr><td><code>{{ include.cmd }} service log</code></td><td>{% include linux-copy.html s=vh_la.cmd_service_log %}</td></tr>
     <tr><td><code>{{ include.cmd }} service restart</code></td><td>{{ vh_la.cmd_service_restart }}</td></tr>

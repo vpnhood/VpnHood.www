@@ -1,0 +1,159 @@
+---
+layout: none
+i18n: features_openwrt
+extra_css:
+  - /assets/css/custom.css
+  - /assets/css/openwrt.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] | default: site.data.i18n.en[page.i18n] %}
+{%- comment -%}
+  The router, as a feature: one page for both apps, what it does and where it helps, never how to install it, which
+  the products' OpenWrt download pages hold, and with no download link of its own (owner, 2026-12-04). Laid out as the
+  other feature pages are. The hero is the feature icon's router, OpenWrt's symbol lit large on its lid and the VpnHood
+  mark small on its front (owner, 2026-12-05: in the icons' look, OpenWrt's logo the more prominent), drawn by the
+  feature art's path tracer (VpnHood.Artworks site/feature-art/openwrt, icon.wgsl). No app screen: a phone opens the
+  router's page in its browser, with no VpnHood app on it, so the diagram shows the network instead
+  (tools/make-docs-diagrams.py, openwrt-network). Every card says what the router itself does, as tested on it.
+{%- endcomment -%}
+<main id="sp-main-body">
+          <div class="container">
+            <div class="container-inner">
+              <div class="row">
+                <div id="sp-component" class="col-lg-12">
+                  <div class="sp-column">
+                    <div id="system-message-container" aria-live="polite"></div>
+                    <div class="com-content-article item-page">
+                      <div class="com-content-article__body">
+
+                        <p class="mb-0">
+                          <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
+                        </p>
+
+                        <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+                          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+                            <div class="section-label">
+                              <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+                            </div>
+                            <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+                            <p class="section-desc">{{ t.lead }}</p>
+                            <p class="vh-feature-platforms">
+                              <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
+                              {{ t.platforms }}
+                            </p>
+                            <p class="vh-feature-platforms">
+                              <span class="vh-feature-platforms-label">{{ t.apps_label }}</span>
+                              {{ t.apps }}
+                            </p>
+                          </div>
+                          <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+                            <img class="vh-openwrt-hero" src="/assets/images/features/openwrt/router.webp" alt="{{ t.hero_alt }}" width="1120" height="900" fetchpriority="high">
+                          </div>
+                        </div>
+
+                        <div class="section-space pt-4">
+                          <div class="section-start-text" data-aos="fade-up">
+                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.how_title }}</h2>
+                            <p class="section-desc small-width">{{ t.how_desc }}</p>
+                          </div>
+                          <figure class="vh-topology d-none d-md-block" data-aos="fade-up">
+                            {% include diagrams/openwrt-network.svg %}
+                          </figure>
+                          <figure class="vh-topology d-md-none" data-aos="fade-up">
+                            {% include diagrams/openwrt-network-tall.svg %}
+                          </figure>
+                          <div class="row gap-lg-0 gap-5">
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                              <div class="vh-card-dark vh-feature-panel h-100">
+                                <h2 class="h4">{{ t.setup_title }}</h2>
+                                <p class="mb-0">{{ t.setup_desc }}</p>
+                              </div>
+                            </div>
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                              <div class="vh-card-dark vh-feature-panel h-100">
+                                <h2 class="h4">{{ t.when_title }}</h2>
+                                <p class="mb-0">{{ t.when_desc }}</p>
+                              </div>
+                            </div>
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                              <div class="vh-card-dark vh-feature-panel h-100">
+                                <h2 class="h4">{{ t.cost_title }}</h2>
+                                <p class="mb-0">{{ t.cost_desc }}</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="section-space pt-0">
+                          <h2 class="section-title vh-txt-grad-purple-400 mb-4" data-aos="fade-up">{{ t.more_title }}</h2>
+                          <ul class="row list-unstyled row-gap-4 mb-0">
+                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                              <div class="vh-card-dark vh-feature-panel h-100">
+                                <h3 class="h5 mb-2">{{ t.devices_title }}</h3>
+                                <p class="mb-0">{{ t.devices_desc }}</p>
+                              </div>
+                            </li>
+                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                              <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
+                                <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/kill-switch/">{{ t.kill_title }}</a></h3>
+                                <p class="mb-0">{{ t.kill_desc }}</p>
+                              </div>
+                            </li>
+                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                              <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
+                                <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/always-on/">{{ t.always_title }}</a></h3>
+                                <p class="mb-0">{{ t.always_desc }}</p>
+                              </div>
+                            </li>
+                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                              <div class="vh-card-dark vh-feature-panel h-100">
+                                <h3 class="h5 mb-2">{{ t.dns_title }}</h3>
+                                <p class="mb-0">{{ t.dns_desc }}</p>
+                              </div>
+                            </li>
+                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                              <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
+                                <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/cloak-mode/">{{ t.cloak_title }}</a></h3>
+                                <p class="mb-0">{{ t.cloak_desc }}</p>
+                              </div>
+                            </li>
+                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                              <div class="vh-card-dark vh-feature-panel h-100">
+                                <h3 class="h5 mb-2">{{ t.password_title }}</h3>
+                                <p class="mb-0">{{ t.password_desc }}</p>
+                              </div>
+                            </li>
+                          </ul>
+                        </div>
+
+                        <div class="section-space pt-0" data-aos="fade-up">
+                          <div class="vh-card-dark vh-feature-panel">
+                            <h2 class="h4">{{ t.need_title }}</h2>
+                            <ul class="mb-0">
+                              <li>{{ t.need_router }}</li>
+                              <li>{{ t.need_small }}</li>
+                              <li>{{ t.need_app }}</li>
+                            </ul>
+                          </div>
+                        </div>
+
+                        {%- comment -%} the feature pages' end, without feature-end.html's download button {%- endcomment -%}
+                        <div class="section-space pt-0" data-aos="fade-up">
+                          <div class="vh-card-dark vh-feature-panel text-center py-5">
+                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.end_title }}</h2>
+                            <p class="section-desc">{{ t.end_desc }}</p>
+                            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                              <a class="vh-btn vh-btn-secondary" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+{% include footer.html %}

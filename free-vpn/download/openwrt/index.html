@@ -1,0 +1,15 @@
+---
+layout: none
+i18n: free_vpn_openwrt
+nav_active: free-vpn
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] | default: site.data.i18n.en[page.i18n] %}
+{% capture vh_article %}
+{% include openwrt-product.html package="VpnHoodConnect" command="vhconnect" repo="VpnHood.App.Connect" package_id="vpnhood-connect" %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

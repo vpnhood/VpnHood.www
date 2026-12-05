@@ -28,6 +28,7 @@ Writes, under `_includes/diagrams/`:
   cloak-mode.svg, cloak-mode-tall.svg            /features/cloak-mode/, and
                                                  /self-hosted-vpn/docs/vpn-detection/, which
                                                  carries the same diagram_* keys
+  openwrt-network.svg, openwrt-network-tall.svg  /features/openwrt/
 
 THOSE FILES ARE GENERATED - edit this script and re-run, never the SVGs.
 
@@ -104,6 +105,9 @@ Each diagram states one idea and no more:
                   make one long tunnel bumpy, and with Cloak Mode each connection's own tunnel
                   is smooth, like web browsing. Both lanes read left to right on a phone too,
                   one under the other, because setting them side by side is the idea.
+  openwrt-network your phone, laptop and TV join the router by Wi-Fi or cable as always; VpnHood
+                  on the router takes all their traffic through one tunnel to the VPN server and
+                  on to websites, and nothing is installed on them.
   block-quic      one app, in Cloak Mode, which can disguise TCP but not QUIC: its QUIC makes
                   cloak-mode's bumpy tunnel and the firewall can drop it, and with Block QUIC
                   the device stops QUIC, inside the phone, and the app's TCP goes smooth.
@@ -1889,6 +1893,81 @@ def policies_options() -> None:
     render("policies-options-tall", *POLICIES, W, H, "vhPoliciesOptionsTall", parts)
 
 
+# ===========================================================================
+# openwrt-network - every device on the router's network goes through the one VPN tunnel the router keeps
+# ===========================================================================
+OPENWRT = ("features_openwrt", "vh_openwrt_en")
+# OpenWrt's symbol, its arcs, dot and ring, from the OpenWrt project's own paths (LuCI's logo.svg), whose
+# -9 -1 100 100 view box centres it on (40.6, 48.7); it stands 97.4 tall.
+OPENWRT_SYMBOL = ("M40.5 50.8a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2M0 16.9l7 6.8a47.5 47.5 0 0 1 67.2 0l7-6.8a57.2 57.2 0 0 0-81.2 0"
+                  "M12.5 29.2l6.8 7a30 30 0 0 1 42.6 0l6.8-7a39.7 39.7 0 0 0-56.3 0M24.8 41.6l6.8 6.9a12.6 12.6 0 0 1 18 0l6.8-6.9"
+                  "a22.3 22.3 0 0 0-31.6 0M64.9 39.7a30.2 30.2 0 1 1-48.7 0l-6.9-7a39.9 39.9 0 1 0 62.5 0z")
+ROUTER_W, ROUTER_H = 130, 56
+
+
+def laptop(cx, cy):
+    """A laptop: its screen, and its base a little wider - about 92 x 62."""
+    return box(cx - 36, cy - 34, 72, 48, CHALK, 3.2) + box(cx - 46, cy + 18, 92, 8, CHALK, 2.8)
+
+
+def tv(cx, cy):
+    """A TV on its stand - about 88 x 72."""
+    return (box(cx - 44, cy - 36, 88, 56, CHALK, 3.2) + line(cx, cy + 22, cx, cy + 32, CHALK, 3.0) +
+            line(cx - 18, cy + 34, cx + 18, cy + 34, CHALK, 3.0))
+
+
+def router(cx, cy):
+    """The router: a flat box with two antennas, OpenWrt's symbol on its face and three lights."""
+    x, y = cx - ROUTER_W / 2, cy - ROUTER_H / 2
+    s = 34 / 97.4
+    sx = x + 34
+    return (box(x, y, ROUTER_W, ROUTER_H, CHALK, 3.2) + line(x + 20, y, x + 10, y - 32, CHALK, 3.2) +
+            line(x + ROUTER_W - 20, y, x + ROUTER_W - 10, y - 32, CHALK, 3.2) +
+            '<path transform="translate(%.1f %.1f) scale(%.4f)" d="%s" fill="%s"/>'
+            % (sx - 40.6 * s, cy - 48.7 * s, s, OPENWRT_SYMBOL, CHALK) +
+            "".join(dot(x + ROUTER_W - 52 + n * 15, cy + 10, 3.4, MINT) for n in range(3)))
+
+
+def openwrt_network() -> None:
+    T, _ = strings(OPENWRT[1])
+
+    # --- left to right: the devices, the router, the tunnel, the server, websites ------------------
+    seed(71)
+    W, H = 960, 480
+    XD, XR, XS, XW, Y = 96, 330, 640, 860, 232
+    rl, rr = XR - ROUTER_W / 2, XR + ROUTER_W / 2
+    parts = [phone(XD, 122), laptop(XD, Y + 4), tv(XD, 350), router(XR, Y)]
+    parts += [arrow(140, 132, rl - 14, Y - 12, CHALK_DIM, 2.6), arrow(150, Y, rl - 14, Y, CHALK_DIM, 2.6),
+              arrow(148, 342, rl - 14, Y + 12, CHALK_DIM, 2.6)]
+    a, d = rr + 14, XS - 52 - 14
+    parts += [tunnel(a, Y, d, Y), rack(XS, Y, 104, 84), arrow(XS + 52 + 14, Y, XW - 42 - 14, Y, VIOLET), globe(XW, Y)]
+    m = (a + d) / 2
+    parts += [txt(XD, 46, T("diagram_devices"), 20), txt(204, 104, T("diagram_link"), 16, CHALK_DIM),
+              txt(XR, Y + 76, T("diagram_router"), 22), txt(XR, Y + 100, T("diagram_router_sub"), 16, CHALK_DIM),
+              txt(m, Y - 26, T("diagram_tunnel"), 20, MINT), txt(m, Y + 40, T("diagram_tunnel_sub"), 16, CHALK_DIM),
+              txt(XS, Y + 76, T("diagram_server"), 22), txt(XW, Y + 76, T("diagram_websites"), 20)]
+    parts.append(txt(W / 2, H - 30, T("diagram_caption"), 20, AMBER))
+    render("openwrt-network", *OPENWRT, W, H, "vhOpenWrtNetwork", parts)
+
+    # --- top to bottom: the devices in a row, then down the router's tunnel ------------------------
+    seed(71)
+    W, H = 560, 880
+    XR, YR, YS, YG = 280, 336, 604, 772
+    parts = [phone(130, 112), laptop(XR, 114), tv(430, 112), router(XR, YR), txt(W / 2, 40, T("diagram_devices"), 19)]
+    top = YR - ROUTER_H / 2 - 12
+    parts += [arrow(134, 176, XR - 16, top, CHALK_DIM, 2.6), arrow(XR, 160, XR, top, CHALK_DIM, 2.6),
+              arrow(426, 168, XR + 16, top, CHALK_DIM, 2.6), txt(28, 272, T("diagram_link"), 15, CHALK_DIM, "start")]
+    parts += [txt(XR, YR + 64, T("diagram_router"), 20), txt(XR, YR + 88, T("diagram_router_sub"), 15, CHALK_DIM),
+              tunnel(XR, YR + 106, XR, YS - 42 - 14), rack(XR, YS, 104, 84),
+              txt(XR + 30, (YR + 106 + YS - 56) / 2 + 2, T("diagram_tunnel"), 19, MINT, "start"),
+              txt(XR + 30, (YR + 106 + YS - 56) / 2 + 26, T("diagram_tunnel_sub"), 15, CHALK_DIM, "start"),
+              txt(XR + 70, YS + 6, T("diagram_server"), 20, CHALK, "start"),
+              arrow(XR, YS + 42 + 14, XR, YG - 38 - 14, VIOLET), globe(XR, YG, 38),
+              txt(XR + 56, YG + 7, T("diagram_websites"), 20, CHALK, "start")]
+    parts.append(txt(W / 2, H - 28, T("diagram_caption"), 18, AMBER))
+    render("openwrt-network-tall", *OPENWRT, W, H, "vhOpenWrtNetworkTall", parts)
+
+
 if __name__ == "__main__":
     server_two_ips()
     reverse_proxy()
@@ -1903,6 +1982,7 @@ if __name__ == "__main__":
     dynamic_ip_find()
     dynamic_ip_urls()
     cloak_mode()
+    openwrt_network()
     block_quic()
     farm_token_key()
     farm_token_new()

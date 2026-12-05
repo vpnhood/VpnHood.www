@@ -41,6 +41,8 @@ extra_css:
     </div>
   </li>
 </ul>
+{% assign server_openwrt = site.data.i18n[vh_lang].vpnhood_server_docs_install_openwrt | default: site.data.i18n.en.vpnhood_server_docs_install_openwrt %}
+<p><a href="{{ vh_base }}/vpnhood-server/docs/install/openwrt/">{{ server_openwrt.client_openwrt_link }}</a></p>
 {% endcapture %}
 {% include docs.html article=vh_article %}
 {% include footer.html %}

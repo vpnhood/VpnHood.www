@@ -85,6 +85,8 @@ nav_active: free-vpn
                             </svg>
                           </a>
                           <p class="small vh-note mt-3 mb-5">{{ t.note_free_availability }}</p>
+                          {% assign openwrt = site.data.i18n[vh_lang].features_openwrt | default: site.data.i18n.en.features_openwrt %}
+                          <p><a href="{{ vh_base }}/features/openwrt/">{{ openwrt.nav_link }}</a></p>
                           <img
                             src="/assets/images/general/purple-line-globe.svg"
                             data-vh-light-src="/assets/images/general/purple-line-globe-light.svg"
