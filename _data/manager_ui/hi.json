@@ -109,5 +109,11 @@
   "manager_details": "ब्यौरा",
   "manager_access_key": "की दिखाएं",
   "manager_ssh_password": "लॉगिन पासवर्ड",
+  "manager_key_profile": "की प्रोफ़ाइल",
+  "manager_expiration_date": "समाप्ति तिथि",
+  "manager_max_cycle_traffic": "अधिकतम साइकिल ट्रैफ़िक",
+  "manager_max_total_traffic": "अधिकतम कुल ट्रैफ़िक",
+  "manager_lifetime": "वैधता अवधि",
+  "manager_count": "संख्या",
   "manager_try_again": "फिर से कोशिश करें"
 }

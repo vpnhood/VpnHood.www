@@ -109,5 +109,11 @@
   "manager_details": "Detalhes",
   "manager_access_key": "Mostrar chave",
   "manager_ssh_password": "Senha de login",
+  "manager_key_profile": "Perfil da chave",
+  "manager_expiration_date": "Data de expiração",
+  "manager_max_cycle_traffic": "Tráfego máx. por ciclo",
+  "manager_max_total_traffic": "Tráfego máx. total",
+  "manager_lifetime": "Validade",
+  "manager_count": "Quantidade",
   "manager_try_again": "Tentar novamente"
 }

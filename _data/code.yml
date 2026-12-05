@@ -293,6 +293,13 @@ manager_details: "Details"
 manager_access_key: "Show Key"
 manager_ssh_password: "Login Password"
 manager_not_listening: "NotListening"
+# an access key's page (vpnhood-manager/docs/access-keys/)
+manager_key_profile: "Key Profile"
+manager_expiration_date: "Expiration Date"
+manager_max_cycle_traffic: "Max Cycle Traffic"
+manager_max_total_traffic: "Max Total Traffic"
+manager_lifetime: "Lifetime"
+manager_count: "Count"
 # and its messages, quoted mid-sentence, so without their final stop
 manager_err_no_public: "The host has no public address"
 manager_err_permission_denied: "Permission denied"

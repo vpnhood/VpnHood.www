@@ -840,6 +840,30 @@ def policies() -> None:
     a.render("policies", product="vpnhood-manager")
 
 
+def access_keys() -> None:
+    """Access keys: a calendar page with one day lit, the key's last, and the key in front of it."""
+    a = Art("dhMgrAccessKeys")
+    a.ambient(cy=470)
+    # the calendar: its two rings, a header band, then four weeks of days, one lit
+    a.solid('<rect x="300" y="150" width="540" height="560" rx="44" {fill} {stroke}/>', width=10)
+    a.add(f'<path d="M 300 290 H 840" stroke="{VIOLET}" stroke-opacity=".35" stroke-width="3"/>')
+    for x in (420, 720):
+        a.add(f'<rect x="{x - 16}" y="110" width="32" height="90" rx="16" fill="{LILAC}" opacity=".8"/>')
+    a.bar(370, 210, 200, 24, fill=LILAC, opacity=.45)
+    for row in range(4):
+        for col in range(5):
+            x, y = 360 + col * 96, 330 + row * 92
+            lit = (row, col) == (2, 3)
+            if lit:
+                a.add(f'<rect x="{x - 10}" y="{y - 10}" width="84" height="76" rx="20" fill="{TEAL}" filter="{a.url("Soft")}" opacity=".6"/>',
+                      f'<rect x="{x - 10}" y="{y - 10}" width="84" height="76" rx="20" fill="none" stroke="{MINT}" stroke-width="10"/>')
+            a.add(f'<rect x="{x + 12}" y="{y + 18}" width="40" height="20" rx="10" fill="{MINT if lit else LILAC}" opacity="{.95 if lit else .32}"/>')
+    # the key, across the calendar's lower corner
+    draw_key(a, 380, 700, scale=.62, angle=-30, width=11)
+    a.ambient(cy=900, rx=300, ry=55, opacity=.45)
+    a.render("access-keys", product="vpnhood-manager")
+
+
 def troubleshooting() -> None:
     """Troubleshooting: the panel of servers, one whose status is out (a dashed, unlit chip), and a wrench over the corner."""
     a = Art("dhMgrTroubleshooting")
@@ -1257,6 +1281,7 @@ if __name__ == "__main__":
     without_root()
     manager_docs()
     add_server()
+    access_keys()
     access_points()
     dynamic_ip()
     certificates()

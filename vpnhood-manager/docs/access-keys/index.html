@@ -1,0 +1,62 @@
+---
+layout: none
+i18n: vpnhood_manager_docs_access_keys
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  A project's access keys, above all the date a key stops and how it is moved when its user renews (owner,
+  2026-12-05, answering VpnHood issue #808, "User validity date": "first create and publish it if not exists").
+  The list is AccessTokenListCard.razor, a key's page AccessTokenCard.razor, and Add AccessTokenAddDialog.razor,
+  which sets no date. Expiration Date is a date picker that may be cleared (GenericInput.razor): the day's start in
+  the browser's time zone, sent as UTC, saved at once, and the towers' copy of the key dropped
+  (AccessTokensService.Update). A tower refuses a key whose date has passed or that is off (AccessExpired,
+  AccessLocked), gives a key with no date its profile's Lifetime in days at its first connection, and closes a
+  session whose key has since expired, been turned off or used up a traffic limit (SessionService,
+  SessionResponseService). A key that is off connects with its Description, less #message, as the error when it
+  holds #message. CLIENT says "Your access key has expired." for an expired key (ErrorMessages.cs). The two traffic
+  limits show only for a key of a private profile; a cycle is a calendar month in UTC (UsageCycleService).
+  The pictures come from production's console, the docs test project's two keys, 800 px wide at 2x in the dark
+  scheme, in every language (www/.tmp/mgr-lang-shots/shots.mjs access-keys,access-key; .user/docs/
+  manager-test-projects.md); the key's date is set in the answers only. The hero is tools/make-docs-heroes.py's
+  access_keys.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include docs-hero.html art="vpnhood-manager/docs/hero-access-keys.svg" %}
+
+<h2 id="where">{{ t.where_title }}</h2>
+<p>{% include copy.html s=t.where_desc %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="access-keys" alt=t.list_alt %}
+  <figcaption>{{ t.list_caption }}</figcaption>
+</figure>
+
+<h2 id="expiration">{{ t.expire_title }}</h2>
+<p>{% include copy.html s=t.expire_desc %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="access-key" alt=t.card_alt %}
+  <figcaption>{% include copy.html s=t.card_caption %}</figcaption>
+</figure>
+<p>{% include copy.html s=t.expire_new %}</p>
+
+<h2 id="renew">{{ t.renew_title }}</h2>
+<p>{% include copy.html s=t.renew_desc %}</p>
+<p>{% include copy.html s=t.renew_api %}</p>
+
+<h2 id="stop">{{ t.stop_title }}</h2>
+<p>{% include copy.html s=t.stop_desc %}</p>
+<p>{% include copy.html s=t.stop_message %}</p>
+
+<h2 id="traffic">{{ t.traffic_title }}</h2>
+<p>{% include copy.html s=t.traffic_desc %}</p>
+
+<h2 id="next-steps">{{ t.next_title }}</h2>
+<ul>
+  <li><a href="{{ vh_base }}/vpnhood-client/download/">{{ t.next_client }}</a></li>
+</ul>
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

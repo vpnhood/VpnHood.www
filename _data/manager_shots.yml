@@ -2,6 +2,34 @@
 # The size in pixels of each picture of the MANAGER console in assets/images/vpnhood-manager/docs/
 # (English) and its <lang>/ folders: each is drawn at twice the size it is shown.
 # _includes/manager-shot.html reads it, and a language with no picture of its own gets the English one.
+access-key:
+  en: [1600, 1402]
+  ar: [1600, 1402]
+  de: [1600, 1402]
+  es: [1600, 1402]
+  fa: [1600, 1402]
+  fr: [1600, 1402]
+  hi: [1600, 1402]
+  it: [1600, 1402]
+  pt: [1600, 1402]
+  pt-BR: [1600, 1402]
+  ru: [1600, 1402]
+  tr: [1600, 1402]
+  zh: [1600, 1402]
+access-keys:
+  en: [1600, 1052]
+  ar: [1600, 1140]
+  de: [1600, 1052]
+  es: [1600, 1096]
+  fa: [1600, 1052]
+  fr: [1600, 1096]
+  hi: [1600, 1052]
+  it: [1600, 1096]
+  pt: [1600, 1096]
+  pt-BR: [1600, 1096]
+  ru: [1600, 1096]
+  tr: [1600, 1052]
+  zh: [1600, 1052]
 access-points-proxy:
   en: [1600, 724]
   ar: [1600, 724]

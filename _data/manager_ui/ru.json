@@ -109,5 +109,11 @@
   "manager_details": "Подробности",
   "manager_access_key": "Показать ключ",
   "manager_ssh_password": "Пароль для входа",
+  "manager_key_profile": "Профиль ключа",
+  "manager_expiration_date": "Дата окончания",
+  "manager_max_cycle_traffic": "Макс. трафик за цикл",
+  "manager_max_total_traffic": "Макс. общий трафик",
+  "manager_lifetime": "Срок действия",
+  "manager_count": "Количество",
   "manager_try_again": "Повторить попытку"
 }

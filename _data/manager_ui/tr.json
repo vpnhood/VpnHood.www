@@ -109,5 +109,11 @@
   "manager_details": "Ayrıntılar",
   "manager_access_key": "Anahtarı Göster",
   "manager_ssh_password": "Giriş Parolası",
+  "manager_key_profile": "Anahtar Profili",
+  "manager_expiration_date": "Son Kullanma Tarihi",
+  "manager_max_cycle_traffic": "En Fazla Dönem Trafiği",
+  "manager_max_total_traffic": "En Fazla Toplam Trafik",
+  "manager_lifetime": "Geçerlilik Süresi",
+  "manager_count": "Adet",
   "manager_try_again": "Tekrar dene"
 }

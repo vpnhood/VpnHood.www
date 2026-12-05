@@ -109,5 +109,11 @@
   "manager_details": "جزئیات",
   "manager_access_key": "نمایش کلید",
   "manager_ssh_password": "رمز عبور ورود",
+  "manager_key_profile": "پروفایل کلید",
+  "manager_expiration_date": "تاریخ انقضا",
+  "manager_max_cycle_traffic": "حداکثر ترافیک دوره",
+  "manager_max_total_traffic": "حداکثر ترافیک کل",
+  "manager_lifetime": "مدت اعتبار",
+  "manager_count": "تعداد",
   "manager_try_again": "تلاش مجدد"
 }

@@ -109,5 +109,11 @@
   "manager_details": "详细信息",
   "manager_access_key": "显示密钥",
   "manager_ssh_password": "登录密码",
+  "manager_key_profile": "密钥配置方案",
+  "manager_expiration_date": "到期日期",
+  "manager_max_cycle_traffic": "周期流量上限",
+  "manager_max_total_traffic": "总流量上限",
+  "manager_lifetime": "有效期",
+  "manager_count": "数量",
   "manager_try_again": "重试"
 }
