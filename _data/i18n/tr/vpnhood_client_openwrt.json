@@ -1,0 +1,10 @@
+{
+  "meta_title": "OpenWrt için VpnHood! CLIENT İndirin",
+  "meta_description": "VpnHood! CLIENT OpenWrt paketini yükleyin ve bir erişim anahtarı ile yönlendiricinizi bir VpnHood sunucusuna bağlayın.",
+  "title": "OpenWrt için VpnHood! CLIENT İndirin",
+  "lead": "Yönlendiricinize VpnHood! CLIENT kurun ve bir erişim anahtarı kullanarak bir VpnHood sunucusuna bağlanın.",
+  "nav_link": "OpenWrt'de VpnHood! CLIENT Kurulumu",
+  "connect": "CLIENT içinde <a href=\"/vpnhood-client/docs/first-key/\">erişim anahtarınızı ekleyin</a>, bir konum seçin ve <b>Bağlan</b>'a tıklayın.",
+  "before_need": "VpnHood sunucu yöneticinizden bir <a href=\"/vpnhood-client/docs/first-key/\">erişim anahtarı</a>.",
+  "memory_measurement": "512 MB x86-64 test sanal makinemizde CLIENT, bağlıyken yaklaşık 210–280 MB kullandı. En yüksek kullanım, tarayıcı denetimleri açıkken görüldü."
+}

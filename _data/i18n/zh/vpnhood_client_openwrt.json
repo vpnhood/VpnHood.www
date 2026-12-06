@@ -1,0 +1,10 @@
+{
+  "meta_title": "下载适用于 OpenWrt 的 VpnHood! CLIENT | 路由器科学上网与 VPN",
+  "meta_description": "安装 VpnHood! CLIENT 的 OpenWrt 软件包，使用访问密钥将您的路由器连接到 VpnHood 服务器节点，轻松实现全屋科学上网。",
+  "title": "下载适用于 OpenWrt 的 VpnHood! CLIENT",
+  "lead": "在您的路由器上配置 VpnHood! CLIENT，并使用访问密钥连接到 VpnHood 服务器。",
+  "nav_link": "在 OpenWrt 上配置 VpnHood! CLIENT",
+  "connect": "在 CLIENT 中，<a href=\"/vpnhood-client/docs/first-key/\">添加您的访问密钥</a>，选择节点位置，然后点击<b>连接</b>。",
+  "before_need": "由您的 VpnHood 服务器管理员提供的<a href=\"/vpnhood-client/docs/first-key/\">访问密钥</a>。",
+  "memory_measurement": "在配置为 512 MB 内存的 x86-64 测试虚拟机中，CLIENT 连接时的内存占用约为 210–280 MB。在浏览器控制面板保持打开状态时，内存占用最高。"
+}

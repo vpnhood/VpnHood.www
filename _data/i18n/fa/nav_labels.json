@@ -46,6 +46,7 @@
   "diagnose": "ارسال گزارش عیب‌یابی",
   "help": "راهنما",
   "linux": "لینوکس",
+  "openwrt": "OpenWrt",
   "linux-requirements": "پیش‌نیازهای لینوکس",
   "tv": "در تلویزیون"
 }

@@ -1,0 +1,7 @@
+{
+  "title": "Usare un router OpenWrt come relay",
+  "description": "Inoltra TCP e UDP sulla porta del server verso il server. Imposta la destinazione originale sull'indirizzo del router a cui si collegano gli utenti. In questo modo la regola si applica solo al traffico indirizzato al relay.",
+  "luci": "In LuCI, vai su Network → Firewall → Port Forwards e aggiungi una regola. Seleziona TCP e UDP, la zona di provenienza degli utenti, l'indirizzo del router e la porta di ascolto, quindi la zona del server, l'indirizzo IP e la porta. Salva e applica.",
+  "command_caption": "Tramite SSH, questo esempio accetta le connessioni dalla LAN all'indirizzo 192.168.1.1 e le inoltra al server tramite la WAN. Sostituisci indirizzi, zone e porta con i tuoi parametri.",
+  "verify": "Dalla rete utilizzata dai tuoi utenti, connettiti all'indirizzo del router usando un'app VpnHood."
+}

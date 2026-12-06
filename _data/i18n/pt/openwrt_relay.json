@@ -1,0 +1,7 @@
+{
+  "title": "Usar um router OpenWrt como relay",
+  "description": "Encaminhe TCP e UDP na porta do servidor para o servidor. Defina o destino original para o endereço do router ao qual os utilizadores se ligam. Isto restringe a regra apenas ao tráfego destinado ao relay.",
+  "luci": "No LuCI, abra Rede → Firewall → Encaminhamento de portas e adicione uma regra. Selecione TCP e UDP, a zona a partir da qual os utilizadores se ligam, o endereço do router e a porta de escuta, bem como a zona, o endereço IP e a porta do servidor. Guarde e aplique.",
+  "command_caption": "Via SSH, este exemplo aceita ligações da LAN em 192.168.1.1 e encaminha-as para o servidor através da WAN. Utilize os seus próprios endereços, zonas e porta.",
+  "verify": "A partir da rede onde os utilizadores se ligam, estabeleça ligação ao endereço do router utilizando uma app VpnHood."
+}

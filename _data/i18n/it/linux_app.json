@@ -15,6 +15,7 @@
   "cmd_locations": "Elenca le posizioni dei server a cui puoi connetterti.",
   "cmd_ui": "Apre la finestra dell'app.",
   "cmd_remote_access": "Attiva l'Accesso remoto e ne stampa l'indirizzo. Aprilo in un browser su un telefono o un computer della stessa rete per usare l'app da lì, come fa un telefono con l'app su una TV. <code>[cmd] remote-access off</code> lo disattiva.",
+  "cmd_remote_access_reset": "Reimposta la password di protezione dell'Accesso remoto su un dispositivo headless. Esegui come root, quindi apri Accesso remoto e imposta una nuova password.",
   "cmd_service_status": "Mostra se il servizio è in esecuzione.",
   "cmd_service_log": "Mostra il log del servizio. <code>[opt_follow]</code> lo segue in tempo reale.",
   "cmd_service_restart": "Riavvia il servizio, disconnettendo la VPN. Chiede la tua password.",

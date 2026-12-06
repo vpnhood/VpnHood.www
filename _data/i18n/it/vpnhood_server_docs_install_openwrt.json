@@ -1,0 +1,17 @@
+{
+  "meta_title": "Installa VpnHood! SERVER su OpenWrt",
+  "meta_description": "Installa un server VpnHood standalone su un router OpenWrt per connetterti da qualsiasi altra rete.",
+  "title": "Avvia un server VPN su OpenWrt",
+  "lead": "Esegui VpnHood! SERVER sul tuo router per accedere alla tua rete locale ovunque ti trovi.",
+  "install_title": "Installa il pacchetto",
+  "requirements": "Utilizza un router supportato x86-64 o ARM64 con OpenWrt 25.12 e il gestore di pacchetti apk. Sono necessari almeno 256 MB di RAM per un server standalone.",
+  "memory_measurement": "Nei nostri test su una VM ARM64 da 256 MiB, SERVER ha impiegato circa 97 MiB con un client connesso che trasferiva dati tramite port forwarding TCP.",
+  "download": "Scarica il pacchetto adatto all'architettura del tuo router da",
+  "release_link": "Release di VpnHood! SERVER",
+  "install_example": "Copia il file scaricato sul router e installalo via SSH come root. Questo comando usa come esempio il pacchetto x86-64.",
+  "connect_title": "Avvia il server e connettiti",
+  "settings": "Al primo avvio viene utilizzata la porta 443, oppure la 8443 se la 443 è già occupata dall'interfaccia web del router. Per specificare un'altra porta o un indirizzo IP pubblico, modifica le impostazioni del server in",
+  "connect": "Copia la chiave di accesso mostrata dal server e inseriscila in",
+  "key_link": "VpnHood! CLIENT",
+  "client_openwrt_link": "Esegui VpnHood! SERVER su un router OpenWrt"
+}

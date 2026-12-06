@@ -1,0 +1,7 @@
+{
+  "title": "Einen OpenWrt-Router als Relay nutzen",
+  "description": "Leiten Sie TCP und UDP auf dem Port des Servers an diesen weiter. Legen Sie als ursprüngliches Ziel die Router-Adresse fest, mit der sich Ihre Nutzer verbinden. So wird die Regel auf Datenverkehr beschränkt, der an das Relay gerichtet ist.",
+  "luci": "Öffnen Sie in LuCI Netzwerk → Firewall → Portweiterleitungen und fügen Sie eine Regel hinzu. Wählen Sie TCP und UDP, die Zone, aus der sich Ihre Nutzer verbinden, die Router-Adresse und den Listening-Port sowie die Zone, die IP-Adresse und den Port des Servers aus. Speichern und anwenden.",
+  "command_caption": "Über SSH akzeptiert dieses Beispiel Verbindungen aus dem LAN unter 192.168.1.1 und leitet sie über das WAN an den Server weiter. Verwenden Sie Ihre eigenen Adressen, Zonen und Ports.",
+  "verify": "Verbinden Sie sich aus dem Netzwerk, das Ihre Nutzer verwenden, über eine VpnHood-App mit der Adresse des Routers."
+}

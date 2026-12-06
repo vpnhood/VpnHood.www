@@ -1,0 +1,10 @@
+{
+  "meta_title": "下载适用于 OpenWrt 的 VpnHood! CONNECT | 路由器科学上网与开源 VPN",
+  "meta_description": "安装 VpnHood! CONNECT OpenWrt 软件包，直接通过浏览器轻松配置路由器的 VPN 科学上网连接。",
+  "title": "下载适用于 OpenWrt 的 VpnHood! CONNECT",
+  "lead": "在路由器上配置 VpnHood! CONNECT，即可直接从本地网络中的浏览器进行连接管理。",
+  "nav_link": "在 OpenWrt 上配置 VpnHood! CONNECT",
+  "connect": "在 CONNECT 中，登录您的 VpnHood 账号或输入高级代码，选择位置后点击 <b>Connect</b>。",
+  "before_need": "在路由器上使用 CONNECT 需要拥有 <a href=\"/free-vpn/go-premium/\">高级版套餐</a>。",
+  "memory_measurement": "在我们的 512 MB x86-64 测试虚拟机中，打开浏览器控制界面且未连接 VPN 时，CONNECT 的内存峰值约为 220 MiB。"
+}

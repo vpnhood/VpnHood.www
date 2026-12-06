@@ -1,0 +1,10 @@
+{
+  "meta_title": "Baixar VpnHood! CLIENT para OpenWrt",
+  "meta_description": "Instale o pacote do VpnHood! CLIENT para OpenWrt e conecte seu roteador a um servidor VpnHood com uma chave de acesso.",
+  "title": "Baixar VpnHood! CLIENT para OpenWrt",
+  "lead": "Configure o VpnHood! CLIENT no seu roteador e use uma chave de acesso para conectá-lo a um servidor VpnHood.",
+  "nav_link": "Configurar o VpnHood! CLIENT no OpenWrt",
+  "connect": "No CLIENT, <a href=\"/vpnhood-client/docs/first-key/\">adicione sua chave de acesso</a>, escolha uma localização e selecione <b>Conectar</b>.",
+  "before_need": "Uma <a href=\"/vpnhood-client/docs/first-key/\">chave de acesso</a> fornecida pelo operador do seu servidor VpnHood.",
+  "memory_measurement": "Em nossa VM de testes x86-64 com 512 MB, o CLIENT usou cerca de 210–280 MB enquanto conectado. O consumo foi maior com os controles do navegador abertos."
+}

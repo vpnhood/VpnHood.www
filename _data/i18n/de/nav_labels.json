@@ -46,6 +46,7 @@
   "diagnose": "Diagnosebericht senden",
   "help": "Hilfe",
   "linux": "Linux",
+  "openwrt": "OpenWrt",
   "linux-requirements": "Linux-Systemanforderungen",
   "tv": "Auf dem Fernseher"
 }

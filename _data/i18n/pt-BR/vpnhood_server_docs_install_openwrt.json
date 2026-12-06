@@ -1,0 +1,17 @@
+{
+  "meta_title": "Instalar o VpnHood! SERVER no OpenWrt",
+  "meta_description": "Instale um servidor VpnHood independente no roteador OpenWrt para se conectar a ele a partir de outra rede.",
+  "title": "Execute um servidor VPN no OpenWrt",
+  "lead": "Execute o VpnHood! SERVER no seu roteador para se conectar com segurança à sua rede quando estiver fora.",
+  "install_title": "Instale o pacote",
+  "requirements": "Use um roteador compatível com x86-64 ou ARM64 executando o OpenWrt 25.12 com o gerenciador de pacotes apk. Reserve pelo menos 256 MB de RAM para um servidor independente.",
+  "memory_measurement": "Em nossa VM ARM64 de 256 MiB, o SERVER usou cerca de 97 MiB enquanto um cliente conectado transferia dados usando encaminhamento TCP.",
+  "download": "Baixe o pacote para a arquitetura do seu roteador em",
+  "release_link": "versões do VpnHood! SERVER",
+  "install_example": "Copie o arquivo baixado para o roteador e instale-o via SSH como root. Este comando usa o pacote x86-64 como exemplo.",
+  "connect_title": "Inicie o servidor e conecte-se",
+  "settings": "Na primeira inicialização, ele usa a porta 443 ou a 8443 caso a interface web do roteador já utilize a 443. Para alterar a porta ou definir um endereço IP público, edite as configurações do servidor em",
+  "connect": "Copie a chave de acesso exibida pelo servidor e adicione-a no",
+  "key_link": "VpnHood! CLIENT",
+  "client_openwrt_link": "Execute o VpnHood! SERVER em um roteador OpenWrt"
+}
