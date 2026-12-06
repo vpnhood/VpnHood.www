@@ -60,5 +60,7 @@
   "trouble_interface": "<code>The VPN cannot use its interface name</code>",
   "trouble_interface_fix": "另一个 VPN 已占用名为 <code>[folder]</code> 的接口，消息中会说明它属于谁。请停止该 VPN；如果该 VPN 已卸载但接口仍然残留，请运行 <code>[sudo] ip link delete [folder]</code>。",
   "next_title": "后续步骤",
-  "next_split": "使用分流选择哪些流量通过 VPN"
+  "next_split": "使用分流选择哪些流量通过 VPN",
+  "guide_title": "查看完整指南",
+  "guide_desc": "更多详细内容均在指南中，随时供您查阅。"
 }

@@ -60,5 +60,7 @@
   "trouble_interface": "<code>The VPN cannot use its interface name</code>",
   "trouble_interface_fix": "لدى VPN آخر واجهة باسم <code>[folder]</code>، وتذكر الرسالة لمن هي. أوقف ذلك VPN، أو إن كان قد أُزيل وترك الواجهة خلفه، فشغّل <code>[sudo] ip link delete [folder]</code>.",
   "next_title": "الخطوات التالية",
-  "next_split": "اختر ما يمر عبر VPN باستخدام النفق المقسم"
+  "next_split": "اختر ما يمر عبر VPN باستخدام النفق المقسم",
+  "guide_title": "المزيد في الدليل",
+  "guide_desc": "ستجد كل التفاصيل الأخرى في الدليل متى احتجت إليها."
 }

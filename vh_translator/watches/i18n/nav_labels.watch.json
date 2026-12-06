@@ -48,6 +48,8 @@
     "diagnose": "Send a diagnosis report",
     "help": "Help",
     "linux": "Linux",
+    "linux-guide": "Linux guide",
+    "guide": "Guide",
     "openwrt": "OpenWrt",
     "linux-requirements": "Linux requirements",
     "tv": "On your TV"

@@ -46,6 +46,8 @@
   "diagnose": "Отправить диагностический отчёт",
   "help": "Помощь",
   "linux": "Linux",
+  "linux-guide": "Руководство по Linux",
+  "guide": "Руководство",
   "openwrt": "OpenWrt",
   "linux-requirements": "Требования для Linux",
   "tv": "На телевизоре"

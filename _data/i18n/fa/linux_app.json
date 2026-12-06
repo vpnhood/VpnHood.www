@@ -60,5 +60,7 @@
   "trouble_interface": "<code>The VPN cannot use its interface name</code>",
   "trouble_interface_fix": "VPN دیگری اینترفیسی با نام <code>[folder]</code> دارد و پیام می‌گوید متعلق به کدام است. آن VPN را متوقف کنید، یا اگر حذف شده و اینترفیس را باقی گذاشته است، <code>[sudo] ip link delete [folder]</code> را اجرا کنید.",
   "next_title": "مراحل بعدی",
-  "next_split": "با تونل‌زنی تفکیکی انتخاب کنید چه چیزی از VPN عبور کند"
+  "next_split": "با تونل‌زنی تفکیکی انتخاب کنید چه چیزی از VPN عبور کند",
+  "guide_title": "اطلاعات بیشتر در راهنما",
+  "guide_desc": "هر آنچه نیاز دارید در راهنما آمده است، تا در صورت نیاز به آن مراجعه کنید."
 }

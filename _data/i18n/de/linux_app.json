@@ -60,5 +60,7 @@
   "trouble_interface": "<code>The VPN cannot use its interface name</code>",
   "trouble_interface_fix": "Ein anderes VPN hat eine Schnittstelle namens <code>[folder]</code>, und die Meldung nennt, zu welchem sie gehört. Beenden Sie dieses VPN, oder falls es entfernt wurde und die Schnittstelle zurückgelassen hat, führen Sie <code>[sudo] ip link delete [folder]</code> aus.",
   "next_title": "Nächste Schritte",
-  "next_split": "Mit Split-Tunneling festlegen, was über das VPN läuft"
+  "next_split": "Mit Split-Tunneling festlegen, was über das VPN läuft",
+  "guide_title": "Mehr in der Anleitung",
+  "guide_desc": "Alles Weitere finden Sie in der Anleitung – genau dann, wenn Sie es brauchen."
 }

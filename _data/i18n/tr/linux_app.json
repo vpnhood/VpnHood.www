@@ -60,5 +60,7 @@
   "trouble_interface": "<code>The VPN cannot use its interface name</code>",
   "trouble_interface_fix": "Başka bir VPN'in <code>[folder]</code> adlı bir arabirimi var; kime ait olduğunu ileti söyler. O VPN'i durdurun ya da VPN kaldırıldıysa ve arabirimi geride bıraktıysa <code>[sudo] ip link delete [folder]</code> komutunu çalıştırın.",
   "next_title": "Sonraki adımlar",
-  "next_split": "Bölünmüş tünelleme ile VPN'den nelerin geçeceğini seçin"
+  "next_split": "Bölünmüş tünelleme ile VPN'den nelerin geçeceğini seçin",
+  "guide_title": "Kılavuzda daha fazlası var",
+  "guide_desc": "İhtiyacınız olduğunda diğer tüm detayları kılavuzda bulabilirsiniz."
 }

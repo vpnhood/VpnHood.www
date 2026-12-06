@@ -1,0 +1,7 @@
+{
+  "meta_title": "OpenWrt 运行 VpnHood! CONNECT 科学上网指南 | VpnHood!",
+  "meta_description": "在 OpenWrt 路由器上配置 VpnHood! CONNECT 科学上网的完整指南：路由器硬件要求、软件包安装、VPN 网关命令、设备密码设置、更新与卸载方法。",
+  "title": "OpenWrt 上的 VpnHood! CONNECT 配置指南",
+  "lead": "路由器配置要求、通过下载的软件包安装、网关控制命令、设备密码设置、更新以及卸载说明。如需安装，请查看<a href=\"/free-vpn/download/openwrt/\">下载页面</a>。",
+  "nav_link": "OpenWrt 指南"
+}

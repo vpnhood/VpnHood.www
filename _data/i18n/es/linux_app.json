@@ -60,5 +60,7 @@
   "trouble_interface": "<code>The VPN cannot use its interface name</code>",
   "trouble_interface_fix": "Otra VPN tiene una interfaz llamada <code>[folder]</code>, y el mensaje indica de quién es. Detén esa VPN o, si ya no está y dejó la interfaz, ejecuta <code>[sudo] ip link delete [folder]</code>.",
   "next_title": "Pasos siguientes",
-  "next_split": "Elige qué pasa por la VPN con el Túnel dividido"
+  "next_split": "Elige qué pasa por la VPN con el Túnel dividido",
+  "guide_title": "Más información en la guía",
+  "guide_desc": "Todo lo demás está en la guía, disponible cuando lo necesites."
 }
