@@ -1,0 +1,106 @@
+{%- comment -%}
+  The Linux guide of an app, shared by VpnHood! CLIENT and VpnHood! CONNECT: what its download
+  page (linux-app.html) leaves out, for when it is needed - the commands, connecting at startup,
+  the kill switch, updates, the installer's options, uninstalling and what to do when something
+  is wrong (owner, 2026-12-05: the download page held too much). Its words are linux_app.json's,
+  translated already; the product's own come from its download page's JSON (product), and the
+  guide's title and lead from its own (t).
+
+    {% include linux-guide.html app="VpnHood! CLIENT" cmd="vhclient" folder="VpnHoodClient"
+       repo="VpnHood" art="..." profiles=true product=vh_product %}
+{%- endcomment -%}
+{%- assign vh_la = site.data.i18n[vh_lang].linux_app -%}
+{%- assign vh_lp = include.product -%}
+{%- assign vh_la_app = include.app -%}
+{%- assign vh_la_cmd = include.cmd -%}
+{%- assign vh_la_folder = include.folder -%}
+{%- capture vh_la_url %}https://github.com/vpnhood/{{ include.repo }}/releases/latest/download/{{ include.folder }}-linux.sh{% endcapture -%}
+{%- capture vh_la_install_q %}sudo bash -c 'u={{ vh_la_url }}; if command -v curl >/dev/null; then s=$(curl -fsSL $u); else s=$(wget -qO- $u); fi || { echo "Could not download $u" >&2; exit 1; }; bash -c "$s" vpnhood-install -q -nodesktop'{% endcapture -%}
+{%- capture vh_la_always_on %}{{ include.cmd }} always-on on{% endcapture -%}
+{%- capture vh_la_kill_switch %}{{ include.cmd }} kill-switch until-disconnect{% endcapture -%}
+{%- capture vh_la_update %}{{ include.cmd }} update{% endcapture -%}
+{%- capture vh_la_uninstall %}sudo /opt/{{ include.folder }}/vhuninstall{% endcapture %}
+{% include docs-hero.html art=include.art %}
+
+<h2 id="commands">{{ vh_la.commands_title }}</h2>
+<p>{% include linux-copy.html s=vh_la.commands_desc %}</p>
+<table>
+  <thead><tr><th>{{ vh_la.th_command }}</th><th>{{ vh_la.th_effect }}</th></tr></thead>
+  <tbody>
+    <tr><td><code>{{ include.cmd }} connect</code></td><td>{% include linux-copy.html s=vh_la.cmd_connect %}</td></tr>
+    <tr><td><code>{{ include.cmd }} disconnect</code></td><td>{{ vh_la.cmd_disconnect }}</td></tr>
+    <tr><td><code>{{ include.cmd }} status</code></td><td>{% include linux-copy.html s=vh_la.cmd_status %}</td></tr>
+    <tr><td><code>{{ include.cmd }} locations</code></td><td>{{ vh_la.cmd_locations }}</td></tr>
+{%- if include.profiles %}
+    <tr><td><code>{{ include.cmd }} profile list</code></td><td>{{ vh_lp.cmd_profile_list }}</td></tr>
+    <tr><td><code>{{ include.cmd }} profile add</code></td><td>{{ vh_lp.cmd_profile_add }}</td></tr>
+    <tr><td><code>{{ include.cmd }} profile remove</code></td><td>{{ vh_lp.cmd_profile_remove }}</td></tr>
+    <tr><td><code>{{ include.cmd }} profile set-default</code></td><td>{% include linux-copy.html s=vh_lp.cmd_profile_default %}</td></tr>
+{%- else %}
+    <tr><td><code>{{ include.cmd }} sign-in</code></td><td>{{ vh_lp.cmd_sign_in }}</td></tr>
+    <tr><td><code>{{ include.cmd }} sign-out</code></td><td>{{ vh_lp.cmd_sign_out }}</td></tr>
+    <tr><td><code>{{ include.cmd }} premium-code</code></td><td>{% include linux-copy.html s=vh_lp.cmd_premium_code %}</td></tr>
+{%- endif %}
+    <tr><td><code>{{ include.cmd }} ui</code></td><td>{{ vh_la.cmd_ui }}</td></tr>
+    <tr><td><code>{{ include.cmd }} remote-access on</code></td><td>{% include linux-copy.html s=vh_la.cmd_remote_access %}</td></tr>
+    <tr><td><code>{{ include.cmd }} remote-access reset-password</code></td><td>{{ vh_la.cmd_remote_access_reset | default: site.data.i18n.en.linux_app.cmd_remote_access_reset }}</td></tr>
+    <tr><td><code>{{ include.cmd }} service status</code></td><td>{{ vh_la.cmd_service_status }}</td></tr>
+    <tr><td><code>{{ include.cmd }} service log</code></td><td>{% include linux-copy.html s=vh_la.cmd_service_log %}</td></tr>
+    <tr><td><code>{{ include.cmd }} service restart</code></td><td>{{ vh_la.cmd_service_restart }}</td></tr>
+  </tbody>
+</table>
+
+<h2 id="always-on">{{ vh_la.always_on_title }}</h2>
+<p>{{ vh_la.always_on_desc }}</p>
+{% include terminal.html cmd=vh_la_always_on %}
+{% if vh_lp.always_on_note %}<p>{% include linux-copy.html s=vh_lp.always_on_note %}</p>{% endif %}
+
+<h2 id="kill-switch">{{ vh_la.kill_switch_title }}</h2>
+<p>{% include linux-copy.html s=vh_la.kill_switch_desc %}</p>
+{% include terminal.html cmd=vh_la_kill_switch %}
+<p>{% include linux-copy.html s=vh_la.kill_switch_off %}</p>
+
+<h2 id="updates">{{ vh_la.updates_title }}</h2>
+<p>{{ vh_la.updates_desc }}</p>
+{% include terminal.html cmd=vh_la_update %}
+
+<h2 id="installer-options">{{ vh_la.options_title }}</h2>
+<p>{{ vh_la.options_desc }}</p>
+<table>
+  <thead><tr><th>{{ vh_la.th_option }}</th><th>{{ vh_la.th_effect }}</th></tr></thead>
+  <tbody>
+    <tr><td><code>-q</code></td><td>{{ vh_la.opt_q }}</td></tr>
+    <tr><td><code>-noautostart</code></td><td>{{ vh_la.opt_noautostart }}</td></tr>
+    <tr><td><code>-noautoupdate</code></td><td>{{ vh_la.opt_noautoupdate }}</td></tr>
+    <tr><td><code>-autoupdate</code></td><td>{% include linux-copy.html s=vh_la.opt_autoupdate %}</td></tr>
+    <tr><td><code>-nodesktop</code></td><td>{{ vh_la.opt_nodesktop }}</td></tr>
+    <tr><td><code>-desktop</code></td><td>{{ vh_la.opt_desktop }}</td></tr>
+    <tr><td><code>-help</code></td><td>{{ vh_la.opt_help }}</td></tr>
+  </tbody>
+</table>
+{% include terminal.html caption=vh_la.options_caption cmd=vh_la_install_q %}
+
+<h2 id="uninstall">{{ vh_la.uninstall_title }}</h2>
+<p>{% include linux-copy.html s=vh_la.uninstall_desc %}</p>
+{% include terminal.html cmd=vh_la_uninstall %}
+<p>{% include linux-copy.html s=vh_la.uninstall_purge %}</p>
+
+<h2 id="troubleshooting">{{ vh_la.trouble_title }}</h2>
+<table class="vh-docs-prose-table">
+  <thead><tr><th>{{ vh_la.th_problem }}</th><th>{{ vh_la.th_fix }}</th></tr></thead>
+  <tbody>
+    <tr><td>{% include linux-copy.html s=vh_la.trouble_service %}</td><td>{% include linux-copy.html s=vh_la.trouble_service_fix %}</td></tr>
+    <tr><td>{{ vh_la.trouble_menu }}</td><td>{% include linux-copy.html s=vh_la.trouble_menu_fix %}</td></tr>
+    <tr><td>{{ vh_la.trouble_standard }}</td><td>{% include linux-copy.html s=vh_la.trouble_standard_fix %}</td></tr>
+    <tr><td>{{ vh_la.trouble_other_vpn }}</td><td>{{ vh_la.trouble_other_vpn_fix }}</td></tr>
+    <tr><td>{% include linux-copy.html s=vh_la.trouble_dns %}</td><td>{% include linux-copy.html s=vh_la.trouble_dns_fix %}</td></tr>
+    <tr><td>{% include linux-copy.html s=vh_la.trouble_nft %}</td><td>{% include linux-copy.html s=vh_la.trouble_nft_fix %}</td></tr>
+    <tr><td>{{ vh_la.trouble_traffic }}</td><td>{% include linux-copy.html s=vh_la.trouble_traffic_fix %}</td></tr>
+    <tr><td>{% include linux-copy.html s=vh_la.trouble_interface %}</td><td>{% include linux-copy.html s=vh_la.trouble_interface_fix %}</td></tr>
+  </tbody>
+</table>
+
+<h2 id="next-steps">{{ vh_la.next_title }}</h2>
+<ul>
+  <li><a href="{{ vh_base }}/features/split-tunneling/">{{ vh_la.next_split }}</a></li>
+</ul>

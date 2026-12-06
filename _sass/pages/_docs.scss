@@ -92,6 +92,13 @@
     grid-template-columns: minmax(0, 1fr);
 }
 
+// With no sidebar, the reading column and its breadcrumb are centred, not left at the page's start
+.vh-docs--solo .vh-docs-top,
+.vh-docs--solo .vh-docs-article{
+    max-width: 46rem;
+    margin-inline: auto;
+}
+
 // The sidebar: the section's pages, sticky. It is a Bootstrap .offcanvas-lg, which
 // from 992px up lays its body out as a flex row: a column here.
 @media (min-width: 992px){

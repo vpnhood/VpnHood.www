@@ -119,13 +119,7 @@ extra_css:
                           <div class="vh-openwrt-setup" data-aos="fade-up">
                             <img class="vh-openwrt-setup-router" src="/assets/images/features/openwrt/router.webp" alt="" width="1120" height="900" loading="lazy">
                             <div class="vh-openwrt-setup-link" aria-hidden="true"><span>{{ t.diagram_link }}</span></div>
-                            <div class="vh-browser">
-                              <div class="vh-browser-bar" dir="ltr" aria-hidden="true">
-                                <span class="vh-browser-dots"><i></i><i></i><i></i></span>
-                                <span class="vh-browser-url"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5" stroke-linecap="round"/></svg><span>192.168.1.1:7770</span></span>
-                              </div>
-                              {% include app-shot.html name="connect-router-wide" alt=t.page_alt %}
-                            </div>
+                            {% include router-page-shot.html shot="connect-router-wide" port="7770" alt=t.page_alt %}
                           </div>
                           <ol class="row list-unstyled row-gap-4 mb-4">
                             <li class="col-lg-4" data-aos="fade-up" data-aos-delay="0">

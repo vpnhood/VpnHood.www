@@ -60,5 +60,7 @@
   "trouble_interface": "<code>The VPN cannot use its interface name</code>",
   "trouble_interface_fix": "Another VPN has an interface called <code>[folder]</code>, and the message says whose it is. Stop that VPN, or if it is gone and left the interface behind, run <code>[sudo] ip link delete [folder]</code>.",
   "next_title": "Next steps",
-  "next_split": "Choose what goes through the VPN with split tunneling"
+  "next_split": "Choose what goes through the VPN with split tunneling",
+  "guide_title": "More in the guide",
+  "guide_desc": "Everything else is in the guide, for when you need it."
 }

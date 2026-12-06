@@ -22,10 +22,10 @@
 }
 
 /* The setup picture: the router, its Wi-Fi or cable as a dotted line, and the page it serves in a computer's browser
-   (.vh-browser, the reseller pages' window), so it reads as a web page from the router, not an app. The address is
-   plain http, so its mark is the browser's grey "i", not the green lock of an https page. It spans the content's
-   width, as the rows around it do, the router and the window in proportion, so the pair stays balanced (owner,
-   2026-12-05: the page looked off centre, or narrower). A phone stacks the three, the line standing between them. */
+   (router-page-shot.html, the site's browser window), so it reads as a web page from the router, not an app. It
+   spans the content's width, as the rows around it do, the router and the window in proportion, so the pair stays
+   balanced (owner, 2026-12-05: the page looked off centre, or narrower). A phone stacks the three, the line standing
+   between them. */
 .vh-openwrt-setup {
   display: flex;
   align-items: center;
@@ -61,16 +61,6 @@
   flex: 0 1 56%;
   max-width: 760px;
   margin: 0;
-}
-
-.vh-openwrt-setup .vh-browser img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.vh-openwrt-setup .vh-browser-url svg {
-  color: var(--vh-text-dim);
 }
 
 @media (max-width: 767.98px) {

@@ -62,6 +62,8 @@ vpnhood-client:
       - url: /vpnhood-client/docs/first-key/
       - url: /vpnhood-client/docs/linux-requirements/
       - url: /vpnhood-client/docs/linux/
+      - url: /vpnhood-client/docs/linux/guide/
+        label: linux-guide
       - url: /vpnhood-client/docs/tv/
   - group: help
     pages:

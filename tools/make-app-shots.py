@@ -166,6 +166,9 @@ SHOTS: list[dict] = [
     {"name": "connect-router-wide", "route": "/", "width": 760, "height": 520, "scale": 2,
      "patch": {"descriptor": {"isExcludeAppsSupported": False, "isIncludeAppsSupported": False},
                "state": {"vpnProfile": {"isPremium": True, "canGoPremium": False, "canTryPremium": False}}}},
+    # /vpnhood-client/download/openwrt/: the same for CLIENT, with its fixture's server
+    {"name": "client-router-wide", "product": "client", "route": "/", "width": 760, "height": 520, "scale": 2,
+     "patch": {"descriptor": {"isExcludeAppsSupported": False, "isIncludeAppsSupported": False}}},
 
     # /free-vpn/'s strip: CONNECT's own Google Play screens, each with that shot's patch, the home
     # screen connected among them

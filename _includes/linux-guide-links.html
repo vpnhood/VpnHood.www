@@ -1,0 +1,22 @@
+{%- comment -%}
+  The end of an app's Linux download page: the guide's sections as tiles (.vh-docs-toc), each
+  linking to it in the guide, so the page shows only the install and the first connect, and
+  what else there is stays one click away. Their names are the guide's own headings.
+
+    {% include linux-guide-links.html guide="/free-vpn/download/linux/guide/" %}
+{%- endcomment -%}
+{%- assign vh_lgl_en = site.data.i18n.en.linux_app -%}
+{%- capture vh_lgl_url %}{{ vh_base }}{{ include.guide }}{% endcapture %}
+<h2 id="guide">{{ vh_la.guide_title | default: vh_lgl_en.guide_title }}</h2>
+<p>{{ vh_la.guide_desc | default: vh_lgl_en.guide_desc }}</p>
+<nav class="vh-docs-toc" aria-labelledby="guide">
+  <ul>
+    <li><a class="vh-docs-toc-link" href="{{ vh_lgl_url }}#commands">{{ vh_la.commands_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ vh_lgl_url }}#always-on">{{ vh_la.always_on_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ vh_lgl_url }}#kill-switch">{{ vh_la.kill_switch_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ vh_lgl_url }}#updates">{{ vh_la.updates_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ vh_lgl_url }}#installer-options">{{ vh_la.options_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ vh_lgl_url }}#uninstall">{{ vh_la.uninstall_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ vh_lgl_url }}#troubleshooting">{{ vh_la.trouble_title }}</a></li>
+  </ul>
+</nav>

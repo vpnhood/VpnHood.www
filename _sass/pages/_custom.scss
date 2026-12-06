@@ -2554,6 +2554,16 @@ img.vh-reseller-logo{
 .vh-browser-wide{
     max-width: 680px;
 }
+// A screenshot in the window, as a router's page (router-page-shot.html): the picture fills it, and a plain http
+// address carries the browser's grey "i", not the green lock of an https one.
+.vh-browser-shot img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.vh-browser-url .vh-browser-http{
+    color: var(--vh-text-dim);
+}
 .vh-browser-hero{
     display: flex;
     align-items: center;

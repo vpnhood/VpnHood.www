@@ -9,7 +9,8 @@
   Not a Jekyll layout: a layout renders after the page body, so the variables
   header.html assigns would not exist yet when the copy needs them. The sidebar is
   _data/docs_nav.yml keyed by the product folder; a section with no entry gets the
-  article alone.
+  article alone, centred with its breadcrumb (vh-docs--solo), as CONNECT's download pages,
+  where a column at the left left half the page empty (owner, 2026-12-05).
 
   The site search box (search-form.html) sits in the breadcrumb row, as docs sites keep
   search in their top bar, in view at every width: at the row's end from 992px up, on a
@@ -27,7 +28,7 @@
 {%- assign vh_dn = site.data.docs_nav[vh_dn_section] -%}
 {%- assign vh_nl = site.data.i18n[vh_lang].nav_labels -%}
 {%- assign vh_nl_en = site.data.i18n.en.nav_labels %}
-<main id="sp-main-body" class="vh-docs">
+<main id="sp-main-body" class="vh-docs{% unless vh_dn %} vh-docs--solo{% endunless %}">
   <div class="container">
     <div class="vh-docs-top">
       {%- if vh_dn %}

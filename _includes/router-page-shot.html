@@ -1,0 +1,16 @@
+{%- comment -%}
+  A router's page in a computer's browser: the site's browser window (.vh-browser) around the
+  app's wide screen (tools/make-app-shots.py's <product>-router-wide, in the page's language),
+  at OpenWrt's usual address and the app's page port, so it reads as a web page the router
+  serves, not an app on a phone. The address is plain http, so its mark is the browser's grey
+  "i", not the green lock of an https page. `class` adds the window's classes.
+
+    {% include router-page-shot.html shot="connect-router-wide" port="7770" alt=t.page_alt %}
+{%- endcomment -%}
+<div class="vh-browser vh-browser-shot{% if include.class %} {{ include.class }}{% endif %}">
+  <div class="vh-browser-bar" dir="ltr" aria-hidden="true">
+    <span class="vh-browser-dots"><i></i><i></i><i></i></span>
+    <span class="vh-browser-url"><svg class="vh-browser-http" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5" stroke-linecap="round"/></svg><span>192.168.1.1:{{ include.port }}</span></span>
+  </div>
+  {% include app-shot.html name=include.shot alt=include.alt %}
+</div>

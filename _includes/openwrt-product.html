@@ -1,15 +1,24 @@
+{%- comment -%}
+  An app's OpenWrt download page, shared by VpnHood! CLIENT and VpnHood! CONNECT: what the router needs, the one
+  install command, and connecting from a browser, with the router's page as a browser shows it; then the guide's
+  sections as tiles (owner, 2026-12-05: the page looked like too much setup, much of it troubleshooting; "just build
+  something"). The install checks the router itself and says what to change, so nothing here asks for a setting
+  first. Everything else is the guide's (openwrt-guide.html), a page of its own.
+
+    {% include openwrt-product.html package="VpnHoodConnect" command="vhconnect" repo="VpnHood.App.Connect"
+       package_id="vpnhood-connect" shot="connect-router-wide" port="7770" guide="/free-vpn/download/openwrt/guide/" %}
+{%- endcomment -%}
 {% assign openwrt = site.data.i18n[vh_lang].openwrt_install | default: site.data.i18n.en.openwrt_install %}
-{% assign openwrt_architectures = "x86_64,aarch64_generic,aarch64_cortex-a53,aarch64_cortex-a72,aarch64_cortex-a76" | split: "," %}
+{% assign openwrt_en = site.data.i18n.en.openwrt_install %}
 {% capture openwrt_releases %}https://github.com/vpnhood/{{ include.repo }}/releases{% endcapture %}
+{% capture openwrt_guide %}{{ vh_base }}{{ include.guide }}{% endcapture %}
 {% include docs-hero.html art="features/openwrt/router.webp" %}
 
 <h2 id="requirements">{{ openwrt.requirements_title }}</h2>
 <ul>
   <li>{% include copy.html s=t.before_need %}</li>
   <li>{{ openwrt.requirements }}</li>
-  <li>{{ openwrt.offloading }}</li>
 </ul>
-<p>{{ t.memory_measurement }}</p>
 
 <h2 id="install">{{ openwrt.install_title }}</h2>
 <p>{{ openwrt.automatic }}</p>
@@ -17,44 +26,18 @@
 {% include terminal.html cmd=openwrt_auto_cmd %}
 <p>{% include copy.html s=openwrt.automatic_next %}</p>
 
-<h2 id="download">{{ openwrt.download_title }}</h2>
-<p>{{ openwrt.choose_arch }}</p>
-{% include terminal.html cmd="apk --print-arch" %}
-<ul>
-  {% for arch in openwrt_architectures %}
-  <li><a href="{{ openwrt_releases }}/latest/download/{{ include.package }}-openwrt-{{ arch }}.apk" dir="ltr">{{ include.package }}-openwrt-{{ arch }}.apk</a></li>
-  {% endfor %}
-</ul>
-<p>{{ openwrt.upload }}</p>
-{% capture openwrt_copy_cmd %}scp -O {{ include.package }}-openwrt-x86_64.apk root@192.168.1.1:/tmp/{% endcapture %}
-{% include terminal.html cmd=openwrt_copy_cmd %}
-<p>{{ openwrt.manual_install }}</p>
-{% capture openwrt_install_cmd %}apk add --allow-untrusted "/tmp/{{ include.package }}-openwrt-$(apk --print-arch).apk"{% endcapture %}
-{% include terminal.html cmd=openwrt_install_cmd %}
-<p>{{ openwrt.dependencies }}</p>
-
 <h2 id="connect">{{ openwrt.connect_title }}</h2>
-<p>{{ openwrt.address }}</p>
-{% capture openwrt_status_cmd %}{{ include.command }} gateway status{% endcapture %}
-{% include terminal.html cmd=openwrt_status_cmd %}
-<p>{{ openwrt.not_ready }}</p>
-{% capture openwrt_on_cmd %}{{ include.command }} gateway on{% endcapture %}
-{% include terminal.html cmd=openwrt_on_cmd %}
 <p>{{ openwrt.open_app }}</p>
+{% include router-page-shot.html shot=include.shot port=include.port alt=openwrt.page_alt class="vh-browser-wide my-4" %}
 <p>{% include copy.html s=t.connect %}</p>
 
-<h2 id="password">{{ openwrt.password_title }}</h2>
-<p>{{ openwrt.password }}</p>
-{% capture openwrt_reset_cmd %}{{ include.command }} remote-access reset-password{% endcapture %}
-{% include terminal.html cmd=openwrt_reset_cmd %}
-
-<h2 id="package">{{ openwrt.package_title }}</h2>
-<p>{{ openwrt.upgrade }}</p>
-{% capture openwrt_update_cmd %}{{ include.command }} update{% endcapture %}
-{% include terminal.html cmd=openwrt_update_cmd %}
-<p>{{ openwrt.gateway_off }}</p>
-{% capture openwrt_off_cmd %}{{ include.command }} gateway off{% endcapture %}
-{% include terminal.html cmd=openwrt_off_cmd %}
-<p>{{ openwrt.remove }}</p>
-{% capture openwrt_remove_cmd %}apk del {{ include.package_id }}{% endcapture %}
-{% include terminal.html cmd=openwrt_remove_cmd %}
+<h2 id="guide">{{ openwrt.guide_title | default: openwrt_en.guide_title }}</h2>
+<p>{{ openwrt.guide_desc | default: openwrt_en.guide_desc }}</p>
+<nav class="vh-docs-toc" aria-labelledby="guide">
+  <ul>
+    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#download">{{ openwrt.download_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#gateway">{{ openwrt.gateway_title | default: openwrt_en.gateway_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#password">{{ openwrt.password_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#package">{{ openwrt.package_title }}</a></li>
+  </ul>
+</nav>
