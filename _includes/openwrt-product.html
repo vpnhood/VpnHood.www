@@ -34,10 +34,12 @@
 <p>{{ openwrt.dependencies }}</p>
 
 <h2 id="connect">{{ openwrt.connect_title }}</h2>
-<p>{{ openwrt.enable }}</p>
-{% capture openwrt_enable_cmd %}vhopenwrt enable
-vhopenwrt status{% endcapture %}
-{% include terminal.html cmd=openwrt_enable_cmd %}
+<p>{{ openwrt.address }}</p>
+{% capture openwrt_status_cmd %}{{ include.command }} gateway status{% endcapture %}
+{% include terminal.html cmd=openwrt_status_cmd %}
+<p>{{ openwrt.not_ready }}</p>
+{% capture openwrt_on_cmd %}{{ include.command }} gateway on{% endcapture %}
+{% include terminal.html cmd=openwrt_on_cmd %}
 <p>{{ openwrt.open_app }}</p>
 <p>{% include copy.html s=t.connect %}</p>
 
@@ -48,7 +50,11 @@ vhopenwrt status{% endcapture %}
 
 <h2 id="package">{{ openwrt.package_title }}</h2>
 <p>{{ openwrt.upgrade }}</p>
+{% capture openwrt_update_cmd %}{{ include.command }} update{% endcapture %}
+{% include terminal.html cmd=openwrt_update_cmd %}
+<p>{{ openwrt.gateway_off }}</p>
+{% capture openwrt_off_cmd %}{{ include.command }} gateway off{% endcapture %}
+{% include terminal.html cmd=openwrt_off_cmd %}
 <p>{{ openwrt.remove }}</p>
-{% capture openwrt_remove_cmd %}vhopenwrt disable
-apk del {{ include.package_id }}{% endcapture %}
+{% capture openwrt_remove_cmd %}apk del {{ include.package_id }}{% endcapture %}
 {% include terminal.html cmd=openwrt_remove_cmd %}

@@ -106,6 +106,7 @@ PROXIES_ON = {"userSettings": {"proxySettings": {"mode": "Manual"}}, "proxyEndPo
 # /free-vpn/ speak to CONNECT's readers and offer its download, so only CLIENT's docs show
 # CLIENT), and what is not the default. All lengths are the app's logical pixels:
 #   height  a taller screen, for a page the phone would scroll
+#   width   a wider screen, for a page a computer's browser shows
 #   scale   pixels per logical pixel, SCALE unless said
 #   trim    then cut the empty screen below the last card, for a page shorter than that
 #   cut     then cut it to this height: the top of a long page, with no scroll bar
@@ -158,6 +159,13 @@ SHOTS: list[dict] = [
     # /features/tv/: the same two in CONNECT
     {"name": "connect-tv-home", "route": "/", "tv": True},
     {"name": "connect-tv-remote-access", "route": "/remote-access", "tv": True},
+    # /features/openwrt/: CONNECT's home screen as a router serves it to a computer's browser, in the app's wide
+    # layout; the page draws the browser window around it, so it reads as a web page, not an app on a phone (owner,
+    # 2026-12-05: a phone's screen "is misleading"). A Premium account's, as CONNECT on a router is Premium's, and no
+    # split by apps, as Linux has none.
+    {"name": "connect-router-wide", "route": "/", "width": 760, "height": 520, "scale": 2,
+     "patch": {"descriptor": {"isExcludeAppsSupported": False, "isIncludeAppsSupported": False},
+               "state": {"vpnProfile": {"isPremium": True, "canGoPremium": False, "canTryPremium": False}}}},
 
     # /free-vpn/'s strip: CONNECT's own Google Play screens, each with that shot's patch, the home
     # screen connected among them
@@ -438,7 +446,7 @@ def write_config(product: str, shots: list[dict], langs: list[str]) -> Path:
         elif shot.get("phone") or shot.get("pair"):
             device = dict(platform["devices"][shot.get("device", PHONE)], label="site")
         else:
-            device = {"label": "site", "frame": "none", "cssWidth": WIDTH,
+            device = {"label": "site", "frame": "none", "cssWidth": shot.get("width", WIDTH),
                       "cssHeight": shot.get("height", HEIGHT), "scale": shot.get("scale", SCALE)}
         specs = []
         for route in shot.get("pair") or [shot["route"]]:

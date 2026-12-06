@@ -9,13 +9,20 @@ extra_css:
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] | default: site.data.i18n.en[page.i18n] %}
 {%- comment -%}
-  The router, as a feature: one page for both apps, what it does and where it helps, never how to install it, which
-  the products' OpenWrt download pages hold, and with no download link of its own (owner, 2026-12-04). Laid out as the
-  other feature pages are. The hero is the feature icon's router, OpenWrt's symbol lit large on its lid and the VpnHood
-  mark small on its front (owner, 2026-12-05: in the icons' look, OpenWrt's logo the more prominent), drawn by the
-  feature art's path tracer (VpnHood.Artworks site/feature-art/openwrt, icon.wgsl). No app screen: a phone opens the
-  router's page in its browser, with no VpnHood app on it, so the diagram shows the network instead
-  (tools/make-docs-diagrams.py, openwrt-network). Every card says what the router itself does, as tested on it.
+  The router, as a feature, for CONNECT's readers: a marketing page, not a manual (owner, 2026-12-05: "a bunch of
+  text with few images"; "talk with Astra and come up with some plan"). It sells one VPN for the whole network, with
+  the full app on the router, and shows it three ways: the diagram, the features that come with it in the features
+  index's own icons, and the router joined to its page in a computer's browser. Features covered on their own pages get one line
+  each here, never a card of their own. CLIENT gets one aside line, as on the TV page.
+  The hero is the feature icon's router, OpenWrt's symbol lit large on its lid and the VpnHood mark cut into its front
+  and lit (owner, 2026-12-05: OpenWrt's logo the more prominent; the painted mark "looks like a sticker"), drawn by the
+  feature art's path tracer (VpnHood.Artworks site/feature-art/openwrt, icon.wgsl). Under the lead, OpenWrt's symbol
+  with what the router needs, as the TV page has its TV marks. The buttons lead to CONNECT's OpenWrt download page,
+  and the page says a router takes one of Premium's five devices (owner, 2026-12-05: "build the website as you
+  offered"). The diagram is tools/make-docs-diagrams.py's openwrt-network. The setup shows the hero's router, its
+  Wi-Fi or cable, and the browser window it serves (owner, 2026-12-05: a phone's screen "is misleading"; their pick,
+  C): the screen is tools/make-app-shots.py's connect-router-wide, the app's wide layout in the page's language, and
+  the window is drawn here, with OpenWrt's usual address and CONNECT's page port; a phone stacks the three.
 {%- endcomment -%}
 <main id="sp-main-body">
           <div class="container">
@@ -38,14 +45,17 @@ extra_css:
                             </div>
                             <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
                             <p class="section-desc">{{ t.lead }}</p>
-                            <p class="vh-feature-platforms">
-                              <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
-                              {{ t.platforms }}
-                            </p>
-                            <p class="vh-feature-platforms">
-                              <span class="vh-feature-platforms-label">{{ t.apps_label }}</span>
-                              {{ t.apps }}
-                            </p>
+                            <ul class="vh-platforms">
+                              <li class="vh-platform">
+                                <span class="vh-platform-icon">{% include icons/brands/openwrt.svg %}</span>
+                                <span>
+                                  <span class="vh-platform-name">{{ t.platform }}</span>
+                                  <span class="vh-platform-req">{{ t.platform_req }}</span>
+                                </span>
+                              </li>
+                            </ul>
+                            <p class="vh-openwrt-premium">{{ t.premium }}</p>
+                            <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/openwrt/" data-vh-track="openwrt-feature-download">{{ t.cta }}</a>
                           </div>
                           <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
                             <img class="vh-openwrt-hero" src="/assets/images/features/openwrt/router.webp" alt="{{ t.hero_alt }}" width="1120" height="900" fetchpriority="high">
@@ -57,74 +67,97 @@ extra_css:
                             <h2 class="section-title vh-txt-grad-purple-400">{{ t.how_title }}</h2>
                             <p class="section-desc small-width">{{ t.how_desc }}</p>
                           </div>
-                          <figure class="vh-topology d-none d-md-block" data-aos="fade-up">
+                          <figure class="vh-topology d-none d-md-block mb-0" data-aos="fade-up">
                             {% include diagrams/openwrt-network.svg %}
                           </figure>
-                          <figure class="vh-topology d-md-none" data-aos="fade-up">
+                          <figure class="vh-topology d-md-none mb-0" data-aos="fade-up">
                             {% include diagrams/openwrt-network-tall.svg %}
                           </figure>
-                          <div class="row gap-lg-0 gap-5">
-                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h2 class="h4">{{ t.setup_title }}</h2>
-                                <p class="mb-0">{{ t.setup_desc }}</p>
-                              </div>
-                            </div>
-                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h2 class="h4">{{ t.when_title }}</h2>
-                                <p class="mb-0">{{ t.when_desc }}</p>
-                              </div>
-                            </div>
-                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h2 class="h4">{{ t.cost_title }}</h2>
-                                <p class="mb-0">{{ t.cost_desc }}</p>
-                              </div>
-                            </div>
-                          </div>
                         </div>
 
                         <div class="section-space pt-0">
-                          <h2 class="section-title vh-txt-grad-purple-400 mb-4" data-aos="fade-up">{{ t.more_title }}</h2>
+                          <h2 class="section-title vh-txt-grad-purple-400 text-center mb-5" data-aos="fade-up">{{ t.more_title }}</h2>
                           <ul class="row list-unstyled row-gap-4 mb-0">
                             <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h5 mb-2">{{ t.devices_title }}</h3>
-                                <p class="mb-0">{{ t.devices_desc }}</p>
+                              <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                                <div class="vh-feature-art">
+                                  <img src="/assets/images/features/art/cloak-mode.webp" alt="" width="468" height="480" loading="lazy" />
+                                </div>
+                                <div class="vh-feature-body">
+                                  <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/cloak-mode/">{{ t.cloak_title }}</a></h3>
+                                  <p class="mb-0">{{ t.cloak_desc }}</p>
+                                </div>
                               </div>
                             </li>
                             <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
-                                <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/kill-switch/">{{ t.kill_title }}</a></h3>
-                                <p class="mb-0">{{ t.kill_desc }}</p>
+                              <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                                <div class="vh-feature-art">
+                                  <img src="/assets/images/features/art/kill-switch.webp" alt="" width="468" height="480" loading="lazy" />
+                                </div>
+                                <div class="vh-feature-body">
+                                  <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/kill-switch/">{{ t.kill_title }}</a></h3>
+                                  <p class="mb-0">{{ t.kill_desc }}</p>
+                                </div>
                               </div>
                             </li>
                             <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                              <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
-                                <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/always-on/">{{ t.always_title }}</a></h3>
-                                <p class="mb-0">{{ t.always_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h5 mb-2">{{ t.dns_title }}</h3>
-                                <p class="mb-0">{{ t.dns_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
-                                <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/cloak-mode/">{{ t.cloak_title }}</a></h3>
-                                <p class="mb-0">{{ t.cloak_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h5 mb-2">{{ t.password_title }}</h3>
-                                <p class="mb-0">{{ t.password_desc }}</p>
+                              <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                                <div class="vh-feature-art">
+                                  <img src="/assets/images/features/art/always-on.webp" alt="" width="468" height="480" loading="lazy" />
+                                </div>
+                                <div class="vh-feature-body">
+                                  <h3 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/always-on/">{{ t.always_title }}</a></h3>
+                                  <p class="mb-0">{{ t.always_desc }}</p>
+                                </div>
                               </div>
                             </li>
                           </ul>
+                        </div>
+
+                        <div class="section-space pt-0">
+                          <h2 class="section-title vh-txt-grad-purple-400 text-center mb-5" data-aos="fade-up">{{ t.setup_title }}</h2>
+                          <div class="vh-openwrt-setup" data-aos="fade-up">
+                            <img class="vh-openwrt-setup-router" src="/assets/images/features/openwrt/router.webp" alt="" width="1120" height="900" loading="lazy">
+                            <div class="vh-openwrt-setup-link" aria-hidden="true"><span>{{ t.diagram_link }}</span></div>
+                            <div class="vh-browser">
+                              <div class="vh-browser-bar" dir="ltr" aria-hidden="true">
+                                <span class="vh-browser-dots"><i></i><i></i><i></i></span>
+                                <span class="vh-browser-url"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5" stroke-linecap="round"/></svg><span>192.168.1.1:7770</span></span>
+                              </div>
+                              {% include app-shot.html name="connect-router-wide" alt=t.page_alt %}
+                            </div>
+                          </div>
+                          <ol class="row list-unstyled row-gap-4 mb-4">
+                            <li class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                              <div class="vh-card-dark vh-feature-panel vh-openwrt-step h-100">
+                                <span class="vh-step-num" aria-hidden="true">1</span>
+                                <div>
+                                  <h3 class="h5 mb-2">{{ t.step1_title }}</h3>
+                                  <p class="mb-0">{% include copy.html s=t.step1_desc %}</p>
+                                </div>
+                              </div>
+                            </li>
+                            <li class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                              <div class="vh-card-dark vh-feature-panel vh-openwrt-step h-100">
+                                <span class="vh-step-num" aria-hidden="true">2</span>
+                                <div>
+                                  <h3 class="h5 mb-2">{{ t.step2_title }}</h3>
+                                  <p class="mb-0">{{ t.step2_desc }}</p>
+                                </div>
+                              </div>
+                            </li>
+                            <li class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                              <div class="vh-card-dark vh-feature-panel vh-openwrt-step h-100">
+                                <span class="vh-step-num" aria-hidden="true">3</span>
+                                <div>
+                                  <h3 class="h5 mb-2">{{ t.step3_title }}</h3>
+                                  <p class="mb-0">{{ t.step3_desc }}</p>
+                                </div>
+                              </div>
+                            </li>
+                          </ol>
+                          <p class="vh-openwrt-note text-center mb-1">{{ t.page_note }}</p>
+                          <p class="vh-openwrt-note text-center mb-0">{{ t.client_note }}</p>
                         </div>
 
                         <div class="section-space pt-0" data-aos="fade-up">
@@ -133,21 +166,13 @@ extra_css:
                             <ul class="mb-0">
                               <li>{{ t.need_router }}</li>
                               <li>{{ t.need_small }}</li>
-                              <li>{{ t.need_app }}</li>
+                              <li>{{ t.need_speed }}</li>
                             </ul>
                           </div>
                         </div>
 
-                        {%- comment -%} the feature pages' end, without feature-end.html's download button {%- endcomment -%}
-                        <div class="section-space pt-0" data-aos="fade-up">
-                          <div class="vh-card-dark vh-feature-panel text-center py-5">
-                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.end_title }}</h2>
-                            <p class="section-desc">{{ t.end_desc }}</p>
-                            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
-                              <a class="vh-btn vh-btn-secondary" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
-                            </div>
-                          </div>
-                        </div>
+                        {% include feature-end.html href="/free-vpn/download/openwrt/" desc=t.end_desc %}
+
                       </div>
                     </div>
                   </div>
