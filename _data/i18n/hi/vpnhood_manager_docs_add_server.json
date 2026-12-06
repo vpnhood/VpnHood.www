@@ -24,6 +24,7 @@
   "status_desc": "सर्वर HTTPS के ज़रिए MANAGER से <code>[manager_agent_host]</code> पर कनेक्ट होता है। कनेक्ट होते ही, इसका स्टेटस <b>[manager_not_installed]</b> से बदलकर <b>[manager_idle]</b> हो जाता है, और डिवाइस कनेक्ट होने पर <b>[manager_active]</b> हो जाता है। इंस्टॉलेशन विकल्प फिर से देखने के लिए, सर्वर खोलें और <b>[manager_install]</b> चुनें, या इंस्टॉल होने के बाद <b>[manager_reinstall]</b> चुनें।",
   "keys_title": "एक्सेस कीज़ बनाएं",
   "keys_desc": "<b>[manager_access_tokens]</b> में जाकर अपने डिवाइसों के लिए एक्सेस की बनाएं। फिर हर डिवाइस पर <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a> इंस्टॉल करें, की जोड़ें और कनेक्ट करें।",
+  "keys_brands": "अपने प्रोजेक्ट के ब्रांड प्रबंधित करने के लिए [manager_settings] → [manager_brands] पर जाएँ। MANAGER हर प्रोजेक्ट के लिए एक डिफ़ॉल्ट ब्रांड बनाता है। एक्सेस कोड उसी ब्रांड से जुड़े ऐप्लिकेशन में काम करता है।",
   "run_title": "दैनिक उपयोग",
   "run_desc": "एक मैनेज्ड सर्वर भी स्टैंडअलोन VpnHood! SERVER की तरह ही काम करता है, इसलिए यह उसी तरह चलता है, लॉग तैयार करता है और अपडेट होता है: देखें <a href=\"/vpnhood-server/docs/install/linux/#manage\">सर्वर शुरू और बंद करें</a>, या Docker में <a href=\"/vpnhood-server/docs/install/docker/#manage\">सर्वर शुरू करें, रोकें और जांचें</a>।",
   "next_title": "अगले कदम",

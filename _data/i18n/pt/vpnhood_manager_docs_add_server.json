@@ -24,6 +24,7 @@
   "status_desc": "O servidor liga-se ao MANAGER por HTTPS, em <code>[manager_agent_host]</code>. Quando isso acontece, o seu estado passa de <b>[manager_not_installed]</b> a <b>[manager_idle]</b>, e a <b>[manager_active]</b> enquanto houver dispositivos ligados. Para voltar a ver as opções de instalação, abra o servidor e selecione <b>[manager_install]</b>, ou <b>[manager_reinstall]</b> depois de instalado.",
   "keys_title": "Criar chaves de acesso",
   "keys_desc": "Crie as chaves de acesso para os seus dispositivos em <b>[manager_access_tokens]</b>. Depois, instale o <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a> em cada dispositivo, adicione uma chave e ligue-se.",
+  "keys_brands": "Em [manager_settings] → [manager_brands], pode gerir as marcas do projeto. O MANAGER cria uma marca predefinida para cada projeto. Um código de acesso funciona nas aplicações associadas à mesma marca.",
   "run_title": "No dia a dia",
   "run_desc": "Um servidor gerido é o mesmo VpnHood! SERVER que um servidor independente, por isso é executado, regista a sua atividade e atualiza-se da mesma forma: consulte <a href=\"/vpnhood-server/docs/install/linux/#manage\">Iniciar e parar o servidor</a> ou, no Docker, <a href=\"/vpnhood-server/docs/install/docker/#manage\">Iniciar, parar e verificar o servidor</a>.",
   "next_title": "Próximos passos",

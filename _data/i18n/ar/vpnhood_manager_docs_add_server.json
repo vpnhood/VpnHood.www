@@ -24,6 +24,7 @@
   "status_desc": "يتصل الخادم بـ MANAGER عبر HTTPS على <code>[manager_agent_host]</code>. بمجرد الاتصال، تتغير حالته من <b>[manager_not_installed]</b> إلى <b>[manager_idle]</b>، ثم إلى <b>[manager_active]</b> أثناء اتصال الأجهزة. للاطلاع على خيارات التثبيت مجدداً، افتح الخادم وحدد <b>[manager_install]</b>، أو <b>[manager_reinstall]</b> بعد تثبيته.",
   "keys_title": "إنشاء مفاتيح الوصول",
   "keys_desc": "أنشئ مفاتيح الوصول لأجهزتك ضمن <b>[manager_access_tokens]</b>. بعد ذلك، ثبّت <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a> على كل جهاز، وأضف المفتاح، ثم اتصل.",
+  "keys_brands": "انتقل إلى [manager_settings] ← [manager_brands] لإدارة العلامات التجارية لمشروعك. يعيّن MANAGER علامة تجارية افتراضية لكل مشروع. يعمل رمز الوصول في التطبيقات المعيّنة للعلامة التجارية نفسها.",
   "run_title": "الاستخدام اليومي",
   "run_desc": "الخادم المُدار هو نفسه VpnHood! SERVER المستقل، لذا يعمل ويسجل البيانات ويحدّث نفسه بالطريقة ذاتها: راجع <a href=\"/vpnhood-server/docs/install/linux/#manage\">تشغيل الخادم وإيقافه</a>، أو <a href=\"/vpnhood-server/docs/install/docker/#manage\">تشغيل الخادم وإيقافه والتحقق منه</a> في Docker.",
   "next_title": "الخطوات التالية",

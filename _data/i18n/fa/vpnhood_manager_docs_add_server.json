@@ -24,6 +24,7 @@
   "status_desc": "سرور از طریق پروتکل HTTPS در نشانی <code>[manager_agent_host]</code> به MANAGER متصل می‌شود. پس از اتصال، وضعیت آن از <b>[manager_not_installed]</b> به <b>[manager_idle]</b>، و در هنگام اتصال دستگاه‌ها به <b>[manager_active]</b> تغییر می‌یابد. برای مشاهده دوباره گزینه‌های نصب، سرور را باز کنید و گزینه <b>[manager_install]</b>، یا پس از نصب، <b>[manager_reinstall]</b> را انتخاب کنید.",
   "keys_title": "ایجاد کلیدهای دسترسی",
   "keys_desc": "کلیدهای دسترسی دستگاه‌های خود را در بخش <b>[manager_access_tokens]</b> بسازید. سپس <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a> را روی هر دستگاه نصب کنید، کلید را اضافه کرده و متصل شوید.",
+  "keys_brands": "برای مدیریت برندهای پروژه به [manager_settings] ← [manager_brands] بروید. MANAGER برای هر پروژه یک برند پیش‌فرض می‌سازد. کد دسترسی در برنامه‌هایی کار می‌کند که به همان برند اختصاص دارند.",
   "run_title": "استفاده روزمره",
   "run_desc": "سرور مدیریت‌شده دقیقاً همان VpnHood! SERVER مستقل است؛ بنابراین نحوه اجرا، ثبت لاگ‌ها و به‌روزرسانی آن یکسان است: بخش‌های <a href=\"/vpnhood-server/docs/install/linux/#manage\">راه‌اندازی و توقف سرور</a>، یا <a href=\"/vpnhood-server/docs/install/docker/#manage\">راه‌اندازی، توقف و بررسی سرور</a> در داکر را ببینید.",
   "next_title": "مراحل بعدی",

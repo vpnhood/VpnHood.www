@@ -24,6 +24,7 @@
   "status_desc": "服务器通过 HTTPS 连接到 MANAGER（地址为 <code>[manager_agent_host]</code>）。连接成功后，其状态将从 <b>[manager_not_installed]</b> 变为 <b>[manager_idle]</b>；有设备连接时，状态会显示为 <b>[manager_active]</b>。如需重新查看安装选项，请打开该服务器并选择 <b>[manager_install]</b>，安装完成后则选择 <b>[manager_reinstall]</b>。",
   "keys_title": "创建访问密钥",
   "keys_desc": "在 <b>[manager_access_tokens]</b> 下为您的设备创建访问密钥。然后在每台设备上安装 <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a>，添加密钥即可一键连接。",
+  "keys_brands": "前往 [manager_settings] → [manager_brands] 管理项目的品牌。MANAGER 会为每个项目创建一个默认品牌。访问码可在分配了同一品牌的应用中使用。",
   "run_title": "日常运维",
   "run_desc": "受管服务器与独立运行的 VpnHood! SERVER 完全一致，其运行、日志记录及更新方式也相同：详见<a href=\"/vpnhood-server/docs/install/linux/#manage\">启动与停止服务器</a>，或查看 Docker 环境下的<a href=\"/vpnhood-server/docs/install/docker/#manage\">启动、停止与检查服务器</a>。",
   "next_title": "后续步骤",

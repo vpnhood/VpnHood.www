@@ -24,6 +24,7 @@
   "status_desc": "Sunucu, MANAGER'a HTTPS üzerinden <code>[manager_agent_host]</code> adresinden bağlanır. Bağlantı kurulduğunda durumu <b>[manager_not_installed]</b> durumundan <b>[manager_idle]</b> durumuna, cihazlar bağlıyken de <b>[manager_active]</b> durumuna geçer. Kurulum seçeneklerini tekrar görmek için sunucuyu açın ve <b>[manager_install]</b>'u veya kurulduktan sonra <b>[manager_reinstall]</b>'u seçin.",
   "keys_title": "Erişim anahtarları oluşturun",
   "keys_desc": "<b>[manager_access_tokens]</b> altından cihazlarınız için erişim anahtarları oluşturun. Ardından her cihaza <a href=\"/vpnhood-client/download/\">VpnHood! CLIENT</a> uygulamasını yükleyin, bir anahtar ekleyin ve bağlanın.",
+  "keys_brands": "Projenizin markalarını yönetmek için [manager_settings] → [manager_brands] bölümüne gidin. MANAGER her proje için varsayılan bir marka oluşturur. Erişim kodu, aynı markaya atanmış uygulamalarda çalışır.",
   "run_title": "Günlük kullanım",
   "run_desc": "Yönetilen bir sunucu, tek başına çalışan VpnHood! SERVER ile aynıdır; bu nedenle aynı şekilde çalışır, kayıt tutar ve güncellenir: <a href=\"/vpnhood-server/docs/install/linux/#manage\">Sunucuyu başlatma ve durdurma</a> veya Docker'da <a href=\"/vpnhood-server/docs/install/docker/#manage\">Sunucuyu başlatma, durdurma ve denetleme</a> bölümlerine göz atın.",
   "next_title": "Sonraki adımlar",
