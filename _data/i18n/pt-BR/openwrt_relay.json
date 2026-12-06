@@ -1,0 +1,7 @@
+{
+  "title": "Use um roteador OpenWrt como relay",
+  "description": "Encaminhe o tráfego TCP e UDP na porta do servidor diretamente para ele. Defina o destino original como o endereço do roteador usado pelos seus usuários. Isso restringe a regra apenas ao tráfego direcionado ao relay.",
+  "luci": "No LuCI, acesse Rede → Firewall → Redirecionamento de portas e adicione uma regra. Selecione TCP e UDP, a zona de origem dos usuários, o endereço e a porta de escuta do roteador, além da zona, endereço IP e porta do servidor. Salve e aplique as alterações.",
+  "command_caption": "Via SSH, este exemplo aceita conexões da LAN em 192.168.1.1 e as encaminha para o servidor pela WAN. Use seus próprios endereços, zonas e portas.",
+  "verify": "A partir da rede usada pelos seus usuários, conecte-se ao endereço do roteador usando um aplicativo VpnHood."
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "items": {
+    "download_title": "Install from a downloaded APK",
+    "requirements_title": "Before you start",
+    "requirements": "Use an x86-64 or supported ARM64 router running OpenWrt 25.12 with at least 512 MB of RAM and space for the app and its dependencies. Install one VpnHood gateway app per router.",
+    "install_title": "Install directly from the web",
+    "choose_arch": "If the router cannot reach GitHub, download the APK on a computer that can. To find the right file, run this on the router over SSH.",
+    "upload": "From the computer where you downloaded the APK, copy it to the router. This example uses the x86-64 package. Substitute your filename and router address.",
+    "dependencies": "Both methods use OpenWrt’s package feeds for missing dependencies. If a package is missing, refresh the router’s package lists and try again. If the router cannot reach the feeds, copy the dependency APKs for its firmware and architecture and include them in the install command.",
+    "enable": "After either installation method, run these commands on the router to enable the gateway and find its local browser address.",
+    "connect_title": "Connect from your browser",
+    "open_app": "Open the address shown by the status command in a browser on the local network. Create a device password on the first visit. When prompted on a later visit, enter this password and select <b>Continue</b> to unlock the router’s VPN controls.",
+    "password_title": "Reset a forgotten device password",
+    "password": "Run this command over SSH as root. Open the app in your browser again and create a new device password.",
+    "package_title": "Upgrade or remove the package",
+    "upgrade": "To upgrade, repeat either installation method with the latest package. Your settings and device password stay on the router.",
+    "remove": "To remove the app, apply or revert any pending LuCI firewall or DHCP changes, then run these commands over SSH as root. Your settings stay on the router for reinstalling.",
+    "platform": "OpenWrt",
+    "card_routers": "For x86-64 and supported ARM64 routers.",
+    "card_memory": "OpenWrt 25.12 and at least 512 MB of RAM.",
+    "card_premium": "Requires VpnHood! Premium.",
+    "card_apk": "Download an APK manually",
+    "offloading": "Turn off software and hardware flow offloading in the router’s firewall settings before enabling the VPN gateway.",
+    "automatic": "Connect to your router over SSH as root and run this command. It detects the router’s architecture, downloads the matching package, and installs it.",
+    "manual_install": "Back in the router’s SSH session, install the file as root.",
+    "automatic_next": "Once the package is installed, <a href=\"#connect\">enable the gateway and connect</a>."
+  }
+}

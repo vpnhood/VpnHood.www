@@ -1,0 +1,7 @@
+{
+  "title": "Usar un router OpenWrt como repetidor",
+  "description": "Reenvía el tráfico TCP y UDP en el puerto del servidor hacia el servidor. Define el destino original con la dirección del router a la que se conectan tus usuarios. Esto limita la regla únicamente al tráfico dirigido al repetidor.",
+  "luci": "En LuCI, ve a Red → Cortafuegos → Reenvío de puertos y añade una regla. Selecciona TCP y UDP, la zona desde la que se conectan tus usuarios, la dirección del router y el puerto de escucha, además de la zona, la dirección IP y el puerto del servidor. Guarda y aplica los cambios.",
+  "command_caption": "A través de SSH, este ejemplo acepta conexiones desde la LAN en 192.168.1.1 y las reenvía al servidor mediante la WAN. Utiliza tus propias direcciones, zonas y puerto.",
+  "verify": "Desde la red a la que se conectan tus usuarios, conéctate a la dirección del router con una aplicación de VpnHood."
+}

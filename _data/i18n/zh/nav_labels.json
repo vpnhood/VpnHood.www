@@ -46,6 +46,7 @@
   "diagnose": "发送诊断报告",
   "help": "帮助",
   "linux": "Linux",
+  "openwrt": "OpenWrt",
   "linux-requirements": "Linux 系统要求",
   "tv": "在电视上"
 }

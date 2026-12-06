@@ -1,0 +1,10 @@
+{
+  "meta_title": "دانلود فیلترشکن VpnHood! CONNECT برای OpenWrt",
+  "meta_description": "پکیج VpnHood! CONNECT را روی OpenWrt نصب کنید و اتصال وی پی ان روتر خود را مستقیماً از طریق مرورگر تنظیم نمایید.",
+  "title": "دانلود VpnHood! CONNECT برای OpenWrt",
+  "lead": "VpnHood! CONNECT را روی روتر خود راه‌اندازی کنید و از طریق مرورگر در شبکه محلی متصل شوید.",
+  "nav_link": "راه‌اندازی VpnHood! CONNECT روی OpenWrt",
+  "connect": "در CONNECT، با حساب کاربری VpnHood یا یک کد ویژه وارد شوید، موقعیت مکانی مورد نظر را انتخاب کرده و روی <b>Connect</b> بزنید.",
+  "before_need": "یک <a href=\"/free-vpn/go-premium/\">پلن ویژه</a> برای استفاده از CONNECT روی روتر.",
+  "memory_measurement": "در ماشین مجازی آزمایشی ۵۱۲ مگابایتی x86-64 ما، مصرف حافظه CONNECT هنگام باز بودن کنترل‌های مرورگر و قطع بودن VPN، در بیشترین حالت به حدود ۲۲۰ مبی‌بایت رسید."
+}

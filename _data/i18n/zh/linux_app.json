@@ -15,6 +15,7 @@
   "cmd_locations": "列出您可以连接的服务器位置。",
   "cmd_ui": "打开应用窗口。",
   "cmd_remote_access": "开启远程访问并输出其地址。在同一网络下的手机或电脑浏览器中打开该地址，即可在那里使用应用，就像用手机操作电视上的应用一样。<code>[cmd] remote-access off</code> 会将其关闭。",
+  "cmd_remote_access_reset": "清除保护无外设设备上远程访问的密码。以 root 身份运行，然后打开远程访问并设置新密码。",
   "cmd_service_status": "显示服务是否正在运行。",
   "cmd_service_log": "显示服务日志。<code>[opt_follow]</code> 会持续跟踪日志。",
   "cmd_service_restart": "重启服务，这会断开 VPN 连接。需要输入您的密码。",

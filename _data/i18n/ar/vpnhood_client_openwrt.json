@@ -1,0 +1,10 @@
+{
+  "meta_title": "تحميل VpnHood! CLIENT لنظام OpenWrt",
+  "meta_description": "ثبّت حزمة VpnHood! CLIENT لنظام OpenWrt وصِل جهاز الراوتر بخادم VpnHood باستخدام مفتاح الوصول.",
+  "title": "تحميل VpnHood! CLIENT لنظام OpenWrt",
+  "lead": "اضبط VpnHood! CLIENT على جهاز الراوتر واستخدم مفتاح الوصول للاتصال بخادم VpnHood.",
+  "nav_link": "إعداد VpnHood! CLIENT على OpenWrt",
+  "connect": "في CLIENT، <a href=\"/vpnhood-client/docs/first-key/\">أضف مفتاح الوصول</a>، واختر موقعًا، ثم اضغط على <b>Connect</b>.",
+  "before_need": "<a href=\"/vpnhood-client/docs/first-key/\">مفتاح وصول</a> من مسؤول خادم VpnHood لديك.",
+  "memory_measurement": "في جهازنا الافتراضي التجريبي x86-64 بسعة 512 MB، استهلك CLIENT ما يقارب 210–280 MB أثناء الاتصال. وكان الاستهلاك في أعلى مستوياته عند فتح لوحة التحكم بالمتصفح."
+}

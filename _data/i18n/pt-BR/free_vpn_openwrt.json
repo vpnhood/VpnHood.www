@@ -1,0 +1,10 @@
+{
+  "meta_title": "Baixar VpnHood! CONNECT para OpenWrt",
+  "meta_description": "Instale o pacote do VpnHood! CONNECT para OpenWrt e configure a VPN do seu roteador direto pelo navegador.",
+  "title": "Baixar VpnHood! CONNECT para OpenWrt",
+  "lead": "Configure o VpnHood! CONNECT no seu roteador e conecte pelo navegador na sua rede local.",
+  "nav_link": "Configurar o VpnHood! CONNECT no OpenWrt",
+  "connect": "No CONNECT, use sua conta VpnHood ou um código Premium, escolha um local e selecione <b>Conectar</b>.",
+  "before_need": "Um <a href=\"/free-vpn/go-premium/\">plano Premium</a> para usar o CONNECT no seu roteador.",
+  "memory_measurement": "Em nossa VM de teste x86-64 com 512 MB, o CONNECT atingiu um pico de cerca de 220 MiB com o painel do navegador aberto e a VPN desconectada."
+}

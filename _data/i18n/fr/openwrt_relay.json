@@ -1,0 +1,7 @@
+{
+  "title": "Utiliser un routeur OpenWrt comme relais",
+  "description": "Redirigez les flux TCP et UDP sur le port du serveur vers celui-ci. Définissez la destination d'origine sur l'adresse du routeur utilisée par vos utilisateurs. Cela limite la règle au seul trafic destiné au relais.",
+  "luci": "Dans LuCI, allez dans Réseau → Pare-feu → Redirections de ports et ajoutez une règle. Sélectionnez TCP et UDP, la zone d'accès de vos utilisateurs, l'adresse et le port d'écoute du routeur, ainsi que la zone, l'adresse IP et le port du serveur. Enregistrez et appliquez.",
+  "command_caption": "Via SSH, cet exemple accepte les connexions depuis le LAN sur 192.168.1.1 et les redirige vers le serveur via le WAN. Adaptez les adresses, les zones et le port selon votre configuration.",
+  "verify": "Depuis le réseau utilisé par vos utilisateurs, connectez-vous à l'adresse du routeur avec une application VpnHood."
+}

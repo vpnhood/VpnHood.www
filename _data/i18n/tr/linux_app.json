@@ -15,6 +15,7 @@
   "cmd_locations": "Bağlanabileceğiniz sunucu konumlarını listeler.",
   "cmd_ui": "Uygulama penceresini açar.",
   "cmd_remote_access": "Uzaktan Erişimi açar ve adresini yazdırır. Uygulamayı oradan kullanmak için adresi aynı ağdaki bir telefonun veya bilgisayarın tarayıcısında açın; tıpkı bir telefonun TV'deki uygulamayla yaptığı gibi. <code>[cmd] remote-access off</code> onu kapatır.",
+  "cmd_remote_access_reset": "Ekransız (headless) bir cihazda Uzaktan Erişim'i koruyan parolayı temizler. Root olarak çalıştırın, ardından Uzaktan Erişim'i açıp yeni bir parola belirleyin.",
   "cmd_service_status": "Hizmetin çalışıp çalışmadığını gösterir.",
   "cmd_service_log": "Hizmetin günlüğünü gösterir. <code>[opt_follow]</code> günlüğü canlı izler.",
   "cmd_service_restart": "Hizmeti yeniden başlatır, bu da VPN bağlantısını keser. Parolanızı sorar.",

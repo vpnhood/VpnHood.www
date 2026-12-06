@@ -1,0 +1,7 @@
+{
+  "title": "OpenWrt yönlendiriciyi aktarıcı olarak kullanma",
+  "description": "Sunucu bağlantı noktasındaki TCP ve UDP trafiğini sunucuya yönlendirin. Orijinal hedefi, kullanıcılarınızın bağlandığı yönlendirici adresi olarak ayarlayın. Bu işlem, kuralı yalnızca aktarıcıya yönelik trafikle sınırlar.",
+  "luci": "LuCI'de Ağ → Güvenlik Duvarı → Bağlantı Noktası Yönlendirme adımlarını izleyin ve yeni bir kural ekleyin. TCP ve UDP'yi, kullanıcılarınızın bağlandığı bölgeyi, yönlendirici adresini, dinleme bağlantı noktasını ve sunucunun bölgesini, IP adresini ve bağlantı noktasını seçin. Kaydedip uygulayın.",
+  "command_caption": "SSH üzerinden bu örnek, LAN'dan 192.168.1.1 adresine gelen bağlantıları kabul eder ve bunları WAN üzerinden sunucuya yönlendirir. Kendi adreslerinizi, bölgelerinizi ve bağlantı noktanızı kullanın.",
+  "verify": "Kullanıcılarınızın bağlandığı ağdan, bir VpnHood uygulamasıyla yönlendiricinin adresine bağlanın."
+}

@@ -1,0 +1,10 @@
+{
+  "meta_title": "Скачать ВПН VpnHood! CONNECT для OpenWrt",
+  "meta_description": "Установите пакет VpnHood! CONNECT для OpenWrt и управляйте ВПН на роутере прямо из браузера.",
+  "title": "Скачать VpnHood! CONNECT для OpenWrt",
+  "lead": "Настройте VpnHood! CONNECT на роутере и подключайтесь через браузер в локальной сети.",
+  "nav_link": "Настройка VpnHood! CONNECT на OpenWrt",
+  "connect": "В приложении CONNECT войдите в аккаунт VpnHood или используйте премиум-код, выберите локацию и нажмите <b>Подключиться</b>.",
+  "before_need": "<a href=\"/free-vpn/go-premium/\">Тариф Premium</a> для работы CONNECT на роутере.",
+  "memory_measurement": "В тестовой виртуальной машине x86-64 с 512 МБ памяти CONNECT потреблял максимум около 220 МиБ с открытой веб-панелью и отключенным VPN."
+}

@@ -1,0 +1,10 @@
+{
+  "meta_title": "OpenWrt için VpnHood! CONNECT İndirin",
+  "meta_description": "VpnHood! CONNECT OpenWrt paketini yükleyin ve yönlendiricinizin VPN bağlantısını tarayıcınızdan kolayca yapılandırın.",
+  "title": "OpenWrt için VpnHood! CONNECT İndirin",
+  "lead": "Yönlendiricinize VpnHood! CONNECT kurun ve yerel ağınızdaki bir tarayıcıdan kolayca bağlanın.",
+  "nav_link": "OpenWrt üzerinde VpnHood! CONNECT Kurulumu",
+  "connect": "CONNECT uygulamasında VpnHood hesabınızı veya bir premium kod kullanın, bir konum seçin ve <b>Bağlan</b>'a tıklayın.",
+  "before_need": "Yönlendiricinizde CONNECT kullanmak için bir <a href=\"/free-vpn/go-premium/\">Premium plan</a>.",
+  "memory_measurement": "512 MB x86-64 test sanal makinemizde CONNECT, tarayıcı denetimleri açıkken ve VPN bağlı değilken en fazla yaklaşık 220 MiB bellek kullandı."
+}

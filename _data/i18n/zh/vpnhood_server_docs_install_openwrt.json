@@ -1,0 +1,17 @@
+{
+  "meta_title": "在 OpenWrt 上安装 VpnHood! SERVER | 开源 VPN 科学上网",
+  "meta_description": "在 OpenWrt 路由器上安装独立的 VpnHood! SERVER 节点，轻松实现远程安全连接与科学上网。",
+  "title": "在 OpenWrt 上运行 VPN 服务器",
+  "lead": "在您的路由器上运行 VpnHood! SERVER，出门在外也能随时安全连回内网。",
+  "install_title": "安装软件包",
+  "requirements": "请使用支持的 x86-64 或 ARM64 路由器，并运行带 apk 包管理器的 OpenWrt 25.12。独立服务器建议预留至少 256 MB 内存。",
+  "memory_measurement": "在我们的 256 MiB ARM64 虚拟机测试中，单客户端连接并通过 TCP 转发传输数据时，SERVER 仅占用约 97 MiB 内存。",
+  "download": "前往下载适合您路由器架构的安装包：",
+  "release_link": "VpnHood! SERVER 发布页面",
+  "install_example": "将下载的文件复制到路由器，以 root 用户通过 SSH 登录并安装。以下命令以 x86-64 安装包为例。",
+  "connect_title": "启动服务器并连接",
+  "settings": "首次启动默认占用 443 端口；若路由器自身的网页管理页面已占用 443，则改用 8443。如需更改端口或公网 IP 地址，请修改服务器配置：",
+  "connect": "复制服务器输出的访问密钥，并将其添加到",
+  "key_link": "VpnHood! CLIENT",
+  "client_openwrt_link": "在 OpenWrt 路由器上运行 VpnHood! SERVER"
+}

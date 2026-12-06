@@ -1,0 +1,10 @@
+{
+  "meta_title": "دانلود وی پی ان VpnHood! CLIENT برای OpenWrt",
+  "meta_description": "نصب بسته OpenWrt فیلترشکن VpnHood! CLIENT و اتصال روتر به سرور VpnHood با کلید دسترسی.",
+  "title": "دانلود VpnHood! CLIENT برای OpenWrt",
+  "lead": "VpnHood! CLIENT را روی روتر خود راه‌اندازی کنید و با یک کلید دسترسی به سرور VpnHood متصل شوید.",
+  "nav_link": "راه‌اندازی VpnHood! CLIENT روی OpenWrt",
+  "connect": "در CLIENT، <a href=\"/vpnhood-client/docs/first-key/\">کلید دسترسی خود را اضافه کنید</a>، یک موقعیت مکانی برگزینید و <b>Connect</b> را انتخاب کنید.",
+  "before_need": "یک <a href=\"/vpnhood-client/docs/first-key/\">کلید دسترسی</a> از مدیر سرور VpnHood شما.",
+  "memory_measurement": "در ماشین مجازی آزمایشی ۵۱۲ مگابایتی x86-64 ما، CLIENT در زمان اتصال حدود ۲۱۰ تا ۲۸۰ مگابایت مصرف کرد. بیشترین میزان مصرف هنگام باز بودن کنترل‌های مرورگر بود."
+}

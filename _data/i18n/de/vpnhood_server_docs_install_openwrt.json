@@ -1,0 +1,17 @@
+{
+  "meta_title": "VpnHood! SERVER auf OpenWrt installieren",
+  "meta_description": "Installieren Sie einen eigenständigen VpnHood! SERVER auf einem OpenWrt-Router, um von unterwegs sicher auf Ihr Heimnetz zuzugreifen.",
+  "title": "VPN-Server auf OpenWrt einrichten",
+  "lead": "Nutzen Sie VpnHood! SERVER direkt auf Ihrem Router für einen sicheren Fernzugriff auf Ihr Heimnetzwerk.",
+  "install_title": "Paket installieren",
+  "requirements": "Erfordert einen unterstützten x86-64- oder ARM64-Router mit OpenWrt 25.12 und dem Paketmanager apk. Planen Sie mindestens 256 MB RAM für einen eigenständigen Server ein.",
+  "memory_measurement": "In unserer ARM64-VM mit 256 MiB belegte SERVER etwa 97 MiB, während ein verbundener Client Daten über TCP-Weiterleitung übertrug.",
+  "download": "Laden Sie das Paket für die Architektur Ihres Routers herunter von",
+  "release_link": "VpnHood! SERVER Releases",
+  "install_example": "Kopieren Sie die heruntergeladene Datei auf den Router und installieren Sie sie über SSH als root. Dieser Befehl verwendet das x86-64-Paket als Beispiel.",
+  "connect_title": "Server starten und verbinden",
+  "settings": "Beim ersten Start wird Port 443 belegt bzw. Port 8443, falls die Weboberfläche des Routers bereits Port 443 nutzt. Für einen anderen Port oder eine öffentliche IP-Adresse bearbeiten Sie die Servereinstellungen in",
+  "connect": "Kopieren Sie den vom Server ausgegebenen Zugangsschlüssel und fügen Sie ihn ein in",
+  "key_link": "VpnHood! CLIENT",
+  "client_openwrt_link": "VpnHood! SERVER auf einem OpenWrt-Router betreiben"
+}

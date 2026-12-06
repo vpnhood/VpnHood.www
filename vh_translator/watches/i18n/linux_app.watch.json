@@ -17,6 +17,7 @@
     "cmd_locations": "Lists the server locations you can connect to.",
     "cmd_ui": "Opens the app's window.",
     "cmd_remote_access": "Turns on Remote Access and prints its address. Open it in a browser on a phone or computer on the same network to use the app from there, as a phone does with the app on a TV. <code>[cmd] remote-access off</code> turns it off.",
+    "cmd_remote_access_reset": "Clears the password that protects Remote Access on a headless device. Run as root, then open Remote Access and set a new password.",
     "cmd_service_status": "Shows whether the service is running.",
     "cmd_service_log": "Shows the service's log. <code>[opt_follow]</code> follows it.",
     "cmd_service_restart": "Restarts the service, which disconnects the VPN. It asks for your password.",

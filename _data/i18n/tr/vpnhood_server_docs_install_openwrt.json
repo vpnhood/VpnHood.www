@@ -1,0 +1,17 @@
+{
+  "meta_title": "OpenWrt Üzerine VpnHood! SERVER Kurulumu",
+  "meta_description": "Başka bir ağdan güvenle bağlanabilmek için OpenWrt yönlendiricinize bağımsız bir VpnHood sunucusu kurun.",
+  "title": "OpenWrt'de VPN Sunucusu Çalıştırın",
+  "lead": "Dışarıdayken ev ağınıza kolayca bağlanmak için yönlendiricinizde VpnHood! SERVER çalıştırın.",
+  "install_title": "Paketi yükleyin",
+  "requirements": "apk paket yöneticisine sahip, OpenWrt 25.12 çalıştıran ve desteklenen bir x86-64 veya ARM64 yönlendirici kullanın. Bağımsız sunucu için en az 256 MB RAM ayırın.",
+  "memory_measurement": "256 MiB ARM64 sanal makinemizde yapılan testlerde SERVER, bağlı bir istemci TCP yönlendirmesiyle veri aktarırken yaklaşık 97 MiB bellek kullandı.",
+  "download": "Yönlendiricinizin mimarisine uygun paketi şuradan indirin:",
+  "release_link": "VpnHood! SERVER sürümleri",
+  "install_example": "İndirilen dosyayı yönlendiriciye kopyalayın ve root olarak SSH üzerinden yükleyin. Bu komut örnek olarak x86-64 paketini kullanır.",
+  "connect_title": "Sunucunuzu başlatın ve bağlanın",
+  "settings": "İlk başlatmada 443 numaralı bağlantı noktası kullanılır; yönlendiricinin kendi web sayfası 443'ü kullanıyorsa 8443 atanır. Farklı bir bağlantı noktası veya genel IP adresi tanımlamak için sunucu ayarlarını şuradan düzenleyin:",
+  "connect": "Sunucunun ekrana yazdırdığı erişim anahtarını kopyalayın ve şuraya ekleyin:",
+  "key_link": "VpnHood! CLIENT",
+  "client_openwrt_link": "OpenWrt yönlendiricide VpnHood! SERVER çalıştırın"
+}
