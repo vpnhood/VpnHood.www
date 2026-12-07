@@ -15,6 +15,10 @@ extra_css:
 <h2 id="install">{{ t.install_title }}</h2>
 <p>{{ t.requirements }}</p>
 <p>{{ t.memory_measurement }}</p>
+{% assign openwrt = site.data.i18n[vh_lang].openwrt_install | default: site.data.i18n.en.openwrt_install %}
+<p>{{ openwrt.automatic }}</p>
+{% capture openwrt_server_auto %}apk update && apk add curl && curl -fL -o /tmp/vpnhood-server.apk "https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-openwrt-$(apk --print-arch).apk" && apk add --allow-untrusted /tmp/vpnhood-server.apk && rm -f /tmp/vpnhood-server.apk{% endcapture %}
+{% include terminal.html cmd=openwrt_server_auto %}
 <p>{{ t.download }} <a href="https://github.com/vpnhood/VpnHood.App.Server/releases">{{ t.release_link }}</a></p>
 {% capture openwrt_server_install %}apk --print-arch
 apk add --allow-untrusted /tmp/VpnHoodServer-openwrt-x86_64.apk{% endcapture %}

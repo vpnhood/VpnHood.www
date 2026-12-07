@@ -9,7 +9,7 @@
   "install_title": "安装软件包",
   "requirements": "请使用支持的 x86-64 或 ARM64 路由器，并运行带 apk 包管理器的 OpenWrt 25.12。独立服务器建议预留至少 256 MB 内存。",
   "memory_measurement": "在我们的 256 MiB ARM64 虚拟机测试中，单客户端连接并传输数据时，SERVER 仅占用约 97 MiB 内存。",
-  "download": "前往下载适合您路由器架构的安装包：",
+  "download": "如需手动安装，请前往下载适合您路由器架构的安装包：",
   "release_link": "VpnHood! SERVER 发布页面",
   "install_example": "将下载的文件复制到路由器，以 root 用户通过 SSH 登录并安装。以下命令以 x86-64 安装包为例。",
   "connect_title": "启动服务器并连接",

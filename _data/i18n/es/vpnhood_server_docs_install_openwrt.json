@@ -9,7 +9,7 @@
   "install_title": "Instalar el paquete",
   "requirements": "Utiliza un router x86-64 o ARM64 compatible con OpenWrt 25.12 y el gestor de paquetes apk. Asigna al menos 256 MB de RAM para un servidor independiente.",
   "memory_measurement": "En nuestra máquina virtual ARM64 de 256 MiB, SERVER consumió unos 97 MiB con un cliente conectado transfiriendo datos.",
-  "download": "Descarga el paquete para la arquitectura de tu router desde",
+  "download": "Para instalarlo a mano, descarga el paquete para la arquitectura de tu router desde",
   "release_link": "versiones de VpnHood! SERVER",
   "install_example": "Copia el archivo descargado en el router e instálalo por SSH como root. Este comando utiliza el paquete x86-64 a modo de ejemplo.",
   "connect_title": "Inicia tu servidor y conéctate",

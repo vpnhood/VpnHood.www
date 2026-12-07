@@ -9,7 +9,7 @@
   "install_title": "Paketi yükleyin",
   "requirements": "apk paket yöneticisine sahip, OpenWrt 25.12 çalıştıran ve desteklenen bir x86-64 veya ARM64 yönlendirici kullanın. Bağımsız sunucu için en az 256 MB RAM ayırın.",
   "memory_measurement": "256 MiB ARM64 sanal makinemizde yapılan testlerde SERVER, bağlı bir istemci veri aktarırken yaklaşık 97 MiB bellek kullandı.",
-  "download": "Yönlendiricinizin mimarisine uygun paketi şuradan indirin:",
+  "download": "Elle kurmak isterseniz, yönlendiricinizin mimarisine uygun paketi şuradan indirin:",
   "release_link": "VpnHood! SERVER sürümleri",
   "install_example": "İndirilen dosyayı yönlendiriciye kopyalayın ve root olarak SSH üzerinden yükleyin. Bu komut örnek olarak x86-64 paketini kullanır.",
   "connect_title": "Sunucunuzu başlatın ve bağlanın",
