@@ -5,7 +5,7 @@
   "lead": "Nutzen Sie VpnHood! SERVER direkt auf Ihrem Router für einen sicheren Fernzugriff auf Ihr Heimnetzwerk.",
   "install_title": "Paket installieren",
   "requirements": "Erfordert einen unterstützten x86-64- oder ARM64-Router mit OpenWrt 25.12 und dem Paketmanager apk. Planen Sie mindestens 256 MB RAM für einen eigenständigen Server ein.",
-  "memory_measurement": "In unserer ARM64-VM mit 256 MiB belegte SERVER etwa 97 MiB, während ein verbundener Client Daten über TCP-Weiterleitung übertrug.",
+  "memory_measurement": "In unserer ARM64-VM mit 256 MiB belegte SERVER etwa 97 MiB, während ein verbundener Client Daten übertrug.",
   "download": "Laden Sie das Paket für die Architektur Ihres Routers herunter von",
   "release_link": "VpnHood! SERVER Releases",
   "install_example": "Kopieren Sie die heruntergeladene Datei auf den Router und installieren Sie sie über SSH als root. Dieser Befehl verwendet das x86-64-Paket als Beispiel.",
@@ -13,5 +13,9 @@
   "settings": "Beim ersten Start wird Port 443 belegt bzw. Port 8443, falls die Weboberfläche des Routers bereits Port 443 nutzt. Für einen anderen Port oder eine öffentliche IP-Adresse bearbeiten Sie die Servereinstellungen in",
   "connect": "Kopieren Sie den vom Server ausgegebenen Zugangsschlüssel und fügen Sie ihn ein in",
   "key_link": "VpnHood! CLIENT",
-  "client_openwrt_link": "VpnHood! SERVER auf einem OpenWrt-Router betreiben"
+  "client_openwrt_link": "VpnHood! SERVER auf einem OpenWrt-Router betreiben",
+  "home_network": "Solange Sie verbunden sind, erreichen Sie die Geräte im Netzwerk Ihres Routers und die Weboberfläche des Routers selbst, wie zu Hause. Sollen die Nutzer des Servers nur ins Internet, setzen Sie in den Servereinstellungen unter <code>NetFilter</code> den Wert <code>IncludeLocalNetwork</code> auf <code>false</code> und führen dann <code>/etc/init.d/VpnHoodServer restart</code> aus.",
+  "updates_title": "Updates",
+  "updates_desc": "Der Server aktualisiert sich bei jedem neuen Release selbst. Zweimal am Tag sucht er nach einem neuen Release und installiert es, wenn der Router genug Platz dafür hat; dabei startet der Server neu. Für ein sofortiges Update führen Sie <code>/opt/vpnhood-server/vhupdate</code> aus.",
+  "updates_off": "Um automatische Updates abzuschalten, führen Sie <code>touch /opt/vpnhood-server/update.off</code> aus. Löschen Sie diese Datei, um sie wieder einzuschalten. Updates behalten Ihre Wahl bei."
 }

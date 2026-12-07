@@ -5,7 +5,7 @@
   "lead": "Execute o VpnHood! SERVER no seu router para ter uma forma fiável de se ligar à sua rede quando estiver fora.",
   "install_title": "Instalar o pacote",
   "requirements": "Utilize um router compatível com x86-64 ou ARM64 com o OpenWrt 25.12 e o gestor de pacotes apk. Reserve pelo menos 256 MB de RAM para um servidor independente.",
-  "memory_measurement": "Na nossa máquina virtual ARM64 de 256 MiB, o SERVER utilizou cerca de 97 MiB com um cliente ligado a transferir dados por encaminhamento TCP.",
+  "memory_measurement": "Na nossa máquina virtual ARM64 de 256 MiB, o SERVER utilizou cerca de 97 MiB com um cliente ligado a transferir dados.",
   "download": "Transfira o pacote para a arquitetura do seu router em",
   "release_link": "versões do VpnHood! SERVER",
   "install_example": "Copie o ficheiro transferido para o router e instale-o por SSH como root. Este comando utiliza o pacote x86-64 como exemplo.",
@@ -13,5 +13,9 @@
   "settings": "No primeiro arranque utiliza a porta 443, ou a 8443 se a página web do router já usar a 443. Para definir outra porta ou um endereço público, altere as definições do servidor em",
   "connect": "Copie a chave de acesso apresentada pelo servidor e adicione-a no",
   "key_link": "VpnHood! CLIENT",
-  "client_openwrt_link": "Executar o VpnHood! SERVER num router OpenWrt"
+  "client_openwrt_link": "Executar o VpnHood! SERVER num router OpenWrt",
+  "home_network": "Enquanto estiver ligado, chega aos dispositivos da rede do seu router e à própria página do router, como se estivesse em casa. Para limitar os utilizadores do servidor à internet, defina <code>IncludeLocalNetwork</code> como <code>false</code> em <code>NetFilter</code> nas definições do servidor e depois execute <code>/etc/init.d/VpnHoodServer restart</code>.",
+  "updates_title": "Atualizações",
+  "updates_desc": "O servidor atualiza-se sozinho para cada nova versão. Duas vezes por dia procura uma e instala-a quando o router tem espaço para ela, o que reinicia o servidor. Para atualizar já, execute <code>/opt/vpnhood-server/vhupdate</code>.",
+  "updates_off": "Para desativar as atualizações automáticas, execute <code>touch /opt/vpnhood-server/update.off</code>. Apague esse ficheiro para as voltar a ativar. As atualizações mantêm a sua escolha."
 }
