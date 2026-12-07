@@ -162,14 +162,29 @@ nav_active: free-vpn
                                 style="min-height: 108px"
                               >
                                 <a
-                                  id="connectWebWindows"
+                                  id="connectStoreWindows"
                                   class="vh-btn vh-btn-primary gap-2"
+                                  href="https://apps.microsoft.com/detail/9N7BHBG7XT5S"
+                                  target="_blank"
+                                  rel="noopener"
+                                  data-vh-track="download-windows-store"
+                                >
+                                  <span
+                                    class="text-uppercase small opacity-75 lh-1"
+                                    >{{ t.get_it_from }}</span
+                                  >
+                                  <span class="fs-5">{{ t.microsoft }}</span>
+                                  <span class="visually-hidden"> {{ t.new_tab }}</span>
+                                </a>
+                                <a
+                                  id="connectWebWindows"
+                                  class="vh-btn vh-btn-secondary gap-2"
                                   href="https://github.com/vpnhood/VpnHood.App.Connect/releases/latest/download/VpnHoodConnect-win-x64.exe"
                                   target="_blank"
                                   rel="noopener"
                                 >
                                   <span
-                                    class="text-uppercase small opacity-75 lh-1"
+                                    class="text-uppercase small vh-txt-purple-100 lh-1"
                                     >{{ t.get_it_via }}</span
                                   >
                                   <span class="fs-5">{{ t.direct_link }}</span>
@@ -182,6 +197,7 @@ nav_active: free-vpn
                                 <li>
                                   {{ t.windows_premium_note | replace: 'href="/', vh_href_lang }}
                                 </li>
+                                <li>{{ t.windows_compare }} <a href="{{ vh_base }}/guides/windows-microsoft-store-or-website/"><b class="text-decoration-underline">{{ t.windows_compare_link }}</b></a></li>
                               </ul>
                             </div>
                           </div>

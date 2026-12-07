@@ -15,5 +15,7 @@
   "google_title": "VPN kullanırken Google konumumu nasıl biliyor?",
   "google_desc": "Google'ın internet adresiniz dışında konumunuzu nereden öğrendiğini, paylaşılan bir sunucunun neden ülkenizi gösterebileceğini ve neler yapabileceğinizi öğrenin.",
   "see_title": "Bir VPN neleri görebilir ve neleri saklar?",
-  "see_desc": "Her VPN sunucusunun trafiğinizden neleri görebildiğini, VpnHood! CONNECT'in neleri sakladığını, bir sunucunun sahibinin neler yapabileceğini ve bunları kodumuzda nasıl kontrol edebileceğinizi öğrenin."
+  "see_desc": "Her VPN sunucusunun trafiğinizden neleri görebildiğini, VpnHood! CONNECT'in neleri sakladığını, bir sunucunun sahibinin neler yapabileceğini ve bunları kodumuzda nasıl kontrol edebileceğinizi öğrenin.",
+  "windows_title": "Windows'ta uygulamalarımız: Microsoft Store mu, web sitesi mi?",
+  "windows_desc": "Aynı uygulama, iki yol: yönetici hakları gerektirmeyen Microsoft Store'dan ya da Her Zaman Açık ve komut satırı sunan web sitemizden. Farklar yan yana."
 }

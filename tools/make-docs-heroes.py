@@ -4,7 +4,9 @@
 Writes `assets/images/<product>/docs/hero-<name>.svg`, for the docs of VpnHood! SERVER and
 VpnHood! MANAGER, `vpnhood-manager/docs/promo-manager.svg`, the art of the MANAGER promo on the
 server pages, `vpnhood-manager/docs/trouble-<id>.svg`, the troubleshooting page's problems, and
-`vpnhood-client/docs/first-key-<id>.svg`, the ways to get a key on CLIENT's first-key page.
+`vpnhood-client/docs/first-key-<id>.svg`, the ways to get a key on CLIENT's first-key page, and
+`vpnhood-client/docs/hero-windows.svg`, the picture of the guide to the two Windows versions
+(guides/windows-microsoft-store-or-website).
 THOSE FILES ARE GENERATED - edit this script and re-run, never the SVGs.
 
 The art speaks the language of the guides' heroes (`assets/images/guides/*.svg`): a deep
@@ -338,6 +340,45 @@ def client_tv() -> None:
     a.add(f'<circle cx="765" cy="835" r="18" fill="{MINT}"/>')
     a.ambient(cy=930, rx=300, ry=40, opacity=.45)
     a.render("tv", product="vpnhood-client")
+
+
+def windows_mark(a: Art, x, y, size, glow=True) -> None:
+    """The Windows mark in the rim's gradient."""
+    path = brand_path("windows")
+    place = f'transform="translate({x} {y}) scale({size / 24:g})"'
+    if glow:
+        # the blur outside the scale, or it grows with the mark and its region shows as a square
+        a.add(f'<g filter="{a.url("Soft")}" opacity=".45"><path d="{path}" {place} fill="{TEAL}"/></g>')
+    a.add(f'<path d="{path}" {place} fill="{a.url("Rim")}"/>')
+
+
+def store_bag(a: Art, x, y, w, h, width=11) -> None:
+    """A shopping bag, its handle over it: the Store."""
+    a.add(f'<path d="M {x + w * .3:.0f} {y + 10} V {y - h * .16:.0f} Q {x + w * .3:.0f} {y - h * .38:.0f} {x + w * .5:.0f} {y - h * .38:.0f} '
+          f'Q {x + w * .7:.0f} {y - h * .38:.0f} {x + w * .7:.0f} {y - h * .16:.0f} V {y + 10}" fill="none" stroke="{a.url("Rim")}" '
+          f'stroke-width="{width * 2.4:.0f}" stroke-linecap="round"/>')
+    a.solid(f'<path d="M {x} {y} H {x + w} L {x + w * .94:.0f} {y + h} H {x + w * .06:.0f} Z" {{fill}} {{stroke}}/>', width=width)
+
+
+def download_arrow(a: Art, cx, top, length, color=MINT, width=30) -> None:
+    """A download: an arrow down onto a line."""
+    d = f"M {cx} {top} V {top + length} M {cx - length * .42:.0f} {top + length * .58:.0f} L {cx} {top + length} L {cx + length * .42:.0f} {top + length * .58:.0f}"
+    a.add(f'<path d="{d}" fill="none" stroke="{TEAL}" stroke-width="{width * 1.9:.0f}" stroke-linecap="round" stroke-linejoin="round" opacity=".45" filter="{a.url("Soft")}"/>',
+          f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>',
+          f'<path d="M {cx - length * .5:.0f} {top + length * 1.28:.0f} H {cx + length * .5:.0f}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round"/>')
+
+
+def client_windows() -> None:
+    """Our apps on Windows, two ways in: the Windows mark, and before it the Store's bag and the website's download."""
+    a = Art("dhWindows")
+    a.ambient(cy=440)
+    windows_mark(a, 170, 90, 560)
+    for cx in (300, 700):
+        a.solid(f'<circle cx="{cx}" cy="720" r="170" {{fill}} {{stroke}}/>', width=11)
+    store_bag(a, 220, 680, 160, 140, width=9)
+    download_arrow(a, 700, 610, 120, width=28)
+    a.ambient(cy=950, rx=320, ry=36, opacity=.45)
+    a.render("windows", product="vpnhood-client")
 
 
 def first_key() -> None:
@@ -1263,6 +1304,7 @@ if __name__ == "__main__":
     client_diagnose()
     first_key()
     client_tv()
+    client_windows()
     trouble_tv_phone()
     trouble_tv_lost()
     first_key_ask()

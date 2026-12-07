@@ -15,5 +15,7 @@
   "google_title": "¿Cómo sabe Google mi ubicación cuando uso una VPN?",
   "google_desc": "De dónde obtiene Google tu ubicación además de tu dirección de Internet, por qué un servidor compartido puede situarte en tu país y qué puedes hacer.",
   "see_title": "¿Qué puede ver una VPN y qué guarda?",
-  "see_desc": "Qué puede ver de tu tráfico cualquier servidor VPN, qué guarda VpnHood! CONNECT, qué puede hacer quien administra un servidor y cómo comprobarlo en nuestro código."
+  "see_desc": "Qué puede ver de tu tráfico cualquier servidor VPN, qué guarda VpnHood! CONNECT, qué puede hacer quien administra un servidor y cómo comprobarlo en nuestro código.",
+  "windows_title": "Nuestras aplicaciones en Windows: ¿Microsoft Store o sitio web?",
+  "windows_desc": "La misma aplicación, de dos formas: desde Microsoft Store, sin permisos de administrador, o desde nuestro sitio web, con la función Siempre encendido y una línea de comandos. Las diferencias, frente a frente."
 }

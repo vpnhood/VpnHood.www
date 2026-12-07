@@ -738,6 +738,12 @@
     width: 24px;
     height: 24px;
 }
+// A store's own mark in a card's disc (the Windows guide's Microsoft Store card): its colours as they are, a
+// little larger than the line icons, as a product's hood is.
+.vh-feature-head .vh-feature-icon--brand svg{
+    width: 24px;
+    height: 24px;
+}
 // Titles inherit the muted body colour otherwise, so they read as one block with
 // the copy below them. The icon's lavender ties the two halves of a card together.
 .vh-feature-card h3{
@@ -1530,6 +1536,14 @@ a.vh-feature-chip:hover{
 
 .vh-feature-points .vh-feature-point-limit svg{
     color: var(--vh-text-soft);
+}
+
+// A card's points at its foot, under a thin line: what it needs and where it stops, set apart from what
+// it is, and level across a row of cards (the card is a flex column), as on the Windows guide's two ways.
+.vh-feature-points--foot{
+    margin-top: auto;
+    padding-top: 1.1rem;
+    border-top: 1px solid rgba(var(--purple-300-rgb), .22);
 }
 
 // Index-card titles are the accent, whether or not they are links: in the

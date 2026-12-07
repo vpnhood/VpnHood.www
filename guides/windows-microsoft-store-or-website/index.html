@@ -1,0 +1,185 @@
+---
+layout: none
+i18n: guides_windows_store_or_website
+extra_css:
+  - /assets/css/custom.css
+  - /assets/css/comparison.css
+nav_active: resources
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  The two Windows versions of VpnHood! CONNECT and VpnHood! CLIENT, one page for both apps, as they differ
+  alike (owner, 2026-12-06: "a web page that describe the differences, also mentioned that microsoft store
+  does not need root access ... maybe with some images"; then "one document for both of client and
+  connect"). Facts, from the code on 2026-12-06:
+  - The Store version is a sandboxed MSIX whose tunnel is a Windows VPN plug-in (WindowsVpnPluginDevice):
+    no Always On, no command line, no access-key file types or links; the package needs Windows 11
+    (MinVersion 10.0.22000). Windows 10 22H2 refused to register it (0x80073CF6, an extension DLL it
+    lacks; tried 2026-12-07 with the minimum lowered), so it stays Windows 11 (owner: not "if it requires
+    a lot of machinery"). The Store updates it.
+  - The website version's setup installs a machine service (LocalSystem) that runs the app and the
+    tunnel; only administrators get the local API's token; Always On connects at boot; the command line
+    is vhclient/vhconnect; CLIENT's head registers .cdy files and the vh: links; its own updater offers
+    each update. Per-app routing is a debug build's on both, so it is no difference.
+  - Both on one PC: the plug-in cannot take the machine's tunnel lock, so two tunnels can come up.
+  An information page, not a landing page (owner, 2026-12-07: no download links or big pictures; "We
+  normally don't put client and connect download in one page because it is confusing for users"): the
+  reader comes from their own app's download card, so it names the apps only where they differ, and
+  offers no download. The hero is the docs art's (tools/make-docs-heroes.py), the table the comparison
+  page's (comparison.css).
+{%- endcomment -%}
+{%- capture vh_mark_yes %}<span class="vh-cmp-mark vh-cmp-yes" role="img" aria-label="{{ t.aria_yes }}"></span>{% endcapture -%}
+{%- capture vh_mark_no %}<span class="vh-cmp-mark vh-cmp-no" role="img" aria-label="{{ t.aria_no }}"></span>{% endcapture -%}
+<main id="sp-main-body">
+  <div class="container">
+    <div class="container-inner">
+      <div class="row">
+        <div id="sp-component" class="col-lg-12">
+          <div class="sp-column">
+            <div id="system-message-container" aria-live="polite"></div>
+            <div class="com-content-article item-page">
+              <div class="com-content-article__body">
+
+                <p class="mb-0">
+                  <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/guides/">{{ t.all_guides }}</a>
+                </p>
+
+                <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+                  <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="section-label">
+                      <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+                    </div>
+                    <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+                    <p class="section-desc">{{ t.lead }}</p>
+                  </div>
+                  <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="vh-feature-relay">
+                      <img src="/assets/images/vpnhood-client/docs/hero-windows.svg" alt="{{ t.hero_alt }}" width="468" height="468" loading="eager" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-space" id="two-ways">
+                  <div class="section-start-text" data-aos="fade-up">
+                    <h2 class="section-title vh-txt-grad-purple-400">{{ t.ways_title }}</h2>
+                  </div>
+                  <ul class="row list-unstyled row-gap-4 mb-0">
+                    <li class="col-lg-6" data-aos="fade-up">
+                      <div class="vh-card-dark vh-feature-panel h-100 d-flex flex-column">
+                        <div class="vh-feature-head flex-wrap mb-3">
+                          <span class="vh-feature-icon vh-feature-icon--brand">{% include icons/brands/microsoft-store.svg %}</span>
+                          <h3 class="h5" id="microsoft-store">{{ t.store_title }}</h3>
+                          <span class="vh-feature-chip">{{ t.recommended }}</span>
+                        </div>
+                        <p class="mb-4">{{ t.store_desc }}</p>
+                        <ul class="list-unstyled vh-feature-points vh-feature-points--foot mb-0">
+                          <li>{% include icons/check-circle.svg %}<span>{{ t.store_admin }}</span></li>
+                          <li>{% include icons/check-circle.svg %}<span>{{ t.store_update }}</span></li>
+                          <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.store_windows }}</span></li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                      <div class="vh-card-dark vh-feature-panel h-100 d-flex flex-column">
+                        <div class="vh-feature-head mb-3">
+                          <span class="vh-feature-icon">{% include icons/download-web.svg %}</span>
+                          <h3 class="h5" id="website">{{ t.web_title }}</h3>
+                        </div>
+                        <p class="mb-4">{{ t.web_desc }}</p>
+                        <ul class="list-unstyled vh-feature-points vh-feature-points--foot mb-0">
+                          <li>{% include icons/check-circle.svg %}<span>{{ t.web_windows }}</span></li>
+                          <li>{% include icons/check-circle.svg %}<span>{{ t.web_update }}</span></li>
+                          <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.web_admin }}</span></li>
+                        </ul>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="section-space" id="compare">
+                  <div class="section-start-text" data-aos="fade-up">
+                    <h2 class="section-title vh-txt-grad-purple-400">{{ t.compare_title }}</h2>
+                    <p class="section-desc">{{ t.compare_desc }}</p>
+                  </div>
+                  {%- comment -%} the comparison page's id, which its table styles hang on {%- endcomment %}
+                  <div id="brandCompare" data-aos="fade-up">
+                    <div class="vh-card-light rounded-5 p-2 p-sm-3">
+                      <div class="vh-cmp-scroll" role="region" aria-label="{{ t.compare_title }}" tabindex="0">
+                        <table class="vh-cmp-table">
+                          <caption class="visually-hidden">{{ t.table_caption }}</caption>
+                          <thead>
+                            <tr>
+                              <th scope="col" class="vh-cmp-corner"><span class="vh-cmp-features-label">{{ t.col_feature }}</span></th>
+                              <th scope="col" class="vh-cmp-hl"><span class="vh-cmp-brand-name vh-txt-green-100">{{ t.col_store }}</span></th>
+                              <th scope="col"><span class="vh-cmp-brand-name">{{ t.col_web }}</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <th scope="row"><span class="vh-cmp-feature">{{ t.row_admin }}</span></th>
+                              <td class="vh-cmp-hl"><span class="vh-cmp-text">{{ t.row_admin_store }}</span></td>
+                              <td><span class="vh-cmp-text vh-cmp-text-warn">{{ t.row_admin_web }}</span></td>
+                            </tr>
+                            <tr>
+                              <th scope="row"><span class="vh-cmp-feature">{{ t.row_windows }}</span></th>
+                              <td class="vh-cmp-hl"><span class="vh-cmp-text">{{ t.row_windows_store }}</span></td>
+                              <td><span class="vh-cmp-text">{{ t.row_windows_web }}</span></td>
+                            </tr>
+                            <tr>
+                              <th scope="row"><span class="vh-cmp-feature">{{ t.row_update }}</span></th>
+                              <td class="vh-cmp-hl"><span class="vh-cmp-text">{{ t.row_update_store }}</span></td>
+                              <td><span class="vh-cmp-text">{{ t.row_update_web }}</span></td>
+                            </tr>
+                            <tr>
+                              <th scope="row"><span class="vh-cmp-feature">{{ t.row_always_on }}</span></th>
+                              <td class="vh-cmp-hl">{{ vh_mark_no }}</td>
+                              <td>{{ vh_mark_yes }}</td>
+                            </tr>
+                            <tr>
+                              <th scope="row"><span class="vh-cmp-feature">{{ t.row_command }}</span></th>
+                              <td class="vh-cmp-hl">{{ vh_mark_no }}</td>
+                              <td>{{ vh_mark_yes }}</td>
+                            </tr>
+                            <tr>
+                              <th scope="row"><span class="vh-cmp-feature">{{ t.row_key_files }}<span class="vh-cmp-feature-sub">{{ t.row_key_files_sub }}</span></span></th>
+                              <td class="vh-cmp-hl">{{ vh_mark_no }}</td>
+                              <td>{{ vh_mark_yes }}</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-space" id="good-to-know">
+                  <div class="section-start-text" data-aos="fade-up">
+                    <h2 class="section-title vh-txt-grad-purple-400">{{ t.notes_title }}</h2>
+                  </div>
+                  <ul class="row list-unstyled row-gap-4 mb-0">
+                    <li class="col-lg-6" data-aos="fade-up">
+                      <div class="vh-card-dark vh-feature-panel h-100">
+                        <h3 class="h5 mb-2" id="only-one">{{ t.one_title }}</h3>
+                        <p class="mb-0">{{ t.one_desc }}</p>
+                      </div>
+                    </li>
+                    <li class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                      <div class="vh-card-dark vh-feature-panel h-100">
+                        <h3 class="h5 mb-2" id="premium">{{ t.premium_title }}</h3>
+                        <p class="mb-0">{% include copy.html s=t.premium_desc %}</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% include footer.html %}

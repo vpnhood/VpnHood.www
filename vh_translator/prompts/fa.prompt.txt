@@ -28,6 +28,7 @@ Smart Proxies = پروکسی‌های هوشمند (the feature page's own title
 Windows = ویندوز · Windows Server = ویندوز سرور · Linux = لینوکس · Android = اندروید · Android TV = اندروید تی‌وی · Apple TV = اپل تی‌وی
 iPhone = آیفون · iPad = آیپد · Google = گوگل · Google Play = گوگل پلی · Google Analytics = گوگل آنالیتیکس
 App Store = اپ استور · Apple = اپل · Instagram = اینستاگرام · LinkedIn = لینکدین · Netflix = نتفلیکس · Docker = داکر
+Microsoft = مایکروسافت · Microsoft Store = مایکروسافت استور
 iOS = iOS (Persian has no one word for it; آیفون و آیپد only where the English names them)
 These stay Latin inside code and commands, and in exact product names: a distribution's name (Arch Linux, Amazon Linux 2023), Google Cloud,
 Google Play Console, App Store Connect, Docker Desktop, Docker Hub.

@@ -15,5 +15,7 @@
   "google_title": "使用 VPN 时，Google 是如何知道我的位置的？",
   "google_desc": "了解除 IP 地址外 Google 还从哪里获取您的位置、为什么共享服务器可能指向您自己的国家，以及您可以怎么做。",
   "see_title": "VPN 能看到什么，又会保留什么？",
-  "see_desc": "任何 VPN 服务器能看到您流量中的哪些内容、VpnHood! CONNECT 会保留什么、服务器运营者能做什么，以及如何在我们的源代码中核实。"
+  "see_desc": "任何 VPN 服务器能看到您流量中的哪些内容、VpnHood! CONNECT 会保留什么、服务器运营者能做什么，以及如何在我们的源代码中核实。",
+  "windows_title": "我们的 Windows 应用：Microsoft Store 还是官网？",
+  "windows_desc": "同一款应用，两种安装方式：从 Microsoft Store 安装，无需管理员权限；或从我们的官网安装，支持始终开启和命令行。两者的区别，逐项并排对比。"
 }
