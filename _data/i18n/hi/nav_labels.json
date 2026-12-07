@@ -46,9 +46,7 @@
   "diagnose": "नैदानिक रिपोर्ट भेजें",
   "help": "सहायता",
   "linux": "Linux",
-  "linux-guide": "Linux गाइड",
-  "guide": "गाइड",
+  "commands": "कमांड्स और विकल्प",
   "openwrt": "OpenWrt",
-  "linux-requirements": "Linux सिस्टम आवश्यकताएँ",
   "tv": "अपने टीवी पर"
 }

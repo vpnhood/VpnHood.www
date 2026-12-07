@@ -6,8 +6,14 @@
   last segment. Labels come from nav_labels.json, so a page is called the same in
   the sidebar as in the breadcrumb. List only pages that exist: the link check
   fails on anything else. A page under a listed one, such as install/linux/, marks
-  that one as where the reader is, but keeps it a link, as it is not the page itself.
+  that one as where the reader is, but keeps it a link, as it is not the page itself -
+  unless the page has an entry of its own, as linux/commands/ under linux/ does: then
+  only that entry is marked.
 {%- endcomment -%}
+{%- assign vh_dn_listed = false -%}
+{%- for vh_dn_group in vh_dn -%}{%- for vh_dn_page in vh_dn_group.pages -%}
+  {%- if vh_dn_page.url == vh_base_url -%}{%- assign vh_dn_listed = true -%}{%- endif -%}
+{%- endfor -%}{%- endfor %}
 <nav class="vh-docs-nav" aria-label="{{ vh_nl.aria_docs_nav | default: vh_nl_en.aria_docs_nav }}">
   {%- for vh_dn_group in vh_dn %}
   {%- assign vh_dn_name = vh_nl[vh_dn_group.group] -%}
@@ -24,7 +30,7 @@
     {%- if vh_dn_page.url contains "://" %}
     <li><a href="{{ vh_dn_page.url }}">{{ vh_dn_label }}</a></li>
     {%- else %}
-    <li>{% if vh_dn_page.url == vh_base_url %}<span aria-current="page">{{ vh_dn_label }}</span>{% else %}<a href="{{ vh_base }}{{ vh_dn_page.url }}"{% if vh_base_url contains vh_dn_page.url %} aria-current="true"{% endif %}>{{ vh_dn_label }}</a>{% endif %}</li>
+    <li>{% if vh_dn_page.url == vh_base_url %}<span aria-current="page">{{ vh_dn_label }}</span>{% else %}<a href="{{ vh_base }}{{ vh_dn_page.url }}"{% unless vh_dn_listed %}{% if vh_base_url contains vh_dn_page.url %} aria-current="true"{% endif %}{% endunless %}>{{ vh_dn_label }}</a>{% endif %}</li>
     {%- endif %}
     {%- endfor %}
   </ul>

@@ -46,9 +46,7 @@
   "diagnose": "إرسال تقرير تشخيص",
   "help": "مساعدة",
   "linux": "Linux",
-  "linux-guide": "دليل Linux",
-  "guide": "دليل",
+  "commands": "الأوامر والخيارات",
   "openwrt": "OpenWrt",
-  "linux-requirements": "متطلبات Linux",
   "tv": "على التلفاز"
 }

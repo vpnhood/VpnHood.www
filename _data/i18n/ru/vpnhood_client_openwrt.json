@@ -1,7 +1,7 @@
 {
-  "meta_title": "Скачать VpnHood! CLIENT для OpenWrt — быстрый ВПН на роутер",
+  "meta_title": "Установка VpnHood! CLIENT на OpenWrt | VpnHood!",
   "meta_description": "Установите пакет VpnHood! CLIENT для OpenWrt и подключите роутер к серверу VpnHood с помощью ключа доступа. Надежный ВПН для всей сети.",
-  "title": "Скачать VpnHood! CLIENT для OpenWrt",
+  "title": "Установка VpnHood! CLIENT на OpenWrt",
   "lead": "Установите VpnHood! CLIENT на роутер и подключите его к серверу VpnHood с помощью ключа доступа.",
   "nav_link": "Настройка VpnHood! CLIENT на OpenWrt",
   "connect": "В приложении CLIENT <a href=\"/vpnhood-client/docs/first-key/\">добавьте ключ доступа</a>, выберите локацию и нажмите <b>Подключиться</b>.",

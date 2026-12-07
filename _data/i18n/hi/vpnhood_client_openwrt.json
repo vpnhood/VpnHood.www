@@ -1,7 +1,7 @@
 {
-  "meta_title": "OpenWrt के लिए VpnHood! CLIENT डाउनलोड करें",
+  "meta_title": "OpenWrt पर VpnHood! CLIENT इंस्टॉल करें | VpnHood!",
   "meta_description": "VpnHood! CLIENT OpenWrt पैकेज इंस्टॉल करें और एक्सेस की की मदद से अपने राउटर को VpnHood सर्वर से कनेक्ट करें।",
-  "title": "OpenWrt के लिए VpnHood! CLIENT डाउनलोड करें",
+  "title": "OpenWrt पर VpnHood! CLIENT इंस्टॉल करें",
   "lead": "अपने राउटर पर VpnHood! CLIENT सेटअप करें और एक्सेस की की मदद से इसे VpnHood सर्वर से कनेक्ट करें।",
   "nav_link": "OpenWrt पर VpnHood! CLIENT सेटअप करें",
   "connect": "CLIENT में, <a href=\"/vpnhood-client/docs/first-key/\">अपनी एक्सेस की जोड़ें</a>, लोकेशन चुनें और <b>Connect</b> पर क्लिक करें।",

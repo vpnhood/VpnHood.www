@@ -1,6 +1,6 @@
 {
   "before_title": "Voraussetzungen",
-  "before_system": "Prüfen Sie, ob Ihr Rechner die <a href=\"/vpnhood-client/docs/linux-requirements/\">Linux-Systemanforderungen</a> erfüllt.",
+  "before_system": "Prüfen Sie, ob Ihr Rechner die <a href=\"/vpnhood-client/docs/linux/requirements/\">Linux-Systemanforderungen</a> erfüllt.",
   "install_title": "Installieren",
   "install_desc": "Führen Sie diesen Befehl aus und beantworten Sie seine einzige Frage: ob der VPN-Dienst beim Booten startet. Er wählt die passende Version für Ihren Prozessor aus.",
   "install_after": "Er installiert den VPN-Dienst und den Befehl <code>[cmd]</code>. Auf einem Rechner mit Desktop fügt er [app] außerdem dem Anwendungsmenü hinzu.",
@@ -61,6 +61,6 @@
   "trouble_interface_fix": "Ein anderes VPN hat eine Schnittstelle namens <code>[folder]</code>, und die Meldung nennt, zu welchem sie gehört. Beenden Sie dieses VPN, oder falls es entfernt wurde und die Schnittstelle zurückgelassen hat, führen Sie <code>[sudo] ip link delete [folder]</code> aus.",
   "next_title": "Nächste Schritte",
   "next_split": "Mit Split-Tunneling festlegen, was über das VPN läuft",
-  "guide_title": "Mehr in der Anleitung",
-  "guide_desc": "Alles Weitere finden Sie in der Anleitung – genau dann, wenn Sie es brauchen."
+  "next_commands_desc": "Verbinden beim Systemstart, Kill Switch, Updates, Installer-Optionen und Deinstallation.",
+  "next_trouble_desc": "Was zu tun ist, wenn die App nicht startet, keine Verbindung herstellt oder einen Fehler anzeigt."
 }

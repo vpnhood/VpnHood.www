@@ -1,7 +1,7 @@
 {
-  "meta_title": "下载适用于 OpenWrt 的 VpnHood! CLIENT | 路由器科学上网与 VPN",
+  "meta_title": "在 OpenWrt 上安装 VpnHood! CLIENT | 路由器科学上网 | VpnHood!",
   "meta_description": "安装 VpnHood! CLIENT 的 OpenWrt 软件包，使用访问密钥将您的路由器连接到 VpnHood 服务器节点，轻松实现全屋科学上网。",
-  "title": "下载适用于 OpenWrt 的 VpnHood! CLIENT",
+  "title": "在 OpenWrt 上安装 VpnHood! CLIENT",
   "lead": "在您的路由器上配置 VpnHood! CLIENT，并使用访问密钥连接到 VpnHood 服务器。",
   "nav_link": "在 OpenWrt 上配置 VpnHood! CLIENT",
   "connect": "在 CLIENT 中，<a href=\"/vpnhood-client/docs/first-key/\">添加您的访问密钥</a>，选择节点位置，然后点击<b>连接</b>。",

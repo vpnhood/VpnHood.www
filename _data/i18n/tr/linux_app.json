@@ -1,6 +1,6 @@
 {
   "before_title": "Başlamadan önce",
-  "before_system": "Makinenizin <a href=\"/vpnhood-client/docs/linux-requirements/\">Linux gereksinimlerini</a> karşıladığından emin olun.",
+  "before_system": "Makinenizin <a href=\"/vpnhood-client/docs/linux/requirements/\">Linux gereksinimlerini</a> karşıladığından emin olun.",
   "install_title": "Kurulum",
   "install_desc": "Bu komutu çalıştırın ve tek sorusunu yanıtlayın: VPN hizmeti açılışta başlasın mı? Komut, işlemcinize uygun sürümü kendisi seçer.",
   "install_after": "Komut, VPN hizmetini ve <code>[cmd]</code> komutunu kurar. Masaüstü olan bir makinede [app] uygulamasını uygulama menüsüne de ekler.",
@@ -61,6 +61,6 @@
   "trouble_interface_fix": "Başka bir VPN'in <code>[folder]</code> adlı bir arabirimi var; kime ait olduğunu ileti söyler. O VPN'i durdurun ya da VPN kaldırıldıysa ve arabirimi geride bıraktıysa <code>[sudo] ip link delete [folder]</code> komutunu çalıştırın.",
   "next_title": "Sonraki adımlar",
   "next_split": "Bölünmüş tünelleme ile VPN'den nelerin geçeceğini seçin",
-  "guide_title": "Kılavuzda daha fazlası var",
-  "guide_desc": "İhtiyacınız olduğunda diğer tüm detayları kılavuzda bulabilirsiniz."
+  "next_commands_desc": "Başlangıçta bağlanma, Kill Switch, güncellemeler, yükleyici seçenekleri ve kaldırma.",
+  "next_trouble_desc": "Uygulama başlamadığında, bağlanmadığında veya bir hata gösterdiğinde ne yapmalı."
 }

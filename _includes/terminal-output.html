@@ -1,0 +1,15 @@
+{%- comment -%}
+  What a command prints, under the window that holds the command (terminal.html): a box of its
+  own, with no window bar and no copy button, its edge dashed and its text dimmer, so it never
+  reads as one more thing to copy (owner, 2026-12-06: "another box that looks different from
+  command that user should copy and paste"). A line above says what it is; chrome.json's
+  output_caption, unless the page passes its own.
+
+    {% capture vh_out %}VpnHood! CLIENT has been installed.{% endcapture %}
+    {% include terminal-output.html out=vh_out %}
+
+  Write the output as the command prints it - the include escapes it.
+{%- endcomment -%}
+{%- assign vh_to_caption = include.caption | default: tc.output_caption | default: site.data.i18n.en.chrome.output_caption %}
+<p class="vh-output-caption">{{ vh_to_caption }}</p>
+<div class="vh-output" dir="ltr"><pre><code>{{ include.out | strip | escape }}</code></pre></div>

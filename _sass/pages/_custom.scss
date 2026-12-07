@@ -1836,6 +1836,42 @@ a.vh-feature-chip:hover{
     .vh-terminal pre{ font-size: 13px; }
 }
 
+// What a command prints (_includes/terminal-output.html), under its command's window: a box of
+// its own with no bar and no button, a dashed edge and dimmer text, so it never reads as one
+// more thing to copy (owner, 2026-12-06). Its lines wrap, as nobody needs to scroll to read them.
+.vh-output-caption{
+    margin: 0 0 .5rem;
+    font-size: 14px;
+    color: var(--vh-text-dim);
+}
+
+// closer to its command than the docs' 1.75rem under a window, as it is that command's
+.vh-docs-article .vh-terminal + .vh-output-caption{
+    margin-top: -.75rem;
+}
+
+.vh-output{
+    margin-bottom: 1.5rem;
+    padding: .9rem 1.4rem;
+    border: 1px dashed var(--vh-border-strong);
+    border-radius: 16px;
+}
+
+.vh-output pre{
+    margin: 0;
+    color: var(--vh-text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    background: none;
+}
+
+.vh-output code{
+    padding: 0;
+    color: inherit;
+    background: none;
+}
+
 // A command or a file with its copy button. The row is dir="ltr" like its code, so in
 // every language the button sits at the end of the first line and the code wraps or
 // scrolls clear of it. The button is a quiet icon until it is pointed at, and shows a

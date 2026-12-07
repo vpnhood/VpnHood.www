@@ -1,0 +1,49 @@
+{%- comment -%}
+  The Linux troubleshooting of an app, shared by VpnHood! CLIENT and VpnHood! CONNECT: each
+  problem a heading (.vh-docs-problem) with its fix under it, as the server's and MANAGER's
+  troubleshooting pages are (owner, 2026-12-06: the page that held this with the commands "looks
+  like a reference", not like the other guides). No character beside a heading yet, as those
+  pages have. Its words are linux_app.json's; the page's title and lead come from its own JSON.
+  A fix that sends the reader to the install command links the download page's (download), as
+  the words were written for the page that held both. A heading that is the app's own message
+  drops its code style, as a heading set in code reads as a code block.
+
+    {% include linux-troubleshooting.html app="VpnHood! CLIENT" cmd="vhclient" folder="VpnHoodClient"
+       art="..." download="/vpnhood-client/docs/linux/" %}
+{%- endcomment -%}
+{%- assign vh_la = site.data.i18n[vh_lang].linux_app -%}
+{%- assign vh_la_app = include.app -%}
+{%- assign vh_la_cmd = include.cmd -%}
+{%- assign vh_la_folder = include.folder -%}
+{%- comment -%} no language prefix here: linux-copy.html adds it to every href="/ {%- endcomment -%}
+{%- capture vh_lt_install %}href="{{ include.download }}#install"{% endcapture -%}
+{%- assign vh_lt_dns_fix = vh_la.trouble_dns_fix | replace: 'href="#install"', vh_lt_install %}
+{% include docs-hero.html art=include.art %}
+
+{%- assign vh_lt_trouble_service = vh_la.trouble_service | remove: "<code>" | remove: "</code>" %}
+<h2 id="service" class="vh-docs-problem">{% include linux-copy.html s=vh_lt_trouble_service %}</h2>
+<p>{% include linux-copy.html s=vh_la.trouble_service_fix %}</p>
+
+<h2 id="menu" class="vh-docs-problem">{{ vh_la.trouble_menu }}</h2>
+<p>{% include linux-copy.html s=vh_la.trouble_menu_fix %}</p>
+
+<h2 id="administrator" class="vh-docs-problem">{{ vh_la.trouble_standard }}</h2>
+<p>{% include linux-copy.html s=vh_la.trouble_standard_fix %}</p>
+
+<h2 id="other-vpn" class="vh-docs-problem">{{ vh_la.trouble_other_vpn }}</h2>
+<p>{{ vh_la.trouble_other_vpn_fix }}</p>
+
+{%- assign vh_lt_trouble_dns = vh_la.trouble_dns | remove: "<code>" | remove: "</code>" %}
+<h2 id="dns" class="vh-docs-problem">{% include linux-copy.html s=vh_lt_trouble_dns %}</h2>
+<p>{% include linux-copy.html s=vh_lt_dns_fix %}</p>
+
+{%- assign vh_lt_trouble_nft = vh_la.trouble_nft | remove: "<code>" | remove: "</code>" %}
+<h2 id="nftables" class="vh-docs-problem">{% include linux-copy.html s=vh_lt_trouble_nft %}</h2>
+<p>{% include linux-copy.html s=vh_la.trouble_nft_fix %}</p>
+
+<h2 id="nothing-loads" class="vh-docs-problem">{{ vh_la.trouble_traffic }}</h2>
+<p>{% include linux-copy.html s=vh_la.trouble_traffic_fix %}</p>
+
+{%- assign vh_lt_trouble_interface = vh_la.trouble_interface | remove: "<code>" | remove: "</code>" %}
+<h2 id="interface" class="vh-docs-problem">{% include linux-copy.html s=vh_lt_trouble_interface %}</h2>
+<p>{% include linux-copy.html s=vh_la.trouble_interface_fix %}</p>

@@ -1,7 +1,7 @@
 {
-  "meta_title": "下载适用于 OpenWrt 的 VpnHood! CONNECT | 路由器科学上网与开源 VPN",
+  "meta_title": "在 OpenWrt 上安装 VpnHood! CONNECT | 路由器科学上网 | VpnHood!",
   "meta_description": "安装 VpnHood! CONNECT OpenWrt 软件包，直接通过浏览器轻松配置路由器的 VPN 科学上网连接。",
-  "title": "下载适用于 OpenWrt 的 VpnHood! CONNECT",
+  "title": "在 OpenWrt 上安装 VpnHood! CONNECT",
   "lead": "在路由器上配置 VpnHood! CONNECT，即可直接从本地网络中的浏览器进行连接管理。",
   "nav_link": "在 OpenWrt 上配置 VpnHood! CONNECT",
   "connect": "在 CONNECT 中，登录您的 VpnHood 账号或输入高级代码，选择位置后点击 <b>Connect</b>。",

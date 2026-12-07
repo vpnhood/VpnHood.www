@@ -3,7 +3,7 @@
   "requirements_title": "Antes de começar",
   "requirements": "Use um roteador x86-64 ou ARM64 compatível executando o OpenWrt 25.12 com pelo menos 512 MB de RAM e espaço livre para o aplicativo e suas dependências. Instale apenas um aplicativo de gateway VpnHood por roteador.",
   "install_title": "Instalar diretamente da web",
-  "choose_arch": "Se o roteador não conseguir acessar o GitHub, baixe o APK em um computador com conexão. Para identificar o arquivo correto, execute este comando no roteador via SSH.",
+  "choose_arch": "Se o roteador não conseguir acessar nosso servidor de download, baixe o APK em um computador que consiga. Para identificar o arquivo correto, execute este comando no roteador via SSH.",
   "upload": "No computador onde você baixou o APK, copie o arquivo para o roteador. Este exemplo usa o pacote para x86-64. Substitua pelo nome do seu arquivo e o endereço do roteador.",
   "dependencies": "Ambos os métodos usam os feeds de pacotes do OpenWrt para instalar dependências faltantes. Se faltar algum pacote, atualize a lista de pacotes do roteador e tente de novo. Se o roteador não tiver acesso aos feeds, transfira os APKs das dependências correspondentes ao seu firmware e arquitetura e inclua-os no comando de instalação.",
   "address": "A instalação transforma o roteador no gateway VPN, inicia o aplicativo e exibe o endereço da página. Para ver o endereço novamente, execute este comando no roteador.",
@@ -27,6 +27,5 @@
   "automatic_next": "A instalação verifica seu roteador, configura-o como gateway VPN e exibe o endereço da sua página. Se for necessário ajustar alguma configuração antes, como o descarregamento de fluxo, ela informará o que alterar. Em seguida, <a href=\"#connect\">conecte-se pelo navegador</a>.",
   "gateway_title": "O gateway VPN",
   "page_alt": "A tela inicial do aplicativo exibida pelo roteador no navegador de um computador, no endereço do roteador",
-  "guide_title": "Mais detalhes no guia",
-  "guide_desc": "Tudo o que você precisa saber está no guia do OpenWrt, sempre que precisar."
+  "next_commands_desc": "A instalação a partir de um pacote baixado, o gateway VPN, a senha do dispositivo, as atualizações e a remoção."
 }

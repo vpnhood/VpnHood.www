@@ -1,7 +1,0 @@
-{
-  "meta_title": "在 OpenWrt 上运行 VpnHood! CLIENT：科学上网与安装指南 | VpnHood!",
-  "meta_description": "OpenWrt 路由器安装 VpnHood! CLIENT 科学上网指南：路由器要求、软件包安装、VPN 网关命令、设备密码设置、更新及卸载方法。",
-  "title": "在 OpenWrt 上运行 VpnHood! CLIENT：使用指南",
-  "lead": "涵盖路由器要求、通过下载的安装包进行安装、网关命令、设备密码、更新及卸载说明。如需安装，请访问<a href=\"/vpnhood-client/download/openwrt/\">下载页面</a>。",
-  "nav_link": "OpenWrt 指南"
-}

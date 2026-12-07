@@ -1,7 +1,7 @@
 {
-  "meta_title": "OpenWrt için VpnHood! CLIENT İndirin",
+  "meta_title": "OpenWrt'de VpnHood! CLIENT Kurulumu | VpnHood!",
   "meta_description": "VpnHood! CLIENT OpenWrt paketini yükleyin ve bir erişim anahtarı ile yönlendiricinizi bir VpnHood sunucusuna bağlayın.",
-  "title": "OpenWrt için VpnHood! CLIENT İndirin",
+  "title": "OpenWrt'ye VpnHood! CLIENT Kurun",
   "lead": "Yönlendiricinize VpnHood! CLIENT kurun ve bir erişim anahtarı kullanarak bir VpnHood sunucusuna bağlanın.",
   "nav_link": "OpenWrt'de VpnHood! CLIENT Kurulumu",
   "connect": "CLIENT içinde <a href=\"/vpnhood-client/docs/first-key/\">erişim anahtarınızı ekleyin</a>, bir konum seçin ve <b>Bağlan</b>'a tıklayın.",

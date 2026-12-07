@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "items": {
+    "meta_title": "VpnHood! CONNECT on OpenWrt: Commands and Options | VpnHood!",
+    "meta_description": "The reference for VpnHood! CONNECT on OpenWrt: what the router needs, installing from a downloaded package, the VPN gateway's commands, the device password, updates and removing it.",
+    "title": "VpnHood! CONNECT on OpenWrt: commands and options",
+    "lead": "What the router needs, installing from a downloaded package, the VPN gateway's commands, the device password, updates and removing it. To install it, see <a href=\"/free-vpn/download/openwrt/\">Install VpnHood! CONNECT on OpenWrt</a>.",
+    "nav_link": "OpenWrt commands and options"
+  }
+}

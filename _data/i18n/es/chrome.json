@@ -97,6 +97,7 @@
   "skip_to_content": "Saltar al contenido",
   "motion_pause": "Pausar la animación",
   "copy_to_clipboard": "Copiar al portapapeles",
+  "output_caption": "Al terminar, muestra algo parecido a esto:",
   "copied_to_clipboard": "Copiado al portapapeles",
   "nav_guides": "Guías"
 }

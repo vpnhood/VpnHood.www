@@ -3,7 +3,7 @@
   "requirements_title": "Prima di iniziare",
   "requirements": "Usa un router x86-64 o ARM64 supportato con OpenWrt 25.12, almeno 512 MB di RAM e spazio a sufficienza per l'app e le relative dipendenze. Installa una sola app gateway VpnHood per router.",
   "install_title": "Installa direttamente dal web",
-  "choose_arch": "Se il router non riesce a raggiungere GitHub, scarica l'APK da un computer connesso. Per individuare il file corretto, esegui questo comando sul router tramite SSH.",
+  "choose_arch": "Se il router non riesce a raggiungere il nostro server di download, scarica l'APK su un computer che ci riesce. Per individuare il file corretto, esegui questo comando sul router tramite SSH.",
   "upload": "Copia l'APK dal computer in cui l'hai scaricato al router. Questo esempio usa il pacchetto x86-64. Sostituisci il nome del file e l'indirizzo del router con i tuoi.",
   "dependencies": "Entrambi i metodi usano i feed dei pacchetti di OpenWrt per le dipendenze mancanti. Se manca un pacchetto, aggiorna l'elenco dei pacchetti del router e riprova. Se il router non raggiunge i feed, copia i file APK delle dipendenze per il suo firmware e la sua architettura, includendoli nel comando di installazione.",
   "address": "L'installazione imposta il router come gateway VPN, avvia l'app e mostra l'indirizzo della sua pagina web. Per visualizzare nuovamente l'indirizzo, esegui questo comando sul router.",
@@ -27,6 +27,5 @@
   "automatic_next": "L'installazione analizza il router, lo imposta come gateway VPN e mostra l'indirizzo della sua pagina web. Se è necessario modificare prima un'impostazione del router (come il flow offloading), ti indicherà quale. A questo punto, <a href=\"#connect\">connettiti dal browser</a>.",
   "gateway_title": "Il gateway VPN",
   "page_alt": "Schermata principale dell'app visualizzata nel browser del computer, all'indirizzo del router",
-  "guide_title": "Scopri di più nella guida",
-  "guide_desc": "Tutto il resto è spiegato dettagliatamente nella guida OpenWrt, sempre a tua disposizione."
+  "next_commands_desc": "L'installazione da un pacchetto scaricato, il gateway VPN, la password del dispositivo, gli aggiornamenti e la rimozione."
 }

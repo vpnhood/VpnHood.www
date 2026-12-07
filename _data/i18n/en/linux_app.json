@@ -1,6 +1,6 @@
 {
   "before_title": "Before you start",
-  "before_system": "Check that your machine meets the <a href=\"/vpnhood-client/docs/linux-requirements/\">Linux requirements</a>.",
+  "before_system": "Check that your machine meets the <a href=\"/vpnhood-client/docs/linux/requirements/\">Linux requirements</a>.",
   "install_title": "Install",
   "install_desc": "Run this command, and answer its one question: whether the VPN service starts at boot. It picks the right build for your processor.",
   "install_after": "It installs the VPN service and the <code>[cmd]</code> command. On a machine with a desktop, it also adds [app] to the application menu.",
@@ -61,6 +61,6 @@
   "trouble_interface_fix": "Another VPN has an interface called <code>[folder]</code>, and the message says whose it is. Stop that VPN, or if it is gone and left the interface behind, run <code>[sudo] ip link delete [folder]</code>.",
   "next_title": "Next steps",
   "next_split": "Choose what goes through the VPN with split tunneling",
-  "guide_title": "More in the guide",
-  "guide_desc": "Everything else is in the guide, for when you need it."
+  "next_commands_desc": "Connecting at startup, the kill switch, updates, the installer's options and uninstalling.",
+  "next_trouble_desc": "What to do when the app does not start, does not connect or shows an error."
 }

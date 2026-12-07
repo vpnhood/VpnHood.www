@@ -3,7 +3,7 @@
   "requirements_title": "Başlamadan önce",
   "requirements": "OpenWrt 25.12 çalıştıran, en az 512 MB RAM'e sahip ve uygulama ile bağımlılıkları için yeterli alanı olan bir x86-64 veya desteklenen bir ARM64 yönlendirici kullanın. Yönlendirici başına tek bir VpnHood ağ geçidi uygulaması yükleyin.",
   "install_title": "Doğrudan web'den yükleyin",
-  "choose_arch": "Yönlendirici GitHub'a erişemiyorsa, APK'yi erişimi olan bir bilgisayara indirin. Doğru dosyayı belirlemek için yönlendiricide SSH üzerinden bu komutu çalıştırın.",
+  "choose_arch": "Yönlendirici indirme sunucumuza erişemiyorsa APK'yi erişebilen bir bilgisayara indirin. Doğru dosyayı belirlemek için yönlendiricide SSH üzerinden bu komutu çalıştırın.",
   "upload": "APK'yi indirdiğiniz bilgisayardan yönlendiriciye kopyalayın. Bu örnekte x86-64 paketi kullanılmaktadır. Dosya adını ve yönlendirici adresini kendinize göre değiştirin.",
   "dependencies": "Her iki yöntem de eksik bağımlılıklar için OpenWrt paket kaynaklarını kullanır. Bir paket eksikse, yönlendiricinin paket listelerini yenileyip tekrar deneyin. Yönlendirici kaynaklara erişemiyorsa, donanım yazılımı ve mimarisiyle uyumlu bağımlılık APK'lerini kopyalayarak yükleme komutuna ekleyin.",
   "address": "Kurulum, yönlendiriciyi VPN ağ geçidi yapar, uygulamayı başlatır ve web sayfasının adresini ekrana yazdırır. Adresi tekrar görmek için yönlendiricide bu komutu çalıştırın.",
@@ -27,6 +27,5 @@
   "automatic_next": "Kurulum yönlendiricinizi denetler, onu VPN ağ geçidi yapar ve web sayfasının adresini ekrana yazdırır. Akış boşaltma gibi bir yönlendirici ayarının değişmesi gerekirse bunu belirtir. Sonrasında, <a href=\"#connect\">tarayıcınızdan bağlanın</a>.",
   "gateway_title": "VPN ağ geçidi",
   "page_alt": "Yönlendiricinin kendi adresinden bir bilgisayar tarayıcısına sunduğu uygulamanın ana ekranı",
-  "guide_title": "Rehberde daha fazlası",
-  "guide_desc": "İhtiyaç duyabileceğiniz diğer tüm detaylar OpenWrt rehberinde yer almaktadır."
+  "next_commands_desc": "İndirilen paketten kurulum, VPN ağ geçidi, cihaz parolası, güncellemeler ve kaldırma."
 }

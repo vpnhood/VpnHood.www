@@ -3,7 +3,7 @@
   "requirements_title": "Avant de commencer",
   "requirements": "Utilisez un routeur x86-64 ou ARM64 pris en charge fonctionnant sous OpenWrt 25.12 avec au moins 512 Mo de RAM et suffisamment d'espace pour l'application et ses dépendances. Installez une seule application passerelle VpnHood par routeur.",
   "install_title": "Installer directement depuis le web",
-  "choose_arch": "Si le routeur ne peut pas accéder à GitHub, téléchargez l'APK depuis un ordinateur disposant d'un accès. Pour déterminer le bon fichier, exécutez cette commande sur le routeur via SSH.",
+  "choose_arch": "Si le routeur ne peut pas joindre notre serveur de téléchargement, téléchargez l'APK sur un ordinateur qui le peut. Pour trouver le bon fichier, exécutez cette commande sur le routeur via SSH.",
   "upload": "Depuis l'ordinateur où vous avez téléchargé l'APK, transférez-le sur le routeur. Cet exemple utilise le paquet x86-64. Remplacez le nom du fichier et l'adresse du routeur par les vôtres.",
   "dependencies": "Les deux méthodes utilisent les dépôts de paquets d'OpenWrt pour installer les dépendances manquantes. Si un paquet est introuvable, actualisez la liste des paquets du routeur et réessayez. Si le routeur ne peut pas joindre les dépôts, copiez les APK des dépendances correspondant à son micrologiciel et à son architecture, puis incluez-les dans la commande d'installation.",
   "address": "L'installation configure le routeur comme passerelle VPN, lance l'application et affiche l'adresse de son interface. Pour afficher à nouveau cette adresse, exécutez ceci sur le routeur.",
@@ -27,6 +27,5 @@
   "automatic_next": "L'installation vérifie votre routeur, le configure comme passerelle VPN et affiche l'adresse de son interface. Si un paramètre du routeur doit être ajusté au préalable (comme le flow offloading), les modifications requises sont indiquées. Ensuite, <a href=\"#connect\">connectez-vous depuis votre navigateur</a>.",
   "gateway_title": "La passerelle VPN",
   "page_alt": "Écran d'accueil de l'application affiché dans le navigateur d'un ordinateur, à l'adresse du routeur",
-  "guide_title": "Plus de détails dans le guide",
-  "guide_desc": "Tous les autres détails figurent dans le guide OpenWrt en cas de besoin."
+  "next_commands_desc": "L'installation depuis un paquet téléchargé, la passerelle VPN, le mot de passe de l'appareil, les mises à jour et la désinstallation."
 }

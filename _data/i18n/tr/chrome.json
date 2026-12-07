@@ -97,6 +97,7 @@
   "skip_to_content": "İçeriğe geç",
   "motion_pause": "Animasyonu duraklat",
   "copy_to_clipboard": "Panoya kopyalayın",
+  "output_caption": "Bittiğinde buna benzer bir çıktı verir:",
   "copied_to_clipboard": "Panoya kopyalandı",
   "nav_guides": "Rehberler"
 }

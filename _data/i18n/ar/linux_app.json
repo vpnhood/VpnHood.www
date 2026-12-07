@@ -1,6 +1,6 @@
 {
   "before_title": "قبل أن تبدأ",
-  "before_system": "تأكد من أن جهازك يستوفي <a href=\"/vpnhood-client/docs/linux-requirements/\">متطلبات Linux</a>.",
+  "before_system": "تأكد من أن جهازك يستوفي <a href=\"/vpnhood-client/docs/linux/requirements/\">متطلبات Linux</a>.",
   "install_title": "التثبيت",
   "install_desc": "شغّل هذا الأمر وأجب عن سؤاله الوحيد: هل تبدأ خدمة VPN عند إقلاع النظام. ويختار الأمر الإصدار المناسب لمعالجك.",
   "install_after": "يثبّت خدمة VPN والأمر <code>[cmd]</code>. وعلى جهاز بسطح مكتب، يضيف أيضًا [app] إلى قائمة التطبيقات.",
@@ -61,6 +61,6 @@
   "trouble_interface_fix": "لدى VPN آخر واجهة باسم <code>[folder]</code>، وتذكر الرسالة لمن هي. أوقف ذلك VPN، أو إن كان قد أُزيل وترك الواجهة خلفه، فشغّل <code>[sudo] ip link delete [folder]</code>.",
   "next_title": "الخطوات التالية",
   "next_split": "اختر ما يمر عبر VPN باستخدام النفق المقسم",
-  "guide_title": "المزيد في الدليل",
-  "guide_desc": "ستجد كل التفاصيل الأخرى في الدليل متى احتجت إليها."
+  "next_commands_desc": "الاتصال عند بدء التشغيل، وميزة Kill Switch، والتحديثات، وخيارات برنامج التثبيت، وإلغاء التثبيت.",
+  "next_trouble_desc": "ما الذي تفعله عندما لا يبدأ التطبيق أو لا يتصل أو يعرض خطأً."
 }

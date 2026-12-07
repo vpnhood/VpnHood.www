@@ -1,17 +1,19 @@
 {%- comment -%}
   An app's OpenWrt download page, shared by VpnHood! CLIENT and VpnHood! CONNECT: what the router needs, the one
-  install command, and connecting from a browser, with the router's page as a browser shows it; then the guide's
-  sections as tiles (owner, 2026-12-05: the page looked like too much setup, much of it troubleshooting; "just build
+  install command and what it prints at its end, the page's address (owner, 2026-12-06: "write something that what
+  they expect to see"), and connecting from a browser, with the router's page as a browser shows it; then its
+  reference in Next steps, listed as the docs index lists pages (owner, 2026-12-06: not a tile, and not a whole
+  line as one link); what the install prints in a box of its own (terminal-output.html) (owner, 2026-12-05: the page looked like too much setup, much of it troubleshooting; "just build
   something"). The install checks the router itself and says what to change, so nothing here asks for a setting
-  first. Everything else is the guide's (openwrt-guide.html), a page of its own.
+  first. Everything else is the reference's (openwrt-commands.html), a page of its own, named as one (owner,
+  2026-12-06: as "the guide" it "looks like a reference").
 
     {% include openwrt-product.html package="VpnHoodConnect" command="vhconnect" repo="VpnHood.App.Connect"
-       package_id="vpnhood-connect" shot="connect-router-wide" port="7770" guide="/free-vpn/download/openwrt/guide/" %}
+       package_id="vpnhood-connect" shot="connect-router-wide" port="7770" commands="/free-vpn/download/openwrt/commands/" %}
 {%- endcomment -%}
 {% assign openwrt = site.data.i18n[vh_lang].openwrt_install | default: site.data.i18n.en.openwrt_install %}
 {% assign openwrt_en = site.data.i18n.en.openwrt_install %}
 {% capture openwrt_releases %}https://github.com/vpnhood/{{ include.repo }}/releases{% endcapture %}
-{% capture openwrt_guide %}{{ vh_base }}{{ include.guide }}{% endcapture %}
 {% include docs-hero.html art="features/openwrt/router.webp" %}
 
 <h2 id="requirements">{{ openwrt.requirements_title }}</h2>
@@ -23,7 +25,12 @@
 <h2 id="install">{{ openwrt.install_title }}</h2>
 <p>{{ openwrt.automatic }}</p>
 {% capture openwrt_auto_cmd %}wget -O /tmp/{{ include.package_id }}.apk "{{ openwrt_releases }}/latest/download/{{ include.package }}-openwrt-$(apk --print-arch).apk" && apk add --allow-untrusted /tmp/{{ include.package_id }}.apk && rm -f /tmp/{{ include.package_id }}.apk{% endcapture %}
+{%- comment -%} after-install's last lines, the address remote-access prints: the router's usual address {%- endcomment -%}
+{%- capture openwrt_auto_out %}The router is the VPN gateway now.
+Remote access: on
+Open this in a browser on the same network: http://192.168.1.1:{{ include.port }}/{% endcapture %}
 {% include terminal.html cmd=openwrt_auto_cmd %}
+{% include terminal-output.html out=openwrt_auto_out %}
 <p>{% include copy.html s=openwrt.automatic_next %}</p>
 
 <h2 id="connect">{{ openwrt.connect_title }}</h2>
@@ -31,13 +38,13 @@
 {% include router-page-shot.html shot=include.shot port=include.port alt=openwrt.page_alt class="vh-browser-wide my-4" %}
 <p>{% include copy.html s=t.connect %}</p>
 
-<h2 id="guide">{{ openwrt.guide_title | default: openwrt_en.guide_title }}</h2>
-<p>{{ openwrt.guide_desc | default: openwrt_en.guide_desc }}</p>
-<nav class="vh-docs-toc" aria-labelledby="guide">
-  <ul>
-    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#download">{{ openwrt.download_title }}</a></li>
-    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#gateway">{{ openwrt.gateway_title | default: openwrt_en.gateway_title }}</a></li>
-    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#password">{{ openwrt.password_title }}</a></li>
-    <li><a class="vh-docs-toc-link" href="{{ openwrt_guide }}#package">{{ openwrt.package_title }}</a></li>
-  </ul>
-</nav>
+{%- assign openwrt_next = site.data.i18n[vh_lang].linux_app.next_title | default: site.data.i18n.en.linux_app.next_title -%}
+{%- assign openwrt_nl = site.data.i18n[vh_lang].nav_labels -%}
+{%- assign openwrt_nl_en = site.data.i18n.en.nav_labels %}
+<h2 id="next-steps">{{ openwrt_next }}</h2>
+<ul class="vh-docs-index">
+  <li>
+    <a href="{{ vh_base }}{{ include.commands }}">{{ openwrt_nl.commands | default: openwrt_nl_en.commands }}</a>
+    <p>{{ openwrt.next_commands_desc | default: openwrt_en.next_commands_desc }}</p>
+  </li>
+</ul>

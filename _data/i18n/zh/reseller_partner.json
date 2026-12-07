@@ -39,7 +39,7 @@
   "install_s2_desc": "输入欢迎邮件中的登录凭证。模块将自动连接至 VpnHood! Partner Hub，并展示您的账户余额与可销售的套餐。",
   "install_s3_title": "自定义售价",
   "install_s3_desc": "系统已为您自动生成套餐，初始状态为隐藏且价格为零，零售价完全由您决定。设置价格并取消隐藏，即可立即开售。",
-  "install_cta": "在 GitHub 上下载 VpnHood! PARTNER",
+  "install_cta": "下载 VpnHood! PARTNER",
   "life_label": "售后面面观",
   "life_title": "如何保持数据同步",
   "life_desc": "您的商店始终是权威数据源。每一项状态变更都会实时同步至我们，确保客户手中的高级代码与其购买的服务完全匹配。",

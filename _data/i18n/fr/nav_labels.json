@@ -46,9 +46,7 @@
   "diagnose": "Envoyer un rapport de diagnostic",
   "help": "Aide",
   "linux": "Linux",
-  "linux-guide": "Guide Linux",
-  "guide": "Guide",
+  "commands": "Commandes et options",
   "openwrt": "OpenWrt",
-  "linux-requirements": "Configuration requise pour Linux",
   "tv": "Sur votre TV"
 }

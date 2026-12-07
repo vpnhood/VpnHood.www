@@ -3,7 +3,7 @@
   "requirements_title": "Antes de começar",
   "requirements": "Utilize um router x86-64 ou ARM64 compatível com o OpenWrt 25.12, pelo menos 512 MB de RAM e espaço para a app e as suas dependências. Instale apenas uma app de gateway VpnHood por router.",
   "install_title": "Instalar diretamente a partir da web",
-  "choose_arch": "Se o router não conseguir aceder ao GitHub, transfira o APK num computador com ligação. Para encontrar o ficheiro correto, execute este comando no router através de SSH.",
+  "choose_arch": "Se o router não conseguir aceder ao nosso servidor de transferências, transfira o APK num computador que consiga. Para encontrar o ficheiro correto, execute este comando no router através de SSH.",
   "upload": "A partir do computador onde transferiu o APK, copie-o para o router. Este exemplo utiliza o pacote x86-64. Substitua pelo nome do seu ficheiro e pelo endereço do router.",
   "dependencies": "Ambos os métodos utilizam os feeds de pacotes do OpenWrt para instalar dependências em falta. Se faltar algum pacote, atualize as listas de pacotes do router e tente novamente. Se o router não conseguir aceder aos feeds, copie os APKs das dependências correspondentes ao firmware e à arquitetura e inclua-os no comando de instalação.",
   "address": "A instalação torna o router no gateway VPN, inicia a app e apresenta o endereço da sua página. Para ver o endereço novamente, execute isto no router.",
@@ -27,6 +27,5 @@
   "automatic_next": "A instalação verifica o seu router, torna-o no gateway VPN e apresenta o endereço da sua página. Se for necessário alterar primeiro uma definição do router, como o flow offloading, será indicado o que mudar. A seguir, <a href=\"#connect\">ligue-se a partir do seu browser</a>.",
   "gateway_title": "O gateway VPN",
   "page_alt": "O ecrã inicial da app disponibilizado pelo router ao browser de um computador, no endereço do router",
-  "guide_title": "Mais no guia",
-  "guide_desc": "Tudo o resto está no guia do OpenWrt, sempre que precisar."
+  "next_commands_desc": "A instalação a partir de um pacote transferido, o gateway VPN, a palavra-passe do dispositivo, as atualizações e a remoção."
 }

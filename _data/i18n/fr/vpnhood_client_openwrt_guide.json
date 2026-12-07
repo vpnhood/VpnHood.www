@@ -1,7 +1,0 @@
-{
-  "meta_title": "VpnHood! CLIENT sur OpenWrt : le guide | VpnHood!",
-  "meta_description": "Le guide complet de VpnHood! CLIENT sur routeur OpenWrt : prérequis, installation manuelle, commandes de la passerelle VPN, mot de passe de l'appareil, mises à jour et désinstallation.",
-  "title": "VpnHood! CLIENT sur OpenWrt : le guide",
-  "lead": "Prérequis pour votre routeur, installation à partir d'un paquet téléchargé, commandes de la passerelle, mot de passe de l'appareil, mises à jour et désinstallation. Pour l'installer, consultez <a href=\"/vpnhood-client/download/openwrt/\">la page de téléchargement</a>.",
-  "nav_link": "Guide OpenWrt"
-}

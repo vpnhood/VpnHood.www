@@ -25,6 +25,12 @@ module VhLegacyRedirects
     # The install page became a choice of three systems, each with a page under it. Its
     # own address stays, as the choice; the Docker page's moved under it.
     "/vpnhood-server/docs/docker/" => "/vpnhood-server/docs/install/docker/",
+    # CLIENT's OpenWrt page moved into its docs beside the Linux page, as the sidebar lists
+    # them (owner, 2026-12-06); the download page's OpenWrt card links it.
+    "/vpnhood-client/download/openwrt/" => "/vpnhood-client/docs/openwrt/",
+    # CLIENT's Linux requirements went under its Linux pages, as the sidebar groups by platform
+    # (owner, 2026-12-06).
+    "/vpnhood-client/docs/linux-requirements/" => "/vpnhood-client/docs/linux/requirements/",
     # Addresses of the old Joomla site that Google still crawled in November 2026 and
     # reported as 404s: its home alias and CONNECT's product page.
     "/home/" => "/",

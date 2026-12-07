@@ -99,6 +99,7 @@
     "skip_to_content": "Skip to content",
     "motion_pause": "Pause animation",
     "copy_to_clipboard": "Copy to clipboard",
+    "output_caption": "When it finishes, it prints something like this:",
     "copied_to_clipboard": "Copied to clipboard",
     "nav_guides": "Guides"
   }

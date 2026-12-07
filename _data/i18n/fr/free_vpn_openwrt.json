@@ -1,7 +1,7 @@
 {
-  "meta_title": "Télécharger VpnHood! CONNECT pour OpenWrt",
+  "meta_title": "Installer VpnHood! CONNECT sur OpenWrt | VpnHood!",
   "meta_description": "Installez le paquet OpenWrt VpnHood! CONNECT et configurez la connexion VPN de votre routeur depuis un navigateur.",
-  "title": "Télécharger VpnHood! CONNECT pour OpenWrt",
+  "title": "Installer VpnHood! CONNECT sur OpenWrt",
   "lead": "Configurez VpnHood! CONNECT sur votre routeur et connectez-vous depuis un navigateur sur votre réseau local.",
   "nav_link": "Configurer VpnHood! CONNECT sur OpenWrt",
   "connect": "Dans CONNECT, utilisez votre compte VpnHood ou un code Premium, choisissez un emplacement et sélectionnez <b>Se connecter</b>.",

@@ -17,7 +17,8 @@
       <li>{{ openwrt.card_routers }}</li>
       <li>{{ openwrt.card_memory }}</li>
       {% if include.premium %}<li>{{ openwrt.card_premium }}</li>{% endif %}
-      <li><a href="{{ openwrt_url }}#download"><b class="text-decoration-underline">{{ openwrt.card_apk }}</b></a></li>
+      {%- comment -%} the install page's reference, where installing from a downloaded APK is {%- endcomment %}
+      <li><a href="{{ openwrt_url }}commands/#download"><b class="text-decoration-underline">{{ openwrt.card_apk }}</b></a></li>
     </ul>
   </div>
 </div>

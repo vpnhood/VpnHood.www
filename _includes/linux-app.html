@@ -1,14 +1,22 @@
 {%- comment -%}
   The Linux page of an app, shared by VpnHood! CLIENT and VpnHood! CONNECT, which install and
-  run alike: what it needs, the install command and the first connect, then the guide's sections
-  as tiles (owner, 2026-12-05: the page looked like too much setup, much of it troubleshooting;
-  "just build something"). Everything else is the guide's (linux-guide.html), a page of its own.
+  run alike: what it needs, the install command and the first connect, then its two other pages
+  in Next steps (owner, 2026-12-05: the page looked like too much setup, much of it troubleshooting;
+  "just build something"): the reference (linux-commands.html) and the troubleshooting
+  (linux-troubleshooting.html), each named as what it is (owner, 2026-12-06: as "the guide" it
+  "looks like a reference", not like the other guides). Next steps lists them as the docs index
+  does, a short title as the link and a line on what is there (owner, 2026-12-06: a whole line as
+  one link "doesn't look good"). Under the install command, the installer's last lines in a box of
+  their own (terminal-output.html), so the reader knows the install ended well (owner, 2026-12-06:
+  "write something that what they expect to see"): install-client.sh's own, with a desktop. The
+  requirements are the product's own page beside this one (more + requirements/), whatever
+  address the shared words carry.
   The shared copy is linux_app.json; what differs is in the page's own JSON (t): who may use it,
   and how to connect. In linux_app.json [app], [cmd] and [folder] stand for the app, and
   linux-copy.html fills them in.
 
     {% include linux-app.html app="VpnHood! CLIENT" cmd="vhclient" folder="VpnHoodClient"
-       repo="VpnHood" art="..." profiles=true guide="/vpnhood-client/docs/linux/guide/" %}
+       repo="VpnHood" art="..." profiles=true more="/vpnhood-client/docs/linux/" %}
 
   Checked 2026-11-04 by running v9.1.868's own install commands on a clean Ubuntu 24.04 with
   systemd, each to its service, its commands' --help, status, locations and vhuninstall, and
@@ -35,12 +43,22 @@
 <h2 id="before-you-start">{{ vh_la.before_title }}</h2>
 <ul>
   <li>{% include linux-copy.html s=t.before_need %}</li>
-  <li>{% include linux-copy.html s=vh_la.before_system %}</li>
+  {%- capture vh_la_req %}href="{{ include.more }}requirements/"{% endcapture -%}
+  {%- assign vh_la_system = vh_la.before_system | replace: 'href="/vpnhood-client/docs/linux/requirements/"', vh_la_req %}
+  <li>{% include linux-copy.html s=vh_la_system %}</li>
 </ul>
 
 <h2 id="install">{{ vh_la.install_title }}</h2>
 <p>{{ vh_la.install_desc }}</p>
+{%- capture vh_la_out %}{{ include.app }} has been installed.
+  Open the window from the application menu, or run: {{ include.cmd }} ui
+  From a terminal:
+    {{ include.cmd }} connect
+    {{ include.cmd }} status
+    {{ include.cmd }} --help
+  To uninstall it: sudo "/opt/{{ include.folder }}/vhuninstall"{% endcapture %}
 {% include terminal.html cmd=vh_la_install %}
+{% include terminal-output.html out=vh_la_out %}
 <p>{% include linux-copy.html s=vh_la.install_after %}</p>
 
 <h2 id="connect">{{ vh_la.connect_title }}</h2>
@@ -58,4 +76,17 @@
 {% include terminal.html cmd=vh_la_first %}
 {% if t.connect_note %}<p>{% include linux-copy.html s=t.connect_note %}</p>{% endif %}
 
-{% include linux-guide-links.html guide=include.guide %}
+{%- assign vh_la_en = site.data.i18n.en.linux_app -%}
+{%- assign vh_la_nl = site.data.i18n[vh_lang].nav_labels -%}
+{%- assign vh_la_nl_en = site.data.i18n.en.nav_labels %}
+<h2 id="next-steps">{{ vh_la.next_title }}</h2>
+<ul class="vh-docs-index">
+  <li>
+    <a href="{{ vh_base }}{{ include.more }}commands/">{{ vh_la_nl.commands | default: vh_la_nl_en.commands }}</a>
+    <p>{{ vh_la.next_commands_desc | default: vh_la_en.next_commands_desc }}</p>
+  </li>
+  <li>
+    <a href="{{ vh_base }}{{ include.more }}troubleshooting/">{{ vh_la_nl.troubleshooting | default: vh_la_nl_en.troubleshooting }}</a>
+    <p>{{ vh_la.next_trouble_desc | default: vh_la_en.next_trouble_desc }}</p>
+  </li>
+</ul>

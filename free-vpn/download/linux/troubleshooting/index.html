@@ -1,0 +1,15 @@
+---
+layout: none
+i18n: free_vpn_download_linux_troubleshooting
+nav_active: free-vpn
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] | default: site.data.i18n.en[page.i18n] %}
+{% capture vh_article %}
+{% include linux-troubleshooting.html app="VpnHood! CONNECT" cmd="vhconnect" folder="VpnHoodConnect" art="vpnhood-client/docs/hero-linux.svg" download="/free-vpn/download/linux/" %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

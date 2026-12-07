@@ -1,7 +1,7 @@
 {
-  "meta_title": "دانلود وی پی ان VpnHood! CLIENT برای OpenWrt",
+  "meta_title": "نصب VpnHood! CLIENT روی OpenWrt | VpnHood!‎",
   "meta_description": "نصب بسته OpenWrt فیلترشکن VpnHood! CLIENT و اتصال روتر به سرور VpnHood با کلید دسترسی.",
-  "title": "دانلود VpnHood! CLIENT برای OpenWrt",
+  "title": "نصب VpnHood! CLIENT روی OpenWrt",
   "lead": "VpnHood! CLIENT را روی روتر خود راه‌اندازی کنید و با یک کلید دسترسی به سرور VpnHood متصل شوید.",
   "nav_link": "راه‌اندازی VpnHood! CLIENT روی OpenWrt",
   "connect": "در CLIENT، <a href=\"/vpnhood-client/docs/first-key/\">کلید دسترسی خود را اضافه کنید</a>، یک موقعیت مکانی برگزینید و <b>Connect</b> را انتخاب کنید.",

@@ -56,15 +56,39 @@ vpnhood-manager:
       - url: /vpnhood-manager/docs/server-profiles/
       - url: /vpnhood-manager/docs/policies/
       - url: /vpnhood-manager/docs/roles/
+# CLIENT's and CONNECT's pages are grouped by platform, each group the same four or two pages
+# under the platform's name, so a label needs no platform in it (owner, 2026-12-06: "we are
+# not so organized"). CONNECT's are its download pages, as it has no docs section.
 vpnhood-client:
   - group: getting-started
     pages:
       - url: /vpnhood-client/docs/first-key/
-      - url: /vpnhood-client/docs/linux-requirements/
-      - url: /vpnhood-client/docs/linux/
-      - url: /vpnhood-client/docs/linux/guide/
-        label: linux-guide
       - url: /vpnhood-client/docs/tv/
+  - group: linux
+    pages:
+      - url: /vpnhood-client/docs/linux/requirements/
+      - url: /vpnhood-client/docs/linux/
+        label: install
+      - url: /vpnhood-client/docs/linux/commands/
+      - url: /vpnhood-client/docs/linux/troubleshooting/
+  - group: openwrt
+    pages:
+      - url: /vpnhood-client/docs/openwrt/
+        label: install
+      - url: /vpnhood-client/docs/openwrt/commands/
   - group: help
     pages:
       - url: /vpnhood-client/docs/diagnose/
+free-vpn:
+  - group: linux
+    pages:
+      - url: /free-vpn/download/linux/requirements/
+      - url: /free-vpn/download/linux/
+        label: install
+      - url: /free-vpn/download/linux/commands/
+      - url: /free-vpn/download/linux/troubleshooting/
+  - group: openwrt
+    pages:
+      - url: /free-vpn/download/openwrt/
+        label: install
+      - url: /free-vpn/download/openwrt/commands/

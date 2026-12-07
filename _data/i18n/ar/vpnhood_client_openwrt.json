@@ -1,7 +1,7 @@
 {
-  "meta_title": "تحميل VpnHood! CLIENT لنظام OpenWrt",
+  "meta_title": "تثبيت VpnHood! CLIENT على OpenWrt | VpnHood!‎",
   "meta_description": "ثبّت حزمة VpnHood! CLIENT لنظام OpenWrt وصِل جهاز الراوتر بخادم VpnHood باستخدام مفتاح الوصول.",
-  "title": "تحميل VpnHood! CLIENT لنظام OpenWrt",
+  "title": "تثبيت VpnHood! CLIENT على OpenWrt",
   "lead": "اضبط VpnHood! CLIENT على جهاز الراوتر واستخدم مفتاح الوصول للاتصال بخادم VpnHood.",
   "nav_link": "إعداد VpnHood! CLIENT على OpenWrt",
   "connect": "في CLIENT، <a href=\"/vpnhood-client/docs/first-key/\">أضف مفتاح الوصول</a>، واختر موقعًا، ثم اضغط على <b>Connect</b>.",

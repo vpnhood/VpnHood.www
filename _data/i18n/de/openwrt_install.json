@@ -3,7 +3,7 @@
   "requirements_title": "Bevor Sie beginnen",
   "requirements": "Verwenden Sie einen x86-64- oder unterstützten ARM64-Router mit OpenWrt 25.12, mindestens 512 MB RAM und ausreichend Speicherplatz für die App und deren Abhängigkeiten. Installieren Sie eine VpnHood-Gateway-App pro Router.",
   "install_title": "Direkt aus dem Web installieren",
-  "choose_arch": "Falls der Router GitHub nicht erreichen kann, laden Sie die APK auf einen Computer herunter, der Zugriff hat. Um die passende Datei zu ermitteln, führen Sie diesen Befehl über SSH auf dem Router aus.",
+  "choose_arch": "Falls der Router unseren Download-Server nicht erreichen kann, laden Sie die APK auf einem Computer herunter, der ihn erreicht. Um die passende Datei zu ermitteln, führen Sie diesen Befehl über SSH auf dem Router aus.",
   "upload": "Kopieren Sie die APK von dem Computer, auf den Sie sie heruntergeladen haben, auf den Router. Dieses Beispiel verwendet das x86-64-Paket. Ersetzen Sie den Dateinamen und die Router-Adresse entsprechend.",
   "dependencies": "Beide Methoden nutzen die Paket-Feeds von OpenWrt für fehlende Abhängigkeiten. Sollte ein Paket fehlen, aktualisieren Sie die Paketlisten des Routers und versuchen Sie es erneut. Falls der Router die Feeds nicht erreichen kann, kopieren Sie die benötigten Abhängigkeits-APKs für dessen Firmware sowie Architektur und binden Sie sie in den Installationsbefehl ein.",
   "address": "Die Installation richtet den Router als VPN-Gateway ein, startet die App und zeigt die Adresse ihrer Seite an. Um die Adresse erneut anzuzeigen, führen Sie diesen Befehl auf dem Router aus.",
@@ -27,6 +27,5 @@
   "automatic_next": "Die Installation prüft Ihren Router, richtet ihn als VPN-Gateway ein und zeigt die Adresse seiner Seite an. Falls zuvor eine Router-Einstellung geändert werden muss (z. B. Flow Offloading), wird dies gemeldet. Als Nächstes: <a href=\"#connect\">Im Browser öffnen</a>.",
   "gateway_title": "Das VPN-Gateway",
   "page_alt": "Startseite der App im Browser eines Computers, bereitgestellt über die Router-Adresse",
-  "guide_title": "Mehr in der Anleitung",
-  "guide_desc": "Alles Weitere finden Sie bei Bedarf in der OpenWrt-Anleitung."
+  "next_commands_desc": "Installation aus einem heruntergeladenen Paket, das VPN-Gateway, das Gerätepasswort, Updates und Entfernen."
 }

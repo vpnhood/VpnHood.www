@@ -97,6 +97,7 @@
   "skip_to_content": "Перейти к содержимому",
   "motion_pause": "Приостановить анимацию",
   "copy_to_clipboard": "Скопировать",
+  "output_caption": "По завершении он выводит примерно следующее:",
   "copied_to_clipboard": "Скопировано",
   "nav_guides": "Руководства"
 }

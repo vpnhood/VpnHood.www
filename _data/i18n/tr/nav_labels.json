@@ -46,9 +46,7 @@
   "diagnose": "Tanılama raporu gönderin",
   "help": "Yardım",
   "linux": "Linux",
-  "linux-guide": "Linux rehberi",
-  "guide": "Rehber",
+  "commands": "Komutlar ve seçenekler",
   "openwrt": "OpenWrt",
-  "linux-requirements": "Linux gereksinimleri",
   "tv": "TV'nizde"
 }

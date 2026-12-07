@@ -3,7 +3,7 @@
   "requirements_title": "Antes de comenzar",
   "requirements": "Usa un router x86-64 o ARM64 compatible con OpenWrt 25.12, al menos 512 MB de RAM y espacio suficiente para la aplicación y sus dependencias. Instala solo una aplicación de puerta de enlace de VpnHood por router.",
   "install_title": "Instalar directamente desde la web",
-  "choose_arch": "Si el router no puede acceder a GitHub, descarga el APK en un ordenador que sí pueda. Para identificar el archivo correcto, ejecuta este comando en el router a través de SSH.",
+  "choose_arch": "Si el router no puede acceder a nuestro servidor de descargas, descarga el APK en un ordenador que sí pueda. Para identificar el archivo correcto, ejecuta este comando en el router a través de SSH.",
   "upload": "Copia el archivo al router desde el ordenador donde descargaste el APK. Este ejemplo utiliza el paquete para x86-64. Sustituye el nombre del archivo y la dirección del router por los tuyos.",
   "dependencies": "Ambos métodos utilizan los repositorios de paquetes de OpenWrt para obtener las dependencias que falten. Si falta algún paquete, actualiza las listas de paquetes del router e inténtalo de nuevo. Si el router no puede acceder a los repositorios, copia los APK de las dependencias correspondientes a su firmware y arquitectura e inclúyelos en el comando de instalación.",
   "address": "La instalación convierte el router en la puerta de enlace VPN, inicia la aplicación y muestra la dirección de su página web. Para volver a ver la dirección, ejecuta esto en el router.",
@@ -27,6 +27,5 @@
   "automatic_next": "La instalación comprueba tu router, lo convierte en la puerta de enlace VPN y muestra la dirección de su página. Si es necesario modificar algún ajuste (como la descarga de flujo), te indicará qué cambiar. A continuación, <a href=\"#connect\">conéctate desde tu navegador</a>.",
   "gateway_title": "La puerta de enlace VPN",
   "page_alt": "Pantalla principal de la aplicación servida por el router al navegador de un ordenador, en la dirección del router",
-  "guide_title": "Más información en la guía",
-  "guide_desc": "Encontrarás todos los detalles adicionales en la guía de OpenWrt para cuando los necesites."
+  "next_commands_desc": "La instalación desde un paquete descargado, la puerta de enlace VPN, la contraseña del dispositivo, las actualizaciones y la desinstalación."
 }

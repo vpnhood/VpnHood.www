@@ -9,7 +9,7 @@ extra_css:
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] | default: site.data.i18n.en[page.i18n] %}
 {% capture vh_article %}
-{% include openwrt-product.html package="VpnHoodConnect" command="vhconnect" repo="VpnHood.App.Connect" package_id="vpnhood-connect" shot="connect-router-wide" port="7770" guide="/free-vpn/download/openwrt/guide/" %}
+{% include openwrt-product.html package="VpnHoodConnect" command="vhconnect" repo="VpnHood.App.Connect" package_id="vpnhood-connect" shot="connect-router-wide" port="7770" commands="/free-vpn/download/openwrt/commands/" %}
 {% endcapture %}
 {% include docs.html article=vh_article %}
 {% include footer.html %}

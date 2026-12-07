@@ -1,7 +1,7 @@
 {
-  "meta_title": "Download do VpnHood! CLIENT para OpenWrt",
+  "meta_title": "Instalar o VpnHood! CLIENT no OpenWrt | VpnHood!",
   "meta_description": "Instale o pacote do VpnHood! CLIENT para OpenWrt e ligue o seu router a um servidor VpnHood com uma chave de acesso.",
-  "title": "Download do VpnHood! CLIENT para OpenWrt",
+  "title": "Instalar o VpnHood! CLIENT no OpenWrt",
   "lead": "Configure o VpnHood! CLIENT no seu router e utilize uma chave de acesso para o ligar a um servidor VpnHood.",
   "nav_link": "Configurar o VpnHood! CLIENT no OpenWrt",
   "connect": "No CLIENT, <a href=\"/vpnhood-client/docs/first-key/\">adicione a sua chave de acesso</a>, escolha uma localização e selecione <b>Ligar</b>.",

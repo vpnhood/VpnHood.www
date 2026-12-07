@@ -3,7 +3,7 @@
   "requirements_title": "Before you start",
   "requirements": "Use an x86-64 or supported ARM64 router running OpenWrt 25.12 with at least 512 MB of RAM and space for the app and its dependencies. Install one VpnHood gateway app per router.",
   "install_title": "Install directly from the web",
-  "choose_arch": "If the router cannot reach GitHub, download the APK on a computer that can. To find the right file, run this on the router over SSH.",
+  "choose_arch": "If the router cannot reach our download server, download the APK on a computer that can. To find the right file, run this on the router over SSH.",
   "upload": "From the computer where you downloaded the APK, copy it to the router. This example uses the x86-64 package. Substitute your filename and router address.",
   "dependencies": "Both methods use OpenWrt’s package feeds for missing dependencies. If a package is missing, refresh the router’s package lists and try again. If the router cannot reach the feeds, copy the dependency APKs for its firmware and architecture and include them in the install command.",
   "address": "The installation makes the router the VPN gateway, starts the app and prints the address of its page. To see the address again, run this on the router.",
@@ -27,6 +27,5 @@
   "automatic_next": "The installation checks your router, makes it the VPN gateway and prints the address of its page. If a router setting has to change first, such as flow offloading, it says what to change. Next, <a href=\"#connect\">connect from your browser</a>.",
   "gateway_title": "The VPN gateway",
   "page_alt": "The app's home screen as the router serves it to a computer's browser, at the router's address",
-  "guide_title": "More in the guide",
-  "guide_desc": "Everything else is in the OpenWrt guide, for when you need it."
+  "next_commands_desc": "Installing from a downloaded package, the VPN gateway, the device password, updates and removing it."
 }
