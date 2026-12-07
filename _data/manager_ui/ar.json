@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "التثبيت على Linux باسم المستخدم وكلمة المرور",
   "manager_install_ssh_key": "التثبيت على Linux باسم المستخدم ومفتاح SSH",
   "manager_install_command": "التثبيت يدويًا على Linux بتشغيل أمر",
+  "manager_install_openwrt": "التثبيت يدويًا على OpenWrt بتشغيل أمر",
   "manager_install_windows": "التثبيت يدويًا على Windows بتشغيل أمر",
   "manager_install_manual": "التثبيت يدويًا بضبط appsettings",
   "manager_upload_ssh_key": "رفع مفتاح SSH",

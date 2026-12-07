@@ -42,6 +42,7 @@ extra_css:
 <ul>
   <li>{% include copy.html s=t.opt_ssh %}</li>
   <li>{% include copy.html s=t.opt_command %}</li>
+  <li>{% include copy.html s=t.opt_openwrt %}</li>
   <li>{% include copy.html s=t.opt_windows %}</li>
   <li>{% include copy.html s=t.opt_manual %}</li>
 </ul>
@@ -53,6 +54,10 @@ extra_css:
 <h2 id="docker">{{ t.docker_title }}</h2>
 <p>{% include copy.html s=t.docker_command %}</p>
 <p>{% include copy.html s=t.docker_existing %}</p>
+
+<h2 id="openwrt">{{ t.openwrt_title }}</h2>
+<p>{% include copy.html s=t.openwrt_command %}</p>
+<p>{% include copy.html s=t.openwrt_port %}</p>
 
 <h2 id="status">{{ t.status_title }}</h2>
 <p>{% include copy.html s=t.status_desc %}</p>

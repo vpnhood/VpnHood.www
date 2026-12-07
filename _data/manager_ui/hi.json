@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "यूज़रनेम और पासवर्ड से Linux पर इंस्टॉल करें",
   "manager_install_ssh_key": "यूज़रनेम और SSH की से Linux पर इंस्टॉल करें",
   "manager_install_command": "कमांड चलाकर Linux पर मैन्युअल रूप से इंस्टॉल करें",
+  "manager_install_openwrt": "कमांड चलाकर OpenWrt पर मैन्युअल रूप से इंस्टॉल करें",
   "manager_install_windows": "कमांड चलाकर Windows पर मैन्युअल रूप से इंस्टॉल करें",
   "manager_install_manual": "appsettings कॉन्फ़िगर करके मैन्युअल रूप से इंस्टॉल करें",
   "manager_upload_ssh_key": "SSH की अपलोड करें",

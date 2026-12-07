@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "通过用户名和密码在 Linux 上安装",
   "manager_install_ssh_key": "通过用户名和 SSH 密钥在 Linux 上安装",
   "manager_install_command": "运行命令在 Linux 上手动安装",
+  "manager_install_openwrt": "运行命令在 OpenWrt 上手动安装",
   "manager_install_windows": "运行命令在 Windows 上手动安装",
   "manager_install_manual": "通过配置 appsettings 手动安装",
   "manager_upload_ssh_key": "上传 SSH 密钥",

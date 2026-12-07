@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "نصب روی لینوکس با نام کاربری و رمز عبور",
   "manager_install_ssh_key": "نصب روی لینوکس با نام کاربری و کلید SSH",
   "manager_install_command": "نصب دستی روی لینوکس با اجرای یک دستور",
+  "manager_install_openwrt": "نصب دستی روی OpenWrt با اجرای یک دستور",
   "manager_install_windows": "نصب دستی روی ویندوز با اجرای یک دستور",
   "manager_install_manual": "نصب دستی با پیکربندی appsettings",
   "manager_upload_ssh_key": "بارگذاری کلید SSH",

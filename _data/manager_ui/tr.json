@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "Linux'a kullanıcı adı ve parola ile kur",
   "manager_install_ssh_key": "Linux'a kullanıcı adı ve SSH anahtarı ile kur",
   "manager_install_command": "Linux'a bir komut çalıştırarak manuel olarak kur",
+  "manager_install_openwrt": "OpenWrt'ye bir komut çalıştırarak manuel olarak kur",
   "manager_install_windows": "Windows'a bir komut çalıştırarak manuel olarak kur",
   "manager_install_manual": "Manuel olarak kur (appsettings yapılandırarak)",
   "manager_upload_ssh_key": "SSH anahtarını yükle",

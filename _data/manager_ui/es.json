@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "Instalar en Linux con usuario y contraseña",
   "manager_install_ssh_key": "Instalar en Linux con usuario y clave SSH",
   "manager_install_command": "Instalar en Linux manualmente ejecutando un comando",
+  "manager_install_openwrt": "Instalar en OpenWrt manualmente ejecutando un comando",
   "manager_install_windows": "Instalar en Windows manualmente ejecutando un comando",
   "manager_install_manual": "Instalar manualmente configurando appsettings",
   "manager_upload_ssh_key": "Subir clave SSH",

@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "Unter Linux mit Benutzername und Passwort installieren",
   "manager_install_ssh_key": "Unter Linux mit Benutzername und SSH-Schlüssel installieren",
   "manager_install_command": "Unter Linux manuell per Befehl installieren",
+  "manager_install_openwrt": "Unter OpenWrt manuell per Befehl installieren",
   "manager_install_windows": "Unter Windows manuell per Befehl installieren",
   "manager_install_manual": "Manuell durch Konfigurieren der appsettings installieren",
   "manager_upload_ssh_key": "SSH-Schlüssel hochladen",

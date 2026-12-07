@@ -7,6 +7,7 @@
   "manager_install_ssh_password": "Установить на Linux по имени пользователя и паролю",
   "manager_install_ssh_key": "Установить на Linux по имени пользователя и SSH-ключу",
   "manager_install_command": "Установить на Linux вручную, выполнив команду",
+  "manager_install_openwrt": "Установить на OpenWrt вручную, выполнив команду",
   "manager_install_windows": "Установить на Windows вручную, выполнив команду",
   "manager_install_manual": "Установить вручную, настроив appsettings",
   "manager_upload_ssh_key": "Загрузить SSH-ключ",
