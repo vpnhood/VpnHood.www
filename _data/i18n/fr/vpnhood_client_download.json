@@ -24,7 +24,6 @@
   "tv_guide_link": "Configurer sur votre TV.",
   "windows_min_version": "Compatible avec <b>Windows 10</b> et versions ultérieures.",
   "windows_x64_only": "Version Windows x64 uniquement.",
-  "windows_processor_note": "Nécessite un processeur avec SSE4.2 et POPCNT, que possèdent tous les processeurs des dix dernières années.",
   "direct_link_note": "Il est préférable de télécharger via le lien direct uniquement si vous n'avez accès ni à Google Play ni au Galaxy Store.",
   "android_web_note": "La version du lien direct n'utilise ni Google Play ni le Galaxy Store.",
   "android_arm64_title": "Version ARM64",

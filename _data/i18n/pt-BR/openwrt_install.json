@@ -20,7 +20,6 @@
   "card_routers": "Para roteadores x86-64 e ARM64 compatíveis.",
   "card_memory": "OpenWrt 25.12 e pelo menos 512 MB de RAM.",
   "card_premium": "Requer VpnHood! Premium.",
-  "card_apk": "Baixar um APK manualmente",
   "offloading": "Desative o descarregamento de fluxo (flow offloading) por software e hardware nas configurações de firewall do roteador (LuCI: Rede, Firewall) antes de instalar.",
   "automatic": "Conecte-se ao seu roteador via SSH como root e execute este comando. Ele detecta a arquitetura do roteador, baixa o pacote correto e faz a instalação.",
   "manual_install": "De volta à sessão SSH do roteador, instale o arquivo como root.",

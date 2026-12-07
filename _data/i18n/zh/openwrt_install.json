@@ -20,7 +20,6 @@
   "card_routers": "适用于 x86-64 及受支持的 ARM64 路由器。",
   "card_memory": "需运行 OpenWrt 25.12 且至少配备 512 MB 内存。",
   "card_premium": "需要 VpnHood! 高级版。",
-  "card_apk": "手动下载 APK",
   "offloading": "在安装前，请先在路由器的防火墙设置中关闭软件和硬件流量分流（LuCI：网络，防火墙）。",
   "automatic": "以 root 身份通过 SSH 连接到您的路由器并运行此命令。它会自动检测路由器架构，下载匹配的安装包并完成安装。",
   "manual_install": "返回路由器的 SSH 会话，以 root 身份安装该文件。",

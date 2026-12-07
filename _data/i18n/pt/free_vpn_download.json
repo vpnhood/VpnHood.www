@@ -24,7 +24,6 @@
   "apple_tv_note": "A Apple TV requer <b>tvOS 17.0</b> ou superior.",
   "windows_min_version": "Requer o <b>Windows 10</b> ou superior.",
   "windows_x64_only": "Apenas a versão x64 do Windows.",
-  "windows_processor_note": "Requer um processador com SSE4.2 e POPCNT, que todos os processadores dos últimos dez anos têm.",
   "direct_link_note": "É preferível transferir através do link direto apenas quando não tiver acesso ao Google Play nem à Galaxy Store.",
   "android_web_note": "A versão do link direto não usa o Google Play nem a Galaxy Store. Não tem servidores gratuitos, e tem de <a href=\"/free-vpn/go-premium/\"><b class=\"text-decoration-underline\">passar para o Premium</b></a> para a usar.",
   "android_arm64_title": "Versão ARM64",

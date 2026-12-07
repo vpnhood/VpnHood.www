@@ -20,7 +20,6 @@
   "card_routers": "Para routers x86-64 e ARM64 compatíveis.",
   "card_memory": "OpenWrt 25.12 e pelo menos 512 MB de RAM.",
   "card_premium": "Requer o VpnHood! Premium.",
-  "card_apk": "Transferir um APK manualmente",
   "offloading": "Desative o flow offloading por software e hardware nas definições de firewall do router (LuCI: Network, Firewall) antes de instalar.",
   "automatic": "Ligue-se ao seu router através de SSH como root e execute este comando. Deteta a arquitetura do router, transfere o pacote correspondente e instala-o.",
   "manual_install": "De volta à sessão SSH do router, instale o ficheiro como root.",
