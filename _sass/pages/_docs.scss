@@ -297,6 +297,59 @@
     font-weight: 600;
 }
 
+// A platform's entry (docs-nav-item.html): one link, its chevron at the line's end pointing
+// the way the line reads. On one of its pages, its name in full ink over its pages, which are
+// set in behind a rule, and the chevron turned down.
+.vh-docs-nav-part > a,
+.vh-docs-nav-part-name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+}
+
+.vh-docs-nav-part-name{
+    padding: .4rem .75rem;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--vh-text);
+}
+
+.vh-docs-nav-part > a::after,
+.vh-docs-nav-part-name::after{
+    content: "";
+    flex: none;
+    width: .4rem;
+    height: .4rem;
+    margin-inline-end: .2rem;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    opacity: .6;
+    transform: rotate(-45deg);
+}
+
+[dir="rtl"] .vh-docs-nav-part > a::after{
+    transform: rotate(135deg);
+}
+
+.vh-docs-nav-part-name::after{
+    transform: rotate(45deg);
+}
+
+// Its pages set in only as far as the rule needs, so "Commands and options", bold as the page
+// you are on, still fits a line
+.vh-docs-nav-part ul{
+    margin-block: .125rem .5rem;
+    margin-inline-start: .375rem;
+    padding-inline-start: .25rem;
+    border-inline-start: 1px solid var(--vh-border);
+}
+
+.vh-docs-nav-part ul a,
+.vh-docs-nav-part ul [aria-current="page"]{
+    padding-inline: .5rem;
+}
+
 @media (max-width: 991.98px){
     .vh-docs{ padding-top: 7rem; }
     .vh-docs-grid{

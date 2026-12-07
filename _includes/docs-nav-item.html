@@ -1,0 +1,34 @@
+{%- comment -%}
+  One entry of the docs sidebar (docs-nav.html): a language-neutral `url` and an
+  optional `label` key, which defaults to the URL's last segment. Labels come from
+  nav_labels.json, so a page is called the same in the sidebar as in the breadcrumb.
+
+  An entry with `pages` of its own (a platform's) is one link to its url, with a
+  chevron. On one of its pages it opens instead: its name, no longer a link, and its
+  pages under it, each drawn by this include again.
+
+  The current page is text, not a link, as in the breadcrumb: a link to the page you
+  are on is a dead end (tools/check-self-links.py).
+{%- endcomment -%}
+{%- assign vh_dn_key = include.entry.label -%}
+{%- unless vh_dn_key -%}{%- assign vh_dn_key = include.entry.url | split: "/" | where_exp: "s", "s != ''" | last -%}{%- endunless -%}
+{%- assign vh_dn_label = vh_nl[vh_dn_key] -%}
+{%- unless vh_dn_label -%}{%- assign vh_dn_label = vh_nl_en[vh_dn_key] -%}{%- endunless -%}
+{%- unless vh_dn_label -%}{%- assign vh_dn_label = vh_dn_key | replace: "-", " " | capitalize -%}{%- endunless -%}
+{%- if include.entry.pages -%}
+{%- if vh_base_url contains include.entry.url -%}
+<li class="vh-docs-nav-part vh-docs-nav-part--open"><span class="vh-docs-nav-part-name">{{ vh_dn_label }}</span>
+      <ul>
+        {%- for vh_dn_sub in include.entry.pages %}
+        {% include docs-nav-item.html entry=vh_dn_sub %}
+        {%- endfor %}
+      </ul>
+    </li>
+{%- else -%}
+<li class="vh-docs-nav-part"><a href="{{ vh_base }}{{ include.entry.url }}">{{ vh_dn_label }}</a></li>
+{%- endif -%}
+{%- elsif include.entry.url contains "://" -%}
+<li><a href="{{ include.entry.url }}">{{ vh_dn_label }}</a></li>
+{%- else -%}
+<li>{% if include.entry.url == vh_base_url %}<span aria-current="page">{{ vh_dn_label }}</span>{% else %}<a href="{{ vh_base }}{{ include.entry.url }}"{% unless vh_dn_listed %}{% if vh_base_url contains include.entry.url %} aria-current="true"{% endif %}{% endunless %}>{{ vh_dn_label }}</a>{% endif %}</li>
+{%- endif -%}

@@ -48,5 +48,6 @@
   "linux": "Linux",
   "commands": "命令与选项",
   "openwrt": "OpenWrt",
+  "platforms": "平台",
   "tv": "在电视上"
 }

@@ -48,5 +48,6 @@
   "linux": "Linux",
   "commands": "Commands and options",
   "openwrt": "OpenWrt",
+  "platforms": "Platforms",
   "tv": "On your TV"
 }

@@ -48,5 +48,6 @@
   "linux": "Linux",
   "commands": "Komutlar ve seçenekler",
   "openwrt": "OpenWrt",
+  "platforms": "Platformlar",
   "tv": "TV'nizde"
 }
