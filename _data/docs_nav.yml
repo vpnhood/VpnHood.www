@@ -63,13 +63,15 @@ vpnhood-manager:
 # (owner, 2026-12-06: "We don't need to expand items under Linux and OpenWrt here"). A label
 # needs no platform in it, as the entry above it names the platform (owner, 2026-12-06: "we
 # are not so organized"). CONNECT's are its download pages, as it has no docs section.
+# CLIENT's TV is a platform too, one page for Apple TV and Android TV, listed first, as more
+# readers have a TV than a Linux machine or a router (owner, 2026-12-06: "Looks okay, go").
 vpnhood-client:
   - group: getting-started
     pages:
       - url: /vpnhood-client/docs/first-key/
-      - url: /vpnhood-client/docs/tv/
   - group: platforms
     pages:
+      - url: /vpnhood-client/docs/tv/
       - url: /vpnhood-client/docs/linux/
         pages:
           - url: /vpnhood-client/docs/linux/requirements/
