@@ -24,7 +24,9 @@
 
 <h2 id="install">{{ openwrt.install_title }}</h2>
 <p>{{ openwrt.automatic }}</p>
-{% capture openwrt_auto_cmd %}wget -O /tmp/{{ include.package_id }}.apk "{{ openwrt_releases }}/latest/download/{{ include.package }}-openwrt-$(apk --print-arch).apk" && apk add --allow-untrusted /tmp/{{ include.package_id }}.apk && rm -f /tmp/{{ include.package_id }}.apk{% endcapture %}
+{%- comment -%} curl, not OpenWrt's own wget: uclient-fetch stalls until its timeout on github.com, whose
+  Content-Security-Policy header line is longer than its 4 KB buffer (OpenWrt 25.12.6, 2026-12-07) {%- endcomment -%}
+{% capture openwrt_auto_cmd %}apk update && apk add curl && curl -fL -o /tmp/{{ include.package_id }}.apk "{{ openwrt_releases }}/latest/download/{{ include.package }}-openwrt-$(apk --print-arch).apk" && apk add --allow-untrusted /tmp/{{ include.package_id }}.apk && rm -f /tmp/{{ include.package_id }}.apk{% endcapture %}
 {%- comment -%} after-install's last lines, the address remote-access prints: the router's usual address {%- endcomment -%}
 {%- capture openwrt_auto_out %}The router is the VPN gateway now.
 Remote access: on
