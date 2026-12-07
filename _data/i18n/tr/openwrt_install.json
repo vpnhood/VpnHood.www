@@ -19,7 +19,7 @@
   "platform": "OpenWrt",
   "card_routers": "x86-64 ve desteklenen ARM64 yönlendiriciler için.",
   "card_memory": "OpenWrt 25.12 ve en az 512 MB RAM.",
-  "card_premium": "VpnHood! Premium gerektirir.",
+  "card_premium": "OpenWrt sürümünde ücretsiz sunucu bulunmamaktadır; kullanmak için <a href=\"/free-vpn/go-premium/\"><b class=\"text-decoration-underline\">Premium'a Geç</b></a>meniz gerekir.",
   "offloading": "Kuruluma başlamadan önce yönlendiricinin güvenlik duvarı ayarlarından (LuCI: Ağ, Güvenlik Duvarı) yazılımsal ve donanımsal akış boşaltmayı kapatın.",
   "automatic": "Yönlendiricinize SSH üzerinden root olarak bağlanın ve bu komutu çalıştırın. Yönlendiricinizin mimarisini otomatik olarak algılar, uygun paketi indirir ve kurar.",
   "manual_install": "Yönlendiricinin SSH oturumuna geri dönün ve dosyayı root olarak kurun.",

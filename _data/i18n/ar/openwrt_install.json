@@ -19,7 +19,7 @@
   "platform": "OpenWrt",
   "card_routers": "لأجهزة الراوتر بمعمارية x86-64 وARM64 المدعومة.",
   "card_memory": "نظام OpenWrt 25.12 وذاكرة RAM لا تقل عن 512 MB.",
-  "card_premium": "يتطلب VpnHood!‎ المميز.",
+  "card_premium": "لا يحتوي إصدار OpenWrt على خوادم مجانية، لذا يلزم <a href=\"/free-vpn/go-premium/\"><b class=\"text-decoration-underline\">الترقية إلى الباقة المميزة</b></a> لاستخدامه.",
   "offloading": "عطّل software flow offloading وhardware flow offloading في إعدادات جدار الحماية لجهاز التوجيه (LuCI: Network، Firewall) قبل التثبيت.",
   "automatic": "اتصل بالراوتر عبر SSH كمسؤول (root) وشغّل هذا الأمر. سيتعرف تلقائيًا على معمارية الراوتر، وينزل الحزمة المتوافقة ويثبتها.",
   "manual_install": "بالعودة إلى جلسة SSH في الراوتر، ثبّت الملف كمسؤول (root).",

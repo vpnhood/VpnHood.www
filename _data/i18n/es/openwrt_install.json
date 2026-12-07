@@ -19,7 +19,7 @@
   "platform": "OpenWrt",
   "card_routers": "Para routers x86-64 y ARM64 compatibles.",
   "card_memory": "OpenWrt 25.12 y al menos 512 MB de RAM.",
-  "card_premium": "Requiere VpnHood! Premium.",
+  "card_premium": "La versión para OpenWrt no incluye servidores gratuitos; debes <a href=\"/free-vpn/go-premium/\"><b class=\"text-decoration-underline\">pasar a Premium</b></a> para usarla.",
   "offloading": "Desactiva la descarga de flujo (flow offloading) por software y hardware en los ajustes del cortafuegos del router (LuCI: Red, Cortafuegos) antes de instalar.",
   "automatic": "Conéctate a tu router por SSH como root y ejecuta este comando. Detectará la arquitectura del router, descargará el paquete correspondiente y lo instalará.",
   "manual_install": "De vuelta en la sesión SSH del router, instala el archivo como root.",

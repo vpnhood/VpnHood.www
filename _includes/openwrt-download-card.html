@@ -16,7 +16,7 @@
     <ul class="mb-0 small">
       <li>{{ openwrt.card_routers }}</li>
       <li>{{ openwrt.card_memory }}</li>
-      {% if include.premium %}<li>{{ openwrt.card_premium }}</li>{% endif %}
+      {% if include.premium %}<li>{{ openwrt.card_premium | replace: 'href="/', vh_href_lang }}</li>{% endif %}
     </ul>
   </div>
 </div>
