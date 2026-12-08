@@ -13,7 +13,7 @@
   "password_title": "Redefinir uma senha esquecida do dispositivo",
   "password": "Execute este comando via SSH como root. Em seguida, abra o aplicativo novamente no navegador e configure uma nova senha para o dispositivo.",
   "package_title": "Atualizar ou remover o pacote",
-  "upgrade": "O aplicativo se atualiza automaticamente. Ele baixa novas versões quando o roteador tem espaço livre e as instala enquanto a VPN estiver desconectada, ou quando você clica em <b>Instalar</b> na página do aplicativo. Suas configurações e a senha do dispositivo permanecem salvas. Para atualizar imediatamente, execute este comando via SSH como root; a VPN será desconectada durante a instalação.",
+  "upgrade": "O aplicativo se atualiza sozinho. Ele baixa cada nova versão quando há espaço no roteador e a instala enquanto a VPN estiver desconectada ou quando você clicar em <b>Instalar</b> na página dele. Suas configurações e a senha do dispositivo permanecem no roteador. Para atualizar imediatamente, execute este comando via SSH como root; a VPN será desconectada durante a instalação.",
   "gateway_off": "Para restaurar a conexão de internet padrão da rede sem remover o aplicativo, execute este comando. Execute-o novamente trocando off por on para redirecionar o tráfego da rede pela VPN.",
   "remove": "Para remover o aplicativo, aplique ou reverta alterações pendentes de firewall ou DHCP no LuCI e execute este comando via SSH como root. Ele restaura a internet comum da rede primeiro.",
   "platform": "OpenWrt",

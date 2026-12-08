@@ -13,7 +13,7 @@
   "password_title": "Restablecer una contraseña de dispositivo olvidada",
   "password": "Ejecuta este comando a través de SSH como root. Vuelve a abrir la aplicación en tu navegador y crea una nueva contraseña para el dispositivo.",
   "package_title": "Actualizar o desinstalar el paquete",
-  "upgrade": "La aplicación se actualiza sola. Descarga cada nueva versión si el router tiene espacio disponible y la instala cuando la VPN se desconecta o al seleccionar <b>Instalar</b> en su página. Tus ajustes y la contraseña del dispositivo se conservan en el router. Para actualizar de inmediato, ejecuta este comando por SSH como root; la VPN se desconectará durante la instalación.",
+  "upgrade": "La aplicación se actualiza sola. Descarga cada nueva versión cuando el router tiene espacio disponible y la instala mientras la VPN está desconectada, o al pulsar <b>Instalar</b> en su página. La configuración y la contraseña del dispositivo se mantienen en el router. Para actualizar de inmediato, ejecuta este comando por SSH como root; la VPN se desconectará durante la instalación.",
   "gateway_off": "Para restaurar la conexión a internet habitual en tu red sin desinstalar la aplicación, ejecuta esto. Vuelve a ejecutarlo sustituyendo off por on para redirigir de nuevo el tráfico a través de la VPN.",
   "remove": "Para desinstalar la aplicación, aplica o revierte cualquier cambio pendiente de cortafuegos o DHCP en LuCI y luego ejecuta este comando por SSH como root. Primero se restaurará la conexión a internet habitual en tu red.",
   "platform": "OpenWrt",

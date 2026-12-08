@@ -13,7 +13,7 @@
   "password_title": "Réinitialiser un mot de passe d'appareil oublié",
   "password": "Exécutez cette commande via SSH en tant que root. Rouvrez l'application dans votre navigateur pour définir un nouveau mot de passe d'appareil.",
   "package_title": "Mettre à jour ou désinstaller le paquet",
-  "upgrade": "L'application se met à jour automatiquement. Elle télécharge chaque nouvelle version lorsque le routeur dispose d'assez d'espace et l'installe quand le VPN est déconnecté, ou lorsque vous sélectionnez <b>Installer</b> sur sa page. Vos paramètres et le mot de passe d'appareil restent enregistrés sur le routeur. Pour effectuer la mise à jour immédiatement, exécutez cette commande en SSH en tant que root ; le VPN se déconnectera pendant l'installation.",
+  "upgrade": "L'application se met à jour automatiquement. Elle télécharge chaque nouvelle version dès que le routeur a assez d'espace, puis l'installe lorsque le VPN est déconnecté ou lorsque vous cliquez sur <b>Installer</b> sur sa page. Vos paramètres et le mot de passe de l'appareil restent enregistrés sur le routeur. Pour effectuer la mise à jour immédiatement, exécutez cette commande en SSH en tant que root ; le VPN se déconnectera pendant l'installation.",
   "gateway_off": "Pour rétablir l'accès Internet standard de votre réseau sans supprimer l'application, exécutez ceci. Exécutez-le à nouveau en remplaçant off par on pour faire transiter à nouveau le trafic réseau par le VPN.",
   "remove": "Pour supprimer l'application, appliquez ou annulez d'abord les modifications LuCI en attente pour le pare-feu ou le DHCP, puis exécutez cette commande en SSH en tant que root. Elle rétablit immédiatement l'accès Internet standard de votre réseau.",
   "platform": "OpenWrt",
