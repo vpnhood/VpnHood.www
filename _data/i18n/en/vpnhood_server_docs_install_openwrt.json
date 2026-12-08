@@ -20,5 +20,20 @@
   "home_network": "While you are connected, you reach the devices on your router's network and the router's own page, as you would at home. To keep the server's users to the internet, set <code>IncludeLocalNetwork</code> to <code>false</code> under <code>NetFilter</code> in the server's settings, then run <code>/etc/init.d/VpnHoodServer restart</code>.",
   "updates_title": "Updates",
   "updates_desc": "The server updates itself to each new release. Twice a day it checks for one and installs it when the router has room for it, which restarts the server. To update at once, run <code>/opt/vpnhood-server/vhupdate</code>.",
-  "updates_off": "To turn automatic updates off, run <code>touch /opt/vpnhood-server/update.off</code>. Delete that file to turn them on again. Updates keep your choice."
+  "updates_off": "To turn automatic updates off, run <code>touch /opt/vpnhood-server/update.off</code>. Delete that file to turn them on again. Updates keep your choice.",
+  "home_use": "From a café, a hotel or a trip, connect to it from your phone or laptop: you reach the devices on your home or office network, such as shared files, cameras and printers, as if you were there, and the Wi-Fi you are on sees only an encrypted tunnel.",
+  "home_reach": "Your router needs a public IP address that the internet can reach. If it sits behind your provider's modem, forward the server's port on the modem to the router. <b>A shared address does not work:</b> some providers put many customers behind one public address, often called CGNAT, and connections from outside never reach your router; ask your provider for a public address of your own. If your address changes from time to time, <a href=\"/vpnhood-manager/docs/dynamic-ip/\">VpnHood! MANAGER follows it</a>.",
+  "diagram_title": "Reach your home or office network from anywhere",
+  "diagram_desc": "Away from home, your phone or laptop connects through an encrypted tunnel over the internet to VpnHood! SERVER on your OpenWrt router, and reaches the shared files, cameras and printer on the router's network as if you were there.",
+  "diagram_away": "You, away",
+  "diagram_away_sub": "At a café, a hotel or on a trip",
+  "diagram_tunnel": "Encrypted tunnel",
+  "diagram_tunnel_sub": "over the internet",
+  "diagram_network": "Your home or office",
+  "diagram_router": "Your OpenWrt router",
+  "diagram_router_sub": "VpnHood! SERVER",
+  "diagram_files": "Files",
+  "diagram_cameras": "Cameras",
+  "diagram_printer": "Printer",
+  "diagram_caption": "Reach them as if you were there"
 }

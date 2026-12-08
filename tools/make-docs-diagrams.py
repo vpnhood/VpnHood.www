@@ -1968,6 +1968,80 @@ def openwrt_network() -> None:
     render("openwrt-network-tall", *OPENWRT, W, H, "vhOpenWrtNetworkTall", parts)
 
 
+# ===========================================================================
+# openwrt-server-home - away from home, you reach your home or office network through the router's server
+# ===========================================================================
+OPENWRT_SERVER = ("vpnhood_server_docs_install_openwrt", "vh_owserver_en")
+
+
+def folder(cx, cy):
+    """Shared files: a folder with its tab - about 64 x 46."""
+    x, y = cx - 32, cy - 23
+    d = ("M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f Z"
+         % (j(x), j(y + 46), j(x), j(y), j(x + 22), j(y), j(x + 28), j(y + 8), j(x + 64), j(y + 8),
+            j(x + 64), j(y + 46), j(x), j(y + 46)))
+    return ('<path d="%s" fill="none" stroke="%s" stroke-width="3.2" stroke-linejoin="round"/>' % (d, CHALK) +
+            line(x, y + 16, x + 64, y + 16, CHALK_DIM, 2.2))
+
+
+def camera(cx, cy):
+    """A security camera on its wall bracket, its lens and its light - about 66 x 50."""
+    return (box(cx - 24, cy - 22, 44, 24, CHALK, 3.2) + box(cx + 20, cy - 17, 10, 14, CHALK, 2.8) +
+            dot(cx - 13, cy - 10, 3.4, CORAL) + line(cx - 4, cy + 2, cx - 14, cy + 20, CHALK, 3.0) +
+            line(cx - 30, cy + 20, cx + 2, cy + 20, CHALK, 3.0))
+
+
+def printer(cx, cy):
+    """A printer: the paper going in at the top, its body, and a printed page coming out - about 64 x 64."""
+    return (box(cx - 18, cy - 30, 36, 18, CHALK_DIM, 2.4) + box(cx - 32, cy - 12, 64, 28, CHALK, 3.2) +
+            dot(cx + 22, cy - 2, 3.4, MINT) + box(cx - 18, cy + 10, 36, 22, CHALK, 2.6) +
+            line(cx - 10, cy + 20, cx + 10, cy + 20, CHALK_DIM, 2.0) +
+            line(cx - 10, cy + 26, cx + 6, cy + 26, CHALK_DIM, 2.0))
+
+
+def openwrt_server_home() -> None:
+    T, _ = strings(OPENWRT_SERVER[1])
+    things = ((folder, "diagram_files"), (camera, "diagram_cameras"), (printer, "diagram_printer"))
+
+    # --- left to right: you away, the tunnel into your home or office, the router, its network ------
+    seed(73)
+    W, H = 1000, 500
+    XY, XR, XT, Y = 140, 566, 806, 240
+    rl, rr = XR - ROUTER_W / 2, XR + ROUTER_W / 2
+    parts = [txt(XY, Y - 84, T("diagram_away"), 21), phone(XY - 40, Y), laptop(XY + 38, Y + 10),
+             txt(XY, Y + 80, T("diagram_away_sub"), 15, CHALK_DIM)]
+    parts += [box(450, 60, 526, 380, CHALK_DIM, 2.4, "12 10"), txt(474, 100, T("diagram_network"), 21, CHALK, "start")]
+    a, d = XY + 100, rl - 14
+    m = (a + 450) / 2 - 4
+    parts += [tunnel(a, Y, d, Y), txt(m, Y - 26, T("diagram_tunnel"), 18, MINT),
+              txt(m, Y + 40, T("diagram_tunnel_sub"), 15, CHALK_DIM), router(XR, Y),
+              txt(XR, Y + 76, T("diagram_router"), 20), txt(XR, Y + 100, T("diagram_router_sub"), 15, CHALK_DIM)]
+    for n, (draw, key) in enumerate(things):
+        ty = Y + (n - 1) * 104
+        parts += [arrow(rr + 14, Y + (n - 1) * 14, XT - 48, ty, VIOLET, 2.8), draw(XT, ty),
+                  txt(XT + 46, ty + 7, T(key), 17, CHALK, "start")]
+    parts.append(txt(W / 2, H - 26, T("diagram_caption"), 20, AMBER))
+    render("openwrt-server-home", *OPENWRT_SERVER, W, H, "vhOpenWrtServerHome", parts)
+
+    # --- top to bottom: you away, down the tunnel into your home or office, its network in a row -----
+    seed(73)
+    W, H = 560, 900
+    XR, YY, YR, YT = 280, 128, 456, 700
+    parts = [txt(XR, 44, T("diagram_away"), 20), phone(XR - 48, YY), laptop(XR + 46, YY + 10),
+             txt(XR, YY + 84, T("diagram_away_sub"), 15, CHALK_DIM)]
+    parts += [box(24, 330, 512, 500, CHALK_DIM, 2.4, "12 10"), txt(XR, 806, T("diagram_network"), 19)]
+    top = YR - ROUTER_H / 2 - 44
+    parts += [tunnel(XR, YY + 110, XR, top), txt(XR + 26, 286, T("diagram_tunnel"), 17, MINT, "start"),
+              txt(XR + 26, 308, T("diagram_tunnel_sub"), 14, CHALK_DIM, "start"), router(XR, YR),
+              txt(XR, YR + 64, T("diagram_router"), 19), txt(XR, YR + 88, T("diagram_router_sub"), 14, CHALK_DIM)]
+    for n, (draw, key) in enumerate(things):
+        tx = XR + (n - 1) * 150
+        parts += [arrow(XR + (n - 1) * 20, YR + 104, tx, YT - 48, VIOLET, 2.8), draw(tx, YT),
+                  txt(tx, YT + 66, T(key), 17)]
+    parts.append(txt(W / 2, H - 28, T("diagram_caption"), 18, AMBER))
+    render("openwrt-server-home-tall", *OPENWRT_SERVER, W, H, "vhOpenWrtServerHomeTall", parts)
+
+
 if __name__ == "__main__":
     server_two_ips()
     reverse_proxy()
@@ -1983,6 +2057,7 @@ if __name__ == "__main__":
     dynamic_ip_urls()
     cloak_mode()
     openwrt_network()
+    openwrt_server_home()
     block_quic()
     farm_token_key()
     farm_token_new()

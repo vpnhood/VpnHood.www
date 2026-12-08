@@ -20,5 +20,20 @@
   "home_network": "Bağlıyken yönlendiricinizin ağındaki cihazlara ve yönlendiricinin kendi sayfasına, evdeymiş gibi erişirsiniz. Sunucunun kullanıcılarını yalnızca internetle sınırlamak için sunucu ayarlarında <code>NetFilter</code> altında <code>IncludeLocalNetwork</code> değerini <code>false</code> yapın, ardından <code>/etc/init.d/VpnHoodServer restart</code> komutunu çalıştırın.",
   "updates_title": "Güncellemeler",
   "updates_desc": "Sunucu her yeni sürüme kendini günceller. Günde iki kez yeni sürüm olup olmadığına bakar ve yönlendiricide yeterli yer varsa onu kurar; bu sırada sunucu yeniden başlar. Hemen güncellemek için <code>/opt/vpnhood-server/vhupdate</code> komutunu çalıştırın.",
-  "updates_off": "Otomatik güncellemeleri kapatmak için <code>touch /opt/vpnhood-server/update.off</code> komutunu çalıştırın. Yeniden açmak için bu dosyayı silin. Güncellemeler seçiminizi korur."
+  "updates_off": "Otomatik güncellemeleri kapatmak için <code>touch /opt/vpnhood-server/update.off</code> komutunu çalıştırın. Yeniden açmak için bu dosyayı silin. Güncellemeler seçiminizi korur.",
+  "home_use": "Bir kafede, otelde ya da seyahatteyken telefonunuzdan veya dizüstü bilgisayarınızdan sunucunuza bağlanın: evinizin ya da ofisinizin ağındaki paylaşılan dosyalar, kameralar ve yazıcılar gibi cihazlara oradaymış gibi erişirsiniz; bağlı olduğunuz Wi-Fi ise yalnızca şifreli bir tünel görür.",
+  "home_reach": "Yönlendiricinizin internetten erişilebilen bir genel IP adresine ihtiyacı var. Yönlendiriciniz sağlayıcınızın modeminin arkasındaysa, modemde sunucunun portunu yönlendiricinize iletin (port yönlendirme). <b>Paylaşılan adres işe yaramaz:</b> bazı sağlayıcılar birçok müşteriyi tek bir genel adresin arkasına koyar (buna genellikle CGNAT denir) ve dışarıdan gelen bağlantılar yönlendiricinize hiç ulaşmaz; sağlayıcınızdan size özel bir genel adres isteyin. Adresiniz zaman zaman değişiyorsa <a href=\"/vpnhood-manager/docs/dynamic-ip/\">VpnHood! MANAGER onu takip eder</a>.",
+  "diagram_title": "Ev veya ofis ağınıza her yerden erişin",
+  "diagram_desc": "Evden uzaktayken telefonunuz veya dizüstü bilgisayarınız, internet üzerinden şifreli bir tünelle OpenWrt yönlendiricinizdeki VpnHood! SERVER'a bağlanır ve yönlendiricinin ağındaki paylaşılan dosyalara, kameralara ve yazıcıya oradaymış gibi erişir.",
+  "diagram_away": "Siz, dışarıda",
+  "diagram_away_sub": "Kafede, otelde ya da seyahatte",
+  "diagram_tunnel": "Şifreli tünel",
+  "diagram_tunnel_sub": "internet üzerinden",
+  "diagram_network": "Eviniz veya ofisiniz",
+  "diagram_router": "OpenWrt yönlendiriciniz",
+  "diagram_router_sub": "VpnHood! SERVER",
+  "diagram_files": "Dosyalar",
+  "diagram_cameras": "Kameralar",
+  "diagram_printer": "Yazıcı",
+  "diagram_caption": "Oradaymış gibi erişin"
 }

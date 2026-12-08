@@ -11,6 +11,14 @@ extra_css:
 {% capture vh_article %}
 <h1>{{ t.title }}</h1>
 <p class="lead">{{ t.lead }}</p>
+<p>{{ t.home_use }}</p>
+<figure class="vh-topology vh-topology-wide d-none d-md-block">
+  {% include diagrams/openwrt-server-home.svg %}
+</figure>
+<figure class="vh-topology d-md-none">
+  {% include diagrams/openwrt-server-home-tall.svg %}
+</figure>
+<p>{% include copy.html s=t.home_reach %}</p>
 {% include docs-managed.html href="/vpnhood-manager/docs/add-server/#openwrt" %}
 <h2 id="install">{{ t.install_title }}</h2>
 <p>{{ t.requirements }}</p>

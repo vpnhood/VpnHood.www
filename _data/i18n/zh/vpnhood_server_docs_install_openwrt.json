@@ -20,5 +20,20 @@
   "home_network": "连接期间，您可以像在家一样访问路由器网络中的设备以及路由器自身的管理页面。如需让服务器的用户只能访问互联网，请在服务器配置的 <code>NetFilter</code> 中将 <code>IncludeLocalNetwork</code> 设为 <code>false</code>，然后运行 <code>/etc/init.d/VpnHoodServer restart</code>。",
   "updates_title": "更新",
   "updates_desc": "服务器会自动更新到每个新版本。它每天检查两次新版本，并在路由器空间足够时进行安装，安装时服务器会重启。如需立即更新，请运行 <code>/opt/vpnhood-server/vhupdate</code>。",
-  "updates_off": "如需关闭自动更新，请运行 <code>touch /opt/vpnhood-server/update.off</code>。删除该文件即可重新开启。更新会保留您的选择。"
+  "updates_off": "如需关闭自动更新，请运行 <code>touch /opt/vpnhood-server/update.off</code>。删除该文件即可重新开启。更新会保留您的选择。",
+  "home_use": "无论在咖啡馆、酒店还是旅途中，都可以用手机或笔记本电脑连接您的服务器：您可以像在现场一样访问家中或办公室网络里的设备，例如共享文件、摄像头和打印机，而您所连接的 Wi-Fi 只能看到一条加密隧道。",
+  "home_reach": "您的路由器需要一个能从互联网访问的公网 IP 地址。如果路由器位于运营商的光猫之后，请在光猫上将服务器的端口转发到路由器。<b>共享地址无法使用：</b>有些运营商让许多客户共用一个公网地址（通常称为 CGNAT），外部连接永远到不了您的路由器；请向运营商申请独立的公网地址。如果您的地址不时变化，<a href=\"/vpnhood-manager/docs/dynamic-ip/\">VpnHood! MANAGER 会自动跟踪</a>。",
+  "diagram_title": "随时随地访问家中或办公室网络",
+  "diagram_desc": "出门在外时，您的手机或笔记本电脑通过互联网上的加密隧道连接到您 OpenWrt 路由器上的 VpnHood! SERVER，并像在现场一样访问路由器网络中的共享文件、摄像头和打印机。",
+  "diagram_away": "外出的您",
+  "diagram_away_sub": "在咖啡馆、酒店或旅途中",
+  "diagram_tunnel": "加密隧道",
+  "diagram_tunnel_sub": "经由互联网",
+  "diagram_network": "您的家或办公室",
+  "diagram_router": "您的 OpenWrt 路由器",
+  "diagram_router_sub": "VpnHood! SERVER",
+  "diagram_files": "文件",
+  "diagram_cameras": "摄像头",
+  "diagram_printer": "打印机",
+  "diagram_caption": "像在现场一样访问它们"
 }

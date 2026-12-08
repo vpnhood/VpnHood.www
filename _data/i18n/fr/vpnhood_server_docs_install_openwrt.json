@@ -20,5 +20,20 @@
   "home_network": "Tant que vous êtes connecté, vous accédez aux appareils du réseau de votre routeur et à l'interface web du routeur lui-même, comme chez vous. Pour limiter les utilisateurs du serveur à Internet, réglez <code>IncludeLocalNetwork</code> sur <code>false</code> dans <code>NetFilter</code> dans la configuration du serveur, puis exécutez <code>/etc/init.d/VpnHoodServer restart</code>.",
   "updates_title": "Mises à jour",
   "updates_desc": "Le serveur se met à jour tout seul à chaque nouvelle version. Deux fois par jour, il en recherche une et l'installe lorsque le routeur dispose de la place nécessaire, ce qui redémarre le serveur. Pour mettre à jour tout de suite, exécutez <code>/opt/vpnhood-server/vhupdate</code>.",
-  "updates_off": "Pour désactiver les mises à jour automatiques, exécutez <code>touch /opt/vpnhood-server/update.off</code>. Supprimez ce fichier pour les réactiver. Les mises à jour conservent votre choix."
+  "updates_off": "Pour désactiver les mises à jour automatiques, exécutez <code>touch /opt/vpnhood-server/update.off</code>. Supprimez ce fichier pour les réactiver. Les mises à jour conservent votre choix.",
+  "home_use": "Depuis un café, un hôtel ou en voyage, connectez-vous à votre serveur depuis votre téléphone ou votre ordinateur portable : vous accédez aux appareils du réseau de votre domicile ou de votre bureau, comme les fichiers partagés, les caméras et les imprimantes, comme si vous y étiez, et le Wi-Fi auquel vous êtes connecté ne voit qu'un tunnel chiffré.",
+  "home_reach": "Votre routeur a besoin d'une adresse IP publique joignable depuis Internet. S'il se trouve derrière le modem de votre fournisseur, redirigez le port du serveur du modem vers le routeur. <b>Une adresse partagée ne fonctionne pas :</b> certains fournisseurs placent de nombreux clients derrière une seule adresse publique, ce qu'on appelle souvent CGNAT, et les connexions venues de l'extérieur n'atteignent jamais votre routeur ; demandez à votre fournisseur une adresse publique dédiée. Si votre adresse change de temps en temps, <a href=\"/vpnhood-manager/docs/dynamic-ip/\">VpnHood! MANAGER la suit</a>.",
+  "diagram_title": "Accédez au réseau de votre domicile ou de votre bureau où que vous soyez",
+  "diagram_desc": "Loin de chez vous, votre téléphone ou votre ordinateur portable se connecte par un tunnel chiffré sur Internet à VpnHood! SERVER sur votre routeur OpenWrt, et accède aux fichiers partagés, aux caméras et à l'imprimante du réseau du routeur comme si vous y étiez.",
+  "diagram_away": "Vous, à distance",
+  "diagram_away_sub": "Au café, à l'hôtel, en voyage",
+  "diagram_tunnel": "Tunnel chiffré",
+  "diagram_tunnel_sub": "via Internet",
+  "diagram_network": "Votre domicile ou bureau",
+  "diagram_router": "Votre routeur OpenWrt",
+  "diagram_router_sub": "VpnHood! SERVER",
+  "diagram_files": "Fichiers",
+  "diagram_cameras": "Caméras",
+  "diagram_printer": "Imprimante",
+  "diagram_caption": "Accessibles comme si vous y étiez"
 }

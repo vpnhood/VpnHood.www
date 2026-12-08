@@ -20,5 +20,20 @@
   "home_network": "Mentre sei connesso, raggiungi i dispositivi della rete del tuo router e l'interfaccia web del router stesso, come se fossi a casa. Per limitare gli utenti del server a Internet, imposta <code>IncludeLocalNetwork</code> su <code>false</code> in <code>NetFilter</code> nelle impostazioni del server, poi esegui <code>/etc/init.d/VpnHoodServer restart</code>.",
   "updates_title": "Aggiornamenti",
   "updates_desc": "Il server si aggiorna da solo a ogni nuova versione. Due volte al giorno ne cerca una e la installa quando il router ha spazio a sufficienza, riavviando il server. Per aggiornare subito, esegui <code>/opt/vpnhood-server/vhupdate</code>.",
-  "updates_off": "Per disattivare gli aggiornamenti automatici, esegui <code>touch /opt/vpnhood-server/update.off</code>. Elimina quel file per riattivarli. Gli aggiornamenti mantengono la tua scelta."
+  "updates_off": "Per disattivare gli aggiornamenti automatici, esegui <code>touch /opt/vpnhood-server/update.off</code>. Elimina quel file per riattivarli. Gli aggiornamenti mantengono la tua scelta.",
+  "home_use": "Da un bar, da un hotel o in viaggio, connettiti al tuo server dallo smartphone o dal portatile: raggiungi i dispositivi della rete di casa o dell'ufficio, come file condivisi, telecamere e stampanti, come se fossi lì, e il Wi-Fi a cui sei connesso vede solo un tunnel cifrato.",
+  "home_reach": "Il tuo router ha bisogno di un indirizzo IP pubblico raggiungibile da Internet. Se si trova dietro il modem del tuo provider, inoltra la porta del server dal modem al router. <b>Un indirizzo condiviso non funziona:</b> alcuni provider mettono molti clienti dietro un solo indirizzo pubblico, spesso chiamato CGNAT, e le connessioni dall'esterno non raggiungono mai il tuo router; chiedi al provider un indirizzo pubblico dedicato. Se il tuo indirizzo cambia di tanto in tanto, <a href=\"/vpnhood-manager/docs/dynamic-ip/\">VpnHood! MANAGER lo segue</a>.",
+  "diagram_title": "Raggiungi la rete di casa o dell'ufficio ovunque tu sia",
+  "diagram_desc": "Lontano da casa, lo smartphone o il portatile si connette tramite un tunnel cifrato su Internet a VpnHood! SERVER sul tuo router OpenWrt e raggiunge i file condivisi, le telecamere e la stampante della rete del router come se fossi lì.",
+  "diagram_away": "Tu, fuori casa",
+  "diagram_away_sub": "Al bar, in hotel o in viaggio",
+  "diagram_tunnel": "Tunnel cifrato",
+  "diagram_tunnel_sub": "via Internet",
+  "diagram_network": "Casa o ufficio",
+  "diagram_router": "Il tuo router OpenWrt",
+  "diagram_router_sub": "VpnHood! SERVER",
+  "diagram_files": "File",
+  "diagram_cameras": "Telecamere",
+  "diagram_printer": "Stampante",
+  "diagram_caption": "Raggiungili come se fossi lì"
 }
