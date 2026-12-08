@@ -15,7 +15,7 @@
   "package_title": "Aggiorna o rimuovi il pacchetto",
   "upgrade": "L'app si aggiorna automaticamente. Scarica ogni nuova versione quando c'è spazio disponibile sul router e la installa quando la VPN è disconnessa, oppure selezionando <b>Installa</b> sulla sua pagina. Le tue impostazioni e la password del dispositivo rimarranno salvate sul router. Per aggiornare subito, esegui questo comando via SSH come root; la VPN si disconnetterà durante l'installazione.",
   "gateway_off": "Per ripristinare la normale connessione internet sulla tua rete senza rimuovere l'app, esegui questo comando. Eseguilo di nuovo sostituendo off con on per instradare nuovamente il traffico di rete attraverso la VPN.",
-  "remove": "Per rimuovere l'app, applica o annulla le modifiche in sospeso a DHCP o firewall in LuCI, quindi esegui questo comando via SSH come root. La normale connessione internet verrà ripristinata subito, e le tue impostazioni resteranno salvate sul router per un'eventuale reinstallazione.",
+  "remove": "Per rimuovere l'app, applica o annulla le modifiche in sospeso a DHCP o firewall in LuCI, quindi esegui questo comando via SSH come root. La normale connessione internet verrà ripristinata subito.",
   "platform": "OpenWrt",
   "card_routers": "Per router x86-64 e ARM64 supportati.",
   "card_memory": "OpenWrt 25.12 e almeno 512 MB di RAM.",

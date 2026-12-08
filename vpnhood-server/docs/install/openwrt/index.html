@@ -34,6 +34,13 @@ vhserver gen -name OpenWrt{% endcapture %}
 <h2 id="updates">{{ t.updates_title }}</h2>
 <p>{% include copy.html s=t.updates_desc %}</p>
 <p>{% include copy.html s=t.updates_off %}</p>
+{% comment %}The Linux page's Uninstall words: the router's uninstaller does the same, its storage elsewhere{% endcomment %}
+{% assign tl = site.data.i18n[vh_lang].vpnhood_server_docs_install_linux | default: site.data.i18n.en.vpnhood_server_docs_install_linux %}
+<h2 id="uninstall">{{ tl.uninstall_title }}</h2>
+{% assign openwrt_uninstall_run = tl.uninstall_run | replace: '[server_storage]', '[openwrt_server_storage]' %}
+<p>{% include copy.html s=openwrt_uninstall_run %}</p>
+{% include terminal.html cmd='/opt/vpnhood-server/vhuninstall'
+  caption2=tl.uninstall_caption_purge cmd2='/opt/vpnhood-server/vhuninstall -purge' %}
 {% endcapture %}
 {% include docs.html article=vh_article %}
 {% include footer.html %}

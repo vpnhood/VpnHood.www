@@ -15,7 +15,7 @@
   "package_title": "Actualizar o desinstalar el paquete",
   "upgrade": "La aplicación se actualiza sola. Descarga cada nueva versión si el router tiene espacio disponible y la instala cuando la VPN se desconecta o al seleccionar <b>Instalar</b> en su página. Tus ajustes y la contraseña del dispositivo se conservan en el router. Para actualizar de inmediato, ejecuta este comando por SSH como root; la VPN se desconectará durante la instalación.",
   "gateway_off": "Para restaurar la conexión a internet habitual en tu red sin desinstalar la aplicación, ejecuta esto. Vuelve a ejecutarlo sustituyendo off por on para redirigir de nuevo el tráfico a través de la VPN.",
-  "remove": "Para desinstalar la aplicación, aplica o revierte cualquier cambio pendiente de cortafuegos o DHCP en LuCI y luego ejecuta este comando por SSH como root. Primero se restaurará la conexión a internet habitual en tu red; tus ajustes se mantendrán en el router por si decides reinstalarla.",
+  "remove": "Para desinstalar la aplicación, aplica o revierte cualquier cambio pendiente de cortafuegos o DHCP en LuCI y luego ejecuta este comando por SSH como root. Primero se restaurará la conexión a internet habitual en tu red.",
   "platform": "OpenWrt",
   "card_routers": "Para routers x86-64 y ARM64 compatibles.",
   "card_memory": "OpenWrt 25.12 y al menos 512 MB de RAM.",

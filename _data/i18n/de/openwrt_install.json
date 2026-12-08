@@ -15,7 +15,7 @@
   "package_title": "Paket aktualisieren oder entfernen",
   "upgrade": "Die App aktualisiert sich automatisch. Sobald genügend Speicherplatz auf dem Router vorhanden ist, wird jede neue Version heruntergeladen und installiert, wenn das VPN getrennt ist oder sobald Sie auf der Seite <b>Installieren</b> wählen. Ihre Einstellungen und das Gerätepasswort bleiben auf dem Router erhalten. Um das Update sofort durchzuführen, führen Sie diesen Befehl über SSH als root aus; die VPN-Verbindung wird während der Installation getrennt.",
   "gateway_off": "Um Ihrem Netzwerk wieder den regulären Internetzugang zuzuweisen, ohne die App zu entfernen, führen Sie dies aus. Ersetzen Sie „off“ durch „on“ und führen Sie den Befehl erneut aus, um den Datenverkehr wieder über das VPN zu leiten.",
-  "remove": "Um die App zu entfernen, wenden Sie ausstehende LuCI-Firewall- oder DHCP-Änderungen an oder setzen Sie diese zurück. Führen Sie diesen Befehl anschließend über SSH als root aus. Ihr Netzwerk erhält dabei zuerst den regulären Internetzugang zurück; Ihre Einstellungen bleiben für eine spätere Neuinstallation auf dem Router gespeichert.",
+  "remove": "Um die App zu entfernen, wenden Sie ausstehende LuCI-Firewall- oder DHCP-Änderungen an oder setzen Sie diese zurück. Führen Sie diesen Befehl anschließend über SSH als root aus. Ihr Netzwerk erhält dabei zuerst den regulären Internetzugang zurück.",
   "platform": "OpenWrt",
   "card_routers": "Für x86-64- und unterstützte ARM64-Router.",
   "card_memory": "OpenWrt 25.12 und mindestens 512 MB RAM.",

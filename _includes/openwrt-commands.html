@@ -60,5 +60,8 @@
 {% capture openwrt_update_cmd %}{{ include.command }} update{% endcapture %}
 {% include terminal.html cmd=openwrt_update_cmd %}
 <p>{{ openwrt.remove }}</p>
-{% capture openwrt_remove_cmd %}apk del {{ include.package_id }}{% endcapture %}
+{% capture openwrt_remove_cmd %}/opt/{{ include.package_id }}/vhuninstall{% endcapture %}
 {% include terminal.html cmd=openwrt_remove_cmd %}
+{% assign openwrt_la = site.data.i18n[vh_lang].linux_app | default: site.data.i18n.en.linux_app %}
+{% capture openwrt_purge %}{% include copy.html s=openwrt_la.uninstall_purge %}{% endcapture %}
+<p>{{ openwrt_purge | replace: '[folder]', include.package_id }}</p>

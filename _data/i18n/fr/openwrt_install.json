@@ -15,7 +15,7 @@
   "package_title": "Mettre à jour ou désinstaller le paquet",
   "upgrade": "L'application se met à jour automatiquement. Elle télécharge chaque nouvelle version lorsque le routeur dispose d'assez d'espace et l'installe quand le VPN est déconnecté, ou lorsque vous sélectionnez <b>Installer</b> sur sa page. Vos paramètres et le mot de passe d'appareil restent enregistrés sur le routeur. Pour effectuer la mise à jour immédiatement, exécutez cette commande en SSH en tant que root ; le VPN se déconnectera pendant l'installation.",
   "gateway_off": "Pour rétablir l'accès Internet standard de votre réseau sans supprimer l'application, exécutez ceci. Exécutez-le à nouveau en remplaçant off par on pour faire transiter à nouveau le trafic réseau par le VPN.",
-  "remove": "Pour supprimer l'application, appliquez ou annulez d'abord les modifications LuCI en attente pour le pare-feu ou le DHCP, puis exécutez cette commande en SSH en tant que root. Elle rétablit immédiatement l'accès Internet standard de votre réseau, et vos paramètres sont conservés sur le routeur en cas de réinstallation.",
+  "remove": "Pour supprimer l'application, appliquez ou annulez d'abord les modifications LuCI en attente pour le pare-feu ou le DHCP, puis exécutez cette commande en SSH en tant que root. Elle rétablit immédiatement l'accès Internet standard de votre réseau.",
   "platform": "OpenWrt",
   "card_routers": "Pour les routeurs x86-64 et ARM64 pris en charge.",
   "card_memory": "OpenWrt 25.12 et au moins 512 Mo de RAM.",

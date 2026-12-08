@@ -15,7 +15,7 @@
   "package_title": "Update or remove the package",
   "upgrade": "The app updates itself. It downloads each new version when the router has room for it, and installs it while the VPN is disconnected, or when you select <b>Install</b> on its page. Your settings and device password stay on the router. To update at once, run this command over SSH as root; the VPN disconnects while it installs.",
   "gateway_off": "To give your network its ordinary internet back without removing the app, run this. Run it again with on in place of off to send the network through the VPN again.",
-  "remove": "To remove the app, apply or revert any pending LuCI firewall or DHCP changes, then run this command over SSH as root. It gives your network its ordinary internet back first, and your settings stay on the router for reinstalling.",
+  "remove": "To remove the app, apply or revert any pending LuCI firewall or DHCP changes, then run this command over SSH as root. It gives your network its ordinary internet back first.",
   "platform": "OpenWrt",
   "card_routers": "For x86-64 and supported ARM64 routers.",
   "card_memory": "OpenWrt 25.12 and at least 512 MB of RAM.",
