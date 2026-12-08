@@ -143,3 +143,8 @@ sets:
   privacy:
     - vpn_see_traffic
     - server_log_sites
+  # The OpenWrt download pages, CLIENT's and CONNECT's: what a router's owner asks before installing, at the page's end,
+  # below the install, so the install itself reads short.
+  openwrt:
+    - openwrt_dns
+    - openwrt_interface
