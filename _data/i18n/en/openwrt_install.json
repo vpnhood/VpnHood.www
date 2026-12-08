@@ -13,7 +13,7 @@
   "password_title": "Reset a forgotten device password",
   "password": "Run this command over SSH as root. Open the app in your browser again and create a new device password.",
   "package_title": "Update or remove the package",
-  "upgrade": "The app updates itself. It downloads each new version when the router has room for it, and installs it while the VPN is disconnected, or when you select <b>Install</b> on its page. Your settings and device password stay on the router. To update at once, run this command over SSH as root; the VPN disconnects while it installs.",
+  "upgrade": "The app updates itself. Every night at about 4 a.m. by the router's clock, it downloads a new version when the router has room for it and installs it, even while the VPN is connected; the VPN then connects again, and your network waits for it meanwhile rather than using the internet without it. Set the router's time zone in LuCI under <b>System</b> → <b>System</b> so that 4 a.m. falls in your night. To stop this, turn off <b>Automatic Updates</b> in the app's settings. Your settings and device password stay on the router. To update at once, run this command over SSH as root; the VPN disconnects while it installs.",
   "gateway_off": "To give your network its ordinary internet back without removing the app, run this. Run it again with on in place of off to send the network through the VPN again.",
   "remove": "To remove the app, apply or revert any pending LuCI firewall or DHCP changes, then run this command over SSH as root. It gives your network its ordinary internet back first.",
   "platform": "OpenWrt",
