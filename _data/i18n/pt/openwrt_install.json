@@ -12,6 +12,8 @@
   "open_app": "Abra o endereço apresentado pela instalação num browser na sua rede local. Crie uma palavra-passe de dispositivo na primeira visita. Quando lhe for pedido numa visita seguinte, introduza esta palavra-passe e selecione <b>Continuar</b> para desbloquear os controlos da VPN no router.",
   "password_title": "Repor a palavra-passe esquecida do dispositivo",
   "password": "Execute este comando através de SSH como root. Abra novamente a app no seu browser e crie uma nova palavra-passe do dispositivo.",
+  "log_title": "O log da app",
+  "log": "Se algo não funcionar, execute este comando através de SSH como root para ver o log da app. Quando nos escrever sobre um problema, envie a sua saída com a mensagem. Acrescente <code>[opt_follow]</code> para continuar a ver as novas linhas à medida que chegam.",
   "package_title": "Atualizar ou remover o pacote",
   "upgrade": "A app atualiza-se automaticamente. Todas as noites, por volta das 4h pelo relógio do router, transfere uma nova versão quando o router tiver espaço livre e instala-a, mesmo com a VPN ligada; depois a VPN volta a ligar-se e, entretanto, a sua rede espera por ela em vez de usar a internet sem ela. Defina o fuso horário do router no LuCI, em <b>Sistema</b> → <b>Sistema</b>, para que as 4h calhem durante a sua noite. Para desativar, desligue <b>Atualizações automáticas</b> nas definições da app. As suas definições e a palavra-passe do dispositivo permanecem no router. Para atualizar logo, execute este comando via SSH como root; a VPN desliga-se durante a instalação.",
   "gateway_off": "Para restaurar a ligação habitual à internet na sua rede sem remover a app, execute isto. Execute novamente com on em vez de off para encaminhar o tráfego da rede pela VPN outra vez.",
@@ -26,5 +28,5 @@
   "automatic_next": "A instalação verifica o seu router, torna-o no gateway VPN e apresenta o endereço da sua página. Se for necessário alterar primeiro uma definição do router, como o flow offloading, será indicado o que mudar. A seguir, <a href=\"#connect\">ligue-se a partir do seu browser</a>.",
   "gateway_title": "O gateway VPN",
   "page_alt": "O ecrã inicial da app disponibilizado pelo router ao browser de um computador, no endereço do router",
-  "next_commands_desc": "A instalação a partir de um pacote transferido, o gateway VPN, a palavra-passe do dispositivo, as atualizações e a remoção."
+  "next_commands_desc": "A instalação a partir de um pacote transferido, o gateway VPN, a palavra-passe do dispositivo, o log da app, as atualizações e a remoção."
 }

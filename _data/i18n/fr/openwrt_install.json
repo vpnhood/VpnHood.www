@@ -12,6 +12,8 @@
   "open_app": "Ouvrez l'adresse affichée lors de l'installation dans un navigateur sur votre réseau local. Créez un mot de passe d'appareil lors de votre première visite. Lors des connexions suivantes, saisissez ce mot de passe et sélectionnez <b>Continuer</b> pour déverrouiller les contrôles VPN du routeur.",
   "password_title": "Réinitialiser un mot de passe d'appareil oublié",
   "password": "Exécutez cette commande via SSH en tant que root. Rouvrez l'application dans votre navigateur pour définir un nouveau mot de passe d'appareil.",
+  "log_title": "Le journal de l'application",
+  "log": "Si quelque chose ne fonctionne pas, exécutez cette commande via SSH en tant que root pour voir le journal de l'application. Lorsque vous nous écrivez au sujet d'un problème, joignez sa sortie à votre message. Ajoutez <code>[opt_follow]</code> pour continuer à afficher les nouvelles lignes au fur et à mesure.",
   "package_title": "Mettre à jour ou désinstaller le paquet",
   "upgrade": "L'application se met à jour automatiquement. Chaque nuit, vers 4 h à l'heure du routeur, elle télécharge une nouvelle version lorsque le routeur dispose d'assez d'espace et l'installe, même quand le VPN est connecté ; le VPN se reconnecte ensuite, et votre réseau l'attend entre-temps au lieu d'utiliser Internet sans lui. Réglez le fuseau horaire du routeur dans LuCI, sous <b>Système</b> → <b>Système</b>, pour que 4 h tombe pendant votre nuit. Pour arrêter cela, désactivez <b>Mises à jour automatiques</b> dans les paramètres de l'application. Vos paramètres et le mot de passe d'appareil restent enregistrés sur le routeur. Pour effectuer la mise à jour immédiatement, exécutez cette commande en SSH en tant que root ; le VPN se déconnectera pendant l'installation.",
   "gateway_off": "Pour rétablir l'accès Internet standard de votre réseau sans supprimer l'application, exécutez ceci. Exécutez-le à nouveau en remplaçant off par on pour faire transiter à nouveau le trafic réseau par le VPN.",
@@ -26,5 +28,5 @@
   "automatic_next": "L'installation vérifie votre routeur, le configure comme passerelle VPN et affiche l'adresse de son interface. Si un paramètre du routeur doit être ajusté au préalable (comme le flow offloading), les modifications requises sont indiquées. Ensuite, <a href=\"#connect\">connectez-vous depuis votre navigateur</a>.",
   "gateway_title": "La passerelle VPN",
   "page_alt": "Écran d'accueil de l'application affiché dans le navigateur d'un ordinateur, à l'adresse du routeur",
-  "next_commands_desc": "L'installation depuis un paquet téléchargé, la passerelle VPN, le mot de passe de l'appareil, les mises à jour et la désinstallation."
+  "next_commands_desc": "L'installation depuis un paquet téléchargé, la passerelle VPN, le mot de passe de l'appareil, le journal de l'application, les mises à jour et la désinstallation."
 }

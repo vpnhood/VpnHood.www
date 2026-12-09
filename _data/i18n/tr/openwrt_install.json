@@ -12,6 +12,8 @@
   "open_app": "Yerel ağınızdaki bir tarayıcıdan kurulumun ekrana yazdırdığı adresi açın. İlk girişte bir cihaz parolası belirleyin. Sonraki ziyaretlerde sorulduğunda bu parolayı girip <b>Devam Et</b>'i seçerek yönlendiricinin VPN kontrollerini açın.",
   "password_title": "Unutulan cihaz parolasını sıfırlayın",
   "password": "Bu komutu root olarak SSH üzerinden çalıştırın. Uygulamayı tarayıcınızda yeniden açın ve yeni bir cihaz parolası oluşturun.",
+  "log_title": "Uygulamanın günlüğü",
+  "log": "Bir şey çalışmıyorsa, uygulamanın günlüğünü görmek için bu komutu root olarak SSH üzerinden çalıştırın. Bize bir sorun hakkında yazarken çıktısını mesajınızla birlikte gönderin. Yeni satırları geldikçe göstermeye devam etmesi için <code>[opt_follow]</code> ekleyin.",
   "package_title": "Paketi güncelleyin veya kaldırın",
   "upgrade": "Uygulama otomatik güncellenir. Her gece yönlendiricinin saatine göre 04.00 civarında, yönlendiricide yer olduğunda yeni sürümü indirir ve VPN bağlıyken bile kurar; ardından VPN yeniden bağlanır ve bu sırada ağınız VPN olmadan internete çıkmak yerine onu bekler. 04.00'ün gecenize denk gelmesi için yönlendiricinin saat dilimini LuCI'de <b>Sistem</b> → <b>Sistem</b> altında ayarlayın. Bunu durdurmak için uygulamanın ayarlarında <b>Otomatik Güncellemeler</b>'i kapatın. Ayarlarınız ve cihaz parolanız yönlendiricide korunur. Hemen güncellemek için bu komutu SSH üzerinden root olarak çalıştırın; kurulum sırasında VPN bağlantısı kesilir.",
   "gateway_off": "Uygulamayı kaldırmadan ağınızı normal internet bağlantısına döndürmek için bu komutu çalıştırın. Ağ trafiğini tekrar VPN üzerinden yönlendirmek için komutu off yerine on yazarak yeniden çalıştırın.",
@@ -26,5 +28,5 @@
   "automatic_next": "Kurulum yönlendiricinizi denetler, onu VPN ağ geçidi yapar ve web sayfasının adresini ekrana yazdırır. Akış boşaltma gibi bir yönlendirici ayarının değişmesi gerekirse bunu belirtir. Sonrasında, <a href=\"#connect\">tarayıcınızdan bağlanın</a>.",
   "gateway_title": "VPN ağ geçidi",
   "page_alt": "Yönlendiricinin kendi adresinden bir bilgisayar tarayıcısına sunduğu uygulamanın ana ekranı",
-  "next_commands_desc": "İndirilen paketten kurulum, VPN ağ geçidi, cihaz parolası, güncellemeler ve kaldırma."
+  "next_commands_desc": "İndirilen paketten kurulum, VPN ağ geçidi, cihaz parolası, uygulamanın günlüğü, güncellemeler ve kaldırma."
 }

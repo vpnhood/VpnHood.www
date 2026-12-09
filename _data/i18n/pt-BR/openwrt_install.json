@@ -12,6 +12,8 @@
   "open_app": "Abra o endereço exibido pela instalação em um navegador na sua rede local. Crie uma senha de dispositivo no primeiro acesso. Em acessos futuros, digite essa senha e selecione <b>Continuar</b> para desbloquear os controles da VPN do roteador.",
   "password_title": "Redefinir uma senha esquecida do dispositivo",
   "password": "Execute este comando via SSH como root. Em seguida, abra o aplicativo novamente no navegador e configure uma nova senha para o dispositivo.",
+  "log_title": "O log do aplicativo",
+  "log": "Se algo não funcionar, execute este comando via SSH como root para ver o log do aplicativo. Quando você nos escrever sobre um problema, envie a saída junto com a mensagem. Adicione <code>[opt_follow]</code> para continuar vendo as novas linhas conforme elas chegam.",
   "package_title": "Atualizar ou remover o pacote",
   "upgrade": "O aplicativo se atualiza automaticamente. Toda noite, por volta das 4h pelo relógio do roteador, ele baixa uma nova versão quando o roteador tem espaço livre e a instala, mesmo com a VPN conectada; depois a VPN se reconecta, e enquanto isso sua rede espera por ela em vez de usar a internet sem ela. Ajuste o fuso horário do roteador no LuCI, em <b>Sistema</b> → <b>Sistema</b>, para que as 4h caiam durante a sua noite. Para desativar, desligue <b>Atualizações automáticas</b> nas configurações do aplicativo. Suas configurações e a senha do dispositivo permanecem salvas. Para atualizar imediatamente, execute este comando via SSH como root; a VPN será desconectada durante a instalação.",
   "gateway_off": "Para restaurar a conexão de internet padrão da rede sem remover o aplicativo, execute este comando. Execute-o novamente trocando off por on para redirecionar o tráfego da rede pela VPN.",
@@ -26,5 +28,5 @@
   "automatic_next": "A instalação verifica seu roteador, configura-o como gateway VPN e exibe o endereço da sua página. Se for necessário ajustar alguma configuração antes, como o descarregamento de fluxo, ela informará o que alterar. Em seguida, <a href=\"#connect\">conecte-se pelo navegador</a>.",
   "gateway_title": "O gateway VPN",
   "page_alt": "A tela inicial do aplicativo exibida pelo roteador no navegador de um computador, no endereço do roteador",
-  "next_commands_desc": "A instalação a partir de um pacote baixado, o gateway VPN, a senha do dispositivo, as atualizações e a remoção."
+  "next_commands_desc": "A instalação a partir de um pacote baixado, o gateway VPN, a senha do dispositivo, o log do aplicativo, as atualizações e a remoção."
 }

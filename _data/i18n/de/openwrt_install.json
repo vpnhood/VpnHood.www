@@ -12,6 +12,8 @@
   "open_app": "Öffnen Sie die bei der Installation angezeigte Adresse in einem Browser in Ihrem lokalen Netzwerk. Erstellen Sie beim ersten Aufruf ein Gerätepasswort. Wenn Sie später dazu aufgefordert werden, geben Sie dieses Passwort ein und wählen Sie <b>Weiter</b>, um die VPN-Einstellungen des Routers freizuschalten.",
   "password_title": "Vergessenes Gerätepasswort zurücksetzen",
   "password": "Führen Sie diesen Befehl über SSH als root aus. Öffnen Sie die App anschließend wieder in Ihrem Browser und legen Sie ein neues Gerätepasswort fest.",
+  "log_title": "Das Log der App",
+  "log": "Wenn etwas nicht funktioniert, führen Sie diesen Befehl über SSH als root aus, um das Log der App zu sehen. Wenn Sie uns wegen eines Problems schreiben, senden Sie seine Ausgabe mit Ihrer Nachricht. Mit <code>[opt_follow]</code> werden neue Zeilen fortlaufend angezeigt, sobald sie entstehen.",
   "package_title": "Paket aktualisieren oder entfernen",
   "upgrade": "Die App aktualisiert sich automatisch. Jede Nacht gegen 4 Uhr nach der Uhr des Routers lädt sie eine neue Version herunter, sofern auf dem Router genügend Speicherplatz vorhanden ist, und installiert sie, auch während das VPN verbunden ist; danach verbindet sich das VPN wieder, und Ihr Netzwerk wartet in der Zwischenzeit darauf, statt das Internet ohne VPN zu nutzen. Stellen Sie die Zeitzone des Routers in LuCI unter <b>System</b> → <b>System</b> ein, damit 4 Uhr in Ihre Nacht fällt. Um das abzuschalten, deaktivieren Sie <b>Automatische Updates</b> in den Einstellungen der App. Ihre Einstellungen und das Gerätepasswort bleiben auf dem Router erhalten. Um das Update sofort durchzuführen, führen Sie diesen Befehl über SSH als root aus; die VPN-Verbindung wird während der Installation getrennt.",
   "gateway_off": "Um Ihrem Netzwerk wieder den regulären Internetzugang zuzuweisen, ohne die App zu entfernen, führen Sie dies aus. Ersetzen Sie „off“ durch „on“ und führen Sie den Befehl erneut aus, um den Datenverkehr wieder über das VPN zu leiten.",
@@ -26,5 +28,5 @@
   "automatic_next": "Die Installation prüft Ihren Router, richtet ihn als VPN-Gateway ein und zeigt die Adresse seiner Seite an. Falls zuvor eine Router-Einstellung geändert werden muss (z. B. Flow Offloading), wird dies gemeldet. Als Nächstes: <a href=\"#connect\">Im Browser öffnen</a>.",
   "gateway_title": "Das VPN-Gateway",
   "page_alt": "Startseite der App im Browser eines Computers, bereitgestellt über die Router-Adresse",
-  "next_commands_desc": "Installation aus einem heruntergeladenen Paket, das VPN-Gateway, das Gerätepasswort, Updates und Entfernen."
+  "next_commands_desc": "Installation aus einem heruntergeladenen Paket, das VPN-Gateway, das Gerätepasswort, das Log der App, Updates und Entfernen."
 }

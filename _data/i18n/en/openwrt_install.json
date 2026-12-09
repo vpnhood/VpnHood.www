@@ -12,6 +12,8 @@
   "open_app": "Open the address the installation printed in a browser on your local network. Create a device password on the first visit. When prompted on a later visit, enter this password and select <b>Continue</b> to unlock the router’s VPN controls.",
   "password_title": "Reset a forgotten device password",
   "password": "Run this command over SSH as root. Open the app in your browser again and create a new device password.",
+  "log_title": "The app's log",
+  "log": "If something does not work, run this command over SSH as root to see the app's log. When you write to us about a problem, send its output with your message. Add <code>[opt_follow]</code> to keep showing new lines as they come.",
   "package_title": "Update or remove the package",
   "upgrade": "The app updates itself. Every night at about 4 a.m. by the router's clock, it downloads a new version when the router has room for it and installs it, even while the VPN is connected; the VPN then connects again, and your network waits for it meanwhile rather than using the internet without it. Set the router's time zone in LuCI under <b>System</b> → <b>System</b> so that 4 a.m. falls in your night. To stop this, turn off <b>Automatic Updates</b> in the app's settings. Your settings and device password stay on the router. To update at once, run this command over SSH as root; the VPN disconnects while it installs.",
   "gateway_off": "To give your network its ordinary internet back without removing the app, run this. Run it again with on in place of off to send the network through the VPN again.",
@@ -26,5 +28,5 @@
   "automatic_next": "The installation checks your router, makes it the VPN gateway and prints the address of its page. If a router setting has to change first, such as flow offloading, it says what to change. Next, <a href=\"#connect\">connect from your browser</a>.",
   "gateway_title": "The VPN gateway",
   "page_alt": "The app's home screen as the router serves it to a computer's browser, at the router's address",
-  "next_commands_desc": "Installing from a downloaded package, the VPN gateway, the device password, updates and removing it."
+  "next_commands_desc": "Installing from a downloaded package, the VPN gateway, the device password, the app's log, updates and removing it."
 }

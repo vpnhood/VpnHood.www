@@ -55,6 +55,11 @@
 {% capture openwrt_reset_cmd %}{{ include.command }} remote-access reset-password{% endcapture %}
 {% include terminal.html cmd=openwrt_reset_cmd %}
 
+<h2 id="log">{{ openwrt.log_title }}</h2>
+<p>{% include copy.html s=openwrt.log %}</p>
+{% capture openwrt_log_cmd %}{{ include.command }} service log -n 300{% endcapture %}
+{% include terminal.html cmd=openwrt_log_cmd %}
+
 <h2 id="package">{{ openwrt.package_title }}</h2>
 <p>{{ openwrt.upgrade }}</p>
 {% capture openwrt_update_cmd %}{{ include.command }} update{% endcapture %}

@@ -12,6 +12,8 @@
   "open_app": "Apri l'indirizzo mostrato al termine dell'installazione in un browser collegato alla tua rete locale. Al primo accesso, imposta una password per il dispositivo. Negli accessi successivi, inserisci questa password e seleziona <b>Continua</b> per accedere ai controlli VPN del router.",
   "password_title": "Reimposta la password del dispositivo dimenticata",
   "password": "Esegui questo comando via SSH come root. Riapri l'app nel browser e imposta una nuova password del dispositivo.",
+  "log_title": "Il log dell'app",
+  "log": "Se qualcosa non funziona, esegui questo comando via SSH come root per vedere il log dell'app. Quando ci scrivi per un problema, invia il suo output insieme al messaggio. Aggiungi <code>[opt_follow]</code> per continuare a vedere le nuove righe man mano che arrivano.",
   "package_title": "Aggiorna o rimuovi il pacchetto",
   "upgrade": "L'app si aggiorna automaticamente. Ogni notte verso le 4 secondo l'orologio del router, scarica una nuova versione quando c'è spazio disponibile sul router e la installa, anche mentre la VPN è connessa; poi la VPN si riconnette, e nel frattempo la tua rete la attende invece di usare internet senza di essa. Imposta il fuso orario del router in LuCI, in <b>System</b> → <b>System</b>, così che le 4 cadano durante la tua notte. Per disattivarlo, spegni <b>Aggiornamenti automatici</b> nelle impostazioni dell'app. Le tue impostazioni e la password del dispositivo rimarranno salvate sul router. Per aggiornare subito, esegui questo comando via SSH come root; la VPN si disconnetterà durante l'installazione.",
   "gateway_off": "Per ripristinare la normale connessione internet sulla tua rete senza rimuovere l'app, esegui questo comando. Eseguilo di nuovo sostituendo off con on per instradare nuovamente il traffico di rete attraverso la VPN.",
@@ -26,5 +28,5 @@
   "automatic_next": "L'installazione analizza il router, lo imposta come gateway VPN e mostra l'indirizzo della sua pagina web. Se è necessario modificare prima un'impostazione del router (come il flow offloading), ti indicherà quale. A questo punto, <a href=\"#connect\">connettiti dal browser</a>.",
   "gateway_title": "Il gateway VPN",
   "page_alt": "Schermata principale dell'app visualizzata nel browser del computer, all'indirizzo del router",
-  "next_commands_desc": "L'installazione da un pacchetto scaricato, il gateway VPN, la password del dispositivo, gli aggiornamenti e la rimozione."
+  "next_commands_desc": "L'installazione da un pacchetto scaricato, il gateway VPN, la password del dispositivo, il log dell'app, gli aggiornamenti e la rimozione."
 }
