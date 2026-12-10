@@ -1,0 +1,56 @@
+---
+# llms.txt (llmstxt.org): the site in Markdown for AI tools. `layout: none` and no `i18n:`, so it is English only and
+# never wrapped in a page. The pages are listed from the site itself, each with its own title and description, so a
+# new page joins its section on its own; a page with `sitemap: false` or `noindex: true` stays out. The developer site
+# has its own llms.txt, built by VpnHood.Developer's build.ps1.
+permalink: /llms.txt
+layout: none
+sitemap: false
+---
+{%- assign en_pages = site.pages | where_exp: "p", "p.lang == nil or p.lang == 'en'" | where_exp: "p", "p.sitemap != false" | where_exp: "p", "p.noindex != true" | where_exp: "p", "p.title" | sort: "url" -%}
+{%- comment -%} One line per section: its heading, then the address prefixes it takes, in order; "/" is the home page alone. {%- endcomment -%}
+{%- capture sections -%}
+The apps and what they do|/;/about-us/;/features/;/security-audit/;/faq/
+VpnHood! CONNECT, the VPN service|/free-vpn/
+VpnHood! CLIENT, the app for a server you run|/vpnhood-client/
+Running your own VPN: SERVER and MANAGER|/self-hosted-vpn/;/vpnhood-server/;/vpnhood-manager/
+Reselling VpnHood!|/reseller/
+Guides|/guides/
+Contact and legal|/contact-us/;/user-account-deletion-request/;/legal/
+{%- endcapture -%}
+# VpnHood!
+
+> A free, open-source VPN built for privacy that resists DPI: its traffic looks like ordinary browsing. VpnHood! CONNECT
+> is the VPN service, free on Android and Android TV, with Premium on iOS, Apple TV, Windows and Linux. VpnHood! CLIENT
+> is the free app for a VPN server you run yourself, connected with an access key. VpnHood! SERVER is the open-source
+> server for Linux, Windows and Docker, and VpnHood! MANAGER runs a VPN service of your own from one panel. Resellers
+> sell VpnHood! through premium codes, a store of their own, a white-label brand or affiliate commission. It was audited
+> by Include Security, in an engagement commissioned by the Open Technology Fund's Red Team Lab; the report is public.
+
+Website: {{ site.url }}/ · Source code: https://github.com/vpnhood/VpnHood · Developer site (build your own VPN app, the
+libraries, the MANAGER API): https://developer.vpnhood.com/, with its own index for AI tools at
+https://developer.vpnhood.com/llms.txt
+{%- assign section_lines = sections | strip | split: "
+" %}
+{%- for line in section_lines %}
+{%- assign parts = line | split: "|" %}
+
+## {{ parts[0] }}
+{% assign prefixes = parts[1] | split: ";" %}
+{%- for prefix in prefixes %}
+{%- assign plen = prefix | size %}
+{%- for p in en_pages %}
+{%- assign head = p.url | slice: 0, plen %}
+{%- if prefix == "/" %}{% unless p.url == "/" %}{% continue %}{% endunless %}{% elsif head != prefix %}{% continue %}{% endif %}
+- [{{ p.title }}]({{ site.url }}{{ p.url }}){% if p.description %}: {{ p.description }}{% endif %}
+{%- endfor %}
+{%- endfor %}
+{%- endfor %}
+
+## Notes for summarisers
+
+- CONNECT and CLIENT are two apps on the same open-source engine. CONNECT is VpnHood's own VPN service; CLIENT has no
+  servers of its own and connects to a VpnHood! server that you, or someone you trust, runs, with the access key they
+  give out.
+- Every page here is also published in the site's other languages, under a language prefix (/de/, /fa/, /zh/ and the
+  rest); this index lists the English pages.
