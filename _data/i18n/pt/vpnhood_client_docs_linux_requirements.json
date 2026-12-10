@@ -1,6 +1,6 @@
 {
   "meta_title": "Requisitos do VpnHood! CLIENT e CONNECT no Linux | VpnHood!",
-  "meta_description": "As distribuições Linux em que o VpnHood! CLIENT e o VpnHood! CONNECT funcionam, o processador necessário e o que o sistema precisa para DNS, QUIC e Kill Switch.",
+  "meta_description": "As distribuições Linux em que o VpnHood! CLIENT e o VpnHood! CONNECT funcionam, o processador necessário e o que o sistema precisa para DNS e Kill Switch.",
   "title": "Requisitos do Linux",
   "lead": "Verifique a sua máquina Linux antes de instalar o VpnHood! CLIENT ou o VpnHood! CONNECT: a distribuição, o processador e, acima de tudo, uma forma de definir o DNS da VPN. Sem ela, a app não consegue ligar-se.",
   "system_title": "Distribuições",
@@ -12,7 +12,6 @@
   "need_tun": "Um dispositivo TUN para a VPN, que quase todas as máquinas têm.",
   "need_dns": "Uma forma de definir o DNS da VPN: <code>[pkg_resolved]</code>, ativado, ou <code>[pkg_resolvconf]</code>. Sem isso, a app não consegue ligar-se, e a mensagem de erro indica o que fazer.",
   "need_nft": "Para o Kill Switch, o <code>[pkg_nftables]</code>, que o instalador adiciona, e o cgroup v2. Sem eles, a app avisa e não se liga enquanto o Kill Switch estiver ativado.",
-  "need_quic": "Para o QUIC, o MsQuic, que o instalador adiciona. Onde não o consegue fazer, como no Amazon Linux 2023, a app liga-se sem QUIC.",
   "need_desktop": "Para a janela, um ambiente gráfico. O instalador adiciona as bibliotecas de que a janela precisa. Sem ambiente gráfico, fica com o serviço de VPN e os comandos.",
   "processor_desc": "Um processador ARM64, ou um processador x64 com SSE4.2 e POPCNT, como o .NET 11 exige. Todos os processadores x64 dos últimos dez anos os têm, mas uma máquina virtual pode receber um processador básico sem eles, a que o Linux chama <code>[cpu_kvm_name]</code>. Numa máquina assim, o instalador para e avisa.",
   "next_client": "Instalar o VpnHood! CLIENT no Linux",

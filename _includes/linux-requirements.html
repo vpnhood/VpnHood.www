@@ -19,8 +19,9 @@
   neither what that release did nor when it changed. Alpine: the binary cannot
   run, with a desktop or without; that release's installer finished there, and later ones stop
   at the start, so the page says only that the app cannot run, true of both.
-  Amazon Linux 2023: the MsQuic step says unsupported, so the
-  app uses TCP. Red Hat is not listed, as it was not tested. The processor: the client is on
+  QUIC needs nothing of the system since the app carries its own MsQuic (2026-12-09, glibc 2.27 and
+  later), so the page names no QUIC need: Amazon Linux 2023, where the installer's MsQuic step said
+  unsupported, has it too. Red Hat is not listed, as it was not tested. The processor: the client is on
   .NET 11 too, which is where the limit comes from, so the check and the fix are the server
   page's; the text is the page's own, as the installer refuses such a machine at its start and
   no client runs in Docker. Tested 2026-11-09 against faked /proc/cpuinfo flags only.
@@ -55,7 +56,6 @@
   <li>{{ t.need_tun }}</li>
   <li>{% include copy.html s=t.need_dns %}</li>
   <li>{% include copy.html s=t.need_nft %}</li>
-  <li>{{ t.need_quic }}</li>
   <li>{{ t.need_desktop }}</li>
 </ul>
 

@@ -22,7 +22,7 @@ extra_css:
   443 is refused (Permission denied) and 8443 works; the TUN device cannot be made, so apps use TCP
   forwarding, Cloak Mode; the OS settings fail; gen puts the port in the key. .NET's Ping, which the
   server forwards ICMP with, works for a plain user (ping_group_range), so the wiki's "no ping" is
-  gone. QUIC is off unless set, so MsQuic, which only root installs, is not a limit here.
+  gone. QUIC is off unless set, and the package carries its own MsQuic, so QUIC needs no root either.
   No steps to run it by hand (owner, 2026-11-24: "agreed"): the installer covers every machine
   they would, and -noautostart -noautoupdate (installer-options/) leaves the same folder with
   nothing set up.

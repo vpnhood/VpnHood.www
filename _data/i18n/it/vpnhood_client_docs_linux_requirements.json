@@ -1,6 +1,6 @@
 {
   "meta_title": "Requisiti per Linux di VpnHood! CLIENT e CONNECT | VpnHood!",
-  "meta_description": "Le distribuzioni Linux su cui funzionano VpnHood! CLIENT e VpnHood! CONNECT, il processore che richiedono e ciò che serve al sistema per DNS, QUIC e Kill Switch.",
+  "meta_description": "Le distribuzioni Linux su cui funzionano VpnHood! CLIENT e VpnHood! CONNECT, il processore che richiedono e ciò che serve al sistema per DNS e Kill Switch.",
   "title": "Requisiti per Linux",
   "lead": "Controlla la tua macchina Linux prima di installare VpnHood! CLIENT o VpnHood! CONNECT: la distribuzione, il processore e, soprattutto, un modo per impostare il DNS della VPN. Senza di esso, l'app non può connettersi.",
   "system_title": "Distribuzioni",
@@ -12,7 +12,6 @@
   "need_tun": "Un dispositivo TUN per la VPN, presente su quasi tutte le macchine.",
   "need_dns": "Un modo per impostare il DNS della VPN: <code>[pkg_resolved]</code>, attivato, oppure <code>[pkg_resolvconf]</code>. Senza, l'app non può connettersi e il suo errore indica cosa fare.",
   "need_nft": "Per il Kill Switch, <code>[pkg_nftables]</code>, che viene aggiunto dal programma di installazione, e cgroup v2. Senza di essi, l'app lo segnala e non si connette finché il Kill Switch è attivo.",
-  "need_quic": "Per QUIC, MsQuic, che viene aggiunto dal programma di installazione. Dove non è possibile, come su Amazon Linux 2023, l'app si connette senza QUIC.",
   "need_desktop": "Per la finestra, un desktop. Il programma di installazione aggiunge le librerie necessarie alla finestra. Senza desktop, avrai il servizio VPN e i comandi.",
   "processor_desc": "Un processore ARM64, oppure un processore x64 con SSE4.2 e POPCNT, come richiede .NET 11. Tutti i processori x64 degli ultimi dieci anni li hanno, ma a una macchina virtuale può essere assegnato un processore di base senza di essi, che Linux chiama <code>[cpu_kvm_name]</code>. Su una macchina del genere il programma di installazione si interrompe e lo segnala.",
   "next_client": "Installa VpnHood! CLIENT su Linux",

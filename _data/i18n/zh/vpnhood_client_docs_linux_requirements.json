@@ -1,6 +1,6 @@
 {
   "meta_title": "VpnHood! CLIENT 和 CONNECT 的 Linux 系统要求 | VpnHood!",
-  "meta_description": "VpnHood! CLIENT 和 VpnHood! CONNECT 支持的 Linux 发行版、所需的处理器，以及 DNS、QUIC 和断网保护对系统的要求。",
+  "meta_description": "VpnHood! CLIENT 和 VpnHood! CONNECT 支持的 Linux 发行版、所需的处理器，以及 DNS 和断网保护对系统的要求。",
   "title": "Linux 系统要求",
   "lead": "安装 VpnHood! CLIENT 或 VpnHood! CONNECT 之前，请先检查您的 Linux 机器：发行版、处理器，尤其是设置 VPN DNS 的方式。缺少时，应用无法连接。",
   "system_title": "发行版",
@@ -12,7 +12,6 @@
   "need_tun": "VPN 所需的 TUN 设备，几乎所有机器都具备。",
   "need_dns": "设置 VPN DNS 的方式：已启用的 <code>[pkg_resolved]</code>，或 <code>[pkg_resolvconf]</code>。缺少时，应用无法连接，其错误消息会说明如何处理。",
   "need_nft": "断网保护需要 <code>[pkg_nftables]</code>（安装程序会添加）和 cgroup v2。缺少它们时，应用会给出提示，并且在断网保护开启期间不会连接。",
-  "need_quic": "QUIC 需要 MsQuic（安装程序会添加）。在无法添加的系统上（例如 Amazon Linux 2023），应用会在不使用 QUIC 的情况下连接。",
   "need_desktop": "窗口需要桌面环境。安装程序会添加窗口所需的库。没有桌面环境时，您将获得 VPN 服务和命令。",
   "processor_desc": "ARM64 处理器，或支持 SSE4.2 和 POPCNT 的 x64 处理器，这是 .NET 11 的要求。近十年的 x64 处理器都支持它们，但虚拟机可能只分配到一个不支持它们的基础处理器，Linux 把这种处理器显示为 <code>[cpu_kvm_name]</code>。在这样的机器上，安装程序会停止并给出提示。",
   "next_client": "在 Linux 上安装 VpnHood! CLIENT",

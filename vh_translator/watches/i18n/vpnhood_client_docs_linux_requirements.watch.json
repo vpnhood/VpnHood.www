@@ -2,7 +2,7 @@
   "version": 1,
   "items": {
     "meta_title": "Linux Requirements of VpnHood! CLIENT and CONNECT | VpnHood!",
-    "meta_description": "The Linux distributions VpnHood! CLIENT and VpnHood! CONNECT run on, the processor they need, and what the system needs for DNS, QUIC and the kill switch.",
+    "meta_description": "The Linux distributions VpnHood! CLIENT and VpnHood! CONNECT run on, the processor they need, and what the system needs for DNS and the kill switch.",
     "title": "Linux requirements",
     "lead": "Check your Linux machine before you install VpnHood! CLIENT or VpnHood! CONNECT: its distribution, its processor and, above all, a way to set the VPN's DNS. Without it, the app cannot connect.",
     "system_title": "Distributions",
@@ -14,7 +14,6 @@
     "need_tun": "A TUN device for the VPN, which nearly every machine has.",
     "need_dns": "A way to set the VPN's DNS: <code>[pkg_resolved]</code>, turned on, or <code>[pkg_resolvconf]</code>. Without one, the app cannot connect, and its error says what to do.",
     "need_nft": "For the kill switch, <code>[pkg_nftables]</code>, which the installer adds, and cgroup v2. Without them, the app says so and does not connect while the kill switch is on.",
-    "need_quic": "For QUIC, MsQuic, which the installer adds. Where it cannot, as on Amazon Linux 2023, the app connects without QUIC.",
     "need_desktop": "For the window, a desktop. The installer adds the libraries the window needs. Without a desktop, you get the VPN service and the commands.",
     "processor_desc": "An ARM64 processor, or an x64 processor with SSE4.2 and POPCNT, as .NET 11 requires. Every x64 processor from the last ten years has them, but a virtual machine may be given a basic processor without them, which Linux names <code>[cpu_kvm_name]</code>. On such a machine the installer stops and says so.",
     "next_client": "Install VpnHood! CLIENT on Linux",

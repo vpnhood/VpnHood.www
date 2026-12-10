@@ -23,7 +23,7 @@
   "docker_existing": "对于已创建的容器，请选择 <b>[manager_install_manual]</b>。将 MANAGER 显示的配置保存为宿主机上的 <code>[server_appsettings]</code>，然后使用 <code>[docker_restart]</code> 重启容器。",
   "openwrt_title": "在 OpenWrt 路由器上安装",
   "openwrt_command": "选择 <b>[manager_install_openwrt]</b>，然后通过 SSH 以 root 身份在路由器上运行 MANAGER 显示的命令。路由器需运行 OpenWrt 25.12（x86-64 或 ARM64 架构），并至少有 256 MB 内存。MANAGER 无法自行通过 SSH 在路由器上安装，因为它在那里运行的是 Linux 安装程序。",
-  "openwrt_port": "服务器在 8443 端口上监听 TCP 和 UDP，因为大多数路由器的 443 端口已被路由器自身的网页管理页面占用。服务器运行期间，路由器会在防火墙中开放该端口，MANAGER 也会为服务器的接入点设置同一端口。服务器的用户可以像在家一样访问路由器所在的网络以及路由器自身的管理页面。有关路由器软件包的更多信息，请参阅<a href=\"/vpnhood-server/docs/install/openwrt/\">在 OpenWrt 上运行 VPN 服务器</a>。",
+  "openwrt_port": "服务器在 8443 端口上监听 TCP 和 UDP，因为大多数路由器的 443 端口已被路由器自身的网页管理页面占用；QUIC 则使用该页面空出的 UDP 443 端口。服务器运行期间，路由器会在防火墙中开放这些端口，MANAGER 也会为服务器的接入点设置相同的端口。服务器的用户可以像在家一样访问路由器所在的网络以及路由器自身的管理页面。有关路由器软件包的更多信息，请参阅<a href=\"/vpnhood-server/docs/install/openwrt/\">在 OpenWrt 上运行 VPN 服务器</a>。",
   "status_title": "检查连接状态",
   "status_desc": "服务器通过 HTTPS 连接到 MANAGER（地址为 <code>[manager_agent_host]</code>）。连接成功后，其状态将从 <b>[manager_not_installed]</b> 变为 <b>[manager_idle]</b>；有设备连接时，状态会显示为 <b>[manager_active]</b>。如需重新查看安装选项，请打开该服务器并选择 <b>[manager_install]</b>，安装完成后则选择 <b>[manager_reinstall]</b>。",
   "keys_title": "创建访问密钥",
