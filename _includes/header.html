@@ -300,14 +300,14 @@
       media="print"
       onload="this.media='all'"
     />
-    <noscript>
-      <link href="/assets/css/aos.css" rel="stylesheet" />
-    </noscript>
     {% comment %}aos.css (AOS 2.3.1) has the same values, and its .aos-animate rules outrank
       these. A new data-aos kind adds its line. Reduced motion turns AOS off and removes the
-      attributes, so the media query only keeps those visitors from a hidden first paint.{% endcomment %}
+      attributes, so the media query only keeps those visitors from a hidden first paint.
+      Only where scripts run, and no aos.css in a <noscript>: without scripts nothing would
+      reveal a block, so every block shows in place. A block waits at opacity 0, never
+      visibility: hidden, so the browser's find (Ctrl+F) still matches its text.{% endcomment %}
     <style>
-      @media (prefers-reduced-motion: no-preference) {
+      @media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
         [data-aos^="fade"], [data-aos^="zoom"] { opacity: 0; }
         [data-aos="fade-up"] { transform: translate3d(0, 100px, 0); }
         [data-aos="fade-right"] { transform: translate3d(-100px, 0, 0); }
