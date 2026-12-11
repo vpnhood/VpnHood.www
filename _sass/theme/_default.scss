@@ -1665,6 +1665,12 @@ h1, .h1, h2, .h2{
 .accordion-item{
     position: relative;
 }
+// A closed answer vh-general.js marks hidden="until-found" (where the browser supports it) keeps a box
+// with no height, so the browser's find (Ctrl+F) still searches it and a match opens it. Without that
+// support, or without scripts, .collapse hides it as before.
+.accordion-collapse.collapse[hidden="until-found"]{
+    display: block;
+}
 .accordion .accordion-item:not(:last-child){
     padding-bottom: 15px;
     margin-bottom: 15px;

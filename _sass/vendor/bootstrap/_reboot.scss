@@ -604,8 +604,9 @@ progress {
 
 // Hidden attribute
 //
-// Always hide an element with the `hidden` HTML attribute.
+// Always hide an element with the `hidden` HTML attribute, except hidden="until-found": the browser
+// hides that one itself, and its find (Ctrl+F) searches it, as a closed FAQ answer is (vh-general.js).
 
-[hidden] {
+[hidden]:not([hidden="until-found"]) {
   display: none !important;
 }

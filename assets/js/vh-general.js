@@ -371,6 +371,38 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
 
+    //---------------------- Findable accordion answers ----------------------
+    // A closed answer is display: none (Bootstrap's .collapse), which the browser's find (Ctrl+F)
+    // skips. Where the browser supports it, a closed answer is hidden="until-found" instead: find
+    // searches it, and a match opens it at once (no slide, so find's scroll lands on it), closing
+    // the accordion's open answer as a click would. Bootstrap's own show and hide keep the mark.
+    if ('onbeforematch' in document.documentElement) {
+        const markFindable = c => c.setAttribute('hidden', 'until-found');
+        document.querySelectorAll('.accordion-collapse.collapse:not(.show)').forEach(markFindable);
+        document.addEventListener('show.bs.collapse', e => {
+            if (e.target.classList.contains('accordion-collapse')) e.target.removeAttribute('hidden');
+        });
+        document.addEventListener('hidden.bs.collapse', e => {
+            if (e.target.classList.contains('accordion-collapse')) markFindable(e.target);
+        });
+        const setShown = (c, shown) => {
+            c.classList.toggle('show', shown);
+            if (shown) c.removeAttribute('hidden'); else markFindable(c);
+            document.querySelectorAll(`[data-bs-target="#${c.id}"]`).forEach(b => {
+                b.classList.toggle('collapsed', !shown);
+                b.setAttribute('aria-expanded', shown ? 'true' : 'false');
+            });
+        };
+        document.addEventListener('beforematch', e => {
+            const c = e.target.closest && e.target.closest('.accordion-collapse');
+            if (!c || c.classList.contains('show')) return;
+            const parent = c.dataset.bsParent && document.querySelector(c.dataset.bsParent);
+            if (parent) parent.querySelectorAll('.accordion-collapse.show').forEach(o => { if (o !== c) setShown(o, false); });
+            setShown(c, true);
+        }, true);
+    }
+
+
     //---------------------- Multi text writer ----------------------
     // Each .multiTextWriter is rendered by _includes/multi-text-writer.html
     // together with a hidden <ul class="multi-text-writer-words"> holding the
