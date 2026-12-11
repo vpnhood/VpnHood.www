@@ -20,7 +20,7 @@
   "udp_limit": "Bazı ağlar bunu kısıtlayabilir.",
   "quic_title": "QUIC",
   "quic_good": "UDP tabanlı modern bir protokoldür; izin verilen yerlerde hızlı ve güvenilirdir.",
-  "quic_limit": "Bazı ağlar bunu kısıtlayabilir ve her platformda bulunmaz.",
+  "quic_limit": "Bazı ağlar bunu kısıtlayabilir; uygulama o zaman kendiliğinden TCP'ye geçer. Her platformda bulunmaz.",
   "when_title": "Ne zaman değiştirmeli?",
   "when_desc": "Ağınız yavaşladığında veya bağlantı kurulamadığında protokolü değiştirin. Hız için önce UDP'yi, bir engelle karşılaşırsanız TCP'yi deneyin. Protokol'ü uygulamanın ana ekranında bulabilirsiniz.",
   "cost_title": "Size maliyeti nedir?",

@@ -20,7 +20,7 @@
   "udp_limit": "Há redes que o restringem.",
   "quic_title": "QUIC",
   "quic_good": "Um protocolo moderno sobre UDP, rápido e fiável onde é permitido.",
-  "quic_limit": "Há redes que o restringem, e não existe em todas as plataformas.",
+  "quic_limit": "Há redes que o restringem, e a app passa então sozinha para TCP. Não existe em todas as plataformas.",
   "when_title": "Quando mudar",
   "when_desc": "Mude quando uma rede estiver lenta ou se recusar a ligar. Experimente primeiro o UDP, pela velocidade, e o TCP quando algo estiver a bloquear. Encontra Protocolo no ecrã inicial da aplicação.",
   "cost_title": "O que lhe custa",

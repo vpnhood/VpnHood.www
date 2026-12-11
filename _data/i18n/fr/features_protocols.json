@@ -20,7 +20,7 @@
   "udp_limit": "Certains réseaux le limitent.",
   "quic_title": "QUIC",
   "quic_good": "Un protocole moderne basé sur UDP, rapide et fiable là où il est autorisé.",
-  "quic_limit": "Certains réseaux le limitent, et il n'est pas disponible sur toutes les plateformes.",
+  "quic_limit": "Certains réseaux le limitent, et l'application passe alors d'elle-même à TCP. Il n'est pas disponible sur toutes les plateformes.",
   "when_title": "Quand changer",
   "when_desc": "Changez de protocole si la connexion est lente ou bloquée. Choisissez d'abord UDP pour la vitesse, puis TCP en cas de restriction. Vous trouverez Protocole sur l'écran d'accueil de l'application.",
   "cost_title": "Combien ça coûte",

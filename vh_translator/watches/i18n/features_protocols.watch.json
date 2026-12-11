@@ -22,7 +22,7 @@
     "udp_limit": "Some networks restrict it.",
     "quic_title": "QUIC",
     "quic_good": "A modern protocol over UDP, fast and reliable where it is allowed.",
-    "quic_limit": "Some networks restrict it, and it is not on every platform.",
+    "quic_limit": "Some networks restrict it, and the app then switches to TCP on its own. It is not on every platform.",
     "when_title": "When to switch",
     "when_desc": "Switch when a network is slow or refusing to connect. Try UDP first for speed and TCP when something is in the way. You will find Protocol on the app's home screen.",
     "cost_title": "What it costs you",

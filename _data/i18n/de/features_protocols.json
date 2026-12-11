@@ -20,7 +20,7 @@
   "udp_limit": "Manche Netzwerke schränken es ein.",
   "quic_title": "QUIC",
   "quic_good": "Ein modernes Protokoll auf UDP-Basis, schnell und verlässlich, wo es erlaubt ist.",
-  "quic_limit": "Manche Netzwerke schränken es ein, und es ist nicht auf jeder Plattform verfügbar.",
+  "quic_limit": "Manche Netzwerke schränken es ein, und die App wechselt dann von selbst zu TCP. Es ist nicht auf jeder Plattform verfügbar.",
   "when_title": "Wann Sie wechseln sollten",
   "when_desc": "Wechseln Sie das Protokoll, wenn ein Netzwerk langsam ist oder die Verbindung verweigert. Probieren Sie zuerst UDP für maximale Geschwindigkeit und TCP, wenn etwas im Weg ist. Sie finden Protokoll auf dem Startbildschirm der App.",
   "cost_title": "Die Kosten",
