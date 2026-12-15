@@ -24,6 +24,7 @@
   "ip-addresses": "IP-адреса",
   "domain": "Доменное имя",
   "reverse-proxy": "Обратный прокси",
+  "speed-test": "Тест скорости",
   "without-root": "Без прав root",
   "vpnhood-manager": "VpnHood! MANAGER",
   "certificates": "Сертификаты",

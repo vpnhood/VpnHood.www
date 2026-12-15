@@ -117,5 +117,12 @@
   "manager_max_total_traffic": "الحد الأقصى لإجمالي حركة المرور",
   "manager_lifetime": "مدة الصلاحية",
   "manager_count": "العدد",
-  "manager_try_again": "إعادة المحاولة"
+  "manager_try_again": "إعادة المحاولة",
+  "manager_on": "تشغيل",
+  "manager_save": "حفظ",
+  "manager_speed_test": "اختبار السرعة",
+  "manager_speed_test_links": "روابط اختبار السرعة",
+  "manager_rotate": "تدوير",
+  "manager_copy_all": "نسخ الكل",
+  "manager_open_server_farm": "فتح مزرعة الخوادم"
 }

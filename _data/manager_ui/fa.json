@@ -117,5 +117,12 @@
   "manager_max_total_traffic": "حداکثر ترافیک کل",
   "manager_lifetime": "مدت اعتبار",
   "manager_count": "تعداد",
-  "manager_try_again": "تلاش مجدد"
+  "manager_try_again": "تلاش مجدد",
+  "manager_on": "روشن",
+  "manager_save": "ذخیره",
+  "manager_speed_test": "تست سرعت",
+  "manager_speed_test_links": "لینک‌های تست سرعت",
+  "manager_rotate": "تعویض",
+  "manager_copy_all": "کپی همه",
+  "manager_open_server_farm": "باز کردن فارم سرور"
 }

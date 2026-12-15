@@ -640,6 +640,37 @@ def without_root() -> None:
     a.render("without-root")
 
 
+def speed_test() -> None:
+    """Speed test: a speed dial, its needle up past the middle, and the key that opens it in front."""
+    import math
+    a = Art("dhSpeedTest")
+    a.ambient(cy=470)
+    cx, cy, r = 500, 600, 340
+    # the dial: a half disc, its rim glowing
+    a.solid(f'<path d="M {cx - r} {cy} A {r} {r} 0 0 1 {cx + r} {cy} Q {cx + r} {cy + 40} {cx + r - 40} {cy + 40} '
+            f'H {cx - r + 40} Q {cx - r} {cy + 40} {cx - r} {cy} Z" {{fill}} {{stroke}}/>', width=11)
+    # its scale: ticks around the edge, dim, and the arc up to the needle lit
+    for n in range(9):
+        t = math.radians(180 - n * 22.5)
+        x1, y1 = cx + (r - 50) * math.cos(t), cy - (r - 50) * math.sin(t)
+        x2, y2 = cx + (r - 95) * math.cos(t), cy - (r - 95) * math.sin(t)
+        a.add(f'<path d="M {x1:.0f} {y1:.0f} L {x2:.0f} {y2:.0f}" stroke="{LILAC}" stroke-width="14" stroke-linecap="round" opacity=".45"/>')
+    needle = math.radians(52)
+    rr = r - 150
+    ex, ey = cx + rr * math.cos(needle), cy - rr * math.sin(needle)
+    arc = f"M {cx - rr} {cy} A {rr} {rr} 0 0 1 {ex:.0f} {ey:.0f}"
+    a.add(f'<path d="{arc}" fill="none" stroke="{TEAL}" stroke-width="52" stroke-linecap="round" opacity=".5" filter="{a.url("Soft")}"/>',
+          f'<path d="{arc}" fill="none" stroke="{MINT}" stroke-width="30" stroke-linecap="round"/>')
+    # the needle and its hub
+    nx, ny = cx + (r - 70) * math.cos(needle), cy - (r - 70) * math.sin(needle)
+    a.add(f'<path d="M {cx} {cy} L {nx:.0f} {ny:.0f}" stroke="{MINT}" stroke-width="22" stroke-linecap="round"/>',
+          f'<circle cx="{cx}" cy="{cy}" r="44" fill="{INDIGO_DEEP}" stroke="{MINT}" stroke-width="12"/>')
+    # the key in front: no request opens the dial without it
+    draw_key(a, 690, 790, scale=.42, angle=-12)
+    a.ambient(cy=920, rx=300, ry=50, opacity=.45)
+    a.render("speed-test")
+
+
 def manager_docs() -> None:
     """The MANAGER docs index: MANAGER's figure, with a page of instructions in front of it."""
     a = Art("dhMgrDocs")
@@ -1321,6 +1352,7 @@ if __name__ == "__main__":
     installer_options()
     configuration()
     without_root()
+    speed_test()
     manager_docs()
     add_server()
     access_keys()

@@ -117,5 +117,12 @@
   "manager_max_total_traffic": "总流量上限",
   "manager_lifetime": "有效期",
   "manager_count": "数量",
-  "manager_try_again": "重试"
+  "manager_try_again": "重试",
+  "manager_on": "开启",
+  "manager_save": "保存",
+  "manager_speed_test": "测速",
+  "manager_speed_test_links": "测速链接",
+  "manager_rotate": "更换",
+  "manager_copy_all": "全部复制",
+  "manager_open_server_farm": "打开服务器集群"
 }

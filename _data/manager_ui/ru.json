@@ -117,5 +117,12 @@
   "manager_max_total_traffic": "Макс. общий трафик",
   "manager_lifetime": "Срок действия",
   "manager_count": "Количество",
-  "manager_try_again": "Повторить попытку"
+  "manager_try_again": "Повторить попытку",
+  "manager_on": "Вкл.",
+  "manager_save": "Сохранить",
+  "manager_speed_test": "Тест скорости",
+  "manager_speed_test_links": "Ссылки на тест скорости",
+  "manager_rotate": "Сменить",
+  "manager_copy_all": "Копировать все",
+  "manager_open_server_farm": "Открыть ферму серверов"
 }

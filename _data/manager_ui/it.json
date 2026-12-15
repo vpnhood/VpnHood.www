@@ -117,5 +117,12 @@
   "manager_max_total_traffic": "Traffico totale max",
   "manager_lifetime": "Durata",
   "manager_count": "Quantità",
-  "manager_try_again": "Riprova"
+  "manager_try_again": "Riprova",
+  "manager_on": "Attivato",
+  "manager_save": "Salva",
+  "manager_speed_test": "Test di velocità",
+  "manager_speed_test_links": "Link del test di velocità",
+  "manager_rotate": "Rinnova",
+  "manager_copy_all": "Copia tutto",
+  "manager_open_server_farm": "Apri la server farm"
 }

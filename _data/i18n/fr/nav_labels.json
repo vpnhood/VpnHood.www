@@ -24,6 +24,7 @@
   "ip-addresses": "Adresses IP",
   "domain": "Nom de domaine",
   "reverse-proxy": "Reverse proxy",
+  "speed-test": "Test de débit",
   "without-root": "Sans root",
   "vpnhood-manager": "VpnHood! MANAGER",
   "certificates": "Certificats",

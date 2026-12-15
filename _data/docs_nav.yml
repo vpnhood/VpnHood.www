@@ -42,6 +42,7 @@ vpnhood-server:
       - url: /vpnhood-server/docs/ip-addresses/
       - url: /vpnhood-server/docs/domain/
       - url: /vpnhood-server/docs/reverse-proxy/
+      - url: /vpnhood-server/docs/speed-test/
 vpnhood-manager:
   - group: getting-started
     pages:

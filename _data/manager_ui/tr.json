@@ -117,5 +117,12 @@
   "manager_max_total_traffic": "En Fazla Toplam Trafik",
   "manager_lifetime": "Geçerlilik Süresi",
   "manager_count": "Adet",
-  "manager_try_again": "Tekrar dene"
+  "manager_try_again": "Tekrar dene",
+  "manager_on": "Açık",
+  "manager_save": "Kaydet",
+  "manager_speed_test": "Hız testi",
+  "manager_speed_test_links": "Hız testi linkleri",
+  "manager_rotate": "Yenile",
+  "manager_copy_all": "Tümünü kopyala",
+  "manager_open_server_farm": "Sunucu çiftliğini aç"
 }

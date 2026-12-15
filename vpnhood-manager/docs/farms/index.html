@@ -29,6 +29,12 @@ extra_css:
   Server Farm card 800px wide in MANAGER's dark theme, captured at 2x and cropped below
   Allow Premium Code by .tmp/mgr-farm-shot.js. MANAGER's screen text is a placeholder from
   _data/code.yml, filled in by copy.html. No links to the GitHub wiki.
+  The speed test (2026-12-14, MANAGER's farm switch and its servers' links, owner's orders of that day): a farm's
+  SpeedTestKey (null off), set in its own dialog, 4 to 64 letters, digits, - or _, random by default (Rotate); each
+  server's key an HMAC of its GUID under it; the links from ServerSpeedTest (SpeedTestService): the server's own CA-signed
+  or DomainOnly domains, the farm's while it is the farm's only server, then its public addresses. Its pictures are
+  the local build's dialogs, dark, at 2x, in the 13 languages, taken on 2026-12-14 from demo data (example domains and
+  documentation addresses).
 {%- endcomment -%}
 {% capture vh_article %}
 {% include docs-hero.html art="vpnhood-manager/docs/hero-farms.svg" %}
@@ -75,6 +81,22 @@ extra_css:
 <p>{{ t.urls_status }}</p>
 <p>{% include copy.html s=t.urls_keys %}</p>
 
+<h2 id="speed-test">{{ t.speed_title }}</h2>
+<p>{% include copy.html s=t.speed_desc %}</p>
+<p>{% include copy.html s=t.speed_on %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="speed-test" alt=t.speed_shot_alt %}
+  <figcaption>{% include copy.html s=t.speed_shot_caption %}</figcaption>
+</figure>
+<p>{{ t.speed_key }}</p>
+<h3 id="speed-test-links">{{ t.links_title }}</h3>
+<p>{% include copy.html s=t.links_where %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="speed-test-links" alt=t.links_shot_alt %}
+  <figcaption>{% include copy.html s=t.links_shot_caption %}</figcaption>
+</figure>
+<p>{{ t.links_domains }}</p>
+<p>{% include copy.html s=t.links_off %}</p>
 <h2 id="delete">{{ t.delete_title }}</h2>
 <p>{% include copy.html s=t.delete_desc %}</p>
 

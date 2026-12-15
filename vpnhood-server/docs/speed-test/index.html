@@ -1,0 +1,72 @@
+---
+layout: none
+i18n: vpnhood_server_docs_speed_test
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  The server's speed test (VpnHood ba97f7aaf and the change after it, 2026-12-14; the owner's order of 2026-12-13): with
+  ServerConfig.SpeedTestKey set, /speedtest/{key}/ serves a page that measures the connection to the server without
+  the VPN, and ping, download?bytes={count} and upload (POST, {"bytes":N} back) beside it. Any request without a key
+  gets the web front's 401, as any other, which is the key's point (owner, 2026-12-14: "mention it ... that it is for
+  antiprobing"). A key takes 4 or more letters, digits, - or _ ("make it at least 4"); with another character the
+  server logs a warning and keeps the speed test off; an empty one turns it off. While it is on, the key a server's
+  secret gives (SpeedTestKeys.FromServerSecret) opens it too, so an app can run it with its access key. Limits from
+  SpeedTestService: 100 MB by default, 1 GB at most, 16 transfers at once (503 past them), 5 minutes each, 30 seconds
+  without a byte. The page runs about 20 seconds and caps its data near 200 MB. MANAGER's farm switch is on its farms
+  page, which the promo before the standalone steps links to. Code in a sentence is a placeholder from _data/code.yml.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include docs-hero.html art="vpnhood-server/docs/hero-speed-test.svg" %}
+
+<h2 id="what-it-measures">{{ t.measures_title }}</h2>
+<p>{{ t.measures_desc }}</p>
+<ul>
+  <li>{{ t.m_setup }}</li>
+  <li>{{ t.m_latency }}</li>
+  <li>{{ t.m_speed }}</li>
+  <li>{{ t.m_cuts }}</li>
+</ul>
+<p>{{ t.measures_copy }}</p>
+
+<h2 id="key">{{ t.key_title }}</h2>
+<p>{{ t.key_why }}</p>
+<p>{% include copy.html s=t.key_rule %}</p>
+<p>{{ t.key_new }}</p>
+<p>{{ t.key_apps }}</p>
+
+{% include docs-managed.html href="/vpnhood-manager/docs/farms/#speed-test" %}
+
+<h2 id="standalone">{{ t.file_title }}</h2>
+<p>{% include copy.html s=t.file_settings %}</p>
+{% include terminal.html caption=t.caption_file code='{
+  "FileAccessManager": {
+    "SpeedTestKey": "your-own-key"
+  }
+}' %}
+<p>{% include copy.html s=t.file_restart %}</p>
+<p>{{ t.file_off }}</p>
+
+<h2 id="open">{{ t.open_title }}</h2>
+<p>{{ t.open_desc }}</p>
+{% include terminal.html caption=t.caption_link code='https://your-server/speedtest/your-own-key/' %}
+<p>{% include copy.html s=t.open_cert %}</p>
+
+<h2 id="curl">{{ t.curl_title }}</h2>
+<p>{{ t.curl_desc }}</p>
+{% include terminal.html caption=t.caption_ping cmd='curl https://your-server/speedtest/your-own-key/ping'
+  caption2=t.caption_download cmd2='curl -o /dev/null https://your-server/speedtest/your-own-key/download?bytes=100000000' %}
+{% include terminal.html caption=t.caption_upload cmd='curl --data-binary @file.bin https://your-server/speedtest/your-own-key/upload' %}
+<p>{% include copy.html s=t.curl_limits %}</p>
+
+<h2 id="next-steps">{{ t.next_title }}</h2>
+<ul>
+  <li><a href="{{ vh_base }}/vpnhood-server/docs/certificates/">{{ t.next_certificates }}</a></li>
+  <li><a href="{{ vh_base }}/vpnhood-server/docs/configuration/">{{ t.next_configuration }}</a></li>
+</ul>
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}
