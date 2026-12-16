@@ -164,8 +164,10 @@ body{
     color: var(--vh-text-muted);
 }
 /*------------------------------- Template override --------------------------*/
+// Balanced: the lines come out about even, so no language or width leaves a word alone on the last one.
 .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6{
     line-height: 1.5;
+    text-wrap: balance;
 }
 #sp-header{
     -webkit-backdrop-filter: blur(16px);

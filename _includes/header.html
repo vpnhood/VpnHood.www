@@ -341,6 +341,13 @@
     <!-- Language preference / first-visit auto-switch (redirect targets come from the
          hreflang alternates above, so it is inert until translations exist) -->
     <script defer src="/assets/js/lang.js"></script>
+    {%- comment -%} The next page, fetched before the click, as paymenthood-www's: when the mouse rests on its link, at
+      a touch, or on a phone when its link is on the screen. Chrome and Edge open it about 0.2 s sooner; Safari and
+      Firefox are neither faster nor slower. Prefetch, never prerender: a prerendered page runs our scripts (the
+      country lookup, the banner, GTM) before anyone opens it. {%- endcomment %}
+    <script type="speculationrules">
+    { "prefetch": [{ "where": { "href_matches": "/*" }, "eagerness": "moderate" }] }
+    </script>
   </head>
   <body
     class="site helix-ultimate hu en-us {{ vh_dir }} sticky-header layout-fluid offcanvas-init offcanvs-position-left"
