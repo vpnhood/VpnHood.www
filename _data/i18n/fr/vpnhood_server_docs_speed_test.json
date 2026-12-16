@@ -9,6 +9,7 @@
   "m_latency": "la latence, ses variations et les éventuels pings perdus",
   "m_speed": "les débits descendant et montant, sur une seule connexion et sur quatre en parallèle",
   "m_cuts": "toute coupure ou tout blocage, puis un bref verdict",
+  "shot_alt": "La page du test de débit après un test : « Aucun problème détecté », puis la latence, les débits descendant et montant, et un bouton pour copier le résultat",
   "measures_copy": "L'utilisateur peut copier le résultat et vous l'envoyer. La copie est toujours en anglais, quelle que soit la langue de la page.",
   "key_title": "La clé",
   "key_why": "La clé sert à contrer les sondes : une requête sans elle reçoit la même réponse que de n'importe quel serveur web, si bien que le test de débit ne révèle jamais à une sonde ce qu'est votre serveur.",

@@ -19,7 +19,8 @@ extra_css:
   without a byte. The page waits for its Start test button, usually runs for under 30 seconds and keeps to the data its user
   picks, 50, 100 or 200 MB (owner, 2026-12-15); it has the site's 13 languages, the browser's first, and its copied
   result is English (2026-12-16). MANAGER's farm switch is on its farms page, which the promo before the standalone steps
-  links to. Code in a sentence is a placeholder from _data/code.yml.
+  links to. Code in a sentence is a placeholder from _data/code.yml. The picture is the page itself after a test, in the
+  reader's language and theme (owner, 2026-12-16), drawn by tools/make-speed-test-shots.js.
 {%- endcomment -%}
 {% capture vh_article %}
 {% include docs-hero.html art="vpnhood-server/docs/hero-speed-test.svg" %}
@@ -32,6 +33,14 @@ extra_css:
   <li>{{ t.m_speed }}</li>
   <li>{{ t.m_cuts }}</li>
 </ul>
+<div class="vh-browser vh-browser-wide vh-browser-shot my-4">
+  <div class="vh-browser-bar" dir="ltr" aria-hidden="true">
+    <span class="vh-browser-dots"><i></i><i></i><i></i></span>
+    <span class="vh-browser-url">{% include icons/lock.svg %}<span>your-server/speedtest/your-own-key/</span></span>
+  </div>
+  {%- assign vh_shot = '/assets/images/vpnhood-server/docs/speed-test/' | append: vh_lang %}
+  <img src="{{ vh_shot }}.webp" data-vh-light-src="{{ vh_shot }}-light.webp" alt="{{ t.shot_alt }}" width="600" height="{{ site.data.speed_test_shots[vh_lang] }}" loading="lazy" />
+</div>
 <p>{{ t.measures_copy }}</p>
 
 <h2 id="key">{{ t.key_title }}</h2>

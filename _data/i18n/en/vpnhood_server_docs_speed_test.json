@@ -9,6 +9,7 @@
   "m_latency": "latency, how much it varies, and any lost pings",
   "m_speed": "download and upload speed, on one connection and on four together",
   "m_cuts": "any cut or stall, then a short verdict",
+  "shot_alt": "The speed test page after a test: No problem found, then the latency, download and upload, and a button to copy the result",
   "measures_copy": "The user can copy the result and send it to you. The copy is always in English, whatever language the page is in.",
   "key_title": "The key",
   "key_why": "The key is for anti-probing: a request without it gets the same answer as from any web server, so the speed test never shows a probe what your server is.",

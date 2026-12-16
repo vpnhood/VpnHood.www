@@ -9,6 +9,7 @@
   "m_latency": "la latencia, cuánto varía y los pings que se pierdan",
   "m_speed": "la velocidad de descarga y de subida, con una conexión y con cuatro a la vez",
   "m_cuts": "cualquier corte o atasco y, al final, un breve veredicto",
+  "shot_alt": "La página de la prueba de velocidad tras una prueba: «No se encontraron problemas», la latencia, la descarga y la subida, y un botón para copiar el resultado",
   "measures_copy": "El usuario puede copiar el resultado y enviártelo. La copia siempre está en inglés, sea cual sea el idioma de la página.",
   "key_title": "La clave",
   "key_why": "La clave sirve contra los sondeos: una solicitud sin ella recibe la misma respuesta que daría cualquier servidor web, así que la prueba de velocidad nunca le muestra a un sondeo qué es tu servidor.",

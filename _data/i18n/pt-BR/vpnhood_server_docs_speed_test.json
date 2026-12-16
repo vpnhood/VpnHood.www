@@ -9,6 +9,7 @@
   "m_latency": "latência, quanto ela varia e eventuais pings perdidos",
   "m_speed": "velocidade de download e de upload, em uma conexão e em quatro ao mesmo tempo",
   "m_cuts": "eventuais quedas ou travamentos e, por fim, um breve veredito",
+  "shot_alt": "A página do teste de velocidade depois de um teste: “Nenhum problema encontrado”, depois a latência, o download e o upload, e um botão para copiar o resultado",
   "measures_copy": "O usuário pode copiar o resultado e enviá-lo a você. A cópia é sempre em inglês, seja qual for o idioma da página.",
   "key_title": "A chave",
   "key_why": "A chave serve para proteger contra sondagens: uma solicitação sem ela recebe a mesma resposta que viria de qualquer servidor web, e assim o teste de velocidade nunca revela a uma sondagem o que é o seu servidor.",

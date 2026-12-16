@@ -9,6 +9,7 @@
   "m_latency": "gecikme, gecikmenin ne kadar değiştiği ve varsa kaybolan pingler",
   "m_speed": "tek bir bağlantıda ve aynı anda dört bağlantıda indirme ve yükleme hızı",
   "m_cuts": "varsa kesintiler veya duraksamalar, ardından kısa bir değerlendirme",
+  "shot_alt": "Testten sonra hız testi sayfası: “Sorun bulunamadı”, ardından gecikme, indirme ve yükleme ile sonucu kopyalama düğmesi",
   "measures_copy": "Kullanıcı sonucu kopyalayıp size gönderebilir. Sayfa hangi dilde olursa olsun, kopya her zaman İngilizcedir.",
   "key_title": "Anahtar",
   "key_why": "Anahtar, taramalara karşı koruma içindir: Anahtarsız bir istek, herhangi bir web sunucusundan alacağı yanıtın aynısını alır; böylece hız testi bir taramaya sunucunuzun ne olduğunu asla göstermez.",

@@ -9,6 +9,7 @@
   "m_latency": "die Latenz, wie stark sie schwankt, und etwaige verlorene Pings",
   "m_speed": "die Download- und Upload-Geschwindigkeit, über eine Verbindung und über vier gleichzeitig",
   "m_cuts": "etwaige Abbrüche oder Aussetzer, danach ein kurzes Fazit",
+  "shot_alt": "Die Seite des Geschwindigkeitstests nach einem Test: „Kein Problem gefunden“, dann Latenz, Download und Upload sowie eine Schaltfläche zum Kopieren des Ergebnisses",
   "measures_copy": "Der Nutzer kann das Ergebnis kopieren und Ihnen schicken. Die Kopie ist immer auf Englisch, egal in welcher Sprache die Seite angezeigt wird.",
   "key_title": "Der Schlüssel",
   "key_why": "Der Schlüssel dient dem Schutz vor Scans: Eine Anfrage ohne ihn erhält dieselbe Antwort wie von jedem anderen Webserver, sodass der Geschwindigkeitstest einem Scan nie verrät, was Ihr Server ist.",

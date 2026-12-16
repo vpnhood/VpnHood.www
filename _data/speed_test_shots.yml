@@ -1,0 +1,15 @@
+# Written by tools/make-speed-test-shots.js: never edit by hand.
+# The height each language's picture of the speed test page is shown at, 600 wide; it is drawn at twice that.
+ar: 652
+de: 714
+en: 652
+es: 695
+fa: 652
+fr: 747
+hi: 652
+it: 695
+pt: 695
+pt-BR: 695
+ru: 766
+tr: 673
+zh: 652
