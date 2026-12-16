@@ -99,5 +99,6 @@
   "copy_to_clipboard": "Copiar al portapapeles",
   "output_caption": "Al terminar, muestra algo parecido a esto:",
   "copied_to_clipboard": "Copiado al portapapeles",
-  "nav_guides": "Guías"
+  "nav_guides": "Guías",
+  "thousands_mark": "."
 }

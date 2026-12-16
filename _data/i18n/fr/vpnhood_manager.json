@@ -4,7 +4,7 @@
   "page_title": "VpnHood! MANAGER",
   "page_desc": "Lancez votre propre VPN sans être administrateur système. VpnHood! MANAGER est le tableau de bord idéal pour ajouter vos serveurs, gérer les droits de vos utilisateurs et distribuer des accès en un clin d'œil, que ce soit pour vos proches, votre communauté ou vos clients.",
   "open_manager": "Ouvrir VpnHood! MANAGER",
-  "free_note": "Vous fournissez le serveur ; un VPS chez l'hébergeur de votre choix est votre unique dépense.",
+  "free_note": "Vous apportez les serveurs, par exemple un VPS de n'importe quel fournisseur cloud. MANAGER est gratuit jusqu'à 100 appareils actifs et 2 serveurs, et les services plus grands <a href=\"/vpnhood-manager/docs/plans/\">choisissent une offre</a>.",
   "features_label": "Ce que vous pouvez faire",
   "features_title": "Votre propre service VPN, opérationnel dès aujourd'hui",
   "features_desc": "Tout le nécessaire pour lancer un service VPN attractif, les complications techniques en moins.",

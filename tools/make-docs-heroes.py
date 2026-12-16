@@ -891,6 +891,33 @@ def roles() -> None:
     a.render("roles", product="vpnhood-manager")
 
 
+def plans() -> None:
+    """Plans: three cards side by side, the middle one picked, higher and lit, with its tick."""
+    a = Art("dhMgrPlans")
+    a.ambient(cy=470)
+    # the two plans beside it: a name, two lines of what they cover, and their button
+    for x in (90, 640):
+        a.solid(f'<rect x="{x}" y="300" width="270" height="430" rx="36" {{fill}} {{stroke}}/>', width=7)
+        a.bar(x + 50, 360, 110, 30, opacity=.45)
+        a.bar(x + 50, 450, 170, 18, opacity=.3)
+        a.bar(x + 50, 505, 130, 18, opacity=.3)
+        a.bar(x + 50, 630, 170, 46, opacity=.25)
+    # the one picked
+    a.solid('<rect x="320" y="180" width="360" height="610" rx="44" {fill} {stroke}/>', width=12)
+    a.bar(385, 250, 150, 38, opacity=.9)
+    for n in range(3):
+        y = 372 + n * 84
+        a.add(f'<path d="M 388 {y} l 16 17 l 30 -34" fill="none" stroke="{MINT}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>')
+        a.bar(464, y - 10, 150 - (n == 1) * 40, 20, opacity=.45)
+    a.bar(385, 670, 230, 62, fill=TEAL, glow=True)
+    # its tick, over the corner
+    a.add(f'<circle cx="680" cy="190" r="96" fill="{TEAL}" filter="{a.url("Soft")}" opacity=".45"/>')
+    a.solid('<circle cx="680" cy="190" r="74" {fill} {stroke}/>', width=12)
+    a.add(f'<path d="M 645 192 L 671 218 L 717 166" fill="none" stroke="{MINT}" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>')
+    a.ambient(cy=880, rx=300, ry=55, opacity=.45)
+    a.render("plans", product="vpnhood-manager")
+
+
 def policies() -> None:
     """Policies: the globe of a policy's countries, over a card of the choices it offers, the one picked lit."""
     a = Art("dhMgrPolicies")
@@ -1364,6 +1391,7 @@ if __name__ == "__main__":
     farm_token()
     policies()
     roles()
+    plans()
     troubleshooting()
     manager_promo()
     for problem in (trouble_status, trouble_ssh, trouble_never_connects, trouble_error,

@@ -12,7 +12,7 @@ extra_css:
   2026-12-05, answering VpnHood issue #808, "User validity date": "first create and publish it if not exists").
   The list is AccessTokenListCard.razor, a key's page AccessTokenCard.razor, and Add AccessTokenAddDialog.razor,
   which sets no date. Expiration Date is a date picker that may be cleared (GenericInput.razor): the day's start in
-  the browser's time zone, sent as UTC, saved at once, and the towers' copy of the key dropped
+  the person's time zone (UserTime: Personalization's, else the browser's), sent as UTC, saved at once, and the towers' copy of the key dropped
   (AccessTokensService.Update). A tower refuses a key whose date has passed or that is off (AccessExpired,
   AccessLocked), gives a key with no date its profile's Lifetime in days at its first connection, and closes a
   session whose key has since expired, been turned off or used up a traffic limit (SessionService,

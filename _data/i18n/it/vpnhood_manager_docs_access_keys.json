@@ -8,7 +8,7 @@
   "list_alt": "L'elenco Chiavi di accesso in VpnHood! MANAGER: due chiavi, Private 1 e Public, ognuna con il codice di supporto, il profilo, l'ultimo utilizzo e il traffico",
   "list_caption": "L'elenco Chiavi di accesso: seleziona un nome per aprire la chiave",
   "expire_title": "Fai scadere una chiave a una data",
-  "expire_desc": "Apri la chiave e seleziona l'icona a matita accanto a <b>[manager_expiration_date]</b>. Scegli una data e seleziona <b>[manager_ok]</b>: MANAGER la salva subito. La chiave si connette fino all'inizio di quel giorno, alla mezzanotte nel fuso orario del tuo computer. Poi smette di funzionare: un dispositivo ancora connesso viene disconnesso, e l'app avvisa il suo utente che la chiave è scaduta.",
+  "expire_desc": "Apri la chiave e seleziona l'icona a matita accanto a <b>[manager_expiration_date]</b>. Scegli una data e seleziona <b>[manager_ok]</b>: MANAGER la salva subito. La chiave si connette fino all'inizio di quel giorno, alla mezzanotte nel tuo fuso orario: quello che hai scelto in <b>[manager_personalization]</b>, nel menu dell'account, o altrimenti quello del tuo computer. Poi smette di funzionare: un dispositivo ancora connesso viene disconnesso, e l'app avvisa il suo utente che la chiave è scaduta.",
   "card_alt": "La pagina della chiave di accesso Private 1 in VpnHood! MANAGER, con la Data di scadenza evidenziata",
   "card_caption": "La pagina di una chiave: la sua <b>[manager_expiration_date]</b>, che si modifica con l'icona a matita",
   "expire_new": "Una nuova chiave non ha una data e funziona finché non gliene assegni una. Se il suo <b>[manager_key_profile]</b> ha una <b>[manager_lifetime]</b>, una chiave senza data ne riceve una alla prima connessione: quel numero di giorni dopo.",

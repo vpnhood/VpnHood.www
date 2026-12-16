@@ -4,7 +4,7 @@
   "page_title": "VpnHood! MANAGER",
   "page_desc": "Run your own VPN without becoming a system administrator. VpnHood! MANAGER is the panel where you add your servers, decide what your users get, and hand out access with a single key, whether that is for your family, your community, or your customers.",
   "open_manager": "Open VpnHood! MANAGER",
-  "free_note": "You bring the server; a VPS from any cloud provider is the only thing you pay for.",
+  "free_note": "You bring the servers, such as a VPS from any cloud provider. MANAGER is free for up to 100 active devices and 2 servers, and bigger services <a href=\"/vpnhood-manager/docs/plans/\">choose a plan</a>.",
   "features_label": "What you can do",
   "features_title": "Your own VPN service, up and running today",
   "features_desc": "Everything it takes to run a VPN people actually pay for, without the parts nobody enjoys.",

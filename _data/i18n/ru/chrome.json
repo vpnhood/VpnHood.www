@@ -99,5 +99,6 @@
   "copy_to_clipboard": "Скопировать",
   "output_caption": "По завершении он выводит примерно следующее:",
   "copied_to_clipboard": "Скопировано",
-  "nav_guides": "Руководства"
+  "nav_guides": "Руководства",
+  "thousands_mark": "\u00a0"
 }

@@ -25,6 +25,10 @@ extra_css:
   screenshot: the team list shows people's email addresses. Production's configs are not in the
   repo, so the team settings above are the repo's appsettings. MANAGER's screen text is a
   placeholder from _data/code.yml, filled in by copy.html. No links to the GitHub wiki.
+  Your projects is the console of 2026-12-14: its HomePage lists the projects and makes one (New
+  project asks a name; a person with none gets a first one), its start opens the project used
+  last (LastProjectService), and the API lets a person own one free project (QuotaConstants.ProjectCount)
+  and any number on a paid plan.
 {%- endcomment -%}
 {% capture vh_article %}
 {% include docs-hero.html art="vpnhood-manager/docs/hero-roles.svg" %}
@@ -55,6 +59,11 @@ extra_css:
 <h2 id="owner">{{ t.owner_title }}</h2>
 <p>{{ t.owner_desc }}</p>
 <p>{% include copy.html s=t.owner_hand %}</p>
+
+<h2 id="projects">{{ t.projects_title }}</h2>
+<p>{% include copy.html s=t.projects_what %}</p>
+<p>{% include copy.html s=t.projects_new %}</p>
+<p>{% include copy.html s=t.projects_open %}</p>
 
 <h2 id="bots">{{ t.bots_title }}</h2>
 <p>{{ t.bots_what }}</p>

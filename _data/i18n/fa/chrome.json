@@ -99,5 +99,6 @@
   "copy_to_clipboard": "کپی در کلیپ‌بورد",
   "output_caption": "پس از پایان کار، چیزی شبیه این نشان می‌دهد:",
   "copied_to_clipboard": "در کلیپ‌بورد کپی شد",
-  "nav_guides": "راهنماها"
+  "nav_guides": "راهنماها",
+  "thousands_mark": "٬"
 }

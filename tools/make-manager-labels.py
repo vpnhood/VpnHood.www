@@ -34,6 +34,8 @@ LABEL_KEYS = {
     'manager_public': 'Resource.VisibilityPublic',
     'manager_private': 'Resource.VisibilityPrivate',
     'manager_enabled': 'CommonResource.IsEnabled',  # the Enabled switch
+    'manager_upload': 'Resource.Upload',  # the certificates' Upload, not the shared library's image Upload
+    'manager_servers': 'Resource.Servers',  # the left menu's, not the plans' column
 }
 
 

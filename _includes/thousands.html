@@ -1,0 +1,23 @@
+{%- comment -%}
+  A whole number as the page's language writes it, its thousands apart: 50,000, 50.000 or 50 000, and in Persian's own
+  digits. The thousands' mark is chrome.json's thousands_mark.
+
+    {% include thousands.html n=50000 %}
+{%- endcomment -%}
+{%- capture vh_number -%}
+  {%- assign vh_thousands = include.n | divided_by: 1000 -%}
+  {%- if vh_thousands > 0 -%}
+    {%- assign vh_rest = include.n | modulo: 1000 | plus: 1000 | append: '' -%}
+    {{ vh_thousands }}{{ tc.thousands_mark }}{{ vh_rest | slice: 1, 3 }}
+  {%- else -%}
+    {{ include.n }}
+  {%- endif -%}
+{%- endcapture -%}
+{%- if vh_lang == 'fa' -%}
+  {%- assign vh_latin = '0123456789' | split: '' -%}
+  {%- assign vh_persian = '۰۱۲۳۴۵۶۷۸۹' | split: '' -%}
+  {%- for vh_digit in vh_latin -%}
+    {%- assign vh_number = vh_number | replace: vh_digit, vh_persian[forloop.index0] -%}
+  {%- endfor -%}
+{%- endif -%}
+{{ vh_number }}

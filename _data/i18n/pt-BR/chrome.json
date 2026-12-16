@@ -99,5 +99,6 @@
   "copy_to_clipboard": "Copiar para a área de transferência",
   "output_caption": "Ao terminar, ele mostra algo parecido com isto:",
   "copied_to_clipboard": "Copiado para a área de transferência",
-  "nav_guides": "Guias"
+  "nav_guides": "Guias",
+  "thousands_mark": "."
 }

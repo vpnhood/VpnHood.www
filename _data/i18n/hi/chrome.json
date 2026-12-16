@@ -99,5 +99,6 @@
   "copy_to_clipboard": "क्लिपबोर्ड पर कॉपी करें",
   "output_caption": "पूरा होने पर, यह कुछ ऐसा दिखाता है:",
   "copied_to_clipboard": "क्लिपबोर्ड पर कॉपी किया गया",
-  "nav_guides": "गाइड्स"
+  "nav_guides": "गाइड्स",
+  "thousands_mark": ","
 }

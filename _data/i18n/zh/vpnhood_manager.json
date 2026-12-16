@@ -4,7 +4,7 @@
   "page_title": "VpnHood! MANAGER",
   "page_desc": "无需精通系统运维，即可轻松搭建您的专属 VPN。VpnHood! MANAGER 是您的全能管理面板，无论面向家人、社群还是客户，您都可以轻松添加服务器、自定义用户权限，并通过单个密钥快速分发访问权。",
   "open_manager": "打开 VpnHood! MANAGER",
-  "free_note": "只需自备服务器，您只需为任意云服务商的 VPS 支付费用。",
+  "free_note": "服务器由您自备，例如任意云服务商的 VPS。MANAGER 在 100 台活跃设备和 2 台服务器以内免费，规模更大的服务可<a href=\"/vpnhood-manager/docs/plans/\">选择套餐</a>。",
   "features_label": "核心功能",
   "features_title": "打造您自己的 VPN 服务，今天即可上线",
   "features_desc": "提供运营商业级付费 VPN 所需的一切功能，告别繁琐复杂的设置。",

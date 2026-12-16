@@ -59,6 +59,7 @@ vpnhood-manager:
       - url: /vpnhood-manager/docs/server-profiles/
       - url: /vpnhood-manager/docs/policies/
       - url: /vpnhood-manager/docs/roles/
+      - url: /vpnhood-manager/docs/plans/
 # CLIENT's and CONNECT's platforms are one entry each under Platforms, opening the platform's
 # install page; its pages, the same four or two on each, open under it only on one of them
 # (owner, 2026-12-06: "We don't need to expand items under Linux and OpenWrt here"). A label

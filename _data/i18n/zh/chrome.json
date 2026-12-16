@@ -99,5 +99,6 @@
   "copy_to_clipboard": "复制到剪贴板",
   "output_caption": "完成后，它会显示类似以下内容：",
   "copied_to_clipboard": "已复制到剪贴板",
-  "nav_guides": "使用指南"
+  "nav_guides": "使用指南",
+  "thousands_mark": ","
 }

@@ -1,0 +1,79 @@
+---
+layout: none
+i18n: vpnhood_manager_docs_plans
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Written for the MANAGER of 2026-12-15 (v5.0.19): its Plans page (PlansView) and Billing page (BillingView), in the
+  account menu, Billing for the project's owners alone (BillingRead). The numbers are _data/manager_plans.yml's. What counts as an
+  active device is DeviceLimitService's; the order, the renewal and the cancel are BillingService's and RenewalService's:
+  an order's month starts when it is paid, less the unused part of the one before; a smaller plan and Free wait for the paid
+  month's end; a month not paid ends the plan after BillingPolicy.GraceTime (7 days). With Renew automatically the payment
+  page offers only what it can charge again (PaymentHood's recurring), so no crypto. The rules are VpnHood.Marketing's
+  business/manager/pricing.md. MANAGER's screen text is a placeholder from _data/code.yml, filled in by copy.html.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include docs-hero.html art="vpnhood-manager/docs/hero-plans.svg" %}
+
+<h2 id="plans">{{ t.plans_title }}</h2>
+<p>{{ t.plans_intro }}</p>
+<table>
+  <thead><tr><th>{{ t.th_plan }}</th><th>{{ t.th_devices }}</th><th>{{ t.th_servers }}</th><th>{{ t.th_price }}</th></tr></thead>
+  <tbody>
+    {%- for plan in site.data.manager_plans %}
+    <tr><td><b>{% include copy.html s=plan.name %}</b></td>
+      {%- if plan.devices %}<td>{% include thousands.html n=plan.devices %}</td><td>{% include thousands.html n=plan.servers %}</td>{% capture vh_price %}{% include thousands.html n=plan.price %}{% endcapture %}<td><bdi>{{ t.price | replace: '[amount]', vh_price }}</bdi></td>
+      {%- else %}<td>{{ t.agreed }}</td><td>{{ t.agreed }}</td><td>{{ t.price_quote }}</td>{% endif -%}
+    </tr>
+    {%- endfor %}
+  </tbody>
+</table>
+<ul>
+  <li>{{ t.plans_keys }}</li>
+  <li>{% include copy.html s=t.plans_fair %}</li>
+  <li>{{ t.plans_one_free }}</li>
+  <li>{{ t.plans_enterprise }}</li>
+</ul>
+
+<h2 id="active-devices">{{ t.devices_title }}</h2>
+<p>{{ t.devices_desc }}</p>
+<p>{% include copy.html s=t.devices_where %}</p>
+
+<h2 id="choose">{{ t.order_title }}</h2>
+<p>{{ t.order_intro }}</p>
+<ol>
+  <li>{% include copy.html s=t.order_step_1 %}</li>
+  <li>{% include copy.html s=t.order_step_2 %}</li>
+  <li>{% include copy.html s=t.order_step_3 %}</li>
+  <li>{{ t.order_step_4 }}</li>
+</ol>
+<p>{{ t.order_bigger }}</p>
+<p>{% include copy.html s=t.order_smaller %}</p>
+
+<h2 id="renewal">{{ t.renew_title }}</h2>
+<p>{% include copy.html s=t.renew_where %}</p>
+<p>{% include copy.html s=t.renew_auto %}</p>
+<p>{% include copy.html s=t.renew_hand %}</p>
+
+<h2 id="cancel">{{ t.cancel_title }}</h2>
+<p>{% include copy.html s=t.cancel_how %}</p>
+
+<h2 id="over">{{ t.over_title }}</h2>
+<p>{{ t.over_intro }}</p>
+<ul>
+  <li>{{ t.over_items }}</li>
+  <li>{{ t.over_paid }}</li>
+  <li>{{ t.over_free }}</li>
+</ul>
+
+<h2 id="next-steps">{{ t.next_title }}</h2>
+<ul>
+  <li><a href="{{ vh_base }}/vpnhood-manager/docs/add-server/">{{ t.next_server }}</a></li>
+</ul>
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

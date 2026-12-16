@@ -1,0 +1,10 @@
+# VpnHood! MANAGER's plans, as the docs' table shows them (vpnhood-manager/docs/plans/): the numbers of the manager's
+# SubscriptionPlans and QuotaConstants, and of VpnHood.Marketing's business/manager/pricing.md: change all together. A plan's
+# name is written as the console shows it: Free in the page's language (manager_free), the others in English everywhere.
+- { name: "[manager_free]", devices: 100, servers: 2, price: 0 }
+- { name: "Mini", devices: 300, servers: 3, price: 15 }
+- { name: "Starter", devices: 2000, servers: 50, price: 19 }
+- { name: "Growth", devices: 5000, servers: 100, price: 29 }
+- { name: "Pro", devices: 20000, servers: 300, price: 79 }
+- { name: "Business", devices: 50000, servers: 1000, price: 149 }
+- { name: "Enterprise" }

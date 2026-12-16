@@ -8,7 +8,7 @@
   "list_alt": "VpnHood! MANAGER 中的访问密钥列表：两个密钥 Private 1 和 Public，各自显示支持代码、配置方案、最近使用时间和流量",
   "list_caption": "访问密钥列表：选择名称即可打开密钥",
   "expire_title": "在指定日期停用密钥",
-  "expire_desc": "打开密钥，选择 <b>[manager_expiration_date]</b> 旁的铅笔图标。选择日期后选择 <b>[manager_ok]</b>，MANAGER 会立即保存。密钥可一直连接到当天开始时，即您电脑所在时区的午夜零点。之后密钥停用：仍在连接的设备会被断开，应用会告知用户该密钥已过期。",
+  "expire_desc": "打开密钥，选择 <b>[manager_expiration_date]</b> 旁的铅笔图标。选择日期后选择 <b>[manager_ok]</b>，MANAGER 会立即保存。密钥可一直连接到当天开始时，即您所在时区的午夜零点：该时区是您在账号菜单的 <b>[manager_personalization]</b> 中选择的时区，未选择时则为您电脑的时区。之后密钥停用：仍在连接的设备会被断开，应用会告知用户该密钥已过期。",
   "card_alt": "VpnHood! MANAGER 中访问密钥 Private 1 的页面，标出了其到期日期",
   "card_caption": "密钥页面：其 <b>[manager_expiration_date]</b> 可通过铅笔图标更改",
   "expire_new": "新密钥没有日期，在您为其设置日期之前会一直有效。若其 <b>[manager_key_profile]</b> 设有 <b>[manager_lifetime]</b>，没有日期的密钥会在首次连接时获得一个日期：即该天数之后的日期。",

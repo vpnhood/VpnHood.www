@@ -8,7 +8,7 @@
   "list_alt": "VpnHood! MANAGER's Access Keys list: two keys, Private 1 and Public, each with its support code, profile, last use and traffic",
   "list_caption": "The Access Keys list: select a name to open the key",
   "expire_title": "Stop a key on a date",
-  "expire_desc": "Open the key and select the pencil beside <b>[manager_expiration_date]</b>. Pick a date and select <b>[manager_ok]</b>, and MANAGER saves it at once. The key connects until that day begins, at midnight in your computer's time zone. Then it stops: a device still connected is disconnected, and the app tells its user that the key has expired.",
+  "expire_desc": "Open the key and select the pencil beside <b>[manager_expiration_date]</b>. Pick a date and select <b>[manager_ok]</b>, and MANAGER saves it at once. The key connects until that day begins, at midnight in your time zone: the one you chose under <b>[manager_personalization]</b> in your account menu, or else your computer's. Then it stops: a device still connected is disconnected, and the app tells its user that the key has expired.",
   "card_alt": "VpnHood! MANAGER's page of the access key Private 1, its Expiration Date marked",
   "card_caption": "A key's page: its <b>[manager_expiration_date]</b>, changed with the pencil",
   "expire_new": "A new key has no date and works until you give it one. If its <b>[manager_key_profile]</b> has a <b>[manager_lifetime]</b>, a key with no date gets one at its first connection: that many days later.",
