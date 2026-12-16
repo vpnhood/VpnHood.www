@@ -1,6 +1,7 @@
 {%- comment -%}
   A whole number as the page's language writes it, its thousands apart: 50,000, 50.000 or 50 000, and in Persian's own
-  digits. The thousands' mark is chrome.json's thousands_mark.
+  digits. The thousands' mark is chrome.json's thousands_mark, a space as its entity: the translator empties a value that
+  is a space alone.
 
     {% include thousands.html n=50000 %}
 {%- endcomment -%}
