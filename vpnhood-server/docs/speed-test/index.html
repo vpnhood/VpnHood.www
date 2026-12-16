@@ -16,8 +16,10 @@ extra_css:
   server logs a warning and keeps the speed test off; an empty one turns it off. While it is on, the key a server's
   secret gives (SpeedTestKeys.FromServerSecret) opens it too, so an app can run it with its access key. Limits from
   SpeedTestService: 100 MB by default, 1 GB at most, 16 transfers at once (503 past them), 5 minutes each, 30 seconds
-  without a byte. The page runs about 20 seconds and caps its data near 200 MB. MANAGER's farm switch is on its farms
-  page, which the promo before the standalone steps links to. Code in a sentence is a placeholder from _data/code.yml.
+  without a byte. The page waits for its Start test button, usually runs for under 30 seconds and keeps to the data its user
+  picks, 50, 100 or 200 MB (owner, 2026-12-15); it has the site's 13 languages, the browser's first, and its copied
+  result is English (2026-12-16). MANAGER's farm switch is on its farms page, which the promo before the standalone steps
+  links to. Code in a sentence is a placeholder from _data/code.yml.
 {%- endcomment -%}
 {% capture vh_article %}
 {% include docs-hero.html art="vpnhood-server/docs/hero-speed-test.svg" %}
@@ -53,6 +55,7 @@ extra_css:
 <h2 id="open">{{ t.open_title }}</h2>
 <p>{{ t.open_desc }}</p>
 {% include terminal.html caption=t.caption_link code='https://your-server/speedtest/your-own-key/' %}
+<p>{% include copy.html s=t.open_lang %}</p>
 <p>{% include copy.html s=t.open_cert %}</p>
 
 <h2 id="curl">{{ t.curl_title }}</h2>

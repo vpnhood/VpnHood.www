@@ -70,6 +70,8 @@ RULES
   (۱۲ ماهه), discounts (۲۵٪), counts (۵ دستگاه), the copyright year. The ONE exception is a
   version number attached to a name that stays Latin — "iOS 18.0", "Ubuntu 22.04" — which stays
   fully Latin. A name in Persian letters takes Persian digits: ویندوز ۱۰، ویندوز سرور ۲۰۱۶، اندروید ۷.۰.
+- No digit right beside a separator dot: · looks like the Persian zero, so "· ۱ اتصال" reads as ۱۰. Write the number as a
+  word (یک اتصال، چهار اتصال) or put a word between them.
 - Never end a sentence or clause on را by dropping its verb: write the verb out (UDP را امتحان کنید و
   اگر مانعی در کار بود، از TCP استفاده کنید — not ... و وقتی مانعی در کار است، TCP را). In a contrast
   with نه, drop the را: سرور را می‌بینند، نه کاربران — not نه کاربران را.
