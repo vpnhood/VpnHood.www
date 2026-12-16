@@ -23,7 +23,7 @@
   "order_intro": "Seul un propriétaire du projet peut choisir son offre.",
   "order_step_1": "Ouvrez le menu du compte en haut de l'interface et sélectionnez <b>[manager_plans]</b>.",
   "order_step_2": "Sélectionnez <b>[manager_choose]</b> sur l'offre voulue. MANAGER indique ce que vous payez maintenant et ce que coûte ensuite chaque mois.",
-  "order_step_3": "Pour que les mois suivants soient payés automatiquement, cochez <b>[manager_renew_automatically]</b> : la page de paiement enregistre alors votre carte ou votre compte PayPal. La crypto ne peut pas être débitée à nouveau : avec elle, vous payez vous-même chaque mois.",
+  "order_step_3": "Laissez <b>[manager_renew_automatically]</b> coché pour que les mois suivants soient payés automatiquement : la page de paiement enregistre votre carte ou votre compte PayPal. Décochez-le pour payer vous-même chaque mois, ou pour payer en crypto, qui ne peut pas être débitée à nouveau.",
   "order_step_4": "Payez par carte, PayPal ou crypto (USDT). Vous revenez à MANAGER, et l'offre commence dès que votre paiement arrive.",
   "order_bigger": "<b>Une offre supérieure</b> commence quand vous la payez. La partie non utilisée du mois déjà payé est déduite de son prix.",
   "order_smaller": "<b>Pour une offre inférieure</b>, il n'y a rien à payer maintenant : elle commence à la fin du mois payé. Sélectionnez <b>[manager_show_smaller_plans]</b> pour les voir.",

@@ -23,7 +23,7 @@
   "order_intro": "Solo un proprietario del progetto può sceglierne il piano.",
   "order_step_1": "Apri il menu dell'account in alto nel pannello e seleziona <b>[manager_plans]</b>.",
   "order_step_2": "Seleziona <b>[manager_choose]</b> sul piano che vuoi. MANAGER mostra quanto paghi ora e quanto costa poi ogni mese.",
-  "order_step_3": "Per far pagare da soli i mesi successivi, spunta <b>[manager_renew_automatically]</b>: la pagina di pagamento salva allora la tua carta o il tuo conto PayPal. Le criptovalute non si possono addebitare di nuovo, quindi con quelle paghi tu ogni mese.",
+  "order_step_3": "Lascia la spunta su <b>[manager_renew_automatically]</b> per far pagare da soli i mesi successivi: la pagina di pagamento salva la tua carta o il tuo conto PayPal. Toglila per pagare tu ogni mese, o per pagare in criptovalute, che non si possono addebitare di nuovo.",
   "order_step_4": "Paga con carta, PayPal o criptovalute (USDT). Torni a MANAGER, e il piano inizia appena arriva il tuo pagamento.",
   "order_bigger": "<b>Un piano più grande</b> inizia quando lo paghi. La parte non usata del mese già pagato viene tolta dal suo prezzo.",
   "order_smaller": "<b>Per un piano più piccolo</b> non c'è nulla da pagare ora: inizia quando finisce il mese pagato. Seleziona <b>[manager_show_smaller_plans]</b> per vederli.",

@@ -23,7 +23,7 @@
   "order_intro": "Projenin planını yalnızca bir sahibi seçebilir.",
   "order_step_1": "Panelin üstündeki hesap menüsünü açın ve <b>[manager_plans]</b> öğesini seçin.",
   "order_step_2": "İstediğiniz planda <b>[manager_choose]</b> öğesini seçin. MANAGER şimdi ne ödeyeceğinizi ve sonra her ayın ne kadar tutacağını gösterir.",
-  "order_step_3": "Sonraki ayların kendiliğinden ödenmesi için <b>[manager_renew_automatically]</b> kutusunu işaretleyin: ödeme sayfası kartınızı veya PayPal hesabınızı kaydeder. Kriptodan yeniden tahsilat yapılamaz, bu yüzden onunla her ayı kendiniz ödersiniz.",
+  "order_step_3": "Sonraki ayların kendiliğinden ödenmesi için <b>[manager_renew_automatically]</b> kutusunu işaretli bırakın: ödeme sayfası kartınızı veya PayPal hesabınızı kaydeder. Her ayı kendiniz ödemek ya da yeniden tahsilat yapılamayan kripto ile ödemek için işareti kaldırın.",
   "order_step_4": "Kart, PayPal veya kripto (USDT) ile ödeyin. MANAGER'a geri dönersiniz ve plan, ödemeniz ulaşır ulaşmaz başlar.",
   "order_bigger": "<b>Daha büyük bir plan,</b> ücretini ödediğinizde başlar. Daha önce ödediğiniz ayın kullanılmayan kısmı fiyatından düşülür.",
   "order_smaller": "<b>Daha küçük bir plan</b> için şimdi ödenecek bir şey yoktur: ödenen ay bittiğinde başlar. Onları görmek için <b>[manager_show_smaller_plans]</b> öğesini seçin.",
