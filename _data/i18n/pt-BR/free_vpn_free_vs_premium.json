@@ -1,7 +1,7 @@
 {
   "table_title": "Recursos da VPN",
   "free_title": "Grátis",
-  "free_desc": "Sem cadastro e sem dados pessoais. Sem limites de dados, velocidade ou tempo. O plano Grátis é mantido por anúncios e pode não estar disponível em todos os países.",
+  "free_desc": "Sem cadastro e sem dados pessoais. Sem limites de dados ou velocidade; cada conexão dura um tempo definido, e um anúncio dá mais tempo. O plano Grátis é mantido por anúncios e pode não estar disponível em todos os países.",
   "premium_title": "Premium",
   "premium_desc": "Os recursos são os mesmos em todos os planos Premium; apenas o valor do desconto varia.",
   "row_unlimited_traffic": "Dados ilimitados",

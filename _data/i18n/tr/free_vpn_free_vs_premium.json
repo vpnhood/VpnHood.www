@@ -1,7 +1,7 @@
 {
   "table_title": "VPN özellikleri",
   "free_title": "Ücretsiz",
-  "free_desc": "Kayıt veya kişisel bilgi gerekmez. Veri, hız ya da süre sınırı yok. Ücretsiz plan reklamlarla desteklendiğinden her ülkede kullanılamayabilir.",
+  "free_desc": "Kayıt veya kişisel bilgi gerekmez. Veri ya da hız sınırı yok; her bağlantı belirli bir süre çalışır ve bir reklam daha fazla süre kazandırır. Ücretsiz plan reklamlarla desteklendiğinden her ülkede kullanılamayabilir.",
   "premium_title": "Premium",
   "premium_desc": "Tüm Premium planlarında özellikler aynıdır; yalnızca indirim oranı değişir.",
   "row_unlimited_traffic": "Sınırsız veri",

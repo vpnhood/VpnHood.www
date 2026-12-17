@@ -3,7 +3,7 @@
   "items": {
     "table_title": "VPN features",
     "free_title": "Free",
-    "free_desc": "No registration and no personal information. No limit on data, speed or time. The free plan is funded by ads, so it is not available in every country.",
+    "free_desc": "No registration and no personal information. No limit on data or speed; each connection runs for a set time, and an ad gives you more. The free plan is funded by ads, so it is not available in every country.",
     "premium_title": "Premium",
     "premium_desc": "The features are the same across all premium plans; only the discount amount varies.",
     "row_unlimited_traffic": "Unlimited data",
