@@ -79,22 +79,42 @@
         w.vhConsentRegions = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE",
           "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES",
           "SE", "IS", "LI", "NO", "GB", "CH"];
-        w.vhCountry = (function () {
-          var c = null;
-          try {
-            c = new URLSearchParams(location.search).get("geo") || localStorage.getItem("vh_geo") ||
-              sessionStorage.getItem("vh_country");
-          } catch (e) {}
-          if (c) return Promise.resolve(String(c).toUpperCase());
-          return fetch("https://vpnhood.com/cdn-cgi/trace", { cache: "no-store" })
-            .then(function (r) { return r.ok ? r.text() : ""; })
-            .then(function (t) {
-              var m = /(?:^|\n)loc=([A-Z]{2})/.exec(t || "");
-              if (m) try { sessionStorage.setItem("vh_country", m[1]); } catch (e) {}
-              return m ? m[1] : null;
-            })
-            .catch(function () { return null; });
-        })();
+        var known = null;
+        try {
+          known = new URLSearchParams(location.search).get("geo") || localStorage.getItem("vh_geo") ||
+            sessionStorage.getItem("vh_country");
+        } catch (e) {}
+        if (known) known = String(known).toUpperCase();
+        w.vhCountry = known ? Promise.resolve(known) : fetch("https://vpnhood.com/cdn-cgi/trace", { cache: "no-store" })
+          .then(function (r) { return r.ok ? r.text() : ""; })
+          .then(function (t) {
+            var m = /(?:^|\n)loc=([A-Z]{2})/.exec(t || "");
+            if (m) try { sessionStorage.setItem("vh_country", m[1]); } catch (e) {}
+            return m ? m[1] : null;
+          })
+          .catch(function () { return null; });
+        // Whether Analytics may run for this visitor without asking, as far as is known now, by the
+        // GTM block's rule: their choice in the banner, else this session's country, else, on the
+        // first page of a visit, the browser's time zone, which may be none of Europe's but Russia's,
+        // Turkey's, Ukraine's and Belarus's, nor a consent region's elsewhere.
+        w.vhMayMeasure = function () {
+          var choice = null, tz = "";
+          try { choice = localStorage.getItem("vh_consent"); } catch (e) {}
+          if (choice) return choice === "granted";
+          if (known) return w.vhConsentRegions.indexOf(known) < 0;
+          try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+          var europe = /^(Europe|Atlantic|Arctic)\//.test(tz) &&
+            !/^Europe\/(Moscow|Kaliningrad|Samara|Volgograd|Saratov|Ulyanovsk|Astrakhan|Kirov|Simferopol|Istanbul|Kyiv|Kiev|Minsk)$/.test(tz);
+          return !!tz && !europe &&
+            !/^(Asia\/(Nicosia|Famagusta)|Africa\/Ceuta|America\/(Cayenne|Guadeloupe|Martinique|Marigot)|Indian\/(Mayotte|Reunion))$/.test(tz);
+        };
+        // The page that sent a visitor whom the language switch (under the hreflang list) moved
+        // here, for the GTM block; read once, on the page they land on.
+        try {
+          var sent = sessionStorage.getItem("vh_referrer");
+          sessionStorage.removeItem("vh_referrer");
+          if (sent && document.referrer && new URL(document.referrer).host === location.host) w.vhReferrer = sent;
+        } catch (e) {}
         // The China bar's space, as high as on the last page of this session (china-bar.js keeps
         // it), so the bar comes into its place on this one and doesn't push the page down.
         var bar = null;
@@ -124,6 +144,9 @@
           (function () { w.dataLayer.push(arguments); })("consent", "default", {
             analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied",
             ad_personalization: "denied" });
+          // A visitor the language switch moved: the page that sent them, where Analytics would
+          // name the English page they never saw, our own site.
+          if (w.vhReferrer) (function () { w.dataLayer.push(arguments); })("set", { page_referrer: w.vhReferrer });
           w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
           var f = d.getElementsByTagName("script")[0],
             j = d.createElement("script");
@@ -210,6 +233,12 @@
         var to = find(want) || find(base);
         if (!to) return;
         try { localStorage.setItem("vh_lang", to.hreflang); } catch (e) {}
+        // Where the visitor came from, for Analytics on the page they land on, which would name this
+        // one: only another site, and only where Analytics may run (the country script above).
+        try {
+          var from = document.referrer;
+          if (from && new URL(from).host !== location.host && window.vhMayMeasure()) sessionStorage.setItem("vh_referrer", from);
+        } catch (e) {}
         window.stop();
         location.replace(to.href + location.search + location.hash);
       })();
