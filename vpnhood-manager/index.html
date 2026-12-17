@@ -68,12 +68,12 @@ nav_active: self-hosted
     <p class="section-desc">{{ t.look_desc }}</p>
   </div>
   <div data-aos="fade-up">
-    <div class="vh-browser vh-browser-shot vh-manager-console">
+    <div class="vh-browser vh-browser-shot vh-manager-overview">
       <div class="vh-browser-bar" dir="ltr" aria-hidden="true">
         <span class="vh-browser-dots"><i></i><i></i><i></i></span>
         <span class="vh-browser-url">{% include icons/lock.svg %}<span>console.vpnhood.com</span></span>
       </div>
-      {% include manager-shot.html name="console-overview" light=true alt=t.look_alt %}
+      <div class="vh-manager-crop">{% include manager-shot.html name="console-overview" light=true alt=t.look_alt %}</div>
     </div>
   </div>
 </section>
@@ -98,7 +98,7 @@ nav_active: self-hosted
     <p class="section-desc">{{ t.servers_desc }}</p>
   </div>
   <div data-aos="fade-up">
-    <div class="vh-browser vh-browser-shot vh-manager-console">
+    <div class="vh-browser vh-browser-shot vh-manager-servers">
       <div class="vh-browser-bar" dir="ltr" aria-hidden="true">
         <span class="vh-browser-dots"><i></i><i></i><i></i></span>
         <span class="vh-browser-url">{% include icons/lock.svg %}<span>console.vpnhood.com</span></span>
@@ -120,6 +120,23 @@ nav_active: self-hosted
         <span class="vh-browser-url">{% include icons/lock.svg %}<span>console.vpnhood.com</span></span>
       </div>
       {% include manager-shot.html name="console-countries" light=true alt=t.countries_alt %}
+    </div>
+    </div>
+  </div>
+</section>
+<section class="vh-manager-section" aria-labelledby="manager-profiles-title">
+  <div class="row align-items-center gy-4 gx-lg-5">
+    <div class="col-lg-5" data-aos="fade-up">
+      <h2 id="manager-profiles-title" class="h3 mb-3">{{ t.f_plans_title }}</h2>
+      <p class="mb-0">{{ t.f_plans_desc }}</p>
+    </div>
+    <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-browser vh-browser-shot vh-manager-shot vh-manager-shot-narrow">
+      <div class="vh-browser-bar" dir="ltr" aria-hidden="true">
+        <span class="vh-browser-dots"><i></i><i></i><i></i></span>
+        <span class="vh-browser-url">{% include icons/lock.svg %}<span>console.vpnhood.com</span></span>
+      </div>
+      {% include manager-shot.html name="console-profile" light=true alt=t.profiles_alt %}
     </div>
     </div>
   </div>
@@ -151,22 +168,6 @@ nav_active: self-hosted
       </div>
       <div class="col feature-item" data-aos="fade-up" data-aos-delay="100">
         <svg aria-hidden="true" class="icon" width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M4.763 28.237C6.77875 30.25 10.0182 30.25 16.5 30.25C22.9818 30.25 26.2226 30.25 28.2356 28.2356C30.25 26.224 30.25 22.9818 30.25 16.5C30.25 16.0311 30.25 15.796 30.2294 15.5568C30.1278 14.4324 29.686 13.3657 28.963 12.4988C28.7518 12.2582 28.5302 12.027 28.2989 11.8058L21.1942 4.70112C20.9719 4.47087 20.7408 4.24933 20.5012 4.037C19.6341 3.31445 18.5674 2.8732 17.4432 2.772C17.204 2.75 16.9703 2.75 16.5 2.75C10.0182 2.75 6.77738 2.75 4.763 4.763C2.75 6.77875 2.75 10.0182 2.75 16.5C2.75 22.9818 2.75 26.224 4.763 28.237Z" fill="url(#paint0_linear_6304_54)" stroke="white"></path>
-          <path d="M9.625 11H17.875" stroke="white" stroke-width="2.0625" stroke-linecap="round"></path>
-          <path d="M14.5 21.5C14.5 22.163 14.2366 22.7989 13.7678 23.2678C13.2989 23.7366 12.663 24 12 24C11.337 24 10.7011 23.7366 10.2322 23.2678C9.76339 22.7989 9.5 22.163 9.5 21.5C9.5 20.837 9.76339 20.2011 10.2322 19.7322C10.7011 19.2634 11.337 19 12 19C12.663 19 13.2989 19.2634 13.7678 19.7322C14.2366 20.2011 14.5 20.837 14.5 21.5Z" stroke="white" stroke-width="2.0625"></path>
-          <path d="M14.5 22H19M19 22H20.5C20.7652 22 21.0196 22.1054 21.2071 22.2929C21.3946 22.4804 21.5 22.7348 21.5 23V24M19 22V23.5" stroke="white" stroke-width="2.0625" stroke-linecap="round"></path>
-          <defs>
-            <linearGradient id="paint0_linear_6304_54" x1="16.5" y1="2.75" x2="16.5" y2="30.25" gradientUnits="userSpaceOnUse">
-              <stop stop-color="white" stop-opacity="0"></stop>
-              <stop offset="1" stop-color="white" stop-opacity="0.3"></stop>
-            </linearGradient>
-          </defs>
-        </svg>
-        <h3 class="h6 title">{{ t.f_plans_title }}</h3>
-        <p class="desc">{{ t.f_plans_desc }}</p>
-      </div>
-      <div class="col feature-item" data-aos="fade-up" data-aos-delay="200">
-        <svg aria-hidden="true" class="icon" width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2.75 15.125C2.75 9.93988 2.75 7.34662 4.3615 5.7365C5.973 4.12637 8.56488 4.125 13.75 4.125H19.25C24.4351 4.125 27.0284 4.125 28.6385 5.7365C30.2486 7.348 30.25 9.93988 30.25 15.125V17.875C30.25 23.0601 30.25 25.6534 28.6385 27.2635C27.027 28.8736 24.4351 28.875 19.25 28.875H13.75C8.56488 28.875 5.97162 28.875 4.3615 27.2635C2.75137 25.652 2.75 23.0601 2.75 17.875V15.125ZM2.75 16.5H30.25Z" fill="url(#paint0_linear_6302_18)"></path>
           <path d="M2.75 16.5H30.25M2.75 15.125C2.75 9.93988 2.75 7.34662 4.3615 5.7365C5.973 4.12637 8.56488 4.125 13.75 4.125H19.25C24.4351 4.125 27.0284 4.125 28.6385 5.7365C30.2486 7.348 30.25 9.93988 30.25 15.125V17.875C30.25 23.0601 30.25 25.6534 28.6385 27.2635C27.027 28.8736 24.4351 28.875 19.25 28.875H13.75C8.56488 28.875 5.97162 28.875 4.3615 27.2635C2.75137 25.652 2.75 23.0601 2.75 17.875V15.125Z" stroke="white"></path>
           <path d="M18.5625 22.6875H24.75M18.5625 10.3125H24.75M8.25 24.0625V21.3125M8.25 11.6875V8.9375M12.375 24.0625V21.3125M12.375 11.6875V8.9375" stroke="white" stroke-width="2.0625" stroke-linecap="round"></path>
@@ -180,7 +181,7 @@ nav_active: self-hosted
         <h3 class="h6 title">{{ t.f_unblock_title }}</h3>
         <p class="desc">{{ t.f_unblock_desc }}</p>
       </div>
-      <div class="col feature-item" data-aos="fade-up">
+      <div class="col feature-item" data-aos="fade-up" data-aos-delay="200">
         <svg aria-hidden="true" class="icon" width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2.75 16.5C2.75 10.0182 2.75 6.77738 4.763 4.763C6.77875 2.75 10.0182 2.75 16.5 2.75C22.9818 2.75 26.2226 2.75 28.2356 4.763C30.25 6.77875 30.25 10.0182 30.25 16.5C30.25 22.9818 30.25 26.2226 28.2356 28.2356C26.224 30.25 22.9818 30.25 16.5 30.25C10.0182 30.25 6.77738 30.25 4.763 28.2356C2.75 26.224 2.75 22.9818 2.75 16.5Z" fill="url(#paint0_linear_6302_28)" stroke="white"></path>
           <path d="M29.5625 11H3.4375M14.4375 3.4375L9.625 11M23.375 3.4375L18.5625 11M8.9375 19.25H19.9375M8.9375 24.0625H16.5" stroke="white" stroke-width="2.0625" stroke-linecap="round"></path>
@@ -194,7 +195,7 @@ nav_active: self-hosted
         <h3 class="h6 title">{{ t.f_tls_title }}</h3>
         <p class="desc">{{ t.f_tls_desc }}</p>
       </div>
-      <div class="col feature-item" data-aos="fade-up" data-aos-delay="100">
+      <div class="col feature-item" data-aos="fade-up">
         <svg aria-hidden="true" class="icon" width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2.75 16.5C2.75 10.0182 2.75 6.77738 4.763 4.763C6.77875 2.75 10.0182 2.75 16.5 2.75C22.9818 2.75 26.2226 2.75 28.2356 4.763C30.25 6.77875 30.25 10.0182 30.25 16.5C30.25 22.9818 30.25 26.2226 28.2356 28.2356C26.224 30.25 22.9818 30.25 16.5 30.25C10.0182 30.25 6.77738 30.25 4.763 28.2356C2.75 26.224 2.75 22.9818 2.75 16.5Z" fill="url(#paint0_linear_6303_32)" stroke="white"></path>
           <path d="M9.625 24.75V12.375M16.5 24.75V8.25M23.375 24.75V17.875" stroke="white" stroke-width="2.0625" stroke-linecap="round"></path>
@@ -208,7 +209,7 @@ nav_active: self-hosted
         <h3 class="h6 title">{{ t.f_speed_title }}</h3>
         <p class="desc">{{ t.f_speed_desc }}</p>
       </div>
-      <div class="col feature-item" data-aos="fade-up" data-aos-delay="200">
+      <div class="col feature-item" data-aos="fade-up" data-aos-delay="100">
         <svg aria-hidden="true" class="icon" width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M16.5 16.5C18.7782 16.5 20.625 14.6532 20.625 12.375C20.625 10.0968 18.7782 8.25 16.5 8.25C14.2218 8.25 12.375 10.0968 12.375 12.375C12.375 14.6532 14.2218 16.5 16.5 16.5Z" stroke="white" stroke-width="2.0625"></path>
           <path d="M16.5 30.25C24.0939 30.25 30.25 24.0939 30.25 16.5C30.25 8.90608 24.0939 2.75 16.5 2.75C8.90608 2.75 2.75 8.90608 2.75 16.5C2.75 24.0939 8.90608 30.25 16.5 30.25Z" fill="url(#paint0_linear_6302_9)" stroke="white"></path>
@@ -269,7 +270,7 @@ nav_active: self-hosted
       <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/vpnhood-manager/docs/add-server/">{{ t.steps_guide }}</a>
     </div>
     <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-      <div class="vh-manager-wizard">{% include manager-shot.html name="install-options" alt=t.steps_alt %}</div>
+      <div class="vh-manager-wizard">{% include manager-shot.html name="install-options" light=true alt=t.steps_alt %}</div>
     </div>
   </div>
 </section>

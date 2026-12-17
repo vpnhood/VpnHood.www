@@ -41,6 +41,7 @@
   "countries_title": "Sachez d'où viennent vos utilisateurs",
   "countries_desc": "Voyez combien d'appareils se sont connectés depuis chaque pays, aujourd'hui ou sur la période de votre choix, pour l'ensemble du service ou pour un seul serveur.",
   "countries_alt": "La liste Utilisation par pays d'un service d'exemple dans VpnHood! MANAGER : dix pays, chacun avec le nombre d'appareils connectés depuis ce pays aujourd'hui",
+  "profiles_alt": "Un profil de clé d'accès dans VpnHood! MANAGER, un forfait mensuel d'exemple : 3 appareils, 100 Go par mois, 100 Mbit/s en réception et 50 Mbit/s en envoi, pendant 30 jours",
   "more_label": "Et plus encore",
   "more_title": "Tout le reste dont un service VPN a besoin",
   "f_speed_title": "Repérez vite les connexions lentes",

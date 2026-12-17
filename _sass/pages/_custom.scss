@@ -845,11 +845,23 @@
 .vh-manager-section{
     margin-top: calc(var(--vh-section-gap) * .625);
 }
-// Pictures of the console in the site's browser window (.vh-browser, its screenshot variant): the overview as wide
-// as the page's text allows, the two screens beside their words as wide as their column, Countries narrower. Two
-// classes, as .vh-browser sets its own width further down this file.
-.vh-browser.vh-manager-console{
-    max-width: 1064px;
+// Pictures of the console in the site's browser window (.vh-browser, its screenshot variant), smaller than the
+// console's own size so a picture and its heading share a laptop's screen: the overview and the servers under their
+// words, the two screens beside their words as wide as their column, Countries narrower. Two classes, as .vh-browser
+// sets its own width further down this file.
+.vh-browser.vh-manager-overview{
+    max-width: 900px;
+}
+.vh-browser.vh-manager-servers{
+    max-width: 960px;
+}
+// The overview ends under its Sessions chart on a wide screen: y 1396 of the 2128x1860 picture, in the gap before the
+// Transfer Speed chart, the same in every language. A phone shows it whole, as it is small there anyway.
+@media (min-width: 992px){
+    .vh-manager-crop{
+        aspect-ratio: 2128 / 1396;
+        overflow: hidden;
+    }
 }
 .vh-browser.vh-manager-shot{
     max-width: none;
@@ -882,7 +894,7 @@
 .vh-manager-wizard img{
     display: block;
     width: 100%;
-    max-width: 600px;
+    max-width: 500px;
     height: auto;
     margin-inline: auto;
     border: 1px solid var(--vh-border-strong);

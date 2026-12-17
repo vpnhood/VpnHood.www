@@ -41,6 +41,7 @@
   "countries_title": "了解您的用户来自哪里",
   "countries_desc": "查看每个国家有多少设备连接，可按今天或任意时间段查看，也可查看整个服务或单台服务器。",
   "countries_alt": "VpnHood! MANAGER 中一个示例服务的各国用量列表：十个国家，以及今天从每个国家连接的设备数量",
+  "profiles_alt": "VpnHood! MANAGER 中的一个访问密钥配置方案，一个示例月度套餐：3 台设备，每月 100 GB，下载 100 Mbps、上传 50 Mbps，有效期 30 天",
   "more_label": "更多功能",
   "more_title": "运营 VPN 服务所需的其他一切",
   "f_speed_title": "迅速找出慢速连接",

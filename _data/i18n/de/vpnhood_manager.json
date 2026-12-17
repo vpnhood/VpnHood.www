@@ -41,6 +41,7 @@
   "countries_title": "Erfahren Sie, woher Ihre Nutzer kommen",
   "countries_desc": "Sehen Sie, wie viele Geräte sich aus jedem Land verbunden haben, heute oder in einem beliebigen Zeitraum, für den ganzen Dienst oder für einen einzelnen Server.",
   "countries_alt": "Die Liste „Nutzung nach Ländern“ eines Beispieldienstes in VpnHood! MANAGER: zehn Länder, jeweils mit der Zahl der Geräte, die sich heute von dort verbunden haben",
+  "profiles_alt": "Ein Zugangsschlüssel-Profil in VpnHood! MANAGER, ein Beispiel-Monatstarif: 3 Geräte, 100 GB im Monat, 100 Mbit/s Download und 50 Mbit/s Upload, für 30 Tage",
   "more_label": "Und mehr",
   "more_title": "Alles, was ein VPN-Dienst sonst noch braucht",
   "f_speed_title": "Langsame Verbindungen schnell finden",
