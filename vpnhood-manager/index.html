@@ -31,9 +31,15 @@ nav_active: self-hosted
     
         
                                     <div class="com-content-article__body">
+{% comment %} The Manager over her companies is a layer of the hero, behind the words, as the guardian is on the
+   Contact Us and authorized-reseller pages: faded and melting into the page. Decorative, so a CSS background with
+   no words for a screen reader; the stylesheets pick the picture by theme and screen. {% endcomment %}
 <section class="vh-manager-hero" aria-labelledby="manager-hero-title">
-  <div class="vh-manager-hero-copy" data-aos="fade-up">
-    <img src="/assets/images/general/manager-logo.webp" alt="" width="72" height="72" class="rounded-4 mx-auto mx-lg-0 mb-3">
+  <div class="vh-manager-hero-art" data-aos="fade" data-aos-duration="1800" data-aos-delay="200">
+    <div class="vh-manager-hero-pic"></div>
+  </div>
+  <div class="vh-manager-hero-text" data-aos="fade-right" data-aos-duration="1000">
+    <img src="/assets/images/general/manager-logo.webp" alt="" width="72" height="72" class="rounded-4 mb-3">
     <h1 id="manager-hero-title" class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
     <p class="section-desc mb-4">{{ t.page_desc }}</p>
     <a class="vh-btn vh-btn-primary blue-bg" href="https://console.vpnhood.com/" target="_blank">
@@ -48,8 +54,6 @@ nav_active: self-hosted
     </a>
     <p class="small mt-3 mb-0">{% include copy.html s=t.free_note %}</p>
   </div>
-  <img class="vh-manager-hero-art" src="/assets/images/vpnhood-manager/manager-watchtower.webp"
-       width="1983" height="793" fetchpriority="high" alt="">
 </section>
 <div class="text-center mx-auto mt-5 pt-5" style="max-width: 760px" data-aos="fade-up">
   <h2 class="h4 vh-txt-grad-purple-400">{{ t.why_title }}</h2>

@@ -430,6 +430,18 @@
         background-image: image-set(url("/assets/images/contact-us/guardian-reading-light-1080.webp") 2x, url("/assets/images/contact-us/guardian-reading-light.webp") 3x);
     }
 }
+// The MANAGER hero's snow version, under the dark one's own mask (_custom.scss, .vh-manager-hero-pic); the same widths.
+[data-theme="light"] .vh-manager-hero-pic{
+    background-image: -webkit-image-set(url("/assets/images/vpnhood-manager/manager-watchtower-light-1240.webp") 1x, url("/assets/images/vpnhood-manager/manager-watchtower-light.webp") 1.5x);
+    background-image: image-set(url("/assets/images/vpnhood-manager/manager-watchtower-light-1240.webp") 1x, url("/assets/images/vpnhood-manager/manager-watchtower-light.webp") 1.5x);
+    opacity: .8;
+}
+@media (max-width: 575.98px){
+    [data-theme="light"] .vh-manager-hero-pic{
+        background-image: -webkit-image-set(url("/assets/images/vpnhood-manager/manager-watchtower-light-1240.webp") 2x, url("/assets/images/vpnhood-manager/manager-watchtower-light.webp") 3x);
+        background-image: image-set(url("/assets/images/vpnhood-manager/manager-watchtower-light-1240.webp") 2x, url("/assets/images/vpnhood-manager/manager-watchtower-light.webp") 3x);
+    }
+}
 [data-theme="light"] #bannerCardBlur{
     background-color: rgba(var(--purple-700-rgb), 0.86);
 }
