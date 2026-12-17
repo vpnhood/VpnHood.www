@@ -980,8 +980,8 @@
 }
 
 // Guides ----------------------------------------------------------------------
-// Hand-authored diagrams, brand colours on transparency: like .vh-feature-hero-art
-// they read on both themes unchanged, so no light variant and no pinned backdrop.
+// Hand-authored diagrams, brand colours on transparency, each with a light version
+// (GUIDE_ART in tools/make-light-art.py), so no pinned backdrop.
 .vh-guide-art{
     max-width: 440px;
     margin-inline: auto;

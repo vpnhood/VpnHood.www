@@ -6,18 +6,18 @@
     <stop offset=".45" stop-color="#8257f5" stop-opacity=".6"/>
     <stop offset="1" stop-color="#3ce8c8" stop-opacity=".45"/></linearGradient>
   <linearGradient id="tDirect" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#c0a4ff" stop-opacity=".1"/>
-    <stop offset=".5" stop-color="#c0a4ff" stop-opacity=".3"/>
-    <stop offset="1" stop-color="#c0a4ff" stop-opacity=".16"/></linearGradient>
+    <stop offset="0" stop-color="#c0a4fe" stop-opacity=".1"/>
+    <stop offset=".5" stop-color="#c0a4fe" stop-opacity=".3"/>
+    <stop offset="1" stop-color="#c0a4fe" stop-opacity=".16"/></linearGradient>
   <linearGradient id="tDevice" x1=".15" y1="0" x2=".85" y2="1">
     <stop offset="0" stop-color="#5b2fd6"/><stop offset="1" stop-color="#2b1470"/></linearGradient>
   <radialGradient id="tAmbient" cx=".5" cy=".5" r=".5">
-    <stop offset="0" stop-color="#8b5cf6" stop-opacity=".28"/>
-    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <stop offset="0" stop-color="#8b5cf5" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#8b5cf5" stop-opacity="0"/></radialGradient>
   <radialGradient id="tSplitGlow" cx=".5" cy=".5" r=".5">
-    <stop offset="0" stop-color="#8ef7e2" stop-opacity=".9"/>
-    <stop offset=".5" stop-color="#3ce8c8" stop-opacity=".45"/>
-    <stop offset="1" stop-color="#22b6d6" stop-opacity="0"/></radialGradient>
+    <stop offset="0" stop-color="#8ef7e0" stop-opacity=".9"/>
+    <stop offset=".5" stop-color="#3ce8c6" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#22b6d5" stop-opacity="0"/></radialGradient>
   <filter id="tSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
   <filter id="tSofter" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
 </defs>
@@ -38,10 +38,10 @@
 
 <!-- the split point -->
 <circle cx="330" cy="500" r="66" fill="url(#tSplitGlow)" filter="url(#tSoft)"/>
-<path d="M238 500 H330" stroke="#c0a4ff" stroke-width="12" stroke-linecap="round" opacity=".8"/>
-<path d="M330 500 C 392 500 392 320 454 320" stroke="#c0a4ff" stroke-width="12" stroke-linecap="round" fill="none" opacity=".8"/>
-<path d="M330 500 C 392 500 392 690 454 690" stroke="#c0a4ff" stroke-width="12" stroke-linecap="round" fill="none" opacity=".55"/>
-<circle cx="330" cy="500" r="20" fill="#8ef7e2"/>
+<path d="M238 500 H330" stroke="#c0a4fe" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+<path d="M330 500 C 392 500 392 320 454 320" stroke="#c0a4fe" stroke-width="12" stroke-linecap="round" fill="none" opacity=".8"/>
+<path d="M330 500 C 392 500 392 690 454 690" stroke="#c0a4fe" stroke-width="12" stroke-linecap="round" fill="none" opacity=".55"/>
+<circle cx="330" cy="500" r="20" fill="#8ef7e1"/>
 
 <!-- upper path: through the tunnel, protected -->
 <g>
@@ -69,17 +69,17 @@
 
 <!-- lower path: straight out, unprotected -->
 <g>
-  <rect x="446" y="632" width="404" height="116" rx="58" fill="none" stroke="#c0a4ff" stroke-opacity=".55" stroke-width="3" stroke-dasharray="14 12"/>
+  <rect x="446" y="632" width="404" height="116" rx="58" fill="none" stroke="#c0a4fe" stroke-opacity=".55" stroke-width="3" stroke-dasharray="14 12"/>
   <rect x="446" y="632" width="404" height="116" rx="58" fill="url(#tDirect)"/>
-  <g fill="#c0a4ff">
+  <g fill="#c0a4fe">
     <rect x="536" y="680" width="86" height="20" rx="10" opacity=".5"/>
     <rect x="654" y="680" width="118" height="20" rx="10" opacity=".62"/>
   </g>
   <!-- open padlock, exposed -->
   <g transform="translate(462 666)">
-    <rect x="0" y="20" width="44" height="34" rx="9" fill="#c0a4ff" fill-opacity=".65"/>
-    <path d="M10 20 v-8 a12 12 0 0 1 24 0" fill="none" stroke="#c0a4ff" stroke-opacity=".65" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="22" cy="36" r="5" fill="#150a3a"/>
+    <rect x="0" y="20" width="44" height="34" rx="9" fill="#c0a4fe" fill-opacity=".65"/>
+    <path d="M10 20 v-8 a12 12 0 0 1 24 0" fill="none" stroke="#c0a4fe" stroke-opacity=".65" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="22" cy="36" r="5" fill="#150a3b"/>
   </g>
 </g>
 

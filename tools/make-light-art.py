@@ -107,6 +107,28 @@ INSTALL_MARK = {
     "#8b5cf7": "#fff",
 }
 
+# The guides' drawings: on a light page their thin mint and lavender lines fade, and their dark cards weigh on it. So the
+# lines run deep and the cards turn to paper, while the purple servers, phones and tunnels stay. What changes has colours of
+# its own there, a step off the others': a new drawing's lines and cards take the colours below, its devices the plain ones.
+GUIDE_ART = {
+    "#c0a4fe": "#6d42dc",   # people, lines and texts
+    "#8ef7e1": "#0f9c88",   # mint lines and pieces
+    "#3ce8c7": "#35bfa8",
+    "#8ef7df": "#1bb39d",   # a mint line that goes on over a purple device
+    "#ff9ec3": "#d62f73",   # a notice, and what it stops
+    "#150a3b": "#ffffff",   # discs and chips
+    '#150a39" fill-opacity=".7"': '#ffffff" fill-opacity=".97"',   # a browser's page, in its purple window
+    "#3a1b90": "#ffffff",   # a notice's paper
+    "#2b1471": "#ffffff",   # cards
+    "#150a3c": "#f1ebff",
+    "#2b1472": "#ded5fa",   # a dial's track
+    "#f4f0fe": "#b7a6ea",   # a magnet's tips
+    "#8b5cf5": "#b59cff",   # the haze
+    "#8ef7e0": "#ffffff",   # glows, which turn to smudges there
+    "#3ce8c6": "#ffffff",
+    "#22b6d5": "#ffffff",
+}
+
 # source -> {dark colour: light colour}. Case-insensitive on the hex digits.
 SVGS = {
     # Opaque dark tile behind the download platform icons.
@@ -147,6 +169,19 @@ SVGS = {
     "vpnhood-server/docs/hero-install-linux.svg": INSTALL_MARK,
     "vpnhood-server/docs/hero-install-docker.svg": INSTALL_MARK,
     "vpnhood-server/docs/hero-install-windows.svg": INSTALL_MARK,
+    "guides/guides-hero.svg": GUIDE_ART,
+    "guides/vpn-speed.svg": GUIDE_ART,
+    "guides/split-tunneling.svg": GUIDE_ART,
+    "guides/outside-the-tunnel.svg": GUIDE_ART,
+    "guides/webrtc-ip-leak.svg": GUIDE_ART,
+    "guides/webrtc-mask.svg": GUIDE_ART,
+    "guides/google-location.svg": GUIDE_ART,
+    "guides/google-location-drift.svg": GUIDE_ART,
+    "guides/what-can-a-vpn-see.svg": GUIDE_ART,
+    "guides/what-can-a-vpn-see-letter.svg": GUIDE_ART,
+    "guides/what-can-a-vpn-see-record.svg": GUIDE_ART,
+    "guides/what-can-a-vpn-see-switches.svg": GUIDE_ART,
+    "guides/what-can-a-vpn-see-hosting.svg": GUIDE_ART,
 }
 
 
