@@ -1,0 +1,23 @@
+{
+  "meta_title": "Noleggia un server in VpnHood! MANAGER | VpnHood!",
+  "meta_description": "Noleggia da noi un server VPN pronto all'uso, mese per mese, in VpnHood! MANAGER: scegli una posizione e un server, paga una volta al mese, e si unisce alla tua server farm senza nulla da installare.",
+  "title": "Noleggia un server",
+  "lead": "Noleggia da noi un server VPN mese per mese. Arriva pronto, con VpnHood! SERVER già installato, si unisce da solo alla tua server farm, e noi teniamo la sua macchina in funzione e aggiornata.",
+  "choose_title": "Scegli un server",
+  "choose_how": "Apri <b>[manager_rented_servers]</b>, sotto <b>[manager_servers]</b>, e scegli una posizione: ognuna mostra il suo prezzo più basso, e quando ne scegli una vedi i suoi server, con core, memoria, disco, traffico e velocità. Seleziona <b>[manager_rent]</b>, il numero di server e la server farm a cui si uniranno, poi paga. Il loro primo mese è un mese intero, a partire dal tuo pagamento.",
+  "shot_alt": "I server da noleggiare in una posizione scelta in VpnHood! MANAGER",
+  "networks": "I nostri server provengono da diversi provider di hosting, e ogni scheda indica la rete del suo provider con un nome che le diamo noi. Una rete è condivisa con gli altri clienti del provider, e la sua velocità e il suo traffico sono quelli dichiarati dal provider: non abbiamo alcun controllo su di essi.",
+  "ready": "Una volta pagati, i server sono pronti in pochi minuti, e ti scriviamo quando lo sono. Da quel momento sono server della tua farm come tutti gli altri, in <b>[manager_servers]</b>, e i tuoi utenti vi si connettono con le tue chiavi di accesso.",
+  "managed_title": "Cosa gestiamo noi",
+  "managed_desc": "La macchina è nostra, quindi nessun altro vi accede, e anche alcune impostazioni del suo server VPN sono nostre, perché proteggono la macchina e il suo indirizzo IP: la sua memoria di swap, i suoi indirizzi, i suoi aggiornamenti, la posta in uscita sulla porta 25, la sua rete locale e le scansioni di rete, i limiti per utente e il suo registro delle connessioni. MANAGER le mostra con un lucchetto come <b>[manager_managed_by_vpnhood]</b>, su ogni server prima che tu lo noleggi e poi sulla sua pagina. Tutto il resto lo imposti tu, nel suo profilo server, come su qualsiasi altro server.",
+  "pay_title": "Il pagamento mensile",
+  "pay_desc": "Dopo il primo mese, un'unica fattura al mese copre tutti i tuoi server noleggiati. Arriva 7 giorni prima che il primo di essi debba essere pagato di nuovo. La prima volta che un server vi compare, la sua riga è un adeguamento per i giorni dalla fine del suo primo mese al primo del mese, quindi non corrisponde al prezzo mensile; un adeguamento di 4 dollari o meno viene rimandato alla fattura del mese successivo. Se hai spuntato <b>[manager_renew_automatically]</b> al momento del pagamento, l'importo viene addebitato sulla carta o sul conto PayPal salvati 3 giorni prima, e puoi disattivare l'addebito automatico in qualsiasi momento.",
+  "unpaid": "Un server non pagato allo scadere del suo periodo pagato viene fermato subito ed eliminato 7 giorni dopo. Se paghi entro quei giorni, riparte. Ti scriviamo via email prima di ogni passaggio.",
+  "address_title": "Se il suo indirizzo cambia",
+  "address_desc": "Se un provider di hosting viene meno o smette di accettare server VPN, potremmo spostare il tuo server su un'altra macchina, con un altro indirizzo IP. Aggiungi alla sua server farm un URL del <a href=\"/vpnhood-manager/docs/farm-token/\">token della farm</a>, così le chiavi di accesso dei tuoi utenti seguiranno da sole un nuovo indirizzo. Non cambiamo né un server né il suo indirizzo se un paese o una rete lo blocca.",
+  "manage_title": "Riavvia o annulla",
+  "manage_desc": "Dal menu di un server noleggiato puoi riavviarne la macchina oppure annullarlo con <b>[manager_cancel_server]</b>: funziona fino alla fine del periodo pagato e poi viene eliminato, e fino ad allora <b>[manager_keep_server]</b> annulla la disdetta. Il periodo pagato non viene rimborsato.",
+  "terms": "Il noleggio è regolato dai <a href=\"/legal/vpnhood-manager/rented-servers-terms/\">Termini dei server noleggiati</a>, oltre che dai termini di utilizzo di MANAGER.",
+  "next_title": "Passaggi successivi",
+  "next_keys": "Crea le chiavi di accesso per i tuoi utenti"
+}

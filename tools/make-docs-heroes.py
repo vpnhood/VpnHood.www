@@ -756,6 +756,22 @@ def add_server() -> None:
     a.render("add-server", product="vpnhood-manager")
 
 
+def rent_servers() -> None:
+    """Rent servers: servers of ours, ready and running, in the place their pin marks."""
+    a = Art("dhMgrRent")
+    a.ambient(cy=470)
+    # three servers, stacked and running
+    for n in range(3):
+        a.server_unit(230, 400 + n * 140, 540, 110, rim=n == 0, lit=True)
+    # the place they are in: a pin over them
+    pin = "M 500 90 C 410 90 345 155 345 245 C 345 340 500 470 500 470 C 500 470 655 340 655 245 C 655 155 590 90 500 90 Z"
+    a.solid(f'<path d="{pin}" {{fill}} {{stroke}}/>', width=12)
+    a.add(f'<circle cx="500" cy="245" r="58" fill="{MINT}" filter="{a.url("Soft")}" opacity=".5"/>',
+          f'<circle cx="500" cy="245" r="44" fill="{MINT}"/>')
+    a.ambient(cy=880, rx=300, ry=55, opacity=.45)
+    a.render("rent-servers", product="vpnhood-manager")
+
+
 def manager_promo() -> None:
     """The MANAGER promo on the server pages (_includes/docs-managed.html), not a hero:
     MANAGER's figure alone, where a reader meets the name. Shown about 112px wide, so it
@@ -1382,6 +1398,7 @@ if __name__ == "__main__":
     speed_test()
     manager_docs()
     add_server()
+    rent_servers()
     access_keys()
     access_points()
     dynamic_ip()

@@ -4,6 +4,8 @@
 
   Usage:  {% include legal-product-index.html scope="vpnhood-connect" name="VpnHood! CONNECT" %}
           terms="false" for a scope with a privacy policy only (the website).
+          more="<document>" more_name="<its name>" for a third document of the scope, as MANAGER's
+          rented-servers-terms.
 {%- endcomment -%}
 {% capture vh_arrow %}<svg aria-hidden="true" class="ms-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12h16m0 0l-6-6m6 6l-6 6"></path></svg>{% endcapture %}
 <main id="sp-main-body">
@@ -22,6 +24,9 @@
                   <li><a href="/legal/{{ include.scope }}/privacy-policy/">Privacy Policy{{ vh_arrow }}</a></li>
                   {%- if include.terms != "false" %}
                   <li><a href="/legal/{{ include.scope }}/terms-of-use/">Terms of Use{{ vh_arrow }}</a></li>
+                  {%- endif %}
+                  {%- if include.more %}
+                  <li><a href="/legal/{{ include.scope }}/{{ include.more }}/">{{ include.more_name }}{{ vh_arrow }}</a></li>
                   {%- endif %}
                 </ul>
                 <p><a href="/legal/">All legal documents</a></p>

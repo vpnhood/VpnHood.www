@@ -1,0 +1,50 @@
+---
+layout: none
+i18n: vpnhood_manager_docs_rent_servers
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Written for the MANAGER of 2026-12-17 (v5.0.23): its Rented Servers page (ServerRentalsView), the rent dialog
+  (ServerRentDialog) and the rented servers' list. The rules are BillingPolicy's and VpnHood.Marketing's
+  business/manager/pricing.md, what we manage RentedServerConfig's (ManagedSettings.razor in the console), the terms
+  docs/legal/end-user/vpnhood-manager-rented-servers-terms.md in the VpnHood repo. A provider is never named: a network has
+  a name of ours. The picture is a local build of the console with the rentals' answers made up in the browser, as the
+  console's e2e check makes them, in MANAGER's dark theme at 2x. MANAGER's screen text is a placeholder from _data/code.yml,
+  filled in by copy.html.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include docs-hero.html art="vpnhood-manager/docs/hero-rent-servers.svg" %}
+
+<h2 id="choose">{{ t.choose_title }}</h2>
+<p>{% include copy.html s=t.choose_how %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="rent-servers" alt=t.shot_alt %}
+</figure>
+<p>{% include copy.html s=t.networks %}</p>
+<p>{% include copy.html s=t.ready %}</p>
+
+<h2 id="managed">{{ t.managed_title }}</h2>
+<p>{% include copy.html s=t.managed_desc %}</p>
+
+<h2 id="paying">{{ t.pay_title }}</h2>
+<p>{% include copy.html s=t.pay_desc %}</p>
+<p>{% include copy.html s=t.unpaid %}</p>
+
+<h2 id="address">{{ t.address_title }}</h2>
+<p>{% include copy.html s=t.address_desc %}</p>
+
+<h2 id="restart-cancel">{{ t.manage_title }}</h2>
+<p>{% include copy.html s=t.manage_desc %}</p>
+<p>{% include copy.html s=t.terms %}</p>
+
+<h2 id="next-steps">{{ t.next_title }}</h2>
+<ul>
+  <li><a href="{{ vh_base }}/vpnhood-manager/docs/access-keys/">{{ t.next_keys }}</a></li>
+</ul>
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

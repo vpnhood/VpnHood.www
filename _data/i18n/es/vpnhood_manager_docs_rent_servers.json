@@ -1,0 +1,23 @@
+{
+  "meta_title": "Alquilar un servidor en VpnHood! MANAGER | VpnHood!",
+  "meta_description": "Alquila con nosotros, mes a mes, un servidor VPN listo para usar en VpnHood! MANAGER: elige una ubicación y un servidor, paga una vez al mes y se unirá a tu granja de servidores sin nada que instalar.",
+  "title": "Alquilar un servidor",
+  "lead": "Alquila con nosotros un servidor VPN por meses. Llega listo, con VpnHood! SERVER instalado, se une por sí solo a tu granja de servidores, y nosotros mantenemos su máquina en marcha y actualizada.",
+  "choose_title": "Elegir un servidor",
+  "choose_how": "Abre <b>[manager_rented_servers]</b>, dentro de <b>[manager_servers]</b>, y elige una ubicación: cada una muestra su precio más bajo y, al elegirla, verás sus servidores, con los núcleos, la memoria, el disco, el tráfico y la velocidad de cada uno. Selecciona <b>[manager_rent]</b>, elige el número de servidores y la granja de servidores a la que se unirán, y paga. Su primer mes es completo y empieza a contar desde tu pago.",
+  "shot_alt": "Los servidores disponibles para alquilar en una ubicación elegida en VpnHood! MANAGER",
+  "networks": "Nuestros servidores proceden de varios proveedores de alojamiento, y cada tarjeta muestra la red de su proveedor con un nombre que le ponemos nosotros. Una red se comparte con los demás clientes del proveedor, y su velocidad y su tráfico son los que declara el proveedor: no tenemos ningún control sobre ellos.",
+  "ready": "Una vez pagados, los servidores tardan unos minutos en prepararse, y te avisamos por correo cuando estén listos. A partir de ese momento son servidores de tu granja como cualquier otro, en <b>[manager_servers]</b>, y tus usuarios se conectan a ellos con tus claves de acceso.",
+  "managed_title": "Qué administramos",
+  "managed_desc": "La máquina es nuestra, así que nadie más inicia sesión en ella, y algunos ajustes de su servidor VPN también los decidimos nosotros, porque protegen la máquina y su dirección IP: la memoria de intercambio, las direcciones, las actualizaciones, el correo saliente por el puerto 25, la red local y los escaneos de red, los límites por usuario y el registro de conexiones. MANAGER los muestra con un candado como <b>[manager_managed_by_vpnhood]</b>, en cada servidor antes de que lo alquiles y en su página después. Todo lo demás lo configuras tú, en su perfil de servidor, como en cualquier otro servidor.",
+  "pay_title": "Pagar cada mes",
+  "pay_desc": "Después del primer mes, una sola factura al mes cubre todos tus servidores alquilados. Llega 7 días antes de que el primero de ellos tenga que volver a pagarse. La primera vez que aparece un servidor, su línea es un ajuste por los días que van del final de su primer mes al día 1, así que no es el precio mensual; un ajuste de 4 USD o menos se pasa a la factura del mes siguiente. Si dejas marcado <b>[manager_renew_automatically]</b> al pagar, se cobra 3 días antes del vencimiento a la tarjeta o la cuenta de PayPal que guardaste, y puedes desactivarlo en cualquier momento.",
+  "unpaid": "Un servidor que no esté pagado cuando termine su periodo pagado se detiene de inmediato y se elimina 7 días después. Si pagas dentro de esos días, vuelve a ponerse en marcha. Te avisamos por correo antes de cada paso.",
+  "address_title": "Si cambia su dirección",
+  "address_desc": "Si un proveedor de alojamiento falla, o deja de aceptar servidores VPN, podemos trasladar tu servidor a otra máquina, con otra dirección IP. Añade a su granja de servidores una URL de <a href=\"/vpnhood-manager/docs/farm-token/\">token de la granja</a>, para que las claves de acceso de tus usuarios sigan por sí solas la nueva dirección. Si un país o una red bloquea un servidor, no cambiamos el servidor ni su dirección.",
+  "manage_title": "Reiniciar o cancelar",
+  "manage_desc": "Desde el menú de un servidor alquilado puedes reiniciar su máquina o cancelarlo con <b>[manager_cancel_server]</b>: seguirá funcionando hasta que termine su periodo pagado y después se eliminará, y hasta entonces <b>[manager_keep_server]</b> anula la cancelación. El tiempo pagado no se reembolsa.",
+  "terms": "El alquiler se rige por los <a href=\"/legal/vpnhood-manager/rented-servers-terms/\">Términos de los servidores alquilados</a>, además de por los términos de uso de MANAGER.",
+  "next_title": "Siguientes pasos",
+  "next_keys": "Crea claves de acceso para tus usuarios"
+}
