@@ -959,8 +959,8 @@ function setGlobePaused(paused) {
   }
 }
 
-// vh-general.js loads after this file, so the button is asked for once the page is parsed.
-document.addEventListener('DOMContentLoaded', function () {
+// The pause button comes from vh-general.js, which has run by now: this file is deferred.
+(function () {
   var wrapper = document.getElementById('globeWrapper');
   if (wrapper && window.vhMotion && window.WebGLRenderingContext) {
     window.vhMotion.add({
@@ -978,7 +978,7 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     }, wrapper);
   }
-});
+})();
 
 /* INITIALISATION */
 

@@ -21,6 +21,8 @@
  * next load if the visitor is still in CN (no persisted dismissal).
  */
 (function () {
+  var root = document.documentElement;
+
   // dir="ltr": the bar is Chinese (LTR) content and must render identically on
   // RTL pages (e.g. a CN visitor reading the Persian tree) — without this, an
   // RTL <html dir> would mirror the bar's layout and arrow.
@@ -41,8 +43,17 @@
     '</div>';
 
   function setBarHeight(bar) {
-    // Reserve the bar's height so the (fixed) header and page content sit below it.
-    document.documentElement.style.setProperty('--china-bar-h', bar.offsetHeight + 'px');
+    // Reserve the bar's height so the (fixed) header and page content sit below it. Kept for the
+    // session too: header.html reserves it on the next page before anything is drawn.
+    var height = bar.offsetHeight + 'px';
+    root.classList.add('has-china-bar');
+    root.style.setProperty('--china-bar-h', height);
+    try { sessionStorage.setItem('vh_china_bar', height); } catch (e) {}
+  }
+
+  function releaseSpace() {
+    root.classList.remove('has-china-bar');
+    root.style.removeProperty('--china-bar-h');
   }
 
   function inject() {
@@ -54,7 +65,6 @@
     // Inject OUTSIDE #sp-header (into <body>) so the header keeps its natural
     // height and Helix's sticky measurements stay correct.
     document.body.insertBefore(bar, document.body.firstChild);
-    document.body.classList.add('has-china-bar');
     setBarHeight(bar);
 
     // Keep the reserved space correct if the bar wraps/reflows on resize.
@@ -67,24 +77,17 @@
     if (closeBtn) {
       closeBtn.addEventListener('click', function () {
         if (bar.parentNode) bar.parentNode.removeChild(bar); // gone for this view only
-        document.body.classList.remove('has-china-bar');
-        document.documentElement.style.removeProperty('--china-bar-h');
+        releaseSpace();
         window.removeEventListener('resize', onResize);
       });
     }
   }
 
-  function detect() {
-    // Not reachable / offline resolves to null: no bar. Why the lookup reads the apex
-    // vpnhood.com and not same-origin or cloudflare.com: .docs/china-bar-geo.md.
-    window.vhCountry.then(function (country) {
-      if (country === 'CN') inject();
-    });
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', detect);
-  } else {
-    detect();
-  }
+  // Not reachable / offline resolves to null: no bar. Why the lookup reads the apex
+  // vpnhood.com and not same-origin or cloudflare.com: .docs/china-bar-geo.md.
+  window.vhCountry.then(function (country) {
+    if (country === 'CN') return inject();
+    try { sessionStorage.removeItem('vh_china_bar'); } catch (e) {}
+    releaseSpace();
+  });
 })();

@@ -123,15 +123,6 @@
 
 		{% include motion-toggle.html %}
 
-		{% if page.globe %}<!-- Interactive server globe (home page only). three.js is
-     self-hosted, NOT loaded from cdnjs.cloudflare.com, because that CDN is unreliable/
-     blocked in regions we target (e.g. China — see the China promo bar). -->
-<script src="/assets/js/vendor/three.min.js"></script>
-<script src="/assets/js/ThreeOrbitControls.js"></script>
-<script src="/assets/js/globe.js"></script>{% endif %}
-
-		
-
 		<!-- Go to top -->
 					<a href="#" class="sp-scroll-up d-flex align-items-center justify-content-center" aria-label="Scroll Up">
                 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19 15l-7-6l-7 6"/></svg>
@@ -142,9 +133,9 @@
         <!-- VpnHood general js -->
         <script src="/assets/js/vh-general.js"></script>
 
-        <!-- China-only promo bar (shown client-side when geo = CN). defer = never blocks render;
-             the geo lookup is async, so the page loads first and the bar appears after. -->
-        <script defer src="/assets/js/china-bar.js"></script>
+        <!-- China-only promo bar (shown client-side when geo = CN). async = never blocks render, and
+             waits for no other script: the sooner the bar is in, the less it pushes the page down. -->
+        <script async src="/assets/js/china-bar.js"></script>
 
         <!-- Analytics consent: banner + "Cookie settings", only in the consent regions. -->
         {% include consent-banner.html %}
@@ -154,14 +145,29 @@
         <script src="/assets/js/vendor/aos.js"></script>
         <script>
             AOS.init({
-                startEvent: 'vhPlayAnimate',
                 once: true,
                 easing: 'ease',
                 duration: 1000,
                 // A visitor who asks for reduced motion gets the sections in place, not sliding in.
                 disable: !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)
             });
+            // The reveals start here, with the page just parsed. By itself AOS waits for
+            // DOMContentLoaded, which waits for every deferred script, and a first screen that slides
+            // in would stay empty until then. Their places are read again once the pictures are in.
+            AOS.refresh(true);
+            window.addEventListener('load', function () { AOS.refresh(); });
         </script>
+
+        {%- if page.globe %}
+
+        <!-- Interactive server globe (home page only), deferred and last: it sits far down the
+             page, and its 130KB held up the title at the top. three.js is self-hosted, NOT loaded
+             from cdnjs.cloudflare.com, because that CDN is unreliable/blocked in regions we target
+             (e.g. China — see the China promo bar). -->
+        <script defer src="/assets/js/vendor/three.min.js"></script>
+        <script defer src="/assets/js/ThreeOrbitControls.js"></script>
+        <script defer src="/assets/js/globe.js"></script>
+        {%- endif %}
 
 {%- comment -%} The build marker: verify-deploy.py compares it between the deployed home page and the live one. {%- endcomment %}
 <!-- build {{ site.time | date: '%s' }} -->

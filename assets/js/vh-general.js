@@ -16,7 +16,7 @@ function removeTopBar(){
 // home globe (globe.js), the typewriter and the sliding strips (below) each get their own
 // copy of the pause button that footer.html renders once in <template id="vhMotionToggle">,
 // and each says where it goes. A visitor who asks for reduced motion gets them paused from
-// the start. Defined outside DOMContentLoaded, as globe.js loads first and calls it then.
+// the start. Defined outside DOMContentLoaded, as globe.js, a deferred script, calls it sooner.
 window.vhMotion = {
     reduce: !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches),
     // control: { pause(), resume() }; place(button): puts the button where it belongs;

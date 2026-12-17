@@ -13,7 +13,8 @@
 // - limits the fade between pages to a change of theme;
 // - swaps <meta name="theme-color"> so the mobile browser chrome matches;
 // - swaps decorative images that ship a light-theme counterpart via data-vh-light-src
-//   (the dark original stays in `src`, so no-JS and dark visitors fetch only that one);
+//   (the dark original stays in `src`, so no-JS and dark visitors fetch only that one),
+//   which the bootstrap has already done where a page opens light;
 // - dispatches `vhThemeChange` so theme-aware canvases (the home globe) can recolour.
 //
 // The theme is applied to <html data-theme> BEFORE first paint by the inline bootstrap

@@ -41,6 +41,16 @@
         if (m === "light" || (m === "default" && r.getAttribute("data-vh-default-theme") === "system" &&
             window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches)) {
           r.setAttribute("data-theme", "light");
+          // A picture with a light version takes it as soon as it is parsed, before the first paint:
+          // theme.js, which swaps them when the theme changes, runs later, and the dark one showed.
+          var swap = new MutationObserver(function () {
+            document.querySelectorAll("img[data-vh-light-src]:not([data-vh-dark-src])").forEach(function (i) {
+              i.dataset.vhDarkSrc = i.getAttribute("src");
+              i.setAttribute("src", i.dataset.vhLightSrc);
+            });
+          });
+          swap.observe(r, { childList: true, subtree: true });
+          document.addEventListener("DOMContentLoaded", function () { swap.disconnect(); });
         }
         {%- if vh_light_preload %}
         // This page's largest paint is a banner each theme draws in its own picture, so its
@@ -85,6 +95,14 @@
             })
             .catch(function () { return null; });
         })();
+        // The China bar's space, as high as on the last page of this session (china-bar.js keeps
+        // it), so the bar comes into its place on this one and doesn't push the page down.
+        var bar = null;
+        try { bar = sessionStorage.getItem("vh_china_bar"); } catch (e) {}
+        if (bar) {
+          document.documentElement.classList.add("has-china-bar");
+          document.documentElement.style.setProperty("--china-bar-h", bar);
+        }
       })(window);
     </script>
 
@@ -171,6 +189,32 @@
     {% if vh_alternates != "" %}
     <link rel="alternate" hreflang="en" href="{{ vh_base_url | absolute_url }}" />{{ vh_alternates }}
     <link rel="alternate" hreflang="x-default" href="{{ vh_base_url | absolute_url }}" />
+    {%- unless page.lang %}
+
+    <!-- The switch to the visitor's language: the one chosen in the menu (lang.js keeps it), or else
+         the browser's. Only away from an English page, and only to a translation in the list above,
+         so never into a 404. A translated page never switches: Googlebot browses in English, and
+         would drop it. Inline and here, so it happens before anything is drawn; a deferred script
+         showed the English page first, for up to three seconds on slow 4G. stop() leaves the rest
+         of this page unloaded. Preview with ?vh_lang=fa. -->
+    <script>
+      (function () {
+        var kept = null;
+        try { kept = localStorage.getItem("vh_lang"); } catch (e) {}
+        var want = (new URLSearchParams(location.search).get("vh_lang") || kept || navigator.language || "").toLowerCase();
+        var base = want.split("-")[0];
+        if (!base || base === "en") return;
+        var links = Array.from(document.querySelectorAll('link[rel="alternate"][hreflang]'));
+        var find = function (tag) { return links.find(function (l) { return l.hreflang.toLowerCase() === tag; }); };
+        // The whole tag first, as pt-BR has its own pages, then the language alone (zh-TW reads zh).
+        var to = find(want) || find(base);
+        if (!to) return;
+        try { localStorage.setItem("vh_lang", to.hreflang); } catch (e) {}
+        window.stop();
+        location.replace(to.href + location.search + location.hash);
+      })();
+    </script>
+    {%- endunless %}
 
     {% comment %} og:locale:alternate — the Open Graph counterpart of the hreflang set:
          it tells social/link-preview crawlers that this page exists in other languages.
@@ -290,32 +334,11 @@
     {% elsif page.extra_css contains "/assets/css/custom.css" %}
     <link rel="preload" as="image" href="/assets/images/general/light-bg-left.svg" fetchpriority="high" />
     {% endif %}
-    <!-- AOS animation CSS is non-blocking, so the start state of each kind of reveal the site
-         uses is inline below. Without it a reveal could paint in its final place, slide to its
-         start when aos.css arrived, then back when AOS played it: the home page's phones went
-         right, then left. -->
-    <link
-      href="/assets/css/aos.css"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    {% comment %}aos.css (AOS 2.3.1) has the same values, and its .aos-animate rules outrank
-      these. A new data-aos kind adds its line. Reduced motion turns AOS off and removes the
-      attributes, so the media query only keeps those visitors from a hidden first paint.
-      Only where scripts run, and no aos.css in a <noscript>: without scripts nothing would
-      reveal a block, so every block shows in place. A block waits at opacity 0, never
-      visibility: hidden, so the browser's find (Ctrl+F) still matches its text.{% endcomment %}
-    <style>
-      @media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
-        [data-aos^="fade"], [data-aos^="zoom"] { opacity: 0; }
-        [data-aos="fade-up"] { transform: translate3d(0, 100px, 0); }
-        [data-aos="fade-right"] { transform: translate3d(-100px, 0, 0); }
-        [data-aos="fade-left"] { transform: translate3d(100px, 0, 0); }
-        [data-aos="zoom-in"] { transform: scale(0.6); }
-        [data-aos="flip-left"] { transform: perspective(2500px) rotateY(-100deg); }
-      }
-    </style>
+    <!-- The reveals (data-aos), which footer.html starts. An ordinary stylesheet, as the home page's
+         title waits for it: loaded without blocking, it came two seconds after the first paint on
+         slow 4G. Only for a visitor whose blocks get revealed: one who asks for reduced motion, or
+         has no scripts, sees each in its place. -->
+    <link href="/assets/css/aos.css" rel="stylesheet" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)" />
     <style>
       body {
         font-family: "Poppins", sans-serif;
@@ -338,8 +361,7 @@
     <!-- Colour-theme toggle + preference persistence. The pre-paint bootstrap at the top
          of <head> already applied the stored theme; this only wires the controls. -->
     <script defer src="/assets/js/theme.js"></script>
-    <!-- Language preference / first-visit auto-switch (redirect targets come from the
-         hreflang alternates above, so it is inert until translations exist) -->
+    <!-- Keeps the language picked in the menu, for the switch under the hreflang list above -->
     <script defer src="/assets/js/lang.js"></script>
     {%- comment -%} The next page, fetched before the click, as paymenthood-www's: when the mouse rests on its link, at
       a touch, or on a phone when its link is on the screen. Chrome and Edge open it about 0.2 s sooner; Safari and
@@ -358,29 +380,11 @@
     <!-- No GTM <noscript> iframe: without JavaScript there is no consent banner, so it would
          track visitors in the consent regions who never agreed. -->
 
-    <div class="sp-pre-loader">
-      <div class="circle-two"><span></span></div>
-      <div
-        style="
-          text-align: center;
-          color: var(--vh-text);
-          margin-top: 20px;
-          position: absolute;
-          left: 0;
-          right: 0;
-          top: 56%;
-        "
-        dir="ltr"
-      >
-        VpnHood!
-      </div>
-    </div>
-
     <div class="body-wrapper">
       <div class="body-innerwrapper">
         <header id="sp-header" class="full-header full-header-center">
-          <!-- China-only promo bar is injected here client-side (CN visitors only)
-               by /assets/js/china-bar.js — intentionally NOT in static HTML so it
+          <!-- China-only promo bar is injected client-side, above this header (CN visitors
+               only), by /assets/js/china-bar.js — intentionally NOT in static HTML so it
                has zero SEO impact. Preview locally with ?geo=CN -->
           <div class="container">
             <div class="container-inner">

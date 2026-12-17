@@ -4,31 +4,6 @@
 (function () {
   'use strict';
 
-  // ---- Preloader → dispatch `vhPlayAnimate` (AOS init in the footer waits on it) ----
-  window.addEventListener('load', function () {
-    var loader = document.querySelector('.sp-pre-loader');
-    var play = function () {
-      // .vh-played starts what CSS plays once the page shows (the /free-vpn/ shine).
-      document.documentElement.classList.add('vh-played');
-      document.dispatchEvent(new CustomEvent('vhPlayAnimate'));
-    };
-    if (!loader) {
-      play();
-      return;
-    }
-    var done = false;
-    var finish = function () {
-      if (done) return;
-      done = true;
-      loader.remove();
-      play();
-    };
-    loader.style.transition = 'opacity 400ms';
-    loader.style.opacity = '0';
-    loader.addEventListener('transitionend', finish, { once: true });
-    window.setTimeout(finish, 450); // fallback if transitionend never fires
-  });
-
   document.addEventListener('DOMContentLoaded', function () {
     // ---- Sticky header ----
     // #sp-header is position:fixed from the start (helix-theme.css), so .header-sticky only

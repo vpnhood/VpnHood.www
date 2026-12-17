@@ -1489,16 +1489,14 @@ pre[tabindex]:focus-visible{
     top: var(--star-top);
     width: var(--size);
 }
-// The shine crosses the name once, when the preloader has gone (.vh-played, main.js), and
-// rests on its first frame, which is also its last. An endless loop repainted the clipped text
-// on the main thread for every frame, for good: on a phone that kept the main thread busy
-// enough that a tap waited half a second (INP over 500ms in Search Console, from 2026-10-22).
-// A background-clip: text shine cannot move on the compositor, so it moves once. Three seconds
-// is also inside WCAG 2.2.2's five, so it needs no pause button.
-.vh-played .shining-text{
-    animation: shining-text-anim 3s linear 1;
-}
+// The shine crosses the name once, as the page appears, and rests on its first frame, which is
+// also its last. An endless loop repainted the clipped text on the main thread for every frame,
+// for good: on a phone that kept the main thread busy enough that a tap waited half a second
+// (INP over 500ms in Search Console, from 2026-10-22). A background-clip: text shine cannot move
+// on the compositor, so it moves once. Three seconds is also inside WCAG 2.2.2's five, so it
+// needs no pause button.
 .shining-text{
+    animation: shining-text-anim 3s linear 1;
     background: linear-gradient(to right, var(--purple-300), var(--purple-130), var(--purple-120), var(--purple-300));
     background-size: 200%;
     -webkit-background-clip: text;

@@ -186,12 +186,9 @@
         box-shadow: 0 0 40px rgba(23, 18, 58, 0.18);
     }
 }
-// Helix draws the burger in white and the pre-loader on its own near-black field.
+// Helix draws the burger in white.
 [data-theme="light"] .burger-icon > span{
     background-color: var(--vh-text);
-}
-[data-theme="light"] .sp-pre-loader{
-    background: var(--vh-page-bg);
 }
 [data-theme="light"] .sp-scroll-up{
     color: var(--vh-text);
