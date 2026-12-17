@@ -433,6 +433,13 @@
     background-image: image-set(url("/assets/images/vpnhood-manager/manager-watchtower-light-1240.webp") 1x, url("/assets/images/vpnhood-manager/manager-watchtower-light.webp") 1.5x);
     opacity: .8;
 }
+// From a laptop up the words lie over the scene's left side, where its pale soldiers would take the small print's
+// contrast: it fades in later there than on the dark page.
+@media (min-width: 1200px){
+    [data-theme="light"] .vh-manager-hero-pic{
+        --vh-hero-side-fade: linear-gradient(to right, transparent 0, rgba(0, 0, 0, .1) 8%, rgba(0, 0, 0, .25) 16%, rgba(0, 0, 0, .42) 24%, rgba(0, 0, 0, .6) 31%, rgba(0, 0, 0, .75) 37%, rgba(0, 0, 0, .9) 42%, #000 47%, #000 88%, rgba(0, 0, 0, .7) 93%, rgba(0, 0, 0, .3) 97%, transparent 100%);
+    }
+}
 @media (max-width: 575.98px){
     [data-theme="light"] .vh-manager-hero-pic{
         background-image: -webkit-image-set(url("/assets/images/vpnhood-manager/manager-watchtower-light-1240.webp") 2x, url("/assets/images/vpnhood-manager/manager-watchtower-light.webp") 3x);
