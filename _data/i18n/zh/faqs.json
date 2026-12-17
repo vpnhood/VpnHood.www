@@ -58,5 +58,9 @@
   "q_openwrt_dns": "我需要更改路由器的 DNS 设置吗？",
   "a_openwrt_dns": "不需要。请保持路由器 WAN 接口上设置的 DNS 服务器不变。VPN 连接时，您网络的 DNS 查询会经过 VPN；未连接时，路由器照常使用您 WAN 的服务器。请将它们设置在接口上，而不是 <b>DHCP/DNS</b> 下的转发列表中：应用会检查这一点，因为那里的服务器会让查询绕过 VPN。",
   "q_openwrt_interface": "我需要创建网络接口或防火墙区域吗？",
-  "a_openwrt_interface": "不需要。软件包会自行设置您的网络所需的路由和防火墙规则，因此无需在 LuCI 中添加任何内容。如果路由器的某项设置会让流量绕过 VPN，例如<b>网络</b>→<b>防火墙</b>中的流量卸载（flow offloading），安装程序会告诉您需要更改什么。"
+  "a_openwrt_interface": "不需要。软件包会自行设置您的网络所需的路由和防火墙规则，因此无需在 LuCI 中添加任何内容。如果路由器的某项设置会让流量绕过 VPN，例如<b>网络</b>→<b>防火墙</b>中的流量卸载（flow offloading），安装程序会告诉您需要更改什么。",
+  "q_manager_traffic": "VpnHood! MANAGER 会看到我用户的流量吗？",
+  "a_manager_traffic": "不会。您用户的应用直接连接到您的服务器，其流量从不经过 MANAGER。您的服务器会告知 MANAGER 哪些密钥在连接、每个密钥用了多少：MANAGER 正是据此统计您的设备数并生成报告。<a href=\"/legal/vpnhood-manager/privacy-policy/\">MANAGER 的隐私政策</a>列出了它保留的内容。",
+  "q_manager_servers": "我可以将哪些服务器添加到 VpnHood! MANAGER？",
+  "a_manager_servers": "您掌控的任何 Linux 或 Windows 服务器，无论在哪家主机服务商，以及 OpenWrt 路由器：一台每月几美元租来的 VPS 就足以起步。家里的服务器也可以，即使其地址会变也无妨，因为 MANAGER 会把新地址写入您用户的密钥。还没有服务器？在 MANAGER 中向 VpnHood 租用一台，开箱即用。"
 }

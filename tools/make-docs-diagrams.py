@@ -29,6 +29,7 @@ Writes, under `_includes/diagrams/`:
                                                  /self-hosted-vpn/docs/vpn-detection/, which
                                                  carries the same diagram_* keys
   openwrt-network.svg, openwrt-network-tall.svg  /features/openwrt/
+  manager-how.svg, manager-how-tall.svg          /vpnhood-manager/
 
 THOSE FILES ARE GENERATED - edit this script and re-run, never the SVGs.
 
@@ -116,6 +117,9 @@ Each diagram states one idea and no more:
                   part of its own: only the whole key connects.
   farm-token-new  a new token reaches an app by two roads: from your server while it can connect,
                   and from the file at a farm token URL when it cannot.
+  manager-how     your users' apps connect, each with its key, to the least busy server of your farm;
+                  every server checks keys with MANAGER and reports what they use, and the traffic
+                  goes only to your servers, never through MANAGER.
   policies-options  the user's country, the location and the app decide the choices, and where
                   a trial or a rewarded ad is on offer the app asks on a page of them; a private
                   key skips the question.
@@ -2042,6 +2046,68 @@ def openwrt_server_home() -> None:
     render("openwrt-server-home-tall", *OPENWRT_SERVER, W, H, "vhOpenWrtServerHomeTall", parts)
 
 
+# ===========================================================================
+# manager-how - the MANAGER page: your servers carry the traffic, MANAGER runs the service
+# ===========================================================================
+MGR = ("vpnhood_manager", "vh_mgr_en")
+FARM_LOADS = (0.82, 0.34, 0.66)          # how busy the farm's three servers are: the middle one least
+
+
+def load_meter(x, y, w, h, share, horizontal):
+    """How busy a server is: a chalk outline, filled to its share from the bottom, or the start when lying down."""
+    out = [box(x, y, w, h, CHALK_DIM, 2.2)]
+    if horizontal:
+        fw = (w - 8) * share
+        out.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="2" fill="%s"/>' % (x + 4, y + 4, fw, h - 8, CHALK_DIM))
+    else:
+        fh = (h - 8) * share
+        out.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="2" fill="%s"/>'
+                   % (x + 4, y + h - 4 - fh, w - 8, fh, CHALK_DIM))
+    return "".join(out)
+
+
+def manager_how() -> None:
+    T, _ = strings(MGR[1])
+
+    # --- left to right: your users, the farm's servers with their loads, MANAGER ------------------------
+    seed(107)
+    W, H = 1040, 520
+    XU, XF, XM = 128, 512, 904
+    ys = (150, 265, 380)                                  # the farm's servers, top to bottom
+    YU = YM = ys[1]
+    a, b = XU + 60, XF - 52 - 14
+    parts = [people(XU, YU - 4), txt(XU, YU + 62, T("diagram_users"), 21), txt(XU, YU + 86, T("diagram_users_sub"), 16, CHALK_DIM),
+             tunnel(a, YU, b, YU), txt((a + b) / 2, YU - 26, T("diagram_traffic"), 19, MINT),
+             txt((a + b) / 2, YU + 36, T("diagram_traffic_sub"), 16, CHALK_DIM),
+             txt(XF, ys[0] - 42 - 30, T("diagram_farm"), 21), txt(XF, ys[2] + 42 + 34, T("diagram_farm_sub"), 16, CHALK_DIM)]
+    xa, xb = XF + 52 + 42, XM - HOOD_W / 2 - 16
+    for y, share in zip(ys, FARM_LOADS):
+        parts += [rack(XF, y), load_meter(XF + 52 + 12, y - 30, 16, 60, share, False),
+                  arrow(xa, y, xb, YM + (y - YM) * 0.22, VIOLET)]
+    parts += [txt((xa + xb) / 2, ys[0] - 42, T("diagram_check"), 18, VIOLET),
+              manager_hood(XM, YM), txt(XM, YM + 84, T("diagram_manager"), 20), txt(XM, YM + 108, T("diagram_manager_sub"), 16, CHALK_DIM)]
+    parts.append(txt(W / 2, H - 26, T("diagram_caption"), 20, AMBER))
+    render("manager-how", *MGR, W, H, "vhManagerHow", parts)
+
+    # --- top to bottom: your users, the farm's servers in a row, MANAGER under them ----------------------
+    seed(107)
+    W, H = 560, 960
+    X, YU, YF, YM = 280, 92, 420, 742
+    xs = (110, 280, 450)
+    a, b = YU + 44, YF - 42 - 14
+    parts = [people(X, YU), txt(X, YU + 64, T("diagram_users"), 20), txt(X, YU + 88, T("diagram_users_sub"), 15, CHALK_DIM),
+             tunnel(X, a + 64, X, b), txt(X + 28, (a + 64 + b) / 2 - 4, T("diagram_traffic"), 18, MINT, "start"),
+             txt(X + 28, (a + 64 + b) / 2 + 20, T("diagram_traffic_sub"), 15, CHALK_DIM, "start")]
+    for x, share in zip(xs, FARM_LOADS):
+        parts += [rack(x, YF), load_meter(x - 32, YF + 42 + 12, 64, 16, share, True)]
+    parts += [txt(X, YF + 42 + 66, T("diagram_farm"), 20), txt(X, YF + 42 + 90, T("diagram_farm_sub"), 15, CHALK_DIM),
+              arrow(X, YF + 42 + 112, X, YM - HOOD_H / 2 - 14, VIOLET),
+              txt(X + 22, (YF + 42 + 112 + YM - HOOD_H / 2 - 14) / 2 + 6, T("diagram_check"), 16, VIOLET, "start"),
+              manager_hood(X, YM), txt(X, YM + 84, T("diagram_manager"), 20), txt(X, YM + 108, T("diagram_manager_sub"), 15, CHALK_DIM)]
+    parts.append(txt(W / 2, H - 30, T("diagram_caption"), 15, AMBER))
+    render("manager-how-tall", *MGR, W, H, "vhManagerHowTall", parts)
+
+
 if __name__ == "__main__":
     server_two_ips()
     reverse_proxy()
@@ -2062,6 +2128,7 @@ if __name__ == "__main__":
     farm_token_key()
     farm_token_new()
     policies_options()
+    manager_how()
     relay_route()
     relay_proxy()
     relay_satellite()

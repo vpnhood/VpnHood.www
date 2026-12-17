@@ -128,6 +128,12 @@ sets:
   # The server page answers "do I need MANAGER" and "can my IP be blocked" nowhere else,
   # and both are the first thing someone self-hosting asks. Not in `all`: /faq/ is read
   # by people choosing a VPN app, not by people renting a VPS.
+  # The MANAGER page: whether one needs it, what it sees, and which servers it takes. Its plans are on the page itself.
+  manager:
+    - server_needs_manager
+    - manager_traffic
+    - manager_servers
+
   server:
     - server_free
     - server_requirements

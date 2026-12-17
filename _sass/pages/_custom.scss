@@ -841,6 +841,53 @@
     }
 }
 
+// The sections after the hero: each owns the gap above it, a section's inside the page's.
+.vh-manager-section{
+    margin-top: calc(var(--vh-section-gap) * .625);
+}
+// Pictures of the console in the site's browser window (.vh-browser, its screenshot variant): the overview as wide
+// as the page's text allows, the two screens beside their words as wide as their column, Countries narrower. Two
+// classes, as .vh-browser sets its own width further down this file.
+.vh-browser.vh-manager-console{
+    max-width: 1064px;
+}
+.vh-browser.vh-manager-shot{
+    max-width: none;
+}
+.vh-browser.vh-manager-shot-narrow{
+    max-width: 520px;
+}
+// How it works: the board wider than the docs' topology boards, as it carries the page's whole story.
+.vh-topology.vh-manager-board{
+    max-width: 1040px;
+    margin-bottom: 0;
+}
+// Get started: numbered steps beside the console's Add a Server wizard.
+.vh-manager-steps li{
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.vh-manager-steps li + li{
+    margin-top: 1.75rem;
+}
+.vh-manager-steps .vh-step-num{
+    flex: none;
+    margin-bottom: 0;
+}
+.vh-manager-steps h3{
+    margin: .6rem 0 .35rem;
+    color: var(--vh-text);
+}
+.vh-manager-wizard img{
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin-inline: auto;
+    border: 1px solid var(--vh-border-strong);
+    border-radius: 14px;
+}
 // Feature grid, moved here from the home page (it used to be home's
 // `#vpnHoodManager` section). The bottom padding leaves room for the backdrop
 // image and for `#selfSetupButtons`, which is pulled up into it.
@@ -856,6 +903,12 @@
     background: url("/assets/images/general/manager-bg.webp") no-repeat center bottom;
     background-size: contain;
     z-index: -1;
+}
+// Six cards, three to a row from a laptop up: as wide as their column, where eight took four rows of 300 px.
+@media (min-width: 992px){
+    #managerFeaturesList .row-cols-lg-3 > .feature-item{
+        max-width: none;
+    }
 }
 #managerFeaturesList .feature-item{
     position: relative;
@@ -886,7 +939,7 @@
 #managerFeaturesList .star-effect{
     bottom: 142px;
 }
-// Last on the page: #sp-main-body's bottom padding is the gap above the footer.
+// On the horizon of the grid's backdrop; the steps, the plans and the FAQ follow.
 #selfSetupButtons{
     margin-top: -50px;
 }
