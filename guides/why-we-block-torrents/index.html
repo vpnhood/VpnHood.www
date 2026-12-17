@@ -1,0 +1,205 @@
+---
+layout: none
+i18n: guides_torrents
+extra_css:
+  - /assets/css/custom.css
+nav_active: resources
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Why some of our servers refuse BitTorrent (owner, 2026-12-16: "create an article in guide and honestly describe the reason
+  that why we does not accept turrent and what challanges for us. dont mention any provider name"). Say "some of our servers"
+  (owner, the same day: "no, say some of our servers"), name no hosting company, and never say that another of our servers
+  allows torrents. What the block does follows the server's code (VpnHood.Core.Server, NetProtection/BitTorrentBlocker.cs):
+  the first bytes of a message, encrypted connections refused for 10 minutes after a sure sign, off as it comes
+  (NetFilterOptions.BlockBitTorrent). What we keep and why follows CONNECT's privacy policy, its Log Data section. Pictures:
+  make_torrent_art.py in %TEMP%\vh\bittorrent\art, drawn as the other guides' are, but each with a light version, from
+  tools/make-light-art.py (owner, 2026-12-16: "some photos does not look good in light mode").
+{%- endcomment -%}
+<main id="sp-main-body">
+  <div class="container">
+    <div class="container-inner">
+      <div class="row">
+        <div id="sp-component" class="col-lg-12">
+          <div class="sp-column">
+            <div id="system-message-container" aria-live="polite"></div>
+            <div class="com-content-article item-page">
+              <div class="com-content-article__body">
+
+                <p class="mb-0">
+                  <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/guides/">{{ t.all_guides }}</a>
+                </p>
+
+                <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+                  <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="section-label">
+                      <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+                    </div>
+                    <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+                    <p class="section-desc">{{ t.lead }}</p>
+                  </div>
+                  <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="vh-feature-relay">
+                      <img src="/assets/images/guides/why-we-block-torrents.svg" data-vh-light-src="/assets/images/guides/why-we-block-torrents-light.svg" alt="{{ t.hero_alt }}" width="468" height="468" loading="eager" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-space" id="what-happens">
+                  <div class="row align-items-center gap-lg-0 gap-5">
+                    <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                      <div class="vh-guide-art">
+                        <img src="/assets/images/guides/why-we-block-torrents-swarm.svg" data-vh-light-src="/assets/images/guides/why-we-block-torrents-swarm-light.svg" alt="{{ t.swarm_alt }}" width="900" height="780" loading="lazy" />
+                      </div>
+                    </div>
+                    <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+                      <h2 class="section-title vh-txt-grad-purple-400">{{ t.happens_title }}</h2>
+                      <p class="section-desc">{{ t.happens_desc }}</p>
+                      <ul class="list-unstyled vh-guide-points mb-0">
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.happens1_title }}</h3>
+                            <p class="mb-0">{{ t.happens1_desc }}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.happens2_title }}</h3>
+                            <p class="mb-0">{{ t.happens2_desc }}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.happens3_title }}</h3>
+                            <p class="mb-0">{{ t.happens3_desc }}</p>
+                          </div>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-space" id="what-it-costs">
+                  <div class="row align-items-center gap-lg-0 gap-5">
+                    <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+                      <h2 class="section-title vh-txt-grad-purple-400">{{ t.cost_title }}</h2>
+                      <p class="section-desc">{{ t.cost_desc }}</p>
+                      <ul class="list-unstyled vh-guide-points mb-0">
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.cost1_title }}</h3>
+                            <p class="mb-0">{{ t.cost1_desc }}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.cost2_title }}</h3>
+                            <p class="mb-0">{{ t.cost2_desc }}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.cost3_title }}</h3>
+                            <p class="mb-0">{% include copy.html s=t.cost3_desc %}</p>
+                          </div>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+                      <div class="vh-guide-art">
+                        <img src="/assets/images/guides/why-we-block-torrents-lookup.svg" data-vh-light-src="/assets/images/guides/why-we-block-torrents-lookup-light.svg" alt="{{ t.lookup_alt }}" width="900" height="780" loading="lazy" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-space" id="the-block">
+                  <div class="row align-items-center gap-lg-0 gap-5">
+                    <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                      <div class="vh-guide-art">
+                        <img src="/assets/images/guides/why-we-block-torrents-beginnings.svg" data-vh-light-src="/assets/images/guides/why-we-block-torrents-beginnings-light.svg" alt="{{ t.begins_alt }}" width="900" height="780" loading="lazy" />
+                      </div>
+                    </div>
+                    <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+                      <h2 class="section-title vh-txt-grad-purple-400">{{ t.block_title }}</h2>
+                      <p class="section-desc">{{ t.block_desc }}</p>
+                      <ul class="list-unstyled vh-guide-points mb-0">
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.block1_title }}</h3>
+                            <p class="mb-0">{% include copy.html s=t.block1_desc %}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.block2_title }}</h3>
+                            <p class="mb-0">{{ t.block2_desc }}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.block3_title }}</h3>
+                            <p class="mb-0">{{ t.block3_desc }}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.block4_title }}</h3>
+                            <p class="mb-0">{{ t.block4_desc }}</p>
+                          </div>
+                        </li>
+                        <li>
+                          <div>
+                            <h3 class="h5 mb-2">{{ t.block5_title }}</h3>
+                            <p class="mb-0">{{ t.block5_desc }}</p>
+                          </div>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-space" id="other-vpns">
+                  <div class="vh-card-dark vh-feature-panel" data-aos="fade-up">
+                    <h2 class="h4 mb-3">{{ t.others_title }}</h2>
+                    <p class="mb-0">{{ t.others_desc }}</p>
+                  </div>
+                </div>
+
+                <div class="section-space" id="what-you-can-do">
+                  <div class="section-start-text" data-aos="fade-up">
+                    <h2 class="section-title vh-txt-grad-purple-400">{{ t.do_title }}</h2>
+                  </div>
+                  <ul class="row list-unstyled row-gap-4 mb-0">
+                    <li class="col-lg-4" data-aos="fade-up">
+                      <div class="vh-card-dark vh-feature-panel h-100">
+                        <h3 class="h5 mb-2">{{ t.do1_title }}</h3>
+                        <p class="mb-0">{% include copy.html s=t.do1_desc %}</p>
+                      </div>
+                    </li>
+                    <li class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                      <div class="vh-card-dark vh-feature-panel h-100">
+                        <h3 class="h5 mb-2">{{ t.do2_title }}</h3>
+                        <p class="mb-0">{% include copy.html s=t.do2_desc %}</p>
+                      </div>
+                    </li>
+                    <li class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                      <div class="vh-card-dark vh-feature-panel h-100">
+                        <h3 class="h5 mb-2">{{ t.do3_title }}</h3>
+                        <p class="mb-0">{% include copy.html s=t.do3_desc %}</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% include footer.html %}

@@ -27,6 +27,8 @@
   "a_request_location": "可以。我们会根据用户需求添加新节点，您的反馈就是我们的参考。请前往<a href=\"/contact-us/\">联系我们</a>页面，注明所需国家以及主要用途（提速或访问特定内容），这有助于我们选择最佳的服务器部署位置。",
   "q_many_servers_per_location": "每个节点只有一台服务器吗？",
   "a_many_servers_per_location": "不是。每个节点都由多台服务器组成集群，而非单台机器。您只需选择国家，应用就会自动为您连接速度最快的服务器，无需手动逐一测试。查看<a href=\"/free-vpn/locations/\">所有节点位置</a>。",
+  "q_use_bittorrent": "可以在 VpnHood! CONNECT 中使用 BitTorrent 吗？",
+  "a_use_bittorrent": "并非每台服务器都可以。我们的部分服务器会屏蔽大部分 BitTorrent 流量，因为如果服务器的地址因版权问题被举报，托管商可能会关停该服务器，所有使用者都会受影响。服务器根据 BitTorrent 消息的开头来识别它，绝不会读取您访问的域名或 URL。<a href=\"/guides/why-we-block-torrents/\">阅读完整说明</a>。",
   "q_reseller_program": "什么是 VPN 分销商计划？",
   "a_reseller_program": "它让您无需自行开发即可销售 VPN 服务。服务商提供技术、应用和服务器；您只需负责定价、推广及管理客户。加入 VpnHood!，您购买并转售的仅为高级代码，无需维护任何基础设施，也无需进行任何开发。",
   "q_reseller_open_source": "为什么要分销开源 VPN？",

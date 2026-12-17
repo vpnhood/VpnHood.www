@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-labelledby="vhTorrentArtTitle">
+<title id="vhTorrentArtTitle">The pieces of a torrent going through a VPN server, a copyright notice lying on it, its lights out, and the lines of everyone who used it cut</title>
+<defs>
+  <linearGradient id="tTunnel" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8257f5" stop-opacity=".15"/>
+    <stop offset=".45" stop-color="#8257f5" stop-opacity=".6"/>
+    <stop offset="1" stop-color="#3ce8c8" stop-opacity=".45"/></linearGradient>
+  <linearGradient id="tDevice" x1=".15" y1="0" x2=".85" y2="1">
+    <stop offset="0" stop-color="#5b2fd6"/><stop offset="1" stop-color="#2b1470"/></linearGradient>
+  <linearGradient id="tCard" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".96"/><stop offset="1" stop-color="#f1ebff" stop-opacity=".96"/></linearGradient>
+  <radialGradient id="tAmbient" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#b59cff" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#b59cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="tGlow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#8ef7e2" stop-opacity=".9"/>
+    <stop offset=".5" stop-color="#3ce8c8" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#22b6d6" stop-opacity="0"/></radialGradient>
+  <filter id="tSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<ellipse cx="500" cy="500" rx="470" ry="440" fill="url(#tAmbient)"/>
+<path d="M176 668 L 265 644" stroke="#6d42dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M283 620 L 313 650 M313 620 L 283 650" stroke="#d62f73" stroke-width="11" stroke-linecap="round"/>
+<path d="M298 830 L 329 791" stroke="#6d42dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M336 749 L 366 779 M366 749 L 336 779" stroke="#d62f73" stroke-width="11" stroke-linecap="round"/>
+<path d="M500 861 L 500 808" stroke="#6d42dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M485 759 L 515 789 M515 759 L 485 789" stroke="#d62f73" stroke-width="11" stroke-linecap="round"/>
+<path d="M702 830 L 671 791" stroke="#6d42dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M634 749 L 664 779 M664 749 L 634 779" stroke="#d62f73" stroke-width="11" stroke-linecap="round"/>
+<path d="M824 668 L 735 644" stroke="#6d42dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M687 620 L 717 650 M717 620 L 687 650" stroke="#d62f73" stroke-width="11" stroke-linecap="round"/>
+<g fill="#6d42dc" opacity="1"><circle cx="95" cy="666" r="28"/><path d="M46 742 Q 46 700 95 700 Q 144 700 144 742 Z"/></g>
+<g fill="#6d42dc" opacity="1"><circle cx="245" cy="870" r="28"/><path d="M196 948 Q 196 906 245 906 Q 294 906 294 948 Z"/></g>
+<g fill="#6d42dc" opacity="1"><circle cx="500" cy="920" r="28"/><path d="M451 998 Q 451 956 500 956 Q 549 956 549 998 Z"/></g>
+<g fill="#6d42dc" opacity="1"><circle cx="755" cy="870" r="28"/><path d="M706 948 Q 706 906 755 906 Q 804 906 804 948 Z"/></g>
+<g fill="#6d42dc" opacity="1"><circle cx="905" cy="666" r="28"/><path d="M856 742 Q 856 700 905 700 Q 954 700 954 742 Z"/></g>
+<g transform="translate(60 78) rotate(-7) scale(1.12)"><path d="M24 0 H 188 L 260 72 V 296 A 24 24 0 0 1 236 320 H 24 A 24 24 0 0 1 0 296 V 24 A 24 24 0 0 1 24 0 Z" fill="url(#tCard)" stroke="#6d42dc" stroke-width="7" stroke-linejoin="round"/><path d="M188 0 V 48 A 24 24 0 0 0 212 72 H 260" fill="#6d42dc" fill-opacity=".25" stroke="#6d42dc" stroke-width="7" stroke-linejoin="round"/><rect x="32" y="92" width="40" height="40" rx="10" fill="#0f9c88"/><rect x="84" y="92" width="40" height="40" rx="10" fill="#35bfa8"/><rect x="138" y="94" width="36" height="36" rx="9" fill="none" stroke="#6d42dc" stroke-opacity=".65" stroke-width="4" stroke-dasharray="7 7"/><rect x="190" y="94" width="36" height="36" rx="9" fill="none" stroke="#6d42dc" stroke-opacity=".65" stroke-width="4" stroke-dasharray="7 7"/><rect x="32" y="144" width="40" height="40" rx="10" fill="#35bfa8"/><rect x="84" y="144" width="40" height="40" rx="10" fill="#0f9c88"/><rect x="136" y="144" width="40" height="40" rx="10" fill="#35bfa8"/><rect x="188" y="144" width="40" height="40" rx="10" fill="#0f9c88"/><rect x="32" y="196" width="40" height="40" rx="10" fill="#0f9c88"/><rect x="86" y="198" width="36" height="36" rx="9" fill="none" stroke="#6d42dc" stroke-opacity=".65" stroke-width="4" stroke-dasharray="7 7"/><rect x="136" y="196" width="40" height="40" rx="10" fill="#0f9c88"/><rect x="190" y="198" width="36" height="36" rx="9" fill="none" stroke="#6d42dc" stroke-opacity=".65" stroke-width="4" stroke-dasharray="7 7"/><text x="130" y="292" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="42" font-weight="700" fill="#6d42dc">.torrent</text></g>
+<rect x="394" y="228" width="44" height="44" rx="11" fill="#0f9c88" transform="rotate(10 416 250)"/>
+<rect x="436" y="300" width="40" height="40" rx="10" fill="#35bfa8" transform="rotate(24 456 320)"/>
+<rect x="423" y="371" width="34" height="34" rx="8" fill="#0f9c88" transform="rotate(40 440 388)"/>
+<g transform="translate(196 548) rotate(-7) scale(0.74)" fill="none"><path d="M-56 -78 V 0 A 56 56 0 0 0 56 0 V -78" stroke="#ffffff" stroke-width="66"/><path d="M-56 -70 V 0 A 56 56 0 0 0 56 0 V -70" stroke="#d62f73" stroke-width="48"/><path d="M-56 -72 V -34 M56 -72 V -34" stroke="#b7a6ea" stroke-width="48"/><path d="M-56 -100 V -122 M56 -100 V -122 M-92 -96 L -106 -114 M92 -96 L 106 -114 M-20 -96 L -10 -112 M20 -96 L 10 -112" stroke="#6d42dc" stroke-width="9" stroke-linecap="round"/></g>
+<rect x="340" y="430" width="320" height="92" rx="16" fill="url(#tDevice)" stroke="#c0a4ff" stroke-opacity=".35" stroke-width="3"/>
+<rect x="366" y="469" width="147" height="14" rx="7" fill="#150a3a" fill-opacity=".7"/>
+<circle cx="606" cy="476" r="9" fill="#c0a4ff" opacity="0.5"/>
+<circle cx="632" cy="476" r="9" fill="#c0a4ff" opacity=".55"/>
+<rect x="340" y="534" width="320" height="92" rx="16" fill="url(#tDevice)" stroke="#c0a4ff" stroke-opacity=".35" stroke-width="3"/>
+<rect x="366" y="573" width="147" height="14" rx="7" fill="#150a3a" fill-opacity=".7"/>
+<circle cx="606" cy="580" r="9" fill="#c0a4ff" opacity="0.5"/>
+<circle cx="632" cy="580" r="9" fill="#c0a4ff" opacity=".55"/>
+<rect x="340" y="638" width="320" height="92" rx="16" fill="url(#tDevice)" stroke="#c0a4ff" stroke-opacity=".35" stroke-width="3"/>
+<rect x="366" y="677" width="147" height="14" rx="7" fill="#150a3a" fill-opacity=".7"/>
+<circle cx="606" cy="684" r="9" fill="#c0a4ff" opacity="0.5"/>
+<circle cx="632" cy="684" r="9" fill="#c0a4ff" opacity=".55"/>
+<g transform="translate(560 196) rotate(7) scale(1.34)"><rect x="0" y="0" width="260" height="176" rx="22" fill="#ffffff" stroke="#d62f73" stroke-width="7"/><path d="M14 20 L 130 104 L 246 20" fill="none" stroke="#d62f73" stroke-opacity=".75" stroke-width="7" stroke-linejoin="round"/><circle cx="130" cy="104" r="46" fill="#ffffff" stroke="#d62f73" stroke-width="7"/><text x="130" y="127" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#d62f73">©</text></g>
+</svg>

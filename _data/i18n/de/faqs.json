@@ -27,6 +27,8 @@
   "a_request_location": "Ja. Wir richten neue Standorte nach Nachfrage ein. Nutzen Sie einfach unser <a href=\"/contact-us/\">Kontaktformular</a>, nennen Sie das gewünschte Land und lassen Sie uns wissen, ob es Ihnen um Geschwindigkeit oder bestimmte Inhalte geht – das hilft uns bei der optimalen Platzierung.",
   "q_many_servers_per_location": "Besteht jeder Standort nur aus einem einzelnen Server?",
   "a_many_servers_per_location": "Nein. Hinter jedem Standort steht eine ganze Servergruppe. Sie wählen das Land, und die App verbindet Sie automatisch mit dem schnellsten verfügbaren Server – ganz ohne manuelles Vergleichen. Entdecken Sie <a href=\"/free-vpn/locations/\">alle Standorte</a>.",
+  "q_use_bittorrent": "Kann ich BitTorrent mit VpnHood! CONNECT nutzen?",
+  "a_use_bittorrent": "Nicht auf jedem Server. Einige unserer Server blockieren den Großteil des BitTorrent-Datenverkehrs, denn einen Server, dessen Adresse wegen Urheberrechtsverletzungen gemeldet wird, kann das Unternehmen, das ihn hostet, abschalten, und zwar für alle, die ihn nutzen. Der Server erkennt BitTorrent daran, wie die Nachrichten beginnen, und liest nie die Domains oder URLs, die Sie aufrufen. <a href=\"/guides/why-we-block-torrents/\">Die ganze Geschichte lesen</a>.",
   "q_reseller_program": "Was ist ein VPN-Reseller-Programm?",
   "a_reseller_program": "Damit können Sie einen VPN-Dienst anbieten, ohne selbst einen entwickeln zu müssen. Der Anbieter stellt die Technik, die Apps und die Server bereit – Sie kümmern sich um Preise, Marketing und Ihre eigenen Kunden. Bei VpnHood! kaufen und verkaufen Sie Premium-Codes. Sie müssen weder Infrastruktur verwalten noch Software entwickeln.",
   "q_reseller_open_source": "Warum ein Open-Source-VPN verkaufen?",

@@ -17,5 +17,7 @@
   "see_title": "What can a VPN see, and what does it keep?",
   "see_desc": "What any VPN server can see of your traffic, what VpnHood! CONNECT keeps, what a server's owner can do, and how to check it in our code.",
   "windows_title": "Our apps on Windows: Microsoft Store or website?",
-  "windows_desc": "The same app, two ways: from the Microsoft Store with no administrator rights, or from our website with Always On and a command line. What differs, side by side."
+  "windows_desc": "The same app, two ways: from the Microsoft Store with no administrator rights, or from our website with Always On and a command line. What differs, side by side.",
+  "torrents_title": "Why do some of our servers block torrents?",
+  "torrents_desc": "What a shared torrent does to a VPN server, how our block works and what it gets wrong, and what you can do."
 }

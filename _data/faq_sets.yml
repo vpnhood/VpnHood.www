@@ -15,7 +15,8 @@
 # is_vpnhood_free and supported_platforms (-> /free-vpn/go-premium/), why_slower
 # (-> /guides/vpn-speed/), many_servers_per_location (-> /free-vpn/locations/),
 # server_ip_blocked (-> /vpnhood-server/docs/ip-blocking/), vpn_see_traffic
-# (-> /guides/what-can-a-vpn-see/) and server_log_sites (-> /self-hosted-vpn/).
+# (-> /guides/what-can-a-vpn-see/), server_log_sites (-> /self-hosted-vpn/) and use_bittorrent
+# (-> /guides/why-we-block-torrents/).
 #
 # `all` is /faq/'s General group and the fallback when a page names no set;
 # `sets.privacy` is /faq/'s second group, under its Privacy heading. `sets` holds
@@ -36,6 +37,7 @@ all:
   - why_slower
   - request_location
   - many_servers_per_location
+  - use_bittorrent
   - send_report
 
 sets:

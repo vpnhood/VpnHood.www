@@ -17,5 +17,7 @@
   "see_title": "Bir VPN neleri görebilir ve neleri saklar?",
   "see_desc": "Her VPN sunucusunun trafiğinizden neleri görebildiğini, VpnHood! CONNECT'in neleri sakladığını, bir sunucunun sahibinin neler yapabileceğini ve bunları kodumuzda nasıl kontrol edebileceğinizi öğrenin.",
   "windows_title": "Windows'ta uygulamalarımız: Microsoft Store mu, web sitesi mi?",
-  "windows_desc": "Aynı uygulama, iki yol: yönetici hakları gerektirmeyen Microsoft Store'dan ya da Her Zaman Açık ve komut satırı sunan web sitemizden. Farklar yan yana."
+  "windows_desc": "Aynı uygulama, iki yol: yönetici hakları gerektirmeyen Microsoft Store'dan ya da Her Zaman Açık ve komut satırı sunan web sitemizden. Farklar yan yana.",
+  "torrents_title": "Bazı sunucularımız torrentleri neden engelliyor?",
+  "torrents_desc": "Paylaşılan bir torrent bir VPN sunucusuna ne yapar, engelimiz nasıl çalışır ve nerede yanılır, siz ne yapabilirsiniz."
 }

@@ -17,5 +17,7 @@
   "see_title": "Was kann ein VPN sehen, und was speichert es?",
   "see_desc": "Was jeder VPN-Server von Ihrem Datenverkehr sehen kann, was VpnHood! CONNECT speichert, was der Betreiber eines Servers tun kann und wie Sie es in unserem Code nachprüfen.",
   "windows_title": "Unsere Apps unter Windows: Microsoft Store oder Website?",
-  "windows_desc": "Dieselbe App auf zwei Wegen: aus dem Microsoft Store ohne Administratorrechte oder von unserer Website mit „Immer an“ und einer Befehlszeile. Die Unterschiede im direkten Vergleich."
+  "windows_desc": "Dieselbe App auf zwei Wegen: aus dem Microsoft Store ohne Administratorrechte oder von unserer Website mit „Immer an“ und einer Befehlszeile. Die Unterschiede im direkten Vergleich.",
+  "torrents_title": "Warum blockieren einige unserer Server Torrents?",
+  "torrents_desc": "Was ein geteilter Torrent mit einem VPN-Server macht, wie unsere Sperre funktioniert, wo sie danebenliegt und was Sie tun können."
 }

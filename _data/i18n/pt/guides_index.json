@@ -17,5 +17,7 @@
   "see_title": "O que é que uma VPN consegue ver e o que guarda?",
   "see_desc": "O que qualquer servidor VPN consegue ver do seu tráfego, o que o VpnHood! CONNECT guarda, o que pode fazer quem administra um servidor e como confirmar tudo isto no nosso código.",
   "windows_title": "As nossas apps no Windows: Microsoft Store ou site?",
-  "windows_desc": "A mesma app, de duas formas: da Microsoft Store, sem direitos de administrador, ou do nosso site, com Sempre ligado e linha de comandos. O que muda, lado a lado."
+  "windows_desc": "A mesma app, de duas formas: da Microsoft Store, sem direitos de administrador, ou do nosso site, com Sempre ligado e linha de comandos. O que muda, lado a lado.",
+  "torrents_title": "Porque é que alguns dos nossos servidores bloqueiam torrents?",
+  "torrents_desc": "O que um torrent partilhado faz a um servidor VPN, como funciona o nosso bloqueio, em que se engana e o que pode fazer."
 }

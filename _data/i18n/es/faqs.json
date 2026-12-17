@@ -27,6 +27,8 @@
   "a_request_location": "Sí. Añadimos ubicaciones según la demanda que recibimos. Escríbenos desde la <a href=\"/contact-us/\">página de contacto</a> indicando el país y si lo necesitas por velocidad o para acceder a algún contenido específico, ya que eso nos ayuda a elegir el mejor servidor.",
   "q_many_servers_per_location": "¿Cada ubicación es un solo servidor?",
   "a_many_servers_per_location": "No. Cada ubicación cuenta con un grupo de servidores. Solo eliges el país y la aplicación se conecta automáticamente al más rápido, sin que tengas que comparar servidores manualmente. Consulta <a href=\"/free-vpn/locations/\">todas las ubicaciones</a>.",
+  "q_use_bittorrent": "¿Puedo usar BitTorrent con VpnHood! CONNECT?",
+  "a_use_bittorrent": "No en todos los servidores. Algunos de nuestros servidores bloquean la mayor parte del tráfico de BitTorrent, porque la empresa que aloja un servidor puede apagarlo si su dirección se denuncia por derechos de autor, y entonces lo pierden todos los que lo usan. El servidor reconoce BitTorrent por cómo empiezan sus mensajes y nunca lee los dominios ni las URL que visitas. <a href=\"/guides/why-we-block-torrents/\">Lee la historia completa</a>.",
   "q_reseller_program": "¿Qué es un programa de revendedores de VPN?",
   "a_reseller_program": "Te permite vender un servicio de VPN sin necesidad de crearlo desde cero. El proveedor aporta la tecnología, las aplicaciones y los servidores; tú defines los precios, el marketing y gestionas a tus clientes. Con VpnHood! compras y revendes códigos Premium, sin infraestructura que administrar ni nada que programar.",
   "q_reseller_open_source": "¿Por qué vender una VPN de código abierto?",

@@ -182,6 +182,10 @@ SVGS = {
     "guides/what-can-a-vpn-see-record.svg": GUIDE_ART,
     "guides/what-can-a-vpn-see-switches.svg": GUIDE_ART,
     "guides/what-can-a-vpn-see-hosting.svg": GUIDE_ART,
+    "guides/why-we-block-torrents.svg": GUIDE_ART,
+    "guides/why-we-block-torrents-beginnings.svg": GUIDE_ART,
+    "guides/why-we-block-torrents-lookup.svg": GUIDE_ART,
+    "guides/why-we-block-torrents-swarm.svg": GUIDE_ART,
 }
 
 

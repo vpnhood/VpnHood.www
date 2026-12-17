@@ -27,6 +27,8 @@
   "a_request_location": "Evet. Konumları gelen taleplere göre ekliyoruz. <a href=\"/contact-us/\">İletişim sayfasından</a> istediğiniz ülkeyi ve bu konumu hız için mi yoksa belirli bir içeriğe erişmek için mi istediğinizi bize iletin; bu bilgi sunucuyu en doğru noktaya kurmamıza yardımcı olur.",
   "q_many_servers_per_location": "Her konum tek bir sunucudan mı oluşuyor?",
   "a_many_servers_per_location": "Hayır. Her konum tek bir makine değil, bir sunucu kümesidir. Siz sadece ülkeyi seçersiniz; uygulama en hızlı sunucuya otomatik olarak bağlanır, böylece sunucuları tek tek karşılaştırmakla uğraşmazsınız. <a href=\"/free-vpn/locations/\">Tüm konumları inceleyin</a>.",
+  "q_use_bittorrent": "VpnHood! CONNECT ile BitTorrent kullanabilir miyim?",
+  "a_use_bittorrent": "Her sunucuda değil. Bazı sunucularımız BitTorrent trafiğinin çoğunu engeller; çünkü adresi telif hakkı nedeniyle bildirilen bir sunucuyu, onu barındıran şirket herkes için kapatabilir. Sunucu, BitTorrent'i mesajlarının nasıl başladığından tanır ve ziyaret ettiğiniz alan adlarını veya URL'leri asla okumaz. <a href=\"/guides/why-we-block-torrents/\">Hikâyenin tamamını okuyun</a>.",
   "q_reseller_program": "VPN bayilik programı nedir?",
   "a_reseller_program": "Sıfırdan bir sistem kurmadan kendi VPN hizmetinizi satmanızı sağlar. Sağlayıcı teknolojiyi, uygulamaları ve sunucuları sunar; fiyatlandırma, pazarlama ve müşteri yönetimi ise size aittir. VpnHood! ile satın alıp sattığınız şey yalnızca bir premium koddur; yani altyapı yönetimiyle veya yazılım geliştirmeyle uğraşmazsınız.",
   "q_reseller_open_source": "Neden açık kaynaklı bir VPN satmalısınız?",

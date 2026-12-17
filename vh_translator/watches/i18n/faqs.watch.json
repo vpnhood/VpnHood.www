@@ -29,6 +29,8 @@
     "a_request_location": "Yes. Locations are added where demand shows up, and requests are how we see it. Use the <a href=\"/contact-us/\">contact page</a>, name the country, and say whether you need it for speed or to reach something specific, because that changes where the server should be.",
     "q_many_servers_per_location": "Is each location a single server?",
     "a_many_servers_per_location": "No. Every location is a group of servers, not one machine. You pick the country and the app picks the server inside it, going for the fastest one it can reach, so you never have to compare individual servers yourself. See <a href=\"/free-vpn/locations/\">every location</a>.",
+    "q_use_bittorrent": "Can I use BitTorrent with VpnHood! CONNECT?",
+    "a_use_bittorrent": "Not on every server. Some of our servers block most BitTorrent traffic, because a server whose address is reported for copyright can be shut down by the company hosting it, for everyone who uses it. The server recognizes BitTorrent by how its messages begin, and never reads the domains or URLs you visit. <a href=\"/guides/why-we-block-torrents/\">Read the whole story</a>.",
     "q_reseller_program": "What is a VPN reseller program?",
     "a_reseller_program": "It lets you sell a VPN service without building one. The provider supplies the technology, the apps and the servers; you handle pricing, marketing and your own customers. With VpnHood! what you buy and resell is a premium code, so there is no infrastructure for you to run and nothing to develop.",
     "q_reseller_open_source": "Why sell an open-source VPN?",
