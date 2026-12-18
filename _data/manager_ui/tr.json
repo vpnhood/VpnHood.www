@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "Kamufle Modunu Zorla",
   "manager_network_filter": "Ağ Filtresi",
   "manager_block_tcp_ports": "TCP Portlarını Engelle",
-  "manager_include_ips": "Dahil Edilecek IP Adresleri",
+  "manager_include_ips": "IP'leri Uygulama Üzerinden Dahil Et",
   "manager_tracking": "İzleme",
   "manager_ok": "Tamam",
   "manager_priority": "Öncelik",

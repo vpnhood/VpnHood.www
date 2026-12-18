@@ -15,7 +15,7 @@
   "settings_dropped": "MANAGER 只保留它能识别的设置，保存时会丢弃其他所有设置，拼写错误的名称也不例外，因此请再次打开 <b>[manager_advanced_edit]</b> 检查您的设置。",
   "netfilter_title": "Network Filter 面板",
   "netfilter_desc": "<b>[manager_network_filter]</b> 面板决定您的用户可通过使用该配置方案的服务器访问哪些目标。每个字段对应一项服务器设置，完整说明见<a href=\"/vpnhood-server/docs/configuration/#netfilter\">服务器配置</a>。",
-  "netfilter_alt": "VpnHood! MANAGER 中的 Network Filter 面板：Block IpV6、Include Local Network、Block SMTP (Port 25)、Block TCP Ports、Block UDP Ports、Block BitTorrent、Kernel Include IP Addresses、Kernel Exclude IP Addresses、Include IP Addresses 和 Exclude IP Addresses",
+  "netfilter_alt": "VpnHood! MANAGER 中的 Network Filter 面板：Block IpV6、Include Local Network、Block SMTP (Port 25)、Block TCP Ports、Block UDP Ports、Block BitTorrent、Include IPs Via Device、Exclude IPs Via Device、Include IPs Via App 和 Exclude IPs Via App",
   "netfilter_caption": "某配置方案 Network Filter 的默认值：仅屏蔽端口 25，其他均未设置",
   "th_field": "字段",
   "th_effect": "作用说明",

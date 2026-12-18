@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "حالت مخفی اجباری",
   "manager_network_filter": "فیلتر شبکه",
   "manager_block_tcp_ports": "مسدود کردن پورت‌های TCP",
-  "manager_include_ips": "آدرس‌های IP مشمول",
+  "manager_include_ips": "IPهای مشمول از طریق برنامه",
   "manager_tracking": "ردیابی",
   "manager_ok": "تأیید",
   "manager_priority": "اولویت",

@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "Forçar Modo invisível",
   "manager_network_filter": "Filtro de rede",
   "manager_block_tcp_ports": "Bloquear portas TCP",
-  "manager_include_ips": "Incluir endereços IP",
+  "manager_include_ips": "Incluir IPs por app",
   "manager_tracking": "Rastreamento",
   "manager_ok": "OK",
   "manager_priority": "Prioridade",

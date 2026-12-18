@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "强制伪装模式",
   "manager_network_filter": "网络过滤",
   "manager_block_tcp_ports": "屏蔽 TCP 端口",
-  "manager_include_ips": "包含 IP 地址",
+  "manager_include_ips": "通过应用包含 IP",
   "manager_tracking": "跟踪",
   "manager_ok": "确定",
   "manager_priority": "优先级",

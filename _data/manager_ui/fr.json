@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "Forcer le mode furtif",
   "manager_network_filter": "Filtre réseau",
   "manager_block_tcp_ports": "Bloquer les ports TCP",
-  "manager_include_ips": "Inclure des adresses IP",
+  "manager_include_ips": "Inclure les IP par application",
   "manager_tracking": "Suivi",
   "manager_ok": "OK",
   "manager_priority": "Priorité",

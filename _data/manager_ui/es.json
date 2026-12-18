@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "Forzar Modo Camuflaje",
   "manager_network_filter": "Filtro de red",
   "manager_block_tcp_ports": "Bloquear puertos TCP",
-  "manager_include_ips": "Incluir direcciones IP",
+  "manager_include_ips": "Incluir IP por aplicación",
   "manager_tracking": "Seguimiento",
   "manager_ok": "OK",
   "manager_priority": "Prioridad",

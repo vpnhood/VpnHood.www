@@ -15,7 +15,7 @@
   "settings_dropped": "При сохранении MANAGER оставляет только известные ему параметры и отбрасывает все прочие, в том числе с опечаткой в имени, поэтому снова откройте окно <b>[manager_advanced_edit]</b> и проверьте свои настройки.",
   "netfilter_title": "Панель Network Filter",
   "netfilter_desc": "Панель <b>[manager_network_filter]</b> определяет, какие адреса назначения доступны вашим пользователям через серверы с этим профилем. Каждое поле задает один параметр сервера, который подробно описан в руководстве <a href=\"/vpnhood-server/docs/configuration/#netfilter\">Конфигурация сервера</a>.",
-  "netfilter_alt": "Панель Network Filter в VpnHood! MANAGER с полями Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Kernel Include IP Addresses, Kernel Exclude IP Addresses, Include IP Addresses и Exclude IP Addresses",
+  "netfilter_alt": "Панель Network Filter в VpnHood! MANAGER с полями Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Include IPs Via Device, Exclude IPs Via Device, Include IPs Via App и Exclude IPs Via App",
   "netfilter_caption": "Панель Network Filter профиля со значениями по умолчанию: заблокирован порт 25, больше ничего не задано",
   "th_field": "Поле",
   "th_effect": "Действие",

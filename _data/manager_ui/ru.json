@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "Принудительный режим маскировки",
   "manager_network_filter": "Сетевой фильтр",
   "manager_block_tcp_ports": "Блокировать TCP-порты",
-  "manager_include_ips": "Включаемые IP-адреса",
+  "manager_include_ips": "Включить IP через приложение",
   "manager_tracking": "Отслеживание",
   "manager_ok": "ОК",
   "manager_priority": "Приоритет",

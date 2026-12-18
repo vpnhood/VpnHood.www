@@ -15,7 +15,7 @@
   "settings_dropped": "O MANAGER mantém apenas as configurações que conhece e descarta qualquer outra quando você salva, inclusive uma com o nome escrito errado; por isso, abra <b>[manager_advanced_edit]</b> novamente para conferir as suas.",
   "netfilter_title": "O painel Network Filter",
   "netfilter_desc": "O painel <b>[manager_network_filter]</b> decide quais destinos seus usuários podem acessar pelos servidores do perfil. Cada campo corresponde a uma configuração do servidor, explicada em detalhes em <a href=\"/vpnhood-server/docs/configuration/#netfilter\">Configuração do servidor</a>.",
-  "netfilter_alt": "O painel Network Filter do VpnHood! MANAGER: Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Kernel Include e Exclude IP Addresses, e Include e Exclude IP Addresses",
+  "netfilter_alt": "O painel Network Filter do VpnHood! MANAGER: Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Include e Exclude IPs Via Device, e Include e Exclude IPs Via App",
   "netfilter_caption": "O painel Network Filter de um perfil com os valores padrão: a porta 25 bloqueada e nada mais",
   "th_field": "Campo",
   "th_effect": "O que faz",

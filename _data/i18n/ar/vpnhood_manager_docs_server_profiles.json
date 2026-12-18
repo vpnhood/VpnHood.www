@@ -15,7 +15,7 @@
   "settings_dropped": "لا يحتفظ MANAGER إلا بالإعدادات التي يعرفها، ويحذف أي إعداد آخر عند الحفظ، بما في ذلك أي إعداد كُتب اسمه بشكل خاطئ، لذا افتح <b>[manager_advanced_edit]</b> مجددًا للتحقق من إعداداتك.",
   "netfilter_title": "لوحة Network Filter",
   "netfilter_desc": "تحدد لوحة <b>[manager_network_filter]</b> الوجهات التي يمكن لمستخدميك الوصول إليها عبر خوادم ملف التعريف. ويضبط كل حقل فيها إعدادًا واحدًا من إعدادات الخادم، تشرحه صفحة <a href=\"/vpnhood-server/docs/configuration/#netfilter\">تهيئة الخادم</a> بالتفصيل.",
-  "netfilter_alt": "لوحة Network Filter في VpnHood! MANAGER، بحقولها: Block IpV6، وInclude Local Network، وBlock SMTP (Port 25)، وBlock TCP Ports، وBlock UDP Ports، وBlock BitTorrent، وKernel Include IP Addresses، وKernel Exclude IP Addresses، وInclude IP Addresses، وExclude IP Addresses",
+  "netfilter_alt": "لوحة Network Filter في VpnHood! MANAGER، بحقولها: Block IpV6، وInclude Local Network، وBlock SMTP (Port 25)، وBlock TCP Ports، وBlock UDP Ports، وBlock BitTorrent، وInclude IPs Via Device، وExclude IPs Via Device، وInclude IPs Via App، وExclude IPs Via App",
   "netfilter_caption": "لوحة Network Filter لملف تعريف بقيمها الافتراضية: المنفذ 25 محظور، ولا شيء غيره",
   "th_field": "الحقل",
   "th_effect": "الوظيفة",

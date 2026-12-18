@@ -15,7 +15,7 @@
   "settings_dropped": "MANAGER सिर्फ़ वही सेटिंग्स रखता है जिन्हें वह पहचानता है, और सेव करते समय बाकी सभी को हटा देता है, गलत स्पेलिंग वाले नाम को भी, इसलिए अपनी सेटिंग्स जांचने के लिए <b>[manager_advanced_edit]</b> फिर से खोलें।",
   "netfilter_title": "Network Filter पैनल",
   "netfilter_desc": "<b>[manager_network_filter]</b> पैनल तय करता है कि आपके यूज़र्स प्रोफ़ाइल के सर्वरों के ज़रिए किन डेस्टिनेशन तक पहुँच सकते हैं। हर फ़ील्ड सर्वर की एक सेटिंग सेट करता है, जिसे <a href=\"/vpnhood-server/docs/configuration/#netfilter\">सर्वर कॉन्फ़िगरेशन</a> में विस्तार से समझाया गया है।",
-  "netfilter_alt": "VpnHood! MANAGER का Network Filter पैनल: Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Kernel Include IP Addresses, Kernel Exclude IP Addresses, Include IP Addresses और Exclude IP Addresses",
+  "netfilter_alt": "VpnHood! MANAGER का Network Filter पैनल: Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Include IPs Via Device, Exclude IPs Via Device, Include IPs Via App और Exclude IPs Via App",
   "netfilter_caption": "डिफ़ॉल्ट सेटिंग्स के साथ किसी प्रोफ़ाइल का Network Filter: पोर्ट 25 ब्लॉक है, और कुछ सेट नहीं है",
   "th_field": "फ़ील्ड",
   "th_effect": "यह क्या करता है",

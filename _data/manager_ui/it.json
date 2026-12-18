@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "Forza Modalità camuffamento",
   "manager_network_filter": "Filtro di rete",
   "manager_block_tcp_ports": "Blocca porte TCP",
-  "manager_include_ips": "Indirizzi IP inclusi",
+  "manager_include_ips": "Includi IP tramite app",
   "manager_tracking": "Tracciamento",
   "manager_ok": "OK",
   "manager_priority": "Priorità",

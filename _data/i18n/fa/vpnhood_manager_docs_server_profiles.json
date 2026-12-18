@@ -15,7 +15,7 @@
   "settings_dropped": "MANAGER فقط تنظیماتی را که می‌شناسد نگه می‌دارد و هنگام ذخیره، هر تنظیم دیگری را حذف می‌کند، از جمله تنظیمی که نامش اشتباه نوشته شده باشد؛ پس <b>[manager_advanced_edit]</b> را دوباره باز کنید و تنظیمات خود را بررسی کنید.",
   "netfilter_title": "پنل Network Filter",
   "netfilter_desc": "پنل <b>[manager_network_filter]</b> مشخص می‌کند کاربرانتان از طریق سرورهای این پروفایل به کدام مقصدها دسترسی داشته باشند. هر فیلد یکی از تنظیمات سرور را تعیین می‌کند که صفحه <a href=\"/vpnhood-server/docs/configuration/#netfilter\">پیکربندی سرور</a> آن را به‌طور کامل توضیح می‌دهد.",
-  "netfilter_alt": "پنل Network Filter در VpnHood! MANAGER با فیلدهای Block IpV6، Include Local Network، Block SMTP (Port 25)، Block TCP Ports، Block UDP Ports، Block BitTorrent، Kernel Include IP Addresses، Kernel Exclude IP Addresses، Include IP Addresses و Exclude IP Addresses",
+  "netfilter_alt": "پنل Network Filter در VpnHood! MANAGER با فیلدهای Block IpV6، Include Local Network، Block SMTP (Port 25)، Block TCP Ports، Block UDP Ports، Block BitTorrent، Include IPs Via Device، Exclude IPs Via Device، Include IPs Via App و Exclude IPs Via App",
   "netfilter_caption": "پنل Network Filter یک پروفایل با مقادیر پیش‌فرض آن: فقط پورت ۲۵ مسدود است",
   "th_field": "فیلد",
   "th_effect": "عملکرد",

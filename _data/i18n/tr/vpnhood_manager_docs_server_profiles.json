@@ -15,7 +15,7 @@
   "settings_dropped": "MANAGER, siz kaydederken yalnızca tanıdığı ayarları tutar ve adı yanlış yazılmış olanlar dahil diğer tüm ayarları atar; bu yüzden kendi ayarlarınızı kontrol etmek için <b>[manager_advanced_edit]</b> penceresini yeniden açın.",
   "netfilter_title": "Network Filter paneli",
   "netfilter_desc": "<b>[manager_network_filter]</b> paneli, kullanıcılarınızın profilin sunucuları üzerinden hangi hedeflere ulaşabileceğine karar verir. Her alan bir sunucu ayarını belirler; <a href=\"/vpnhood-server/docs/configuration/#netfilter\">Sunucu yapılandırması</a> sayfası bu ayarları ayrıntılı olarak açıklar.",
-  "netfilter_alt": "VpnHood! MANAGER'daki Network Filter paneli: Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Kernel Include IP Addresses, Kernel Exclude IP Addresses, Include IP Addresses ve Exclude IP Addresses",
+  "netfilter_alt": "VpnHood! MANAGER'daki Network Filter paneli: Block IpV6, Include Local Network, Block SMTP (Port 25), Block TCP Ports, Block UDP Ports, Block BitTorrent, Include IPs Via Device, Exclude IPs Via Device, Include IPs Via App ve Exclude IPs Via App",
   "netfilter_caption": "Bir profilin varsayılan değerleriyle Network Filter paneli: Yalnızca port 25 engelli",
   "th_field": "Alan",
   "th_effect": "İşlevi",

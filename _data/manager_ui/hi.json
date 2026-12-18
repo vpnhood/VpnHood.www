@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "अनिवार्य क्लोक मोड",
   "manager_network_filter": "नेटवर्क फ़िल्टर",
   "manager_block_tcp_ports": "ब्लॉक किए गए TCP पोर्ट",
-  "manager_include_ips": "शामिल IP पते",
+  "manager_include_ips": "ऐप द्वारा IP शामिल करें",
   "manager_tracking": "ट्रैकिंग",
   "manager_ok": "ठीक है",
   "manager_priority": "प्राथमिकता",

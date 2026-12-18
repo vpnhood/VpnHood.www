@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "Tarnmodus erzwingen",
   "manager_network_filter": "Netzwerkfilter",
   "manager_block_tcp_ports": "TCP-Ports blockieren",
-  "manager_include_ips": "IP-Adressen einschließen",
+  "manager_include_ips": "IPs über App einschließen",
   "manager_tracking": "Erfassung",
   "manager_ok": "OK",
   "manager_priority": "Priorität",

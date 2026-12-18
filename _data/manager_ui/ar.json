@@ -87,7 +87,7 @@
   "manager_force_cloak_mode": "فرض وضع التخفي",
   "manager_network_filter": "تصفية الشبكة",
   "manager_block_tcp_ports": "حظر منافذ TCP",
-  "manager_include_ips": "تضمين عناوين IP",
+  "manager_include_ips": "إدراج عناوين IP عبر التطبيق",
   "manager_tracking": "التتبع",
   "manager_ok": "موافق",
   "manager_priority": "الأولوية",
