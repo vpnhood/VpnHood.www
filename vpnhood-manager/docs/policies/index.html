@@ -17,7 +17,8 @@ extra_css:
   Sets sits under Settings in the project menu (ProjectNavMenu.razor); Add starts a set from www's two setups or
   empty (PolicySetAddDialog.razor); a set's page is PolicySetCard and PolicySetPoliciesCard, each setting's choices
   PolicyChoices.cs, the rows' and chips' words Resource.resx; a profile picks its set on AccessTokenProfileCard.razor.
-  The tower picks the policy of the device's country by its IP, else "*", else connects ordinarily with no limit,
+  The tower picks the policy of the device's country by its IP and of the store its app sells through, then the
+  country's for any store, then "*" the same way (FindFor), else connects ordinarily with no limit,
   as a profile with no set does (ClientPolicyCalculator); a key of a profile that is not public is premium; a plain
   connection's ad comes from the profile's Ad Requirement. A rewarded ad started connection lasts Free Server by Ad's
   minutes, and an ad during it adds them again; More Free Time needs a Free Server connection; an ad during a free
@@ -83,18 +84,19 @@ extra_css:
 <table class="vh-docs-prose-table vh-docs-settings">
   <thead><tr><th>{{ t.th_setting }}</th><th>{{ t.th_effect }}</th></tr></thead>
   <tbody>
-    <tr id="countries"><td><b>Countries</b></td><td>{% include copy.html s=t.r_countries %}</td></tr>
-    <tr id="free-locations"><td><b>Free Locations</b></td><td>{% include copy.html s=t.r_free_locations %}</td></tr>
-    <tr id="free-server"><td><b>Free Server</b></td><td>{% include copy.html s=t.r_normal %}</td></tr>
-    <tr id="free-server-by-ad"><td><b>Free Server by Ad</b></td><td>{% include copy.html s=t.r_normal_ad %}</td></tr>
-    <tr id="more-free-time"><td><b>More Free Time, for an ad</b></td><td>{% include copy.html s=t.r_normal_extend_ad %}</td></tr>
-    <tr id="try-premium"><td><b>Try Premium</b></td><td>{% include copy.html s=t.r_trial %}</td></tr>
-    <tr id="trial-daily-limit"><td><b>Try Premium: daily limit</b></td><td>{% include copy.html s=t.r_trial_limit %}</td></tr>
-    <tr id="watch-ad"><td><b>Watch Ad, for premium</b></td><td>{% include copy.html s=t.r_premium_ad %}</td></tr>
-    <tr id="go-premium-buy"><td><b>Go Premium: buy it</b></td><td>{% include copy.html s=t.r_purchase %}</td></tr>
-    <tr id="go-premium-code"><td><b>Go Premium: a code</b></td><td>{% include copy.html s=t.r_code %}</td></tr>
-    <tr id="auto-location-only"><td><b>Auto Location Only</b></td><td>{% include copy.html s=t.r_auto_only %}</td></tr>
-    <tr id="unblockable-locations-only"><td><b>Unblockable Locations Only</b></td><td>{% include copy.html s=t.r_unblockable_only %}</td></tr>
+    <tr id="countries"><td>{% include copy.html s="<b>[manager_countries]</b>" %}</td><td>{% include copy.html s=t.r_countries %}</td></tr>
+    <tr id="stores"><td>{% include copy.html s="<b>[manager_stores]</b>" %}</td><td>{% include copy.html s=t.r_stores %}</td></tr>
+    <tr id="free-locations"><td>{% include copy.html s="<b>[manager_free_locations]</b>" %}</td><td>{% include copy.html s=t.r_free_locations %}</td></tr>
+    <tr id="free-server"><td>{% include copy.html s="<b>[manager_free_server]</b>" %}</td><td>{% include copy.html s=t.r_normal %}</td></tr>
+    <tr id="free-server-by-ad"><td>{% include copy.html s="<b>[manager_free_server_by_ad]</b>" %}</td><td>{% include copy.html s=t.r_normal_ad %}</td></tr>
+    <tr id="more-free-time"><td>{% include copy.html s="<b>[manager_more_free_time]</b>" %}</td><td>{% include copy.html s=t.r_normal_extend_ad %}</td></tr>
+    <tr id="try-premium"><td>{% include copy.html s="<b>[manager_try_premium]</b>" %}</td><td>{% include copy.html s=t.r_trial %}</td></tr>
+    <tr id="trial-daily-limit"><td>{% include copy.html s="<b>[manager_trial_daily_limit]</b>" %}</td><td>{% include copy.html s=t.r_trial_limit %}</td></tr>
+    <tr id="watch-ad"><td>{% include copy.html s="<b>[manager_watch_ad]</b>" %}</td><td>{% include copy.html s=t.r_premium_ad %}</td></tr>
+    <tr id="go-premium-buy"><td>{% include copy.html s="<b>[manager_go_premium_buy]</b>" %}</td><td>{% include copy.html s=t.r_purchase %}</td></tr>
+    <tr id="go-premium-code"><td>{% include copy.html s="<b>[manager_go_premium_code]</b>" %}</td><td>{% include copy.html s=t.r_code %}</td></tr>
+    <tr id="auto-location-only"><td>{% include copy.html s="<b>[manager_auto_location_only]</b>" %}</td><td>{% include copy.html s=t.r_auto_only %}</td></tr>
+    <tr id="unblockable-locations-only"><td>{% include copy.html s="<b>[manager_unblockable_locations_only]</b>" %}</td><td>{% include copy.html s=t.r_unblockable_only %}</td></tr>
   </tbody>
 </table>
 
