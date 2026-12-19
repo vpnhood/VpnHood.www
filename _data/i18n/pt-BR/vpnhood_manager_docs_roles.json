@@ -4,7 +4,7 @@
   "title": "Funções",
   "lead": "Cada membro de um projeto do VpnHood! MANAGER tem uma função, que define o que ele pode ver e alterar, desde apenas visualizar o projeto até gerenciar a equipe dele. Os bots, para scripts que usam a API do MANAGER, recebem uma função da mesma forma.",
   "where_title": "Onde encontrar",
-  "where_desc": "Abra <b>[manager_settings]</b> e selecione <b>[manager_team]</b>. <b>[manager_team_members]</b> lista as pessoas e os bots do projeto, cada um com sua <b>[manager_role]</b>. Selecione um deles para abrir a página dele, onde você altera a função ou o remove. Só um <b>[manager_project_admin]</b> ou um <b>[manager_project_owner]</b> vê esta seção.",
+  "where_desc": "Selecione <b>[manager_team]</b> no menu à esquerda. <b>[manager_team_members]</b> lista as pessoas e os bots do projeto, cada um com sua <b>[manager_role]</b>. Selecione um deles para abrir a página dele, onde você altera a função ou o remove. Só um <b>[manager_project_admin]</b> ou um <b>[manager_project_owner]</b> vê esta seção.",
   "roles_title": "As funções",
   "roles_intro": "Cada função pode fazer tudo o que a anterior pode, e mais:",
   "role_reader": "<b>[manager_project_reader]</b> vê o projeto: seus servidores, farms, chaves de acesso e uso. Não pode copiar uma chave de acesso, alterar nada nem ver a equipe.",

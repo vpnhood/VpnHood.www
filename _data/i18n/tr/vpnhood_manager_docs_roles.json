@@ -4,7 +4,7 @@
   "title": "Roller",
   "lead": "Bir VpnHood! MANAGER projesindeki herkesin, neyi görüp değiştirebileceğini belirleyen tek bir rolü vardır: projeye yalnızca bakmaktan ekibini yönetmeye kadar. MANAGER'ın API'sini kullanan betikler için botlar vardır; onlar da aynı şekilde bir rol alır.",
   "where_title": "Nerede bulunur?",
-  "where_desc": "<b>[manager_settings]</b> bölümünü açın ve <b>[manager_team]</b> öğesini seçin. <b>[manager_team_members]</b>, projedeki kişileri ve botları her birinin <b>[manager_role]</b> bilgisiyle listeler. Sayfasını açmak için birini seçin; orada rolünü değiştirebilir veya onu kaldırabilirsiniz. Bu bölümü yalnızca <b>[manager_project_admin]</b> veya <b>[manager_project_owner]</b> görür.",
+  "where_desc": "Sol menüden <b>[manager_team]</b> öğesini seçin. <b>[manager_team_members]</b>, projedeki kişileri ve botları her birinin <b>[manager_role]</b> bilgisiyle listeler. Sayfasını açmak için birini seçin; orada rolünü değiştirebilir veya onu kaldırabilirsiniz. Bu bölümü yalnızca <b>[manager_project_admin]</b> veya <b>[manager_project_owner]</b> görür.",
   "roles_title": "Rol türleri",
   "roles_intro": "Her rol, bir önceki rolün yapabildiği her şeyi ve daha fazlasını yapabilir:",
   "role_reader": "<b>[manager_project_reader]</b> projeyi görür: sunucularını, çiftliklerini, erişim anahtarlarını ve kullanımını. Erişim anahtarı kopyalayamaz, hiçbir şeyi değiştiremez ve ekibi göremez.",

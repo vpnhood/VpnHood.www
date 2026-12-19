@@ -9,7 +9,7 @@ extra_css:
 {% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
   Written for the MANAGER of 2026-12-15 (v5.0.19): its Plans page (PlansView) and Billing page (BillingView), in the
-  account menu, Billing for the project's owners alone (BillingRead). The numbers are _data/manager_plans.yml's. What counts as an
+  left menu's Project group since 2026-12-19, Billing for the project's owners alone (BillingRead). The numbers are _data/manager_plans.yml's. What counts as an
   active device is DeviceLimitService's; the order, the renewal and the cancel are BillingService's and RenewalService's:
   an order's month starts when it is paid, less the unused part of the one before; a smaller plan and Free wait for the paid
   month's end; a month not paid ends the plan after BillingPolicy.GraceTime (7 days). With Renew automatically the payment

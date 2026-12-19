@@ -4,7 +4,7 @@
   "title": "Profili server",
   "lead": "Un profilo server contiene le impostazioni dei tuoi server. Ogni server farm ne usa uno e VpnHood! MANAGER ne invia le impostazioni a ogni server della farm, così le modifichi in un unico punto.",
   "where_title": "Dove trovarli",
-  "where_desc": "Apri <b>[manager_settings]</b> e seleziona <b>[manager_server_profiles]</b>. Ogni progetto parte con un profilo predefinito, che una nuova server farm usa a meno che tu non ne scelga un altro. Il profilo predefinito non può essere né rinominato né eliminato, e nessun profilo usato da una farm può essere eliminato.",
+  "where_desc": "Seleziona <b>[manager_server_profiles]</b> nel menu a sinistra. Ogni progetto parte con un profilo predefinito, che una nuova server farm usa a meno che tu non ne scelga un altro. Il profilo predefinito non può essere né rinominato né eliminato, e nessun profilo usato da una farm può essere eliminato.",
   "where_farm": "La pagina di una farm in <b>[manager_server_farms]</b> indica il suo profilo sotto <b>[manager_server_profile]</b>: seleziona il nome per aprire il profilo, oppure modificalo per assegnarne un altro alla farm.",
   "settings_title": "Modifica le impostazioni di un profilo",
   "settings_card": "Nella pagina di un profilo, le impostazioni più comuni si configurano sotto <b>[manager_general]</b>, <b>[manager_protocols]</b>, <b>[manager_network_filter]</b> e <b>[manager_tracking]</b>. Per qualsiasi altra, seleziona <b>[manager_advanced_edit]</b>: mostra le impostazioni dei server in formato JSON, con gli stessi nomi usati su un server standalone, e la pagina <a href=\"/vpnhood-server/docs/configuration/\">Configurazione del server</a> le spiega una per una. Modificale e seleziona <b>[manager_ok]</b>.",

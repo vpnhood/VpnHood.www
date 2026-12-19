@@ -4,7 +4,7 @@
   "title": "角色",
   "lead": "VpnHood! MANAGER 项目中的每个成员都有一个角色，它决定该成员能查看和更改哪些内容：从仅查看项目到管理项目团队。供脚本调用 MANAGER API 的机器人，也以同样的方式获得角色。",
   "where_title": "查看位置",
-  "where_desc": "打开 <b>[manager_settings]</b> 并选择 <b>[manager_team]</b>。<b>[manager_team_members]</b> 列出项目中的人员和机器人，以及各自的 <b>[manager_role]</b>。选择其中一个即可打开其页面，在那里更改其角色或将其移除。只有 <b>[manager_project_admin]</b> 或 <b>[manager_project_owner]</b> 能看到此部分。",
+  "where_desc": "在左侧菜单中选择 <b>[manager_team]</b>。<b>[manager_team_members]</b> 列出项目中的人员和机器人，以及各自的 <b>[manager_role]</b>。选择其中一个即可打开其页面，在那里更改其角色或将其移除。只有 <b>[manager_project_admin]</b> 或 <b>[manager_project_owner]</b> 能看到此部分。",
   "roles_title": "角色一览",
   "roles_intro": "每个角色都能做上一个角色能做的所有事，并且能做更多：",
   "role_reader": "<b>[manager_project_reader]</b> 可以查看项目：其服务器、集群、访问密钥和用量。该角色不能复制访问密钥，不能更改任何内容，也不能查看团队。",

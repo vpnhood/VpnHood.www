@@ -4,7 +4,7 @@
   "title": "Rôles",
   "lead": "Chaque membre d'un projet VpnHood! MANAGER a un rôle, qui détermine ce qu'il peut voir et modifier, de la simple consultation du projet jusqu'à la gestion de son équipe. Les bots, destinés aux scripts qui utilisent l'API de MANAGER, reçoivent un rôle de la même façon.",
   "where_title": "Où les trouver",
-  "where_desc": "Ouvrez <b>[manager_settings]</b> et sélectionnez <b>[manager_team]</b>. <b>[manager_team_members]</b> liste les personnes et les bots du projet, chacun avec son <b>[manager_role]</b>. Sélectionnez-en un pour ouvrir sa page, où vous modifiez son rôle ou le retirez. Seul un <b>[manager_project_admin]</b> ou un <b>[manager_project_owner]</b> voit cette section.",
+  "where_desc": "Sélectionnez <b>[manager_team]</b> dans le menu de gauche. <b>[manager_team_members]</b> liste les personnes et les bots du projet, chacun avec son <b>[manager_role]</b>. Sélectionnez-en un pour ouvrir sa page, où vous modifiez son rôle ou le retirez. Seul un <b>[manager_project_admin]</b> ou un <b>[manager_project_owner]</b> voit cette section.",
   "roles_title": "Les rôles",
   "roles_intro": "Chaque rôle peut faire tout ce que peut faire celui qui le précède, et plus encore :",
   "role_reader": "<b>[manager_project_reader]</b> voit le projet : ses serveurs, ses fermes, ses clés d'accès et son utilisation. Il ne peut ni copier une clé d'accès, ni rien modifier, ni voir l'équipe.",

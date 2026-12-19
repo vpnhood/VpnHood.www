@@ -6,7 +6,7 @@
     "title": "Server profiles",
     "lead": "A server profile holds the settings of your servers. Each server farm uses one, and VpnHood! MANAGER sends its settings to every server of the farm, so you change them in one place.",
     "where_title": "Where to find them",
-    "where_desc": "Open <b>[manager_settings]</b> and select <b>[manager_server_profiles]</b>. Every project starts with a default profile, which a new server farm uses unless you choose another. The default profile can be neither renamed nor deleted, and no profile that a farm uses can be deleted.",
+    "where_desc": "Select <b>[manager_server_profiles]</b> in the left menu. Every project starts with a default profile, which a new server farm uses unless you choose another. The default profile can be neither renamed nor deleted, and no profile that a farm uses can be deleted.",
     "where_farm": "A farm's page in <b>[manager_server_farms]</b> names its profile under <b>[manager_server_profile]</b>: select the name to open the profile, or edit it to give the farm another one.",
     "settings_title": "Change a profile's settings",
     "settings_card": "A profile's page sets the common ones under <b>[manager_general]</b>, <b>[manager_protocols]</b>, <b>[manager_network_filter]</b> and <b>[manager_tracking]</b>. For any other, select <b>[manager_advanced_edit]</b>: it shows the servers' settings as JSON, under the same names as on a standalone server, which <a href=\"/vpnhood-server/docs/configuration/\">Server configuration</a> explains one by one. Change them and select <b>[manager_ok]</b>.",

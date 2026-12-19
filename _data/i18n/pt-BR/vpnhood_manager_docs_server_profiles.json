@@ -4,7 +4,7 @@
   "title": "Perfis de servidor",
   "lead": "Um perfil de servidor reúne as configurações dos seus servidores. Cada farm de servidores usa um, e o VpnHood! MANAGER envia as configurações desse perfil para todos os servidores do farm; assim, você as altera em um só lugar.",
   "where_title": "Onde encontrar",
-  "where_desc": "Abra <b>[manager_settings]</b> e selecione <b>[manager_server_profiles]</b>. Todo projeto começa com um perfil padrão, que um novo farm de servidores usa, a menos que você escolha outro. O perfil padrão não pode ser renomeado nem excluído, e nenhum perfil usado por um farm pode ser excluído.",
+  "where_desc": "Selecione <b>[manager_server_profiles]</b> no menu à esquerda. Todo projeto começa com um perfil padrão, que um novo farm de servidores usa, a menos que você escolha outro. O perfil padrão não pode ser renomeado nem excluído, e nenhum perfil usado por um farm pode ser excluído.",
   "where_farm": "A página de um farm em <b>[manager_server_farms]</b> mostra o nome do perfil dele em <b>[manager_server_profile]</b>: selecione o nome para abrir o perfil ou edite o campo para atribuir outro perfil ao farm.",
   "settings_title": "Alterar as configurações de um perfil",
   "settings_card": "Na página de um perfil, você define as configurações mais comuns em <b>[manager_general]</b>, <b>[manager_protocols]</b>, <b>[manager_network_filter]</b> e <b>[manager_tracking]</b>. Para qualquer outra, selecione <b>[manager_advanced_edit]</b>, que mostra as configurações dos servidores em JSON, com os mesmos nomes usados em um servidor independente, explicadas uma a uma em <a href=\"/vpnhood-server/docs/configuration/\">Configuração do servidor</a>. Altere-as e selecione <b>[manager_ok]</b>.",
