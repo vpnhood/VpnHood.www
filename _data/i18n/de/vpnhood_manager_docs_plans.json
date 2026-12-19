@@ -14,7 +14,7 @@
   "agreed": "Nach Vereinbarung",
   "plans_keys": "Jeder Tarif erlaubt 10 Zugangsschlüssel für jedes aktive Gerät, das er umfasst, im kostenlosen Tarif also 1.000. Abgelaufene und deaktivierte Schlüssel zählen nicht.",
   "plans_fair": "Für alles andere in einem Projekt, etwa Serverfarmen, Profile und Zertifikate, gilt eine faire Nutzung. Wenn Sie dort an eine Grenze stoßen, <a href=\"/contact-us/\">schreiben Sie uns</a>, und wir erhöhen sie kostenlos.",
-  "plans_one_free": "Jedes Konto kann ein kostenloses Projekt besitzen. Jedes weitere eigene Projekt braucht einen bezahlten Tarif.",
+  "plans_one_free": "Jedes Konto kann ein kostenloses Projekt besitzen. Jedes weitere eigene Projekt braucht einen bezahlten Tarif: Beim Erstellen wählen Sie seinen Tarif, und es ist bereit, sobald Sie bezahlt haben.",
   "plans_enterprise": "Für mehr als 50.000 aktive Geräte schreiben Sie an <a href=\"mailto:sales@vpnhood.com\">sales@vpnhood.com</a>. Die Grenzen und den Preis vereinbaren wir mit Ihnen.",
   "devices_title": "Was ist ein aktives Gerät?",
   "devices_desc": "Ein aktives Gerät hat sich in den letzten 30 Tagen mit dem Projekt verbunden und ist nach seinem ersten Tag mindestens einmal wiedergekommen. Ein Gerät, das nur einmal kam, zählt nie, und jedes Gerät zählt einmal, egal welche Schlüssel und Server es nutzt. MANAGER zählt einmal am Tag.",
