@@ -45,12 +45,12 @@ extra_css:
   <li>{% include copy.html s=t.opt_openwrt %}</li>
   <li>{% include copy.html s=t.opt_windows %}</li>
   <li>{% include copy.html s=t.opt_manual %}</li>
-  <li>{% include copy.html s=t.opt_rent %}</li>
 </ul>
 <p>{% include copy.html s=t.ssh_progress %}</p>
 <figure class="vh-docs-shot">
   {% include manager-shot.html name="install-ssh-progress" alt=t.shot_progress_alt %}
 </figure>
+<p>{% include copy.html s=t.opt_rent %}</p>
 
 <h2 id="docker">{{ t.docker_title }}</h2>
 <p>{% include copy.html s=t.docker_command %}</p>

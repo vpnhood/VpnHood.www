@@ -31,6 +31,8 @@ module VhLegacyRedirects
     # CLIENT's Linux requirements went under its Linux pages, as the sidebar groups by platform
     # (owner, 2026-12-06).
     "/vpnhood-client/docs/linux-requirements/" => "/vpnhood-client/docs/linux/requirements/",
+    # A rented server is a hosted one since 2026-12-18 (owner: "Hosted Servers" and "Add"): its docs page, and its terms below.
+    "/vpnhood-manager/docs/rent-servers/" => "/vpnhood-manager/docs/hosted-servers/",
     # Addresses of the old Joomla site that Google still crawled in November 2026 and
     # reported as 404s: its home alias and CONNECT's product page.
     "/home/" => "/",
@@ -56,7 +58,9 @@ module VhLegacyRedirects
     # VpnHood! STORE became VpnHood! SELLER on 2026-11-24; its sign-up page linked these.
     "/legal/vpnhood-store/" => "/legal/vpnhood-seller/",
     "/legal/vpnhood-store/privacy-policy/" => "/legal/vpnhood-seller/privacy-policy/",
-    "/legal/vpnhood-store/terms-of-use/" => "/legal/vpnhood-seller/terms-of-use/"
+    "/legal/vpnhood-store/terms-of-use/" => "/legal/vpnhood-seller/terms-of-use/",
+    # MANAGER's terms for rented servers, published on 2026-12-17 and renamed the day after.
+    "/legal/vpnhood-manager/rented-servers-terms/" => "/legal/vpnhood-manager/hosted-servers-terms/"
   }.freeze
 
   # Paths that only ever existed in English. Posts were never translated, so a
@@ -73,7 +77,8 @@ module VhLegacyRedirects
                   "/home/", "/products/vpnhood-connect/",
                   "/products/vpnhood-store/privacy-policy/", "/legal/vpnhood-store/",
                   "/legal/vpnhood-store/privacy-policy/",
-                  "/legal/vpnhood-store/terms-of-use/"].freeze
+                  "/legal/vpnhood-store/terms-of-use/",
+                  "/legal/vpnhood-manager/rented-servers-terms/"].freeze
 
   class Generator < Jekyll::Generator
     safe false

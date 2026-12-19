@@ -36,6 +36,10 @@ LABEL_KEYS = {
     'manager_enabled': 'CommonResource.IsEnabled',  # the Enabled switch
     'manager_upload': 'Resource.Upload',  # the certificates' Upload, not the shared library's image Upload
     'manager_servers': 'Resource.Servers',  # the left menu's, not the plans' column
+    'manager_choose': 'Resource.PlansChoose',  # a plan's
+    'manager_add': 'Resource.Add',  # the lists' Add buttons, not a hosted server's
+    'manager_rent': 'Resource.Rent',  # a hosted server's, not the other Add buttons'
+    'manager_location': 'Resource.RentLocation',  # the hosted servers' filter, not a server's own place
 }
 
 
