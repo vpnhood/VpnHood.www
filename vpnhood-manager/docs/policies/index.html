@@ -14,12 +14,13 @@ extra_css:
   screens over the app's logic", the premium-mark rule in VpnHood's docs).
   Rewritten around MANAGER 5.0's policy sets (owner, 2026-11-30: "ok go" on the console's labels in place of the
   JSON names, the four pictures, and the address kept, as the console's "?" opens it: UiPath.PolicySetsDocs). Policy
-  Sets sits under Settings in the project menu (ProjectNavMenu.razor); Add starts a set from www's two setups or
-  empty (PolicySetAddDialog.razor); a set's page is PolicySetCard and PolicySetPoliciesCard, each setting's choices
-  PolicyChoices.cs, the rows' and chips' words Resource.resx; a profile picks its set on AccessTokenProfileCard.razor.
+  Sets is in the project menu (ProjectNavMenu.razor); every project has the two default sets of MANAGER 5.0.30
+  (PolicySetDefaultFor), which a profile given no set uses; Add starts a set from www's two setups or empty
+  (PolicySetAddDialog.razor); a set's page is PolicySetCard and the table of PolicySetPoliciesCard, a policy opens in
+  PolicyCard, each setting's choices PolicyChoices.cs; a profile picks its set on AccessTokenProfileCard.razor.
   The tower picks the policy of the device's country by its IP and of the store its app sells through, then the
   country's for any store, then "*" the same way (FindFor), else connects ordinarily with no limit,
-  as a profile with no set does (ClientPolicyCalculator); a key of a profile that is not public is premium; a plain
+  as with an empty set (ClientPolicyCalculator); a key of a profile that is not public is premium; a plain
   connection's ad comes from the profile's Ad Requirement. A rewarded ad started connection lasts Free Server by Ad's
   minutes, and an ad during it adds them again; More Free Time needs a Free Server connection; an ad during a free
   connection never gives premium (RewardedAdSessionPolicy, RewardedAdService). The app shows free choices only at
@@ -41,6 +42,7 @@ extra_css:
   {% include manager-shot.html name="policy-sets" alt=t.list_alt %}
   <figcaption>{{ t.list_caption }}</figcaption>
 </figure>
+<p id="defaults">{% include copy.html s=t.default_desc %}</p>
 
 <h2 id="policies">{{ t.set_title }}</h2>
 <p>{% include copy.html s=t.set_desc %}</p>
@@ -86,10 +88,10 @@ extra_css:
   <tbody>
     <tr id="countries"><td>{% include copy.html s="<b>[manager_countries]</b>" %}</td><td>{% include copy.html s=t.r_countries %}</td></tr>
     <tr id="stores"><td>{% include copy.html s="<b>[manager_stores]</b>" %}</td><td>{% include copy.html s=t.r_stores %}</td></tr>
-    <tr id="free-locations"><td>{% include copy.html s="<b>[manager_free_locations]</b>" %}</td><td>{% include copy.html s=t.r_free_locations %}</td></tr>
     <tr id="free-server"><td>{% include copy.html s="<b>[manager_free_server]</b>" %}</td><td>{% include copy.html s=t.r_normal %}</td></tr>
     <tr id="free-server-by-ad"><td>{% include copy.html s="<b>[manager_free_server_by_ad]</b>" %}</td><td>{% include copy.html s=t.r_normal_ad %}</td></tr>
     <tr id="more-free-time"><td>{% include copy.html s="<b>[manager_more_free_time]</b>" %}</td><td>{% include copy.html s=t.r_normal_extend_ad %}</td></tr>
+    <tr id="free-locations"><td>{% include copy.html s="<b>[manager_free_locations]</b>" %}</td><td>{% include copy.html s=t.r_free_locations %}</td></tr>
     <tr id="try-premium"><td>{% include copy.html s="<b>[manager_try_premium]</b>" %}</td><td>{% include copy.html s=t.r_trial %}</td></tr>
     <tr id="trial-daily-limit"><td>{% include copy.html s="<b>[manager_trial_daily_limit]</b>" %}</td><td>{% include copy.html s=t.r_trial_limit %}</td></tr>
     <tr id="watch-ad"><td>{% include copy.html s="<b>[manager_watch_ad]</b>" %}</td><td>{% include copy.html s=t.r_premium_ad %}</td></tr>
