@@ -12,15 +12,16 @@ extra_css:
   production (v4.0.426, commit 6ade3000; develop's team code
   is the same) and its console's main with the team fixes of 2026-10-28 (4b4af8a, in production
   the same day): roles shown in words (VpnHoodUiUtil.FormatRoleName), Team in the menu only for a
-  role with RoleRead, Add User refusing an address already on the team, and the key dialogs titled
-  API Key. The roles and their permissions are
+  role with RoleRead, and the key dialogs titled API Key. Adding, opening and removing a member is the
+  consoles' shared team page of 2026-12-19 (VpnHood.Blazor.Common's TeamListCard and MemberAddDialog, with
+  MANAGER's TeamCard and UserCard): an address already on the team is refused. The roles and their permissions are
   Security/Roles.cs. One role a person (TeamController AllowUserMultiRole
   false), a bot never an owner (AllowBotAppOwner false); an owner cannot remove themselves or
   change their own role, and only an owner makes or changes an owner (the team service).
-  Add User takes an email and adds the person as ProjectReader; an address with no account gets
+  Add member takes an email and a role; an address with no account gets
   a bare one and no email is sent, and the team sees only the address until the person's first
-  request to the project. Removing a person keeps any account that was used. Add Bot adds a
-  ProjectReader bot and shows its key once, as an Authorization header value; Reset API Key
+  request to the project. Removing a person keeps any account that was used. Add bot takes a name and
+  a role and shows its key once, as an Authorization header value; Reset API Key
   replaces it. The API's Swagger UI is api.vpnhood.com's root (RedirectRootToSwaggerUi). No
   screenshot: the team list shows people's email addresses. Production's configs are not in the
   repo, so the team settings above are the repo's appsettings. MANAGER's screen text is a

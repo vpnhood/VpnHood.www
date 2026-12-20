@@ -74,16 +74,16 @@ extra_css:
 <table class="vh-docs-prose-table vh-docs-settings">
   <thead><tr><th>{{ t.th_field }}</th><th>{{ t.th_effect }}</th></tr></thead>
   <tbody>
-    <tr><td><b>Block IpV6</b></td><td>{% include copy.html s=t.nf_block_ipv6 %}</td></tr>
-    <tr><td><b>Include Local Network</b></td><td>{% include copy.html s=t.nf_local_network %}</td></tr>
-    <tr><td><b>Block SMTP (Port 25)</b></td><td>{% include copy.html s=t.nf_smtp %}</td></tr>
-    <tr><td><b>Block TCP Ports</b></td><td>{% include copy.html s=t.nf_tcp_ports %}</td></tr>
-    <tr><td><b>Block UDP Ports</b></td><td>{% include copy.html s=t.nf_udp_ports %}</td></tr>
-    <tr><td><b>Block BitTorrent</b></td><td>{% include copy.html s=t.nf_bittorrent %}</td></tr>
-    <tr><td><b>Include IPs Via Device</b></td><td>{% include copy.html s=t.nf_kernel_include %}</td></tr>
-    <tr><td><b>Exclude IPs Via Device</b></td><td>{% include copy.html s=t.nf_kernel_exclude %}</td></tr>
-    <tr><td><b>Include IPs Via App</b></td><td>{% include copy.html s=t.nf_include %}</td></tr>
-    <tr><td><b>Exclude IPs Via App</b></td><td>{% include copy.html s=t.nf_exclude %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_block_ipv6]" %}</b></td><td>{% include copy.html s=t.nf_block_ipv6 %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_include_local_network]" %}</b></td><td>{% include copy.html s=t.nf_local_network %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_block_smtp]" %}</b></td><td>{% include copy.html s=t.nf_smtp %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_block_tcp_ports]" %}</b></td><td>{% include copy.html s=t.nf_tcp_ports %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_block_udp_ports]" %}</b></td><td>{% include copy.html s=t.nf_udp_ports %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_block_bittorrent]" %}</b></td><td>{% include copy.html s=t.nf_bittorrent %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_include_ips_device]" %}</b></td><td>{% include copy.html s=t.nf_kernel_include %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_exclude_ips_device]" %}</b></td><td>{% include copy.html s=t.nf_kernel_exclude %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_include_ips]" %}</b></td><td>{% include copy.html s=t.nf_include %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_exclude_ips]" %}</b></td><td>{% include copy.html s=t.nf_exclude %}</td></tr>
   </tbody>
 </table>
 
@@ -97,9 +97,9 @@ extra_css:
 <table class="vh-docs-prose-table vh-docs-settings">
   <thead><tr><th>{{ t.th_field }}</th><th>{{ t.th_effect }}</th></tr></thead>
   <tbody>
-    <tr><td><b>Allow UDP Connections</b></td><td>{% include copy.html s=t.pr_udp %}</td></tr>
-    <tr><td><b>Force Cloak Mode</b></td><td>{% include copy.html s=t.pr_cloak %}</td></tr>
-    <tr><td><b>Allow User QUIC Traffic</b></td><td>{% include copy.html s=t.pr_quic %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_allow_udp]" %}</b></td><td>{% include copy.html s=t.pr_udp %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_force_cloak_mode]" %}</b></td><td>{% include copy.html s=t.pr_cloak %}</td></tr>
+    <tr><td><b>{% include copy.html s="[manager_allow_user_quic]" %}</b></td><td>{% include copy.html s=t.pr_quic %}</td></tr>
   </tbody>
 </table>
 <p>{% include copy.html s=t.censored_refused %}</p>
