@@ -29,7 +29,7 @@
   "vpnhood-manager": "VpnHood! MANAGER",
   "certificates": "Certificates",
   "add-server": "Add a server",
-  "hosted-servers": "Add a CLOUD server",
+  "cloud-servers": "Add a CLOUD server",
   "access-keys": "Access keys",
   "dynamic-ip": "Dynamic IP",
   "access-points": "Access points",

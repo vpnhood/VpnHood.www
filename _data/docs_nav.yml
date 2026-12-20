@@ -47,7 +47,7 @@ vpnhood-manager:
   - group: getting-started
     pages:
       - url: /vpnhood-manager/docs/add-server/
-      - url: /vpnhood-manager/docs/hosted-servers/
+      - url: /vpnhood-manager/docs/cloud-servers/
       - url: /vpnhood-manager/docs/access-keys/
       - url: /vpnhood-manager/docs/dynamic-ip/
       - url: /vpnhood-manager/docs/troubleshooting/

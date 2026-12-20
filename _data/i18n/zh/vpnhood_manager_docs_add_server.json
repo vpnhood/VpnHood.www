@@ -16,7 +16,7 @@
   "opt_openwrt": "<b>[manager_install_openwrt]</b>：在 OpenWrt 路由器上运行 MANAGER 显示的命令，具体见<a href=\"#openwrt\">在 OpenWrt 路由器上安装</a>。",
   "opt_windows": "<b>[manager_install_windows]</b>：在 Windows 机器上的 PowerShell 中运行 MANAGER 显示的命令。建议优先使用 Linux：Windows 的 NAT 仅转换 IPv4，只有在 Linux 上服务器才能完整支持 IPv6。",
   "opt_manual": "<b>[manager_install_manual]</b>：适用于已安装的服务器。将 MANAGER 显示的配置保存为 <code>[server_appsettings]</code>，然后使用 <code>[server_restart_linux]</code> 重启服务器。",
-  "opt_rent": "没有自己的服务器？请改选 <b>[manager_rented_servers]</b>，然后<a href=\"/vpnhood-manager/docs/hosted-servers/\">添加一台由我们托管的服务器</a>：它开箱即用，无需安装任何内容。仅当有可添加的 CLOUD 服务器时，MANAGER 才会询问此项。",
+  "opt_rent": "没有自己的服务器？请改选 <b>[manager_rented_servers]</b>，然后<a href=\"/vpnhood-manager/docs/cloud-servers/\">添加一台由我们托管的服务器</a>：它开箱即用，无需安装任何内容。仅当有可添加的 CLOUD 服务器时，MANAGER 才会询问此项。",
   "ssh_progress": "无论您选择哪种方式，MANAGER 随后都会等待服务器连接，连接成功后会告知您，并提供前往其访问密钥的入口。通过 SSH 进行的安装在 MANAGER 中运行，而不是在您的浏览器中：安装期间您可以关闭对话框，一天之内再次打开它，仍可看到安装过程及其最终结果。如果安装程序连续 6 分钟没有任何输出，或运行超过 20 分钟，MANAGER 会将其停止。",
   "shot_progress_alt": "VpnHood! MANAGER 中通过 SSH 进行的安装，显示安装程序运行时输出的内容",
   "docker_title": "通过 Docker 安装",
