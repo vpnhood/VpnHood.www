@@ -145,16 +145,22 @@
         <script src="/assets/js/vendor/aos.js"></script>
         <script>
             AOS.init({
+                // Not AOS's own DOMContentLoaded, which waits for every deferred script, and a first
+                // screen that slides in would stay empty until then.
+                startEvent: 'vhReveal',
                 once: true,
                 easing: 'ease',
                 duration: 1000,
                 // A visitor who asks for reduced motion gets the sections in place, not sliding in.
                 disable: !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)
             });
-            // The reveals start here, with the page just parsed. By itself AOS waits for
-            // DOMContentLoaded, which waits for every deferred script, and a first screen that slides
-            // in would stay empty until then. Their places are read again once the pictures are in.
-            AOS.refresh(true);
+            // The reveals start once the page has been drawn, two frames from here: a block drawn at
+            // its start fades in, one played before the first frame stands in place. Chrome reads a
+            // page it already holds (its prefetch, its cache, a reload) before drawing it. Their places
+            // are read again once the pictures are in.
+            requestAnimationFrame(function () {
+                requestAnimationFrame(function () { document.dispatchEvent(new CustomEvent('vhReveal')); });
+            });
             window.addEventListener('load', function () { AOS.refresh(); });
         </script>
 
