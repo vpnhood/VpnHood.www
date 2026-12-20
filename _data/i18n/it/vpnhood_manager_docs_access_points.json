@@ -30,7 +30,7 @@
   "proxy_step_auto": "Disattiva <b>[manager_auto_config]</b>.",
   "proxy_step_mode": "Modifica ciascun indirizzo e imposta <b>[manager_mode]</b> su <b>[manager_private]</b>.",
   "proxy_step_listen": "Lascia <b>[manager_listen]</b> su <b>[manager_yes]</b> per mantenere il server in ascolto: il proxy potrà continuare a connettersi.",
-  "shot_proxy_alt": "I punti di accesso di un server in VpnHood! MANAGER configurati per un reverse proxy: Configurazione automatica disattivata (1), e ogni indirizzo con Modalità Privata (2) e In ascolto Sì (3)",
+  "shot_proxy_alt": "I punti di accesso di un server in VpnHood! MANAGER configurati per un reverse proxy: [manager_auto_config] disattivata (1), e ogni indirizzo con [manager_mode]: [manager_private] (2) e [manager_listen]: [manager_yes] (3)",
   "shot_proxy_caption": "Entrambi gli indirizzi del server sono esclusi dalle chiavi, ma il server rimane regolarmente in ascolto su di essi.",
   "proxy_ca": "MANAGER consente chiavi senza indirizzo solo se lo stato del certificato è <b>[manager_ca_signed]</b>.",
   "proxy_keys": "Le app con una chiave precedente ricevono automaticamente quella nuova alla connessione, poiché <b>[manager_push_token]</b> è attivo per impostazione predefinita.",

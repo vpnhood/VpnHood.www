@@ -37,7 +37,7 @@
   "diagram_new_caption": "Dans les deux cas, l'application a la nouvelle adresse.",
   "where_title": "Consulter et télécharger le jeton",
   "where_desc": "Ouvrez la page de la ferme et sélectionnez <b>[manager_farm_token]</b>. Le long texte de la boîte de dialogue est le jeton, chiffré de sorte que seules les clés de la ferme puissent le lire : à lui seul, il ne vous apprend donc rien. <b>[manager_download]</b> l'enregistre dans un fichier.",
-  "shot_alt": "La boîte de dialogue Farm Token d'une ferme dans VpnHood! MANAGER, avec le jeton chiffré et un bouton Download",
+  "shot_alt": "La boîte de dialogue [manager_farm_token] d'une ferme dans VpnHood! MANAGER, avec le jeton chiffré et un bouton [manager_download]",
   "shot_caption": "<b>[manager_farm_token]</b> sur la page d'une ferme : le jeton est chiffré, il n'affiche donc rien que vous puissiez lire.",
   "use_title": "Quand vous l'utilisez vous-même",
   "use_rarely": "La plupart du temps, vous n'avez pas à le faire : MANAGER et les applications se le transmettent d'eux-mêmes. Vous ne le manipulez à la main que pour une URL de jeton de la ferme dont <b>[manager_auto_upload]</b> est réglé sur <b>[manager_off]</b> : vous déposez alors vous-même le fichier sur votre site, et recommencez après chaque changement.",

@@ -37,7 +37,7 @@
   "diagram_new_caption": "In entrambi i casi, l'app trova il nuovo indirizzo.",
   "where_title": "Visualizzalo e scaricalo",
   "where_desc": "Apri la pagina della farm e seleziona <b>[manager_farm_token]</b>. Il testo lungo nella finestra di dialogo è il token, cifrato in modo che solo le chiavi della farm possano leggerlo, quindi da solo non ti dice nulla. <b>[manager_download]</b> lo salva come file.",
-  "shot_alt": "La finestra di dialogo Farm Token di una farm in VpnHood! MANAGER, con il token cifrato e un pulsante Download",
+  "shot_alt": "La finestra di dialogo [manager_farm_token] di una farm in VpnHood! MANAGER, con il token cifrato e un pulsante [manager_download]",
   "shot_caption": "<b>[manager_farm_token]</b> nella pagina di una farm: il token è cifrato, quindi non mostra nulla che tu possa leggere.",
   "use_title": "Quando lo usi tu",
   "use_rarely": "Nella maggior parte dei casi non serve: MANAGER e le app se lo passano da soli. Lo gestisci a mano solo per un URL del token della farm con <b>[manager_auto_upload]</b> impostato su <b>[manager_off]</b>: metti tu il file sul tuo sito, e ripeti dopo ogni modifica.",

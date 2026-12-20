@@ -37,7 +37,7 @@
   "diagram_new_caption": "Either way, the app finds the farm's new address.",
   "where_title": "See it and download it",
   "where_desc": "Open the farm's page and select <b>[manager_farm_token]</b>. The long text in the dialog is the token, encrypted so that only the farm's keys can read it, so it tells you nothing by itself. <b>[manager_download]</b> saves it as a file.",
-  "shot_alt": "The Farm Token dialog of a farm in VpnHood! MANAGER, with the encrypted token and a Download button",
+  "shot_alt": "The [manager_farm_token] dialog of a farm in VpnHood! MANAGER, with the encrypted token and a [manager_download] button",
   "shot_caption": "<b>[manager_farm_token]</b> on a farm's page: the token is encrypted, so it shows nothing you can read.",
   "use_title": "When you use it yourself",
   "use_rarely": "Most of the time you do not: MANAGER and the apps pass it along by themselves. You handle it by hand only for a farm token URL with <b>[manager_auto_upload]</b> set to <b>[manager_off]</b>, where you put the file on your site yourself, and again after every change.",

@@ -6,7 +6,7 @@
   "where_title": "Nerede bulunur?",
   "where_desc": "<b>[manager_server_farms]</b> bölümünü açın. Her proje tek bir çiftlikle, <b>[manager_default_farm]</b> ile başlar ve bazı sunucular kendi anahtarlarına ihtiyaç duyana kadar ihtiyacınız olan tek şey budur. Liste her çiftliğin sunucu profilini, kaç sunucusu olduğunu ve uygulamaların son yedi günde anahtarlarından kaçını kullandığını gösterir.",
   "where_page": "Sayfasını açmak için bir çiftlik seçin. Ayarları <b>[manager_server_farm]</b> altında, sertifikaları ise <b>[manager_certificates]</b> altında bulunur; <a href=\"/vpnhood-manager/docs/certificates/\">SSL/TLS sertifikaları</a> sayfası bunu açıklar.",
-  "shot_alt": "VpnHood! MANAGER'da bir çiftliğin genel ayarlarını gösteren Server Farm kartı",
+  "shot_alt": "VpnHood! MANAGER'da bir çiftliğin genel ayarlarını gösteren [manager_server_farm] kartı",
   "shot_caption": "<b>[manager_default_farm]</b>, her projenin başladığı çiftlik: Anahtarları tek bir adres taşır, <code>[ip_connection_example]</code>, ve <b>[manager_push_token]</b> açıktır.",
   "why_title": "Ne zaman çiftlik eklenmeli?",
   "why_desc": "Bir anahtar yalnızca kendi çiftliğinin sunucularında çalışır. Kullanıcılarının diğer sunucularınıza erişmemesi gereken sunucular ya da kendi alan adına veya ayarlarına ihtiyaç duyan sunucular için çiftlik ekleyin: Bir çiftliğin anahtarları tek bir sertifika taşır ve sunucuları tek bir <a href=\"/vpnhood-manager/docs/server-profiles/\">sunucu profilini</a> paylaşır.",

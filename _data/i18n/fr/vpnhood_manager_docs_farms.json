@@ -6,7 +6,7 @@
   "where_title": "Où les trouver",
   "where_desc": "Ouvrez <b>[manager_server_farms]</b>. Chaque projet commence avec une ferme, <b>[manager_default_farm]</b>, et elle vous suffit tant que certains serveurs n'ont pas besoin de leurs propres clés. La liste indique pour chaque ferme son profil de serveur, son nombre de serveurs et combien de ses clés ont été utilisées par des applications au cours des sept derniers jours.",
   "where_page": "Sélectionnez une ferme pour ouvrir sa page. Ses paramètres se trouvent sous <b>[manager_server_farm]</b> et ses certificats sous <b>[manager_certificates]</b>, comme l'explique <a href=\"/vpnhood-manager/docs/certificates/\">Certificats SSL/TLS</a>.",
-  "shot_alt": "La carte Server Farm d'une ferme dans VpnHood! MANAGER, avec ses paramètres généraux",
+  "shot_alt": "La carte [manager_server_farm] d'une ferme dans VpnHood! MANAGER, avec ses paramètres généraux",
   "shot_caption": "<b>[manager_default_farm]</b>, la ferme avec laquelle commence chaque projet : ses clés contiennent une adresse, <code>[ip_connection_example]</code>, et <b>[manager_push_token]</b> est activé.",
   "why_title": "Quand ajouter une ferme",
   "why_desc": "Une clé ne fonctionne que sur les serveurs de sa ferme. Ajoutez une ferme pour des serveurs dont les utilisateurs ne doivent pas atteindre vos autres serveurs, ou pour des serveurs qui ont besoin de leur propre domaine ou de leurs propres paramètres : les clés d'une ferme contiennent un seul certificat, et ses serveurs partagent un même <a href=\"/vpnhood-manager/docs/server-profiles/\">profil de serveur</a>.",

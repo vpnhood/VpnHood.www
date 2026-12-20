@@ -37,7 +37,7 @@
   "diagram_new_caption": "Ambas vías llevan la aplicación a la nueva dirección.",
   "where_title": "Verlo y descargarlo",
   "where_desc": "Abre la página de la granja y selecciona <b>[manager_farm_token]</b>. El texto largo del cuadro de diálogo es el token, cifrado para que solo las claves de la granja puedan leerlo, así que por sí solo no te dice nada. <b>[manager_download]</b> lo guarda como archivo.",
-  "shot_alt": "El cuadro de diálogo Farm Token de una granja en VpnHood! MANAGER, con el token cifrado y un botón Download",
+  "shot_alt": "El cuadro de diálogo [manager_farm_token] de una granja en VpnHood! MANAGER, con el token cifrado y un botón [manager_download]",
   "shot_caption": "<b>[manager_farm_token]</b> en la página de una granja: el token está cifrado, así que no muestra nada que puedas leer.",
   "use_title": "Cuándo lo usas tú",
   "use_rarely": "La mayoría de las veces no hace falta: MANAGER y las aplicaciones lo transmiten por sí solos. Solo lo manejas a mano para una URL de token de la granja con <b>[manager_auto_upload]</b> en <b>[manager_off]</b>: pones tú el archivo en tu sitio, y vuelves a hacerlo después de cada cambio.",

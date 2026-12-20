@@ -8,7 +8,7 @@
     "where_title": "Where to find them",
     "where_desc": "Open <b>[manager_server_farms]</b>. Every project starts with one farm, <b>[manager_default_farm]</b>, and it is all you need until some servers need keys of their own. The list shows each farm's server profile, how many servers it has, and how many of its keys apps used in the last seven days.",
     "where_page": "Select a farm to open its page. Its settings are under <b>[manager_server_farm]</b>, and its certificates under <b>[manager_certificates]</b>, as <a href=\"/vpnhood-manager/docs/certificates/\">SSL/TLS certificates</a> explains.",
-    "shot_alt": "The Server Farm card of a farm in VpnHood! MANAGER, with its general settings",
+    "shot_alt": "The [manager_server_farm] card of a farm in VpnHood! MANAGER, with its general settings",
     "shot_caption": "<b>[manager_default_farm]</b>, the farm every project starts with: its keys carry one address, <code>[ip_connection_example]</code>, and <b>[manager_push_token]</b> is on.",
     "why_title": "When to add a farm",
     "why_desc": "A key works only on the servers of its farm. Add a farm for servers whose users should not reach your other servers, or for servers that need their own domain or settings: a farm's keys carry one certificate, and its servers share one <a href=\"/vpnhood-manager/docs/server-profiles/\">server profile</a>.",

@@ -37,7 +37,7 @@
   "diagram_new_caption": "无论哪种方式，应用都能找到集群的新地址。",
   "where_title": "查看和下载",
   "where_desc": "打开集群页面，选择 <b>[manager_farm_token]</b>。对话框中的长文本就是 Token，它已加密，只有该集群的密钥才能读取，因此文本本身看不出任何信息。<b>[manager_download]</b> 可将其保存为文件。",
-  "shot_alt": "VpnHood! MANAGER 中某个集群的 Farm Token 对话框，其中显示已加密的 Token 和 Download 按钮",
+  "shot_alt": "VpnHood! MANAGER 中某个集群的“[manager_farm_token]”对话框，其中显示已加密的 Token 和“[manager_download]”按钮",
   "shot_caption": "集群页面上的 <b>[manager_farm_token]</b>：Token 已加密，因此不会显示任何您能读懂的内容。",
   "use_title": "何时需要您自行处理",
   "use_rarely": "大多数情况下都不需要：MANAGER 和应用会自动传递它。只有当集群 Token URL 的 <b>[manager_auto_upload]</b> 设为 <b>[manager_off]</b> 时，您才需要手动处理：由您自行将文件放到您的网站上，并在每次变更后重复此操作。",

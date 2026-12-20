@@ -30,7 +30,7 @@
   "proxy_step_auto": "关闭 <b>[manager_auto_config]</b>。",
   "proxy_step_mode": "编辑每个地址，将其 <b>[manager_mode]</b> 设置为 <b>[manager_private]</b>。",
   "proxy_step_listen": "将 <b>[manager_listen]</b> 保持为 <b>[manager_yes]</b>，以便服务器继续监听，代理仍可与其正常连接。",
-  "shot_proxy_alt": "VpnHood! MANAGER 中的服务器接入点配置（用于反向代理）：关闭自动配置（1），每个地址的模式为私有（2），监听为是（3）",
+  "shot_proxy_alt": "VpnHood! MANAGER 中为反向代理设置的服务器接入点：“[manager_auto_config]”已关闭 (1)，每个地址均为“[manager_mode]：[manager_private]” (2) 和“[manager_listen]：[manager_yes]” (3)",
   "shot_proxy_caption": "服务器的两个地址均已从密钥中移除，且服务器仍在继续监听它们。",
   "proxy_ca": "仅当证书显示为 <b>[manager_ca_signed]</b> 时，MANAGER 才允许密钥不包含地址。",
   "proxy_keys": "默认已启用 <b>[manager_push_token]</b>，使用旧密钥的应用在连接时会自动获取新密钥。",

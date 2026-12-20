@@ -37,7 +37,7 @@
   "diagram_new_caption": "De qualquer forma, o aplicativo acha o novo endereço.",
   "where_title": "Veja e baixe o token",
   "where_desc": "Abra a página do farm e selecione <b>[manager_farm_token]</b>. O texto longo na caixa de diálogo é o token, criptografado para que só as chaves do farm possam lê-lo, então ele não diz nada sozinho. <b>[manager_download]</b> salva o token como arquivo.",
-  "shot_alt": "A caixa de diálogo Farm Token de um farm no VpnHood! MANAGER, com o token criptografado e um botão Download",
+  "shot_alt": "A caixa de diálogo [manager_farm_token] de um farm no VpnHood! MANAGER, com o token criptografado e um botão [manager_download]",
   "shot_caption": "<b>[manager_farm_token]</b> na página de um farm: o token está criptografado, então não mostra nada que você possa ler.",
   "use_title": "Quando você mesmo usa o token",
   "use_rarely": "Na maioria das vezes, você não precisa: o MANAGER e os aplicativos repassam o token sozinhos. Você só mexe nele manualmente no caso de uma URL de token do farm com <b>[manager_auto_upload]</b> definido como <b>[manager_off]</b>, em que você mesmo coloca o arquivo no seu site, e de novo depois de cada mudança.",

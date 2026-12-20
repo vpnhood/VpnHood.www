@@ -30,7 +30,7 @@
   "proxy_step_auto": "<b>[manager_auto_config]</b> seçeneğini kapatın.",
   "proxy_step_mode": "Her adresi düzenleyin ve <b>[manager_mode]</b> değerini <b>[manager_private]</b> olarak ayarlayın.",
   "proxy_step_listen": "Sunucunun dinlemeye devam etmesi için <b>[manager_listen]</b> ayarını <b>[manager_yes]</b> olarak bırakın; böylece proxy sunucuya bağlanmayı sürdürür.",
-  "shot_proxy_alt": "VpnHood! MANAGER'da ters proxy için yapılandırılmış sunucu Erişim Noktaları: Otomatik Yapılandırma kapalı (1) ve her adres için Mod Özel (2) ve Dinleme Evet (3)",
+  "shot_proxy_alt": "VpnHood! MANAGER'da ters proxy için ayarlanmış bir sunucunun erişim noktaları: [manager_auto_config] kapalı (1), her adreste [manager_mode]: [manager_private] (2) ve [manager_listen]: [manager_yes] (3)",
   "shot_proxy_caption": "Sunucunun her iki adresi de anahtarlardan kaldırıldı; sunucu bu adresleri dinlemeye devam ediyor.",
   "proxy_ca": "MANAGER, adressiz anahtarlara yalnızca sertifikada <b>[manager_ca_signed]</b> yazdığı sürece izin verir.",
   "proxy_keys": "<b>[manager_push_token]</b> özelliği varsayılan olarak açık olduğundan, eski anahtara sahip uygulamalar bağlandıklarında otomatik olarak yeni anahtarı alır.",

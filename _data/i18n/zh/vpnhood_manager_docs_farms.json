@@ -6,7 +6,7 @@
   "where_title": "查看位置",
   "where_desc": "打开 <b>[manager_server_farms]</b>。每个项目一开始都有一个集群 <b>[manager_default_farm]</b>，在部分服务器需要专属密钥之前，有它就够了。列表会显示每个集群的服务器配置方案、服务器数量，以及过去七天内被应用使用过的密钥数量。",
   "where_page": "选择一个集群即可打开其页面。其设置位于 <b>[manager_server_farm]</b> 下，证书位于 <b>[manager_certificates]</b> 下，详见 <a href=\"/vpnhood-manager/docs/certificates/\">SSL/TLS 证书</a>。",
-  "shot_alt": "VpnHood! MANAGER 中某个集群的 Server Farm 卡片及其常规设置",
+  "shot_alt": "VpnHood! MANAGER 中某个集群的“[manager_server_farm]”卡片及其常规设置",
   "shot_caption": "<b>[manager_default_farm]</b>，每个项目一开始就有的集群：其密钥包含一个地址 <code>[ip_connection_example]</code>，且 <b>[manager_push_token]</b> 已开启。",
   "why_title": "何时添加集群",
   "why_desc": "密钥只能在其所属集群的服务器上使用。如果某些服务器的用户不应访问您的其他服务器，或某些服务器需要自己的域名或设置，请为它们添加集群：一个集群的密钥只包含一个证书，其服务器共用一个<a href=\"/vpnhood-manager/docs/server-profiles/\">服务器配置方案</a>。",

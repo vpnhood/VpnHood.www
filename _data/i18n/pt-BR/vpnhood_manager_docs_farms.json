@@ -6,7 +6,7 @@
   "where_title": "Onde encontrar",
   "where_desc": "Abra <b>[manager_server_farms]</b>. Todo projeto começa com um farm, <b>[manager_default_farm]</b>, e ele basta até que alguns servidores precisem de chaves próprias. A lista mostra o perfil de servidor de cada farm, quantos servidores ele tem e quantas das chaves dele os aplicativos usaram nos últimos sete dias.",
   "where_page": "Selecione um farm para abrir a página dele. As configurações ficam em <b>[manager_server_farm]</b>, e os certificados em <b>[manager_certificates]</b>, como explica <a href=\"/vpnhood-manager/docs/certificates/\">Certificados SSL/TLS</a>.",
-  "shot_alt": "O cartão Server Farm de um farm no VpnHood! MANAGER, com as configurações gerais dele",
+  "shot_alt": "O cartão [manager_server_farm] de um farm no VpnHood! MANAGER, com as configurações gerais dele",
   "shot_caption": "<b>[manager_default_farm]</b>, o farm com que todo projeto começa: as chaves dele contêm um endereço, <code>[ip_connection_example]</code>, e <b>[manager_push_token]</b> está ativado.",
   "why_title": "Quando adicionar um farm",
   "why_desc": "Uma chave só funciona nos servidores do farm dela. Adicione um farm para servidores cujos usuários não devem alcançar seus outros servidores, ou para servidores que precisam de domínio ou configurações próprios: as chaves de um farm contêm um único certificado, e os servidores dele compartilham um <a href=\"/vpnhood-manager/docs/server-profiles/\">perfil de servidor</a>.",

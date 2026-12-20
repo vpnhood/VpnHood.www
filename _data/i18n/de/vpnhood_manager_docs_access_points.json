@@ -30,7 +30,7 @@
   "proxy_step_auto": "Deaktivieren Sie <b>[manager_auto_config]</b>.",
   "proxy_step_mode": "Bearbeiten Sie jede Adresse und setzen Sie <b>[manager_mode]</b> auf <b>[manager_private]</b>.",
   "proxy_step_listen": "Belassen Sie <b>[manager_listen]</b> auf <b>[manager_yes]</b>, damit der Server weiterhin erreichbar bleibt und der Proxy sich verbinden kann.",
-  "shot_proxy_alt": "Die Access Points eines Servers in VpnHood! MANAGER, konfiguriert für einen Reverse-Proxy: Automatische Konfiguration aus (1) sowie jede Adresse mit Modus Privat (2) und Abhören Ja (3)",
+  "shot_proxy_alt": "Die Access Points eines Servers in VpnHood! MANAGER, konfiguriert für einen Reverse-Proxy: „[manager_auto_config]“ ausgeschaltet (1) sowie jede Adresse mit „[manager_mode]: [manager_private]“ (2) und „[manager_listen]: [manager_yes]“ (3)",
   "shot_proxy_caption": "Beide Serveradressen sind nicht mehr in den Schlüsseln enthalten, der Server nimmt darauf aber weiterhin Verbindungen an.",
   "proxy_ca": "MANAGER erlaubt Schlüssel ohne Adresse nur, solange für das Zertifikat <b>[manager_ca_signed]</b> angezeigt wird.",
   "proxy_keys": "Apps mit einem älteren Schlüssel erhalten beim Verbinden automatisch den neuen, da <b>[manager_push_token]</b> standardmäßig aktiv ist.",

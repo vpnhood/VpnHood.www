@@ -30,7 +30,7 @@
   "proxy_step_auto": "گزینه <b>[manager_auto_config]</b> را غیرفعال کنید.",
   "proxy_step_mode": "هر آدرس را ویرایش کرده و <b>[manager_mode]</b> آن را روی <b>[manager_private]</b> قرار دهید.",
   "proxy_step_listen": "گزینه <b>[manager_listen]</b> را روی <b>[manager_yes]</b> باقی بگذارید تا سرور همچنان گوش‌به‌زنگ بماند و پروکسی بتواند به آن متصل شود.",
-  "shot_proxy_alt": "نقاط دسترسی (Access Points) یک سرور در VpnHood! MANAGER که برای پروکسی معکوس تنظیم شده است: Automatic Configuration خاموش (۱)، و هر آدرس با Mode روی Private (۲) و Listen روی Yes (۳)",
+  "shot_proxy_alt": "نقاط دسترسی یک سرور در VpnHood! MANAGER که برای پروکسی معکوس تنظیم شده است: «[manager_auto_config]» خاموش (۱)، و هر آدرس با «[manager_mode]: [manager_private]» (۲) و «[manager_listen]: [manager_yes]» (۳)",
   "shot_proxy_caption": "هر دو آدرس سرور از کلیدها خارج شده‌اند، اما سرور همچنان ترافیک ورودی به آن‌ها را دریافت می‌کند.",
   "proxy_ca": "MANAGER فقط وقتی اجازه ساخت کلید بدون آدرس را می‌دهد که گواهی در وضعیت <b>[manager_ca_signed]</b> باشد.",
   "proxy_keys": "اپلیکیشن‌هایی که کلید قدیمی دارند هنگام اتصال کلید جدید را دریافت می‌کنند، زیرا <b>[manager_push_token]</b> به‌طور پیش‌فرض فعال است.",

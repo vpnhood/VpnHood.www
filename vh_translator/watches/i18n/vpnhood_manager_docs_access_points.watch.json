@@ -32,7 +32,7 @@
     "proxy_step_auto": "Turn <b>[manager_auto_config]</b> off.",
     "proxy_step_mode": "Edit each address, and set its <b>[manager_mode]</b> to <b>[manager_private]</b>.",
     "proxy_step_listen": "Leave its <b>[manager_listen]</b> at <b>[manager_yes]</b>, so the server keeps listening: the proxy still connects to it.",
-    "shot_proxy_alt": "The Access Points of a server in VpnHood! MANAGER, set for a reverse proxy: Automatic Configuration off (1), and each address with Mode Private (2) and Listen Yes (3)",
+    "shot_proxy_alt": "The Access Points of a server in VpnHood! MANAGER, set for a reverse proxy: [manager_auto_config] off (1), and each address with [manager_mode] [manager_private] (2) and [manager_listen] [manager_yes] (3)",
     "shot_proxy_caption": "Both of the server's addresses are out of the keys, and the server still listens on them.",
     "proxy_ca": "MANAGER allows keys without an address only while the certificate reads <b>[manager_ca_signed]</b>.",
     "proxy_keys": "Apps holding an older key get the new one when they connect, as <b>[manager_push_token]</b> is on by default.",

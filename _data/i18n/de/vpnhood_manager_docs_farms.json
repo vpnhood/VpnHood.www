@@ -6,7 +6,7 @@
   "where_title": "Wo sie zu finden sind",
   "where_desc": "Öffnen Sie <b>[manager_server_farms]</b>. Jedes Projekt beginnt mit einer Farm, <b>[manager_default_farm]</b>, und mehr brauchen Sie nicht, bis einige Server eigene Schlüssel benötigen. Die Liste zeigt für jede Farm ihr Serverprofil, wie viele Server sie hat und wie viele ihrer Schlüssel Apps in den letzten sieben Tagen genutzt haben.",
   "where_page": "Wählen Sie eine Farm, um ihre Seite zu öffnen. Ihre Einstellungen finden Sie unter <b>[manager_server_farm]</b>, ihre Zertifikate unter <b>[manager_certificates]</b>, wie <a href=\"/vpnhood-manager/docs/certificates/\">SSL/TLS-Zertifikate</a> erklärt.",
-  "shot_alt": "Die Karte „Server Farm“ einer Farm im VpnHood! MANAGER mit ihren allgemeinen Einstellungen",
+  "shot_alt": "Die Karte „[manager_server_farm]“ einer Farm im VpnHood! MANAGER mit ihren allgemeinen Einstellungen",
   "shot_caption": "<b>[manager_default_farm]</b>, die Farm, mit der jedes Projekt beginnt: Ihre Schlüssel enthalten eine Adresse, <code>[ip_connection_example]</code>, und <b>[manager_push_token]</b> ist aktiviert.",
   "why_title": "Wann Sie eine Farm hinzufügen",
   "why_desc": "Ein Schlüssel funktioniert nur auf den Servern seiner Farm. Fügen Sie eine Farm für Server hinzu, deren Nutzer Ihre anderen Server nicht erreichen sollen, oder für Server, die eine eigene Domain oder eigene Einstellungen brauchen: Die Schlüssel einer Farm enthalten ein Zertifikat, und ihre Server teilen sich ein <a href=\"/vpnhood-manager/docs/server-profiles/\">Serverprofil</a>.",

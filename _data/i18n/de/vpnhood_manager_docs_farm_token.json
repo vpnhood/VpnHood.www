@@ -37,7 +37,7 @@
   "diagram_new_caption": "So oder so findet die App die neue Adresse der Farm.",
   "where_title": "Token ansehen und herunterladen",
   "where_desc": "Öffnen Sie die Seite der Farm und wählen Sie <b>[manager_farm_token]</b>. Der lange Text im Dialogfenster ist das Token, so verschlüsselt, dass nur die Schlüssel der Farm es lesen können; für sich genommen sagt er Ihnen daher nichts. <b>[manager_download]</b> speichert es als Datei.",
-  "shot_alt": "Das Dialogfenster „Farm Token“ einer Farm im VpnHood! MANAGER mit dem verschlüsselten Token und einer Schaltfläche „Download“",
+  "shot_alt": "Das Dialogfenster „[manager_farm_token]“ einer Farm im VpnHood! MANAGER mit dem verschlüsselten Token und einer Schaltfläche „[manager_download]“",
   "shot_caption": "<b>[manager_farm_token]</b> auf der Seite einer Farm: Das Token ist verschlüsselt und zeigt daher nichts, was Sie lesen könnten.",
   "use_title": "Wann Sie es selbst verwenden",
   "use_rarely": "Meistens gar nicht: MANAGER und die Apps geben es von selbst weiter. Von Hand brauchen Sie es nur für eine Token-URL der Farm, bei der <b>[manager_auto_upload]</b> auf <b>[manager_off]</b> steht: Dort legen Sie die Datei selbst auf Ihrer Website ab, und das nach jeder Änderung erneut.",
