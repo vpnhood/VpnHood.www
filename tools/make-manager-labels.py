@@ -40,6 +40,8 @@ LABEL_KEYS = {
     'manager_add': 'Resource.Add',  # the lists' Add buttons, not a hosted server's
     'manager_rent': 'Resource.Rent',  # a hosted server's, not the other Add buttons'
     'manager_location': 'Resource.RentLocation',  # the hosted servers' filter, not a server's own place
+    'manager_role': 'CommonResource.Role',  # the team page's, which is the shared library's
+    'manager_personalization': 'CommonResource.Personalization',  # the account menu's; its page's title reads the same
 }
 
 

@@ -8,7 +8,7 @@ extra_css:
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
-  Written for the MANAGER of 2026-12-18 (v5.0.28): its Hosted Servers page (ServerRentalsView), the order
+  Written for the MANAGER of 2026-12-20 (v5.0.32): its Hosted Servers page (ServerRentalsView), the order
   dialog (ServerRentDialog) and the hosted servers' list. The rules are BillingPolicy's and VpnHood.Marketing's
   business/manager/pricing.md, what we manage RentedServerConfig's (ManagedSettings.razor in the console), the terms
   docs/legal/end-user/vpnhood-manager-rented-servers-terms.md in the VpnHood repo. A provider is never named: a network has
@@ -33,6 +33,9 @@ extra_css:
 <h2 id="paying">{{ t.pay_title }}</h2>
 <p>{% include copy.html s=t.pay_desc %}</p>
 <p>{% include copy.html s=t.unpaid %}</p>
+
+<h2 id="traffic">{{ t.traffic_title }}</h2>
+<p>{% include copy.html s=t.traffic_desc %}</p>
 
 <h2 id="address">{{ t.address_title }}</h2>
 <p>{% include copy.html s=t.address_desc %}</p>
