@@ -62,5 +62,5 @@
   "q_manager_traffic": "VpnHood! MANAGER 会看到我用户的流量吗？",
   "a_manager_traffic": "不会。您用户的应用直接连接到您的服务器，其流量从不经过 MANAGER。您的服务器会告知 MANAGER 哪些密钥在连接、每个密钥用了多少：MANAGER 正是据此统计您的设备数并生成报告。<a href=\"/legal/vpnhood-manager/privacy-policy/\">MANAGER 的隐私政策</a>列出了它保留的内容。",
   "q_manager_servers": "我可以将哪些服务器添加到 VpnHood! MANAGER？",
-  "a_manager_servers": "您掌控的任何 Linux 或 Windows 服务器，无论在哪家主机服务商，以及 OpenWrt 路由器：一台每月几美元租来的 VPS 就足以起步。家里的服务器也可以，即使其地址会变也无妨，因为 MANAGER 会把新地址写入您用户的密钥。还没有服务器？在 MANAGER 中添加一台由 VpnHood 托管的服务器，开箱即用。"
+  "a_manager_servers": "您掌控的任何 Linux 或 Windows 服务器，无论在哪家主机服务商，以及 OpenWrt 路由器：一台每月几美元租来的 VPS 就足以起步。家里的服务器也可以，即使其地址会变也无妨，因为 MANAGER 会把新地址写入您用户的密钥。还没有服务器？在 MANAGER 中添加一台 VpnHood! CLOUD 服务器：由我们托管，开箱即用。"
 }

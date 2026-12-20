@@ -64,6 +64,6 @@
     "q_manager_traffic": "Does VpnHood! MANAGER see my users' traffic?",
     "a_manager_traffic": "No. Your users' apps connect straight to your servers, and their traffic never passes through MANAGER. Your servers tell MANAGER which keys connect and how much each one uses: that is how it counts your devices and draws your reports. <a href=\"/legal/vpnhood-manager/privacy-policy/\">MANAGER's privacy policy</a> lists what it keeps.",
     "q_manager_servers": "Which servers can I add to VpnHood! MANAGER?",
-    "a_manager_servers": "Any Linux or Windows server you control, at any hosting provider, and OpenWrt routers: a VPS rented for a few dollars a month is enough to start. A server at home works too, even if its address changes, as MANAGER puts the new address in your users' keys. No server yet? Add one hosted by VpnHood in MANAGER, and it comes ready."
+    "a_manager_servers": "Any Linux or Windows server you control, at any hosting provider, and OpenWrt routers: a VPS rented for a few dollars a month is enough to start. A server at home works too, even if its address changes, as MANAGER puts the new address in your users' keys. No server yet? Add a VpnHood! CLOUD server in MANAGER: we host it, and it comes ready."
   }
 }

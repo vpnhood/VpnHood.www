@@ -32,6 +32,7 @@ module VhLegacyRedirects
     # (owner, 2026-12-06).
     "/vpnhood-client/docs/linux-requirements/" => "/vpnhood-client/docs/linux/requirements/",
     # A rented server is a hosted one since 2026-12-18 (owner: "Hosted Servers" and "Add"): its docs page, and its terms below.
+    # It is a VpnHood! CLOUD server since 2026-12-19, and both addresses stay, as a /legal/ one is never renamed.
     "/vpnhood-manager/docs/rent-servers/" => "/vpnhood-manager/docs/hosted-servers/",
     # Addresses of the old Joomla site that Google still crawled in November 2026 and
     # reported as 404s: its home alias and CONNECT's product page.
