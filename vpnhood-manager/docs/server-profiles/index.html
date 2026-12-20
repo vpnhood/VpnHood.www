@@ -24,7 +24,7 @@ extra_css:
   ways off, and the users' QUIC or UDP off with TCP packets on; a changed profile
   reconfigures every server of its farms (ServerConfigureService.ReconfigServers). The
   reverse proxies are trusted by the server's own default, as MANAGER applies none.
-  The screenshot is real app UI, so it has no light variant: the docs test project's default
+  The screenshot is real app UI, with a light copy since 2026-12-20: the docs test project's default
   profile (Vh/.user/docs/manager-test-projects.md), its Server Profile card 800px wide in
   MANAGER's dark theme at 2x, Protocols, Network Filter and Tracking folded in the page only, Advanced edit
   marked (owner, 2026-11-23: "should we add some screen shot of manager server profile, mention
@@ -58,7 +58,7 @@ extra_css:
 <h2 id="settings">{{ t.settings_title }}</h2>
 <p>{% include copy.html s=t.settings_card %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="server-profile" alt=t.shot_alt %}
+  {% include manager-shot.html name="server-profile" light=true alt=t.shot_alt %}
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 <p>{{ t.settings_send }}</p>
@@ -68,7 +68,7 @@ extra_css:
 <h2 id="network-filter">{{ t.netfilter_title }}</h2>
 <p>{% include copy.html s=t.netfilter_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="server-profile-network-filter" alt=t.netfilter_alt %}
+  {% include manager-shot.html name="server-profile-network-filter" light=true alt=t.netfilter_alt %}
   <figcaption>{{ t.netfilter_caption }}</figcaption>
 </figure>
 <table class="vh-docs-prose-table vh-docs-settings">
@@ -90,7 +90,7 @@ extra_css:
 <h2 id="dpi-resistance">{{ t.censored_title }}</h2>
 <p>{% include copy.html s=t.censored_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="server-profile-protocols" alt=t.protocols_alt %}
+  {% include manager-shot.html name="server-profile-protocols" light=true alt=t.protocols_alt %}
   <figcaption>{% include copy.html s=t.protocols_caption %}</figcaption>
 </figure>
 <p>{% include copy.html s=t.censored_apply %}</p>

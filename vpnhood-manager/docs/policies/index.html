@@ -29,7 +29,7 @@ extra_css:
   on offer (ServerLocationItemBuilder, PromoteView); it gets changed policies with the key the hello reply carries,
   which only a farm that pushes its token sends (SessionService.BuildFarmAccessKey).
   The pictures come from production's console, the docs test project's set "Free, with ads" and its Public Profile,
-  800 px wide at 2x in the dark scheme (www/.tmp/policies-doc/shots.js; .user/docs/manager-test-projects.md).
+  800 px wide at 2x in the dark scheme with a light copy (www/.tmp/policies-doc/shots.js; .user/docs/manager-test-projects.md).
   The diagram is tools/make-docs-diagrams.py's policies_options; its labels are the app's own (en.json). AdMob's
   rule: https://support.google.com/admob/answer/7313578. No links to the GitHub wiki.
 {%- endcomment -%}
@@ -39,7 +39,7 @@ extra_css:
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="policy-sets" alt=t.list_alt %}
+  {% include manager-shot.html name="policy-sets" light=true alt=t.list_alt %}
   <figcaption>{{ t.list_caption }}</figcaption>
 </figure>
 <p id="defaults">{% include copy.html s=t.default_desc %}</p>
@@ -47,20 +47,20 @@ extra_css:
 <h2 id="policies">{{ t.set_title }}</h2>
 <p>{% include copy.html s=t.set_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="policy-set" alt=t.set_alt %}
+  {% include manager-shot.html name="policy-set" light=true alt=t.set_alt %}
   <figcaption>{{ t.set_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.set_add %}</p>
 <p>{% include copy.html s=t.choice_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="policy-choice" alt=t.choice_alt %}
+  {% include manager-shot.html name="policy-choice" light=true alt=t.choice_alt %}
   <figcaption>{{ t.choice_caption }}</figcaption>
 </figure>
 
 <h2 id="profile">{{ t.profile_title }}</h2>
 <p>{% include copy.html s=t.profile_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="profile-policy-set" alt=t.profile_alt %}
+  {% include manager-shot.html name="profile-policy-set" light=true alt=t.profile_alt %}
   <figcaption>{% include copy.html s=t.profile_caption %}</figcaption>
 </figure>
 <p>{% include copy.html s=t.where_apply %}</p>

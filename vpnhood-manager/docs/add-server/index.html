@@ -16,7 +16,7 @@ extra_css:
   installer with -httpBaseUrl, -httpAuthorization and -managementSecret, which also write
   the settings the third option shows. VpnHoodServer.docker.sh takes the same three, so
   the Linux command installs a managed container once its script name is changed. The
-  screenshots are real app UI, so they have no light variant: MANAGER's own dark theme at 2x,
+  screenshots are real app UI, and since 2026-12-20 each has a light copy too, which a light page shows: MANAGER's own dark theme at 2x,
   its Add a Server wizard (2026-12-16) at the page that asks how to install, and an install
   over SSH as it runs, from a local build of the console with MANAGER's answers about the new
   server made up in the browser, as the console's e2e checks make them. MANAGER's
@@ -37,7 +37,7 @@ extra_css:
 <h2 id="add">{{ t.add_title }}</h2>
 <p>{% include copy.html s=t.add_how %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="install-options" alt=t.shot_alt %}
+  {% include manager-shot.html name="install-options" light=true alt=t.shot_alt %}
 </figure>
 <ul>
   <li>{% include copy.html s=t.opt_ssh %}</li>
@@ -48,7 +48,7 @@ extra_css:
 </ul>
 <p>{% include copy.html s=t.ssh_progress %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="install-ssh-progress" alt=t.shot_progress_alt %}
+  {% include manager-shot.html name="install-ssh-progress" light=true alt=t.shot_progress_alt %}
 </figure>
 <p>{% include copy.html s=t.opt_rent %}</p>
 

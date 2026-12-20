@@ -14,7 +14,7 @@ extra_css:
   in the app. An access key is a Token, whose ServerToken is the farm token; a server token alone has
   no TokenId and no key secret, so it connects nobody. The two diagrams are drawn twice by
   tools/make-docs-diagrams.py; the hero by tools/make-docs-heroes.py. The screenshot is real app UI,
-  so it has no light variant: the local test farm's Farm Token dialog, 600px wide at 2x, by
+  with a light copy since 2026-12-20: the local test farm's Farm Token dialog, 600px wide at 2x, by
   .tmp/keyrename/shot_token.js. MANAGER's screen text is a placeholder from _data/code.yml.
 {%- endcomment -%}
 {% capture vh_article %}
@@ -51,7 +51,7 @@ extra_css:
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="farm-token" alt=t.shot_alt %}
+  {% include manager-shot.html name="farm-token" light=true alt=t.shot_alt %}
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 

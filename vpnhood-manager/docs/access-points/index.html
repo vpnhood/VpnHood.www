@@ -33,8 +33,8 @@ extra_css:
   packages, which drops a setting its package lacks). A port of 0 or less, and a UDP or QUIC
   port the server profile turns off ([] in its UdpEndPoints or QuicEndPoints, which wins over
   every access point), show Off in the table, with a line under it naming the profile; the edit
-  dialog keeps the port (VpnHood.Manager.UI 9653826). The screenshots are real app UI, so they
-  have no light variant: MANAGER's own dark theme, a test server's Access Points card 800px
+  dialog keeps the port (VpnHood.Manager.UI 9653826). The screenshots are real app UI, and
+  since 2026-12-20 each has a light copy too, which a light page shows: MANAGER's own dark theme, a test server's Access Points card 800px
   wide, captured at 2x and cropped below the switch; the second has its addresses set to
   Private, with numbered markers matching the steps above it (owner, 2026-10-19). How to
   retake them is in Vh/.user/docs/manager-test-projects.md. MANAGER's screen text is a
@@ -69,7 +69,7 @@ extra_css:
 <h2 id="change">{{ t.change_title }}</h2>
 <p>{% include copy.html s=t.change_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="access-points" alt=t.shot_alt %}
+  {% include manager-shot.html name="access-points" light=true alt=t.shot_alt %}
   <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
 </figure>
 
@@ -82,7 +82,7 @@ extra_css:
   <li>{% include copy.html s=t.proxy_step_listen %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="access-points-proxy" alt=t.shot_proxy_alt %}
+  {% include manager-shot.html name="access-points-proxy" light=true alt=t.shot_proxy_alt %}
   <figcaption>{{ t.shot_proxy_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.proxy_ca %}</p>

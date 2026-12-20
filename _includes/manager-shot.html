@@ -5,7 +5,8 @@
   drawn at twice the size it is shown. tools/manager-shot-sizes.py writes each picture's size in
   pixels to _data/manager_shots.yml; never edit that by hand. A language with no picture of its
   own shows the English one. `light=true` adds the picture of the console's light scheme, `<name>-light`, for a
-  light page (the MANAGER page's console pictures; the docs show the dark scheme on both).
+  light page, where that language has one: the MANAGER page's console pictures, and the docs' since 2026-12-20 but
+  speed-test, which no script takes any more.
 
   `alt` goes through copy.html, so it names a console label by its placeholder ([manager_farm_token]).
 
@@ -15,6 +16,8 @@
 {%- assign vh_mshot_lang = vh_lang | default: 'en' -%}
 {%- unless vh_mshot[vh_mshot_lang] -%}{%- assign vh_mshot_lang = 'en' -%}{%- endunless -%}
 {%- assign vh_mshot_size = vh_mshot[vh_mshot_lang] -%}
+{%- capture vh_mshot_light_name %}{{ include.name }}-light{% endcapture -%}
+{%- assign vh_mshot_light = site.data.manager_shots[vh_mshot_light_name] -%}
 {%- capture vh_mshot_path %}/assets/images/vpnhood-manager/docs/{% unless vh_mshot_lang == 'en' %}{{ vh_mshot_lang }}/{% endunless %}{{ include.name }}{% endcapture -%}
 {%- capture vh_mshot_alt %}{% include copy.html s=include.alt %}{% endcapture -%}
-<img src="{{ vh_mshot_path }}.webp"{% if include.light %} data-vh-light-src="{{ vh_mshot_path }}-light.webp"{% endif %} alt="{{ vh_mshot_alt | strip }}" width="{{ vh_mshot_size[0] | divided_by: 2 }}" height="{{ vh_mshot_size[1] | divided_by: 2 }}" loading="{{ include.loading | default: 'lazy' }}">
+<img src="{{ vh_mshot_path }}.webp"{% if include.light and vh_mshot_light[vh_mshot_lang] %} data-vh-light-src="{{ vh_mshot_path }}-light.webp"{% endif %} alt="{{ vh_mshot_alt | strip }}" width="{{ vh_mshot_size[0] | divided_by: 2 }}" height="{{ vh_mshot_size[1] | divided_by: 2 }}" loading="{{ include.loading | default: 'lazy' }}">

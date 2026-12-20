@@ -26,7 +26,7 @@ extra_css:
   over HTTP-01 on port 80 through any farm server, MANAGER checks the token first, renews 30
   days before expiry on a daily job, and falls back to Manual after six failures in a row.
   Its screenshots are the MANAGER docs test farm as it is (Vh/.user/docs/
-  manager-test-projects.md), in MANAGER's dark theme. "Use your own domain" moved here from
+  manager-test-projects.md), in MANAGER's dark theme, each with a light copy since 2026-12-20. "Use your own domain" moved here from
   the SERVER docs' domain/ page, whose MANAGER promo now links to it (owner, 2026-10-22),
   with its screenshot: that certificate is self-signed for a made-up name, so the values of
   a validated AutoSign certificate for server1.example.com were written onto the open dialog
@@ -43,7 +43,7 @@ extra_css:
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_card %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="certificates-card" alt=t.shot_card_alt %}
+  {% include manager-shot.html name="certificates-card" light=true alt=t.shot_card_alt %}
   <figcaption>{{ t.shot_card_caption }}</figcaption>
 </figure>
 <p>{{ t.where_new }}</p>
@@ -63,7 +63,7 @@ extra_css:
   <li>{% include copy.html s=t.domain_token %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="certificate-autosign" alt=t.shot_domain_alt %}
+  {% include manager-shot.html name="certificate-autosign" light=true alt=t.shot_domain_alt %}
   <figcaption>{{ t.shot_domain_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.domain_keys %}</p>
@@ -73,7 +73,7 @@ extra_css:
 <h2 id="settings">{{ t.settings_title }}</h2>
 <p>{{ t.settings_open }}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="certificate-dialog" alt=t.shot_dialog_alt %}
+  {% include manager-shot.html name="certificate-dialog" light=true alt=t.shot_dialog_alt %}
   <figcaption>{{ t.shot_dialog_caption }}</figcaption>
 </figure>
 <ul>

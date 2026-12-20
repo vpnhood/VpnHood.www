@@ -20,7 +20,7 @@ extra_css:
   holds #message. CLIENT says "Your access key has expired." for an expired key (ErrorMessages.cs). The two traffic
   limits show only for a key of a private profile; a cycle is a calendar month in UTC (UsageCycleService).
   The pictures come from production's console, the docs test project's two keys, 800 px wide at 2x in the dark
-  scheme, in every language (www/.tmp/mgr-lang-shots/shots.mjs access-keys,access-key; .user/docs/
+  scheme and a light copy, in every language (www/.tmp/mgr-lang-shots/shots.mjs access-keys,access-key; .user/docs/
   manager-test-projects.md); the key's date is set in the answers only. The hero is tools/make-docs-heroes.py's
   access_keys.
 {%- endcomment -%}
@@ -30,14 +30,14 @@ extra_css:
 <h2 id="where">{{ t.where_title }}</h2>
 <p>{% include copy.html s=t.where_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="access-keys" alt=t.list_alt %}
+  {% include manager-shot.html name="access-keys" light=true alt=t.list_alt %}
   <figcaption>{{ t.list_caption }}</figcaption>
 </figure>
 
 <h2 id="expiration">{{ t.expire_title }}</h2>
 <p>{% include copy.html s=t.expire_desc %}</p>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="access-key" alt=t.card_alt %}
+  {% include manager-shot.html name="access-key" light=true alt=t.card_alt %}
   <figcaption>{% include copy.html s=t.card_caption %}</figcaption>
 </figure>
 <p>{% include copy.html s=t.expire_new %}</p>

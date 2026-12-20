@@ -541,8 +541,9 @@
     box-shadow: 0 16px 40px rgba(23, 18, 58, 0.16);
 }
 
-// A docs screenshot is real app UI too, in the app's dark theme: lifted the same way,
-// with the shadow standing in for the hairline edge it has on the dark page.
+// A docs screenshot is real app UI too, in the console's light scheme on a light page where it has one (since
+// 2026-12-20; speed-test stays dark): lifted the same way, the shadow standing in for the hairline edge it has on
+// the dark page.
 [data-theme="light"] .vh-docs-shot img{
     border-color: transparent;
     box-shadow: 0 16px 40px rgba(23, 18, 58, 0.16);

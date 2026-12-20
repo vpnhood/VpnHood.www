@@ -28,7 +28,7 @@ extra_css:
   start, and with IsValidHostName its keys carry the name too (FileAccessManager).
   The three diagrams are drawn twice by tools/make-docs-diagrams.py: left to right from a tablet
   up, top to bottom on a phone. The hero is tools/make-docs-heroes.py's dynamic_ip. The
-  screenshots are real app UI, so they have no light variant; how to retake the ports one, and
+  screenshots are real app UI, and since 2026-12-20 each has a light copy too, which a light page shows; how to retake the ports one, and
   the certificate one it shares with certificates/, is in Vh/.user/docs/manager-test-projects.md.
   MANAGER's screen text is a placeholder from _data/code.yml, filled in by copy.html.
 {%- endcomment -%}
@@ -53,7 +53,7 @@ extra_css:
   <li>{% include copy.html s=t.router_forward %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="dynamic-ip-ports" alt=t.shot_ports_alt %}
+  {% include manager-shot.html name="dynamic-ip-ports" light=true alt=t.shot_ports_alt %}
   <figcaption>{% include copy.html s=t.shot_ports_caption %}</figcaption>
 </figure>
 
@@ -74,7 +74,7 @@ extra_css:
   <li>{% include copy.html s=t.ddns_cert %}</li>
 </ol>
 <figure class="vh-docs-shot">
-  {% include manager-shot.html name="certificate-autosign" alt=t.shot_cert_alt %}
+  {% include manager-shot.html name="certificate-autosign" light=true alt=t.shot_cert_alt %}
   <figcaption>{{ t.shot_cert_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.ddns_trusted %}</p>
