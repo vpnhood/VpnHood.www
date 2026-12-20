@@ -652,6 +652,24 @@ pre[tabindex]:focus-visible{
         scroll-behavior: auto !important;
     }
 }
+// AOS slides by the screen's left and right. A right-to-left page swaps its columns, so its slides
+// swap too and each pair still comes in from the outside, as in English (owner, 2026-12-20). Under
+// aos.css's own media (header.html): without scripts a block keeps its data-aos, and nothing would
+// bring it back into place.
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled){
+    [dir="rtl"] [data-aos="fade-right"]{
+        transform: translate3d(100px, 0, 0);
+    }
+    [dir="rtl"] [data-aos="fade-left"]{
+        transform: translate3d(-100px, 0, 0);
+    }
+    [dir="rtl"] [data-aos="flip-left"]{
+        transform: perspective(2500px) rotateY(100deg);
+    }
+    [dir="rtl"] [data-aos="flip-left"].aos-animate{
+        transform: perspective(2500px) rotateY(0);
+    }
+}
 // The off-canvas gets the same dropdown as the header; only the separator above it
 // (the nav rows it follows already carry hairlines) is mobile-specific.
 .vh-lang-mobile{
