@@ -8,13 +8,13 @@ extra_css:
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
-  Written for the MANAGER of 2026-12-20 (v5.0.32): its VpnHood! CLOUD page (ServerRentalsView), the order
+  Written for the MANAGER of 2026-12-20 (v5.0.35): its VpnHood! CLOUD page (ServerRentalsView, with NetworkPicker's boxes), the order
   dialog (ServerRentDialog) and its servers' list. The rules are BillingPolicy's and VpnHood.Marketing's
   business/manager/pricing.md, what we manage RentedServerConfig's (ManagedSettings.razor in the console), the terms
   docs/legal/end-user/vpnhood-manager-rented-servers-terms.md in the VpnHood repo. A provider is never named: a network has
-  a name of ours. The picture is a local build of the console, its offers made up in the browser and a country chosen on a
-  network's tab (.tmp/rent-shots/shots.mjs), in MANAGER's dark theme at 2x. MANAGER's screen text is a placeholder from _data/code.yml,
-  filled in by copy.html.
+  a name of ours. The picture is a local build of the console with production's own offers of that day, the fastest network
+  chosen as the page opens and a country typed (.tmp/rent-shots/shots.mjs), in MANAGER's dark theme at 2x. MANAGER's screen text
+  is a placeholder from _data/code.yml, filled in by copy.html.
 {%- endcomment -%}
 {% capture vh_article %}
 {% include docs-hero.html art="vpnhood-manager/docs/hero-rent-servers.svg" %}
