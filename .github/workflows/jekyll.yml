@@ -172,6 +172,12 @@ jobs:
       - name: Check internal links
         run: python3 tools/check-links.py _site
 
+      # assets/css/bootstrap.scss compiles the parts of Bootstrap the site uses, not all of
+      # it. A page that names a class of a part it leaves out would get no style for it, and
+      # often nobody would see: an error state, a popover, a table that happens to look right.
+      - name: Check for parts of Bootstrap the stylesheet leaves out
+        run: python3 tools/check-bootstrap.py _site
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
 

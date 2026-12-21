@@ -1,10 +1,46 @@
 ---
 # Bootstrap 5.3.3 — compiled by Jekyll from vendored Sass source to
-# /assets/css/bootstrap.css. Mirrors the paymenthood-www build:
+# /assets/css/bootstrap.css, the parts the site uses only:
 #   1. bootstrap-overrides — project-owned Bootstrap variables (edit here)
-#   2. bootstrap           — official Bootstrap v5.3.3 source, UNMODIFIED
+#   2. Bootstrap's own files, UNMODIFIED, in the order of its bootstrap.scss
 # Never edit _sass/vendor/bootstrap/ — customize via the overrides partial.
 # Loaded first in the head cascade.
 ---
 @import "vendor/bootstrap-overrides";
-@import "vendor/bootstrap/bootstrap";
+
+@import "vendor/bootstrap/mixins/banner";
+@include bsBanner("");
+
+// Configuration
+@import "vendor/bootstrap/functions";
+@import "vendor/bootstrap/variables";
+@import "vendor/bootstrap/variables-dark";
+@import "vendor/bootstrap/maps";
+@import "vendor/bootstrap/mixins";
+@import "vendor/bootstrap/utilities";
+
+// Layout and components. Left out, as no page uses them: tables, buttons (.btn: ours is .vh-btn),
+// button-group, navbar, card, breadcrumb, pagination, badge, alert, progress, list-group, toasts,
+// modal, popover, carousel, spinners and placeholders; of the forms all but the label and the text
+// field. A class of those has none of its own styles here; tools/check-bootstrap.py looks for one
+// on the built pages and in our scripts at every deploy. To use one, add its file's line at its
+// place in the order of vendor/bootstrap/bootstrap.scss; a popover also needs its start in main.js.
+@import "vendor/bootstrap/root";
+@import "vendor/bootstrap/reboot";
+@import "vendor/bootstrap/type";
+@import "vendor/bootstrap/images";
+@import "vendor/bootstrap/containers";
+@import "vendor/bootstrap/grid";
+@import "vendor/bootstrap/forms/labels";
+@import "vendor/bootstrap/forms/form-control";
+@import "vendor/bootstrap/transitions";
+@import "vendor/bootstrap/dropdown";
+@import "vendor/bootstrap/nav";
+@import "vendor/bootstrap/accordion";
+@import "vendor/bootstrap/close";
+@import "vendor/bootstrap/tooltip";
+@import "vendor/bootstrap/offcanvas";
+
+// Helpers and utilities: every one of them, so that any such class works on a new page.
+@import "vendor/bootstrap/helpers";
+@import "vendor/bootstrap/utilities/api";

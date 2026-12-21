@@ -69,13 +69,11 @@
       if (docsSide.classList.contains('show') || docsSide.classList.contains('showing')) docsMain.classList.add('vh-docs-drawer-open');
     }
 
-    // ---- Optional Bootstrap tooltips/popovers (no-op unless a page opts in) ----
+    // ---- Bootstrap tooltips, on whatever asks for one. A popover would need its start here and
+    // its styles in assets/css/bootstrap.scss, which leaves them out. ----
     if (window.bootstrap) {
       document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
         new bootstrap.Tooltip(el, { html: true });
-      });
-      document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function (el) {
-        new bootstrap.Popover(el);
       });
     }
   };
