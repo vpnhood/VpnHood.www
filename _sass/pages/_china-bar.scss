@@ -1,26 +1,29 @@
 // China promo bar layout (shown for CN visitors; injected by /assets/js/china-bar.js).
 //
-// The bar is injected into <body> OUTSIDE #sp-header so the header keeps its own
-// natural height (Helix's sticky measurements stay correct). It is a fixed bar
-// pinned to the top; we reserve its height via the --china-bar-h custom property
-// so nothing renders underneath it:
-//   * the (fixed) header is pushed down below the bar
-//   * in-flow page content is padded down by the same amount
-// Removing the bar (close button) drops .has-china-bar and the spacing reverts. The class sits on
-// <html>, as header.html puts it there before <body> exists on every page after the first.
+// The bar is put into <body>, outside #vhHeader, and pinned to the top. Its height, kept in
+// --china-bar-h, is the room made for it, so nothing shows under it:
+//   * the (fixed) header moves down below the bar
+//   * the page moves down by as much, through the body's padding
+// Closing the bar drops .has-china-bar, and the room with it. The class sits on <html>, as
+// header.html puts it there before <body> exists on every page after the first.
 
 #vhChinaBar {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  z-index: 1000; // above the header (99); below the offcanvas menu (10000)
+  z-index: 1000; // above the header (99); below the offcanvas menu (1045)
 }
 
-html.has-china-bar #sp-header {
+html.has-china-bar #vhHeader {
   top: var(--china-bar-h, 0px);
 }
 
-html.has-china-bar .body-wrapper {
+// The page slides down for a bar that arrives after it, on the first page of a visit.
+body {
+  transition: padding-top 0.4s;
+}
+
+html.has-china-bar body {
   padding-top: var(--china-bar-h, 0px);
 }

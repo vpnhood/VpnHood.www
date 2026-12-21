@@ -149,6 +149,8 @@
     --vh-tracking: 1;
 
     --bs-body-bg: var(--vh-page-bg);
+    --bs-body-font-family: "Poppins", sans-serif;
+    --bs-body-font-size: 16px;
     --bs-body-line-height: 1.9;
     --bs-link-color-rgb: var(--purple-300-rgb);
     // a link brightens under the pointer: the darker --purple-200 faded into the page (3.1:1)
@@ -160,21 +162,96 @@
 [lang="hi"]{
     --vh-tracking: 0;
 }
+/*------------------------------- Base --------------------------*/
+// The viewport takes the body's overflow, and Bootstrap locks the page behind an open menu by
+// setting it. So the body itself cuts nothing off: <main> and the footer do, below.
 body{
+    position: relative; // #vhOverlay covers the whole page from it, not the first screen
+    overflow-x: hidden;
     color: var(--vh-text-muted);
+    // Text with grey edges, never coloured ones. A Mac takes the two properties; Windows has none
+    // for it, and draws text so only in a layer of its own, which backface-visibility gives the
+    // page. Without it every line of text on the site changes its weight.
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    backface-visibility: hidden;
 }
-/*------------------------------- Template override --------------------------*/
+// What runs past the page's side ends at its edge, as the home banner's lights do by 350px: a
+// phone would otherwise zoom the whole page out to fit it. clip, not hidden: hidden makes a
+// scroll box, and a block that waits under <main>'s edge to slide in then gives the page a
+// second, 10px scroll inside the first. A browser without clip (before 2022) takes hidden.
+#vhMain{
+    overflow-x: hidden;
+    overflow-x: clip;
+}
+// The same for the footer, whose legal row runs over on a small phone in a long language. hidden
+// here: nothing slides in below it, and Safari then brings a link that is cut off into sight when
+// the keyboard reaches it, which clip would forbid.
+#vhFooter{
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    transition: color 400ms, background-color 400ms;
+}
+img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
 // Balanced: the lines come out about even, so no language or width leaves a word alone on the last one.
 .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6{
     line-height: 1.5;
     text-wrap: balance;
 }
-#sp-header{
+/*------------------------------- Header --------------------------*/
+// Fixed over the page from the first paint. Nothing holds its place: <main>'s top padding clears it.
+#vhHeader{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    width: 100%;
     -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
     background: var(--vh-header-bg);
+    animation: vh-fade-in 0.5s;
 }
-/*----- Desktop top navigation (de-Helixed; Bootstrap-stack, CSS-hover mega-menu) -----*/
+// Once the page has moved (main.js) it stays above everything on the page, and comes in from above.
+#vhHeader.is-scrolled{
+    z-index: 9999;
+    animation: vh-fade-in-down 0.5s;
+}
+// The logo's column gives the header its height, and the phone menu's button is as tall. The
+// link itself stays as small as the logo, so the keyboard's focus ring fits around it.
+.vh-header-logo,
+#vhMenuToggle{
+    height: 91px;
+}
+@media (max-width: 991.98px){
+    .vh-header-logo,
+    #vhMenuToggle{
+        height: 60px;
+    }
+}
+.vh-logo{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    line-height: 1;
+    color: var(--vh-text);
+}
+.vh-burger{
+    width: 25px;
+}
+.vh-burger>span{
+    display: block;
+    height: 2px;
+    margin: 5px 0;
+    background-color: var(--vh-text);
+    transition: background-color 0.3s ease-in, opacity 0.3s ease-in, transform 0.3s ease-in;
+}
+/*----- Desktop top navigation (CSS-hover mega-menu) -----*/
 .vh-navbar{
     // Pill is content-width and centred in the header's middle column. NOT position:relative
     // and NOT flex:auto — so it never overflows onto the Log In / Go Premium buttons, and the
@@ -282,13 +359,17 @@ ul.vh-nav{
 }
 // Animation lives on the inner panel so it doesn't override the panel's centring transform.
 .vh-mega-menu:is(:hover, .vh-mega-hold) .vh-mega-inner{
-    animation: spFadeInUp 400ms ease-in;
+    animation: vh-fade-in-up 400ms ease-in;
 }
 // Set by vh-general.js on a panel that replaces another one (the pointer moved along the pill
 // to the next item): it appears at once, as fading in from nothing left a blank beat between
 // the two panels. Must follow the rule above: same specificity, later wins.
 .vh-mega-menu.vh-mega-swap .vh-mega-inner{
     animation: none;
+}
+// The product card that opens a panel stands in from its column's edge.
+.vh-mega-graphic{
+    margin-left: 20px;
 }
 /*Mega menu wrapper*/
 .vh-mega-inner {
@@ -313,7 +394,7 @@ ul.vh-nav{
     background: radial-gradient(100% 100%, rgba(var(--purple-300-rgb), 1) 20%, rgba(var(--purple-500-rgb), 1) 75%);
     filter: blur(27px);
     z-index: -1;
-    // Only the bloom under the panel's bottom edge may show. spFadeInUp's opacity/transform
+    // Only the bloom under the panel's bottom edge may show. vh-fade-in-up's opacity/transform
     // make .vh-mega-inner a stacking context while it runs, and z-index:-1 then paints this
     // above the panel's background: a purple flash across the links for 400ms. The clip
     // starts at the panel's bottom edge (100px height + 7px bottom + 1px border).
@@ -336,9 +417,6 @@ body:has(.vh-mega-menu:hover, .vh-mega-menu.vh-mega-hold) #vhOverlay{
     opacity: 1;
     visibility: visible;
 }
-#sp-logo a{
-    color: var(--vh-text);
-}
 // The Free VPN and Self-Hosted labels are links to their hub pages; Resources has no hub,
 // so its label is a <button> (focusable, so the keyboard can open its panel) styled like
 // the rest of the pill.
@@ -355,7 +433,7 @@ button.vh-mega-toggle{
     font-size: 14px;
     line-height:40px;
     margin: 0;
-    // 10px, not the Helix 17px: with 17px the pill plus Log In / Go Premium / Download
+    // 10px: at 17px the pill plus Log In / Go Premium / Download
     // needed ~1410px in German and French, so five languages wrapped the header onto two
     // rows at every desktop width. At 10px all thirteen fit on one row from 1400px up.
     padding: 0 10px;
@@ -469,7 +547,7 @@ button.vh-mega-toggle{
 // In the desktop header the pill is icon + caret only: the two-letter code cost ~30px
 // that the longer languages (German, French) need to keep the header on one row. The
 // off-canvas copy keeps the code, and the dropdown marks the current language anyway.
-#sp-header .vh-lang-menu .text-uppercase{
+#vhHeader .vh-lang-menu .text-uppercase{
     display: none;
 }
 .vh-theme-toggle{
@@ -575,8 +653,8 @@ button.vh-mega-toggle{
 // dark theme the link colour is too close to the text around it. The docs already do this.
 // Buttons and text buttons carry a class, so they keep their own look. A facts table's values
 // (.vh-facts) count as running text too.
-#sp-main-body p a:not([class]),
-#sp-main-body .vh-facts dd a:not([class]){
+#vhMain p a:not([class]),
+#vhMain .vh-facts dd a:not([class]){
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
@@ -675,7 +753,7 @@ pre[tabindex]:focus-visible{
 .vh-lang-mobile{
     border-top: 1px solid var(--vh-hairline);
 }
-// ---- Mobile off-canvas menu (Bootstrap .offcanvas; replaces the Helix off-canvas) ----
+// ---- Mobile off-canvas menu (Bootstrap .offcanvas) ----
 .vh-offcanvas{
     // Small phones: full-width drawer covers the header burger, so the in-drawer
     // close (X) is the only close control.
@@ -754,7 +832,7 @@ pre[tabindex]:focus-visible{
     padding-top: 0.4rem;
     border-top: 1px solid var(--vh-border);             // plainer than the rows' hairlines, even on a dim screen
 }
-// Match the old Helix backdrop look (blurred, slightly darker than Bootstrap's default)
+// Blurred, and slightly darker than Bootstrap's own
 .offcanvas-backdrop{
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
@@ -765,23 +843,21 @@ pre[tabindex]:focus-visible{
 // While the drawer is open: lift the header above the backdrop (1040) but below the
 // drawer panel (1045) so the burger stays the visible/clickable close control, and
 // animate the burger into an X (paymenthood-style — synced by main.js via offcanvas events).
-#sp-header.menu-open{
+// Below #vhHeader.is-scrolled on purpose: the same weight, and the open menu's order must win.
+#vhHeader.menu-open{
     z-index: 1042;
 }
-#offcanvas-toggler.is-open .burger-icon>span:nth-child(1){
+#vhMenuToggle.is-open .vh-burger>span:nth-child(1){
     transform: translate(0, 7px) rotate(-45deg);
 }
-#offcanvas-toggler.is-open .burger-icon>span:nth-child(2){
+#vhMenuToggle.is-open .vh-burger>span:nth-child(2){
     opacity: 0;
 }
-#offcanvas-toggler.is-open .burger-icon>span:nth-child(3){
+#vhMenuToggle.is-open .vh-burger>span:nth-child(3){
     transform: translate(0, -7px) rotate(45deg);
 }
 .text-decoration-underline{
     text-underline-offset: 7px;
-}
-#sp-copyright{
-    font-size: 13px;
 }
 // Laptop widths (992-1399px): Bootstrap caps .container at 960/1140px, but the header
 // needs ~1125px in English and up to ~1320px in German, so the right-hand buttons wrapped
@@ -789,7 +865,7 @@ pre[tabindex]:focus-visible{
 // Let the header use the side margins instead: one row in every language at 1366px and
 // in all but German, French, Spanish and Russian at 1280px. Nothing is removed.
 @media (min-width: 992px) and (max-width: 1399.98px) {
-    #sp-header .container{
+    #vhHeader .container{
         max-width: none;
         padding-left: 24px;
         padding-right: 24px;
@@ -803,14 +879,45 @@ pre[tabindex]:focus-visible{
         padding-right: 8px;
     }
 }
-@media (min-width: 576px) {
-    #sp-copy-right, #sp-copy-right-menu{
-        padding: 0;
+// ---- Back to the top: shown once the page has moved (main.js), never on a phone ----
+.vh-scroll-up{
+    position: fixed;
+    bottom: 60px;
+    right: 30px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(var(--purple-200-rgb), 0.48);
+    border-radius: 50%;
+    background: var(--purple-600);
+    color: var(--vh-text);
+    // Hidden, not only clear: a clear button would still take a click and the keyboard's focus.
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+.vh-scroll-up.is-visible{
+    opacity: 1;
+    visibility: visible;
+}
+// Without scripts nothing would ever show it: it stays in sight, and its link still goes to the top.
+@media (scripting: none){
+    .vh-scroll-up{
+        opacity: 1;
+        visibility: visible;
     }
 }
+.vh-scroll-up:hover,
+.vh-scroll-up:active,
+.vh-scroll-up:focus{
+    border-color: rgba(var(--purple-200-rgb), 1);
+}
 @media (max-width: 575px) {
-    .sp-scroll-up{
-        display:none !important;
+    .vh-scroll-up{
+        display: none;
     }
 }
 /*-------------- General --------------*/
@@ -826,10 +933,10 @@ pre[tabindex]:focus-visible{
 .section-space-bottom + .section-space-top{
     padding-top: 0;
 }
-// The same at the end of the page: #sp-main-body's bottom padding is the gap
+// The same at the end of the page: #vhMain's bottom padding is the gap
 // above the footer, so the last section adds none of its own.
-#sp-main-body .section-space:last-child,
-#sp-main-body .section-space-bottom:last-child{
+#vhMain .section-space:last-child,
+#vhMain .section-space-bottom:last-child{
     padding-bottom: 0;
 }
 .section-space .section-space{
@@ -926,7 +1033,7 @@ pre[tabindex]:focus-visible{
 }
 // RTL: inline icons that depict a direction (arrows) declare class="vh-rtl-mirror"
 // on their <svg> and are mirrored here so they point into the reading direction.
-// In-page anchor targets. #sp-header is position:fixed and up to 136px tall on desktop
+// In-page anchor targets. #vhHeader is position:fixed and up to 136px tall on desktop
 // (91px on one row, 136px when it wraps), so a jump to #compareTable or #faq landed the
 // section's top at y=0, i.e. entirely behind the nav - the compare table lost its whole
 // Free/Premium header row. #privacy is /faq/'s second group, where the wiki's privacy
@@ -1272,6 +1379,18 @@ pre[tabindex]:focus-visible{
     0%{opacity:0.90}
     50%{opacity:0.4}
     100%{opacity:0.90}
+}
+@keyframes vh-fade-in {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+@keyframes vh-fade-in-down {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+@keyframes vh-fade-in-up {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
 }
 /* ripple effect */
 @keyframes ripple {
@@ -1716,42 +1835,42 @@ h1, .h1, h2, .h2{
     border: 1px solid var(--vh-border);
 }
 /*-------------- Footer --------------*/
-#sp-footer{
+#vhFooter{
     font-size: 14px;
 }
-#sp-footer>.container{
+// The link columns, between two lines as wide as the page's column.
+.vh-footer-main{
     border-top: 1px rgba(var(--purple-200-rgb), .5) solid;
     border-bottom: 1px rgba(var(--purple-200-rgb), .5) solid;
     padding-top: 40px;
     padding-bottom: 40px;
 }
-#sp-footer2,
-#sp-footer3,
-#sp-footer4,
-#sp-footer5,
-#sp-copy-right-menu{
+// Quieter than a link in the page: the copy's colour, the heading's under the pointer.
+.vh-footer-links{
     --bs-link-color-rgb: var(--purple-100-rgb);
     --bs-link-hover-color-rgb: var(--vh-text-rgb);
 }
-#sp-copy-right-menu .menu-separator{
-    line-height: 14px;
-}
-.footer-module-title {
-    // Footer nav group labels are navigation, not page-outline content, so they are
-    // plain <div>s (not headings) — keeps them out of every page's heading outline and
-    // avoids diluting content h2s. These rules reproduce the previous heading styling.
+// A group's label is navigation, not part of the page's outline: a <div>, never a heading, or it
+// would stand among every page's own headings.
+.vh-footer-title{
     color: var(--vh-text);
     font-size: 1rem;
     font-weight: 500;
     line-height: 1.2;
     margin: 0 0 0.5rem;
 }
-#sp-footer ul.menu li{
-    margin-top: 5px;
-    margin-bottom: 5px;
+.vh-footer-menu li{
+    margin: 5px 0;
 }
-#sp-copyright .container-inner>.row{
-    align-items: center;
+// The whole row takes the click, not only its words.
+.vh-footer-menu a{
+    display: block;
+}
+.vh-footer-legal{
+    font-size: 13px;
+}
+.vh-footer-dot{
+    line-height: 14px;
 }
 #countdown{
     display: flex;

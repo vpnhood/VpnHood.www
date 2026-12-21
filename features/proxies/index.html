@@ -7,257 +7,242 @@ extra_css:
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body">
-          <div class="container">
-            <div class="container-inner">
-              <div class="row">
-                <div id="sp-component" class="col-lg-12">
-                  <div class="sp-column">
-                    <div id="system-message-container" aria-live="polite"></div>
-                    <div class="com-content-article item-page">
-                      <div class="com-content-article__body">
+<main id="vhMain">
+  <div class="container">
+    <p class="mb-0">
+      <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
+    </p>
 
-                        <p class="mb-0">
-                          <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
-                        </p>
+    <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+      <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+        <div class="section-label">
+          <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+        </div>
+        <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+        <p class="section-desc">{{ t.lead }}</p>
+        <p class="vh-feature-platforms">
+          <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
+          {{ t.platforms }}
+        </p>
+        <div class="vh-feature-platforms d-flex flex-wrap align-items-center gap-2">
+          <span class="vh-feature-platforms-label">{{ t.protocols_label }}</span>
+          <ul class="list-unstyled d-flex flex-wrap gap-2 m-0">{% assign protos = t.protocols | split: ', ' %}{% for proto in protos %}<li><span class="vh-feature-chip">{{ proto }}</span></li>{% endfor %}</ul>
+        </div>
+        <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+        <div class="vh-feature-relay">
+          <img
+            src="/assets/images/features/art/proxies.webp"
+            alt="{{ t.relay_alt }}"
+            width="468"
+            height="480"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </div>
 
-                        <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
-                          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
-                            <div class="section-label">
-                              <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
-                            </div>
-                            <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
-                            <p class="section-desc">{{ t.lead }}</p>
-                            <p class="vh-feature-platforms">
-                              <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
-                              {{ t.platforms }}
-                            </p>
-                            <div class="vh-feature-platforms d-flex flex-wrap align-items-center gap-2">
-                              <span class="vh-feature-platforms-label">{{ t.protocols_label }}</span>
-                              <ul class="list-unstyled d-flex flex-wrap gap-2 m-0">{% assign protos = t.protocols | split: ', ' %}{% for proto in protos %}<li><span class="vh-feature-chip">{{ proto }}</span></li>{% endfor %}</ul>
-                            </div>
-                            <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
-                          </div>
-                          <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
-                            <div class="vh-feature-relay">
-                              <img
-                                src="/assets/images/features/art/proxies.webp"
-                                alt="{{ t.relay_alt }}"
-                                width="468"
-                                height="480"
-                                loading="eager"
-                              />
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="row section-space align-items-center gap-lg-0 gap-5">
-                          <div class="col-lg-7 order-lg-2" data-aos="fade-left" data-aos-duration="1000">
-                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.pipeline_title }}</h2>
-                            <p class="section-desc">{{ t.pipeline_desc }}</p>
-                            <ol class="list-unstyled vh-timeline mt-4 mb-0">
-                              <li>
-                                <span class="vh-step-num" aria-hidden="true">1</span>
-                                <div>
-                                  <h3 class="h5 mb-2">{{ t.step1_title }}</h3>
-                                  <p class="mb-0">{{ t.step1_desc }}</p>
-                                </div>
-                              </li>
-                              <li>
-                                <span class="vh-step-num" aria-hidden="true">2</span>
-                                <div>
-                                  <h3 class="h5 mb-2">{{ t.step2_title }}</h3>
-                                  <p class="mb-0">{{ t.step2_desc }}</p>
-                                </div>
-                              </li>
-                              <li>
-                                <span class="vh-step-num" aria-hidden="true">3</span>
-                                <div>
-                                  <h3 class="h5 mb-2">{{ t.step3_title }}</h3>
-                                  <p class="mb-0">{{ t.step3_desc }}</p>
-                                </div>
-                              </li>
-                              <li>
-                                <span class="vh-step-num" aria-hidden="true">4</span>
-                                <div>
-                                  <h3 class="h5 mb-2">{{ t.step4_title }}</h3>
-                                  <p class="mb-0">{{ t.step4_desc }}</p>
-                                </div>
-                              </li>
-                            </ol>
-                          </div>
-                          <div class="col-lg-5 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
-                            <div class="vh-feature-shot">
-                              {% include app-shot.html name="proxies" alt=t.shot_alt %}
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="section-space">
-                          <div class="section-start-text" data-aos="fade-up">
-                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.why_title }}</h2>
-                            <p class="section-desc">{{ t.why_desc }}</p>
-                          </div>
-                          <ul class="row list-unstyled row-gap-4 mb-0">
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/one-ip.svg %}</span>
-                                  <h3 class="h5">{{ t.b1_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.b1_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/eye-off.svg %}</span>
-                                  <h3 class="h5">{{ t.b2_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.b2_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/spread.svg %}</span>
-                                  <h3 class="h5">{{ t.b3_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.b3_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/anchor.svg %}</span>
-                                  <h3 class="h5">{{ t.b4_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.b4_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/alert.svg %}</span>
-                                  <h3 class="h5">{{ t.b5_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.b5_desc }}</p>
-                              </div>
-                            </li>
-                            <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/stats.svg %}</span>
-                                  <h3 class="h5">{{ t.b6_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.b6_desc }}</p>
-                              </div>
-                            </li>
-                          </ul>
-                        </div>
-
-                        <div class="section-space">
-                          <div class="row row-gap-4">
-                            <div class="col-lg-6" data-aos="fade-up">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/gauge.svg %}</span>
-                                  <h3 class="h5">{{ t.score_title }}</h3>
-                                </div>
-                                <p>{{ t.score_desc }}</p>
-                                <div class="vh-rating-scale" aria-hidden="true"></div>
-                                <div class="vh-rating-scale-labels" aria-hidden="true"><span>{{ t.score_low }}</span><span>{{ t.score_high }}</span></div>
-                                <ul class="vh-rating-ladder">
-                                  <li class="vh-rating-excellent"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_excellent }}</li>
-                                  <li class="vh-rating-good"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_good }}</li>
-                                  <li class="vh-rating-fair"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_fair }}</li>
-                                  <li class="vh-rating-poor"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_poor }}</li>
-                                  <li class="vh-rating-very-poor"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_very_poor }}</li>
-                                  <li class="vh-rating-failed"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_failed }}</li>
-                                </ul>
-                              </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/auto-update.svg %}</span>
-                                  <h3 class="h5">{{ t.keep1_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.keep1_desc }}</p>
-                              </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/memory.svg %}</span>
-                                  <h3 class="h5">{{ t.keep2_title }}</h3>
-                                </div>
-                                <p class="mb-0">{{ t.keep2_desc }}</p>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="section-space">
-                          <div class="section-start-text" data-aos="fade-up">
-                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.list_title }}</h2>
-                            <p class="section-desc">{{ t.list_desc }}</p>
-                          </div>
-                          <div class="row row-gap-4">
-                            <div class="col-lg-6" data-aos="fade-up">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/list.svg %}</span>
-                                  <h3 class="h5">{{ t.src1_title }}</h3>
-                                </div>
-                                <p>{{ t.src1_desc }}</p>
-                                <p class="mb-3"><code class="vh-code">https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt</code></p>
-                                <p class="mb-0"><a class="vh-txt-purple-300" href="https://github.com/proxifly/free-proxy-list" target="_blank" rel="noopener noreferrer">proxifly/free-proxy-list<span class="visually-hidden"> {{ tc.new_tab }}</span></a></p>
-                              </div>
-                            </div>
-                            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <div class="vh-feature-head">
-                                  <span class="vh-feature-icon">{% include icons/protocols.svg %}</span>
-                                  <h3 class="h5">{{ t.src2_title }}</h3>
-                                </div>
-                                <p>{{ t.src2_desc }}</p>
-                                <p class="mb-0">{{ t.src2_example }} <a class="vh-txt-purple-300" href="https://github.com/TheSpeedX/PROXY-List" target="_blank" rel="noopener noreferrer">TheSpeedX/PROXY-List<span class="visually-hidden"> {{ tc.new_tab }}</span></a></p>
-                              </div>
-                            </div>
-                          </div>
-                          <p class="mt-4 mb-0" data-aos="fade-up">{{ t.list_note }}</p>
-                        </div>
-
-                        <div class="section-space">
-                          <div class="section-start-text" data-aos="fade-up">
-                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.how_title }}</h2>
-                            <p class="section-desc">{{ t.how_desc }}</p>
-                          </div>
-                          <div class="row row-gap-4">
-                            <div class="col-lg-6" data-aos="fade-up">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h4">{{ t.when_title }}</h3>
-                                <p class="mb-0">{{ t.when_desc }}</p>
-                              </div>
-                            </div>
-                            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h4">{{ t.cost_title }}</h3>
-                                <p class="mb-0">{{ t.cost_desc }}</p>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-
-                        {% include feature-end.html %}
-
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+    <div class="row section-space align-items-center gap-lg-0 gap-5">
+      <div class="col-lg-7 order-lg-2" data-aos="fade-left" data-aos-duration="1000">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.pipeline_title }}</h2>
+        <p class="section-desc">{{ t.pipeline_desc }}</p>
+        <ol class="list-unstyled vh-timeline mt-4 mb-0">
+          <li>
+            <span class="vh-step-num" aria-hidden="true">1</span>
+            <div>
+              <h3 class="h5 mb-2">{{ t.step1_title }}</h3>
+              <p class="mb-0">{{ t.step1_desc }}</p>
             </div>
+          </li>
+          <li>
+            <span class="vh-step-num" aria-hidden="true">2</span>
+            <div>
+              <h3 class="h5 mb-2">{{ t.step2_title }}</h3>
+              <p class="mb-0">{{ t.step2_desc }}</p>
+            </div>
+          </li>
+          <li>
+            <span class="vh-step-num" aria-hidden="true">3</span>
+            <div>
+              <h3 class="h5 mb-2">{{ t.step3_title }}</h3>
+              <p class="mb-0">{{ t.step3_desc }}</p>
+            </div>
+          </li>
+          <li>
+            <span class="vh-step-num" aria-hidden="true">4</span>
+            <div>
+              <h3 class="h5 mb-2">{{ t.step4_title }}</h3>
+              <p class="mb-0">{{ t.step4_desc }}</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="col-lg-5 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
+        <div class="vh-feature-shot">
+          {% include app-shot.html name="proxies" alt=t.shot_alt %}
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space">
+      <div class="section-start-text" data-aos="fade-up">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.why_title }}</h2>
+        <p class="section-desc">{{ t.why_desc }}</p>
+      </div>
+      <ul class="row list-unstyled row-gap-4 mb-0">
+        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/one-ip.svg %}</span>
+              <h3 class="h5">{{ t.b1_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.b1_desc }}</p>
           </div>
-        </main>
+        </li>
+        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/eye-off.svg %}</span>
+              <h3 class="h5">{{ t.b2_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.b2_desc }}</p>
+          </div>
+        </li>
+        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/spread.svg %}</span>
+              <h3 class="h5">{{ t.b3_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.b3_desc }}</p>
+          </div>
+        </li>
+        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/anchor.svg %}</span>
+              <h3 class="h5">{{ t.b4_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.b4_desc }}</p>
+          </div>
+        </li>
+        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/alert.svg %}</span>
+              <h3 class="h5">{{ t.b5_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.b5_desc }}</p>
+          </div>
+        </li>
+        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/stats.svg %}</span>
+              <h3 class="h5">{{ t.b6_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.b6_desc }}</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section-space">
+      <div class="row row-gap-4">
+        <div class="col-lg-6" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/gauge.svg %}</span>
+              <h3 class="h5">{{ t.score_title }}</h3>
+            </div>
+            <p>{{ t.score_desc }}</p>
+            <div class="vh-rating-scale" aria-hidden="true"></div>
+            <div class="vh-rating-scale-labels" aria-hidden="true"><span>{{ t.score_low }}</span><span>{{ t.score_high }}</span></div>
+            <ul class="vh-rating-ladder">
+              <li class="vh-rating-excellent"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_excellent }}</li>
+              <li class="vh-rating-good"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_good }}</li>
+              <li class="vh-rating-fair"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_fair }}</li>
+              <li class="vh-rating-poor"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_poor }}</li>
+              <li class="vh-rating-very-poor"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_very_poor }}</li>
+              <li class="vh-rating-failed"><span class="vh-rating-dot" aria-hidden="true"></span>{{ t.rating_failed }}</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/auto-update.svg %}</span>
+              <h3 class="h5">{{ t.keep1_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.keep1_desc }}</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/memory.svg %}</span>
+              <h3 class="h5">{{ t.keep2_title }}</h3>
+            </div>
+            <p class="mb-0">{{ t.keep2_desc }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space">
+      <div class="section-start-text" data-aos="fade-up">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.list_title }}</h2>
+        <p class="section-desc">{{ t.list_desc }}</p>
+      </div>
+      <div class="row row-gap-4">
+        <div class="col-lg-6" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/list.svg %}</span>
+              <h3 class="h5">{{ t.src1_title }}</h3>
+            </div>
+            <p>{{ t.src1_desc }}</p>
+            <p class="mb-3"><code class="vh-code">https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt</code></p>
+            <p class="mb-0"><a class="vh-txt-purple-300" href="https://github.com/proxifly/free-proxy-list" target="_blank" rel="noopener noreferrer">proxifly/free-proxy-list<span class="visually-hidden"> {{ tc.new_tab }}</span></a></p>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon">{% include icons/protocols.svg %}</span>
+              <h3 class="h5">{{ t.src2_title }}</h3>
+            </div>
+            <p>{{ t.src2_desc }}</p>
+            <p class="mb-0">{{ t.src2_example }} <a class="vh-txt-purple-300" href="https://github.com/TheSpeedX/PROXY-List" target="_blank" rel="noopener noreferrer">TheSpeedX/PROXY-List<span class="visually-hidden"> {{ tc.new_tab }}</span></a></p>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 mb-0" data-aos="fade-up">{{ t.list_note }}</p>
+    </div>
+
+    <div class="section-space">
+      <div class="section-start-text" data-aos="fade-up">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.how_title }}</h2>
+        <p class="section-desc">{{ t.how_desc }}</p>
+      </div>
+      <div class="row row-gap-4">
+        <div class="col-lg-6" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h4">{{ t.when_title }}</h3>
+            <p class="mb-0">{{ t.when_desc }}</p>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h4">{{ t.cost_title }}</h3>
+            <p class="mb-0">{{ t.cost_desc }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {% include feature-end.html %}
+  </div>
+</main>
 {% include footer.html %}

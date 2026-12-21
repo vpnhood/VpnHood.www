@@ -15,41 +15,20 @@ nav_active: free-vpn
 {%- assign vh_loc_more = site.data.locations.countries | size | minus: 1 -%}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body" >
-
-										<div class="container">
-					<div class="container-inner">
-
-
-<div class="row">
-
-<div id="sp-component" class="col-lg-12 ">
-	<div class="sp-column ">
-		<div id="system-message-container" aria-live="polite"></div>
-
-
-
-		<div class="com-content-article item-page">
-
-
-
-
-
-
-
-                                    <div class="com-content-article__body">
-        <div id="pricingBanner" class="text-center">
-    <div class="section-start-text" data-aos="fade-up" data-aos-duration="1000">
-        <h1 class="section-title vh-txt-grad-purple-400">{{ t.banner_title }}</h1>
-        <p class="section-desc">{{ t.banner_desc | replace: 'href="/', vh_href_lang | replace: '[count]', vh_loc_more }}</p>
+<main id="vhMain">
+  <div class="container">
+    <div id="pricingBanner" class="text-center">
+<div class="section-start-text" data-aos="fade-up" data-aos-duration="1000">
+    <h1 class="section-title vh-txt-grad-purple-400">{{ t.banner_title }}</h1>
+    <p class="section-desc">{{ t.banner_desc | replace: 'href="/', vh_href_lang | replace: '[count]', vh_loc_more }}</p>
+</div>
+<div id="rocketWrapper">
+    <div class="star-effect h-100">
+        <div>&nbsp;</div>
+        <div>&nbsp;</div>
+        <div>&nbsp;</div>
     </div>
-    <div id="rocketWrapper">
-        <div class="star-effect h-100">
-            <div>&nbsp;</div>
-            <div>&nbsp;</div>
-            <div>&nbsp;</div>
-        </div>
-        <img id="rocket" src="/assets/images/general/rocket.webp" alt="" width="90" height="211" class="animation-translate-y"></div>
+    <img id="rocket" src="/assets/images/general/rocket.webp" alt="" width="90" height="211" class="animation-translate-y"></div>
 </div>
 
 <div id="pricingTable" class="row justify-content-center gy-4">
@@ -124,61 +103,50 @@ nav_active: free-vpn
 
 <p class="text-center mt-4 mb-0 small vh-note">{{ t.note_usd | replace: '[currency]', vh_pricing.currency }}</p>
 <ul class="mt-5 small">
-    <li>{{ t.note_same_features }}</li>
-    <li>{{ t.note_free_availability }}</li>
-    <li>{{ t.note_tax }}</li>
+<li>{{ t.note_same_features }}</li>
+<li>{{ t.note_free_availability }}</li>
+<li>{{ t.note_tax }}</li>
 </ul>
 
 <div class="section-space">
-    <div class="section-start-text mb-5" data-aos="fade-up">
-        <h2 class="section-title vh-txt-grad-purple-400">{{ t.why_title }}</h2>
-        <p class="section-desc">{{ t.why_desc }}</p>
-    </div>
-    <ul class="row list-unstyled row-gap-4 mb-0">
-        <li class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="vh-card-dark vh-feature-panel h-100">
-                <h3 class="h5 mb-2">{{ t.why1_title }}</h3>
-                <p>{{ t.why1_desc }}</p>
-                <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/security-audit/"><span>{{ t.audit_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-            </div>
-        </li>
-        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="vh-card-dark vh-feature-panel h-100">
-                <h3 class="h5 mb-2">{{ t.why2_title }}</h3>
-                <p class="mb-0">{{ t.why2_desc }}</p>
-            </div>
-        </li>
-        <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="vh-card-dark vh-feature-panel h-100">
-                <h3 class="h5 mb-2">{{ t.why3_title }}</h3>
-                <p class="mb-0">{{ t.why3_desc }}</p>
-            </div>
-        </li>
-    </ul>
+<div class="section-start-text mb-5" data-aos="fade-up">
+    <h2 class="section-title vh-txt-grad-purple-400">{{ t.why_title }}</h2>
+    <p class="section-desc">{{ t.why_desc }}</p>
+</div>
+<ul class="row list-unstyled row-gap-4 mb-0">
+    <li class="col-lg-4 col-md-6" data-aos="fade-up">
+        <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.why1_title }}</h3>
+            <p>{{ t.why1_desc }}</p>
+            <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/security-audit/"><span>{{ t.audit_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+        </div>
+    </li>
+    <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.why2_title }}</h3>
+            <p class="mb-0">{{ t.why2_desc }}</p>
+        </div>
+    </li>
+    <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.why3_title }}</h3>
+            <p class="mb-0">{{ t.why3_desc }}</p>
+        </div>
+    </li>
+</ul>
 </div>
 <div class="section-space">
-    <div class="section-start-text" data-aos="fade-up" data-aos-duration="1000">
-        <div class="section-label">
-            <p class="vh-txt-grad-purple-400">{{ t.compare_label }}</p>
-        </div>
-        <h2 class="section-title vh-txt-grad-purple-400">{{ t.compare_title }}</h2>
-        <p class="section-desc">{{ t.compare_desc }}</p>
+<div class="section-start-text" data-aos="fade-up" data-aos-duration="1000">
+    <div class="section-label">
+        <p class="vh-txt-grad-purple-400">{{ t.compare_label }}</p>
     </div>
+    <h2 class="section-title vh-txt-grad-purple-400">{{ t.compare_title }}</h2>
+    <p class="section-desc">{{ t.compare_desc }}</p>
+</div>
 
 {% include compare-table.html heading="h3" heading_class="h2" %}
 </div>
 {% include faq.html set="go_premium" schema=false wrapper_class="section-space-top" %}
-     </div>
-
-
-                                        </div>
-
-
-			</div>
-</div>
-</div>
-											</div>
-				</div>
-
-	</main>
+  </div>
+</main>
 {% include footer.html %}

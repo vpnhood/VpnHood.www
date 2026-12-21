@@ -62,8 +62,7 @@
     tmp.innerHTML = BAR_HTML;
     var bar = tmp.firstChild;
 
-    // Inject OUTSIDE #sp-header (into <body>) so the header keeps its natural
-    // height and Helix's sticky measurements stay correct.
+    // Into <body>, outside #vhHeader: inside it the bar would be part of the header's own height.
     document.body.insertBefore(bar, document.body.firstChild);
     setBarHeight(bar);
 

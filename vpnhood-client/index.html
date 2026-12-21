@@ -8,76 +8,55 @@ nav_active: self-hosted
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body" >
-
-										<div class="container">
-					<div class="container-inner">
-						
-	
-<div class="row">
-	
-<div id="sp-component" class="col-lg-12 ">
-	<div class="sp-column ">
-		<div id="system-message-container" aria-live="polite"></div>
-
-
-		
-		<div class="com-content-article item-page">
-    
-    
-        
-        
-    
-    
-        
-                                    <div class="com-content-article__body">
-        <div id="downloadClientBanner" class="text-center position-relative">
-    <div class="position-relative">
-        <div class="light-blob-wrapper">
-            <div class="blob blob-1" style="--blob-color: var(--blue-200);">&nbsp;</div>
-            <div class="blob blob-2" style="--blob-color: var(--blue-200);">&nbsp;</div>
-            <div class="blob blob-3" style="--blob-color: var(--blue-100);">&nbsp;</div>
-            <div class="blob blob-4" style="--blob-color: var(--blue-100);">&nbsp;</div>
-            <div class="blob blob-5" style="--blob-color: var(--blue-400);">&nbsp;</div>
-            <div class="blob blob-6" style="--blob-color: var(--blue-400);">&nbsp;</div>
-        </div>
-        <img src="/assets/images/general/client-badge.svg" alt="" width="120" height="120" class="position-relative mx-auto mb-4"></div>
-    <h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
-    <p class="section-desc">{{ t.page_desc }}</p>
-    <div class="mt-4 mb-5"><a class="vh-btn vh-btn-primary blue-bg" href="{{ vh_base }}/vpnhood-client/download/">{{ t.download_client }} <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"> <g fill="none"> <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path> <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path> </g> </svg> </a></div>
-    {% assign openwrt = site.data.i18n[vh_lang].features_openwrt | default: site.data.i18n.en.features_openwrt %}
-    <p><a href="{{ vh_base }}/features/openwrt/">{{ openwrt.nav_link }}</a></p>
+<main id="vhMain">
+  <div class="container">
+    <div id="downloadClientBanner" class="text-center position-relative">
+<div class="position-relative">
+    <div class="light-blob-wrapper">
+        <div class="blob blob-1" style="--blob-color: var(--blue-200);">&nbsp;</div>
+        <div class="blob blob-2" style="--blob-color: var(--blue-200);">&nbsp;</div>
+        <div class="blob blob-3" style="--blob-color: var(--blue-100);">&nbsp;</div>
+        <div class="blob blob-4" style="--blob-color: var(--blue-100);">&nbsp;</div>
+        <div class="blob blob-5" style="--blob-color: var(--blue-400);">&nbsp;</div>
+        <div class="blob blob-6" style="--blob-color: var(--blue-400);">&nbsp;</div>
+    </div>
+    <img src="/assets/images/general/client-badge.svg" alt="" width="120" height="120" class="position-relative mx-auto mb-4"></div>
+<h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
+<p class="section-desc">{{ t.page_desc }}</p>
+<div class="mt-4 mb-5"><a class="vh-btn vh-btn-primary blue-bg" href="{{ vh_base }}/vpnhood-client/download/">{{ t.download_client }} <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"> <g fill="none"> <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path> <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path> </g> </svg> </a></div>
+{% assign openwrt = site.data.i18n[vh_lang].features_openwrt | default: site.data.i18n.en.features_openwrt %}
+<p><a href="{{ vh_base }}/features/openwrt/">{{ openwrt.nav_link }}</a></p>
 </div>
 <div class="row align-items-center g-5">
-    <div class="col-lg-6" data-aos="fade-up">
-        <p>{{ t.intro }}</p>
-        <ul class="list-unstyled vh-feature-list mt-4 mb-0">
-            <li class="d-flex mb-4">
-                <div class="list-check-icon me-3 flex-shrink-0"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m7 12.9l3.143 3.6L18 7.5"></path></svg></div>
-                <div>
-                    <h2 class="h6 vh-feature-title">{{ t.li_key_title }}</h2>
-                    <p class="vh-feature-desc">{{ t.li_key_desc }}</p>
-                </div>
-            </li>
-            <li class="d-flex mb-4">
-                <div class="list-check-icon me-3 flex-shrink-0"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m7 12.9l3.143 3.6L18 7.5"></path></svg></div>
-                <div>
-                    <h2 class="h6 vh-feature-title">{{ t.li_fast_title }}</h2>
-                    <p class="vh-feature-desc">{{ t.li_fast_desc }}</p>
-                </div>
-            </li>
-            <li class="d-flex">
-                <div class="list-check-icon me-3 flex-shrink-0"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m7 12.9l3.143 3.6L18 7.5"></path></svg></div>
-                <div>
-                    <h2 class="h6 vh-feature-title">{{ t.li_own_title }}</h2>
-                    <p class="vh-feature-desc">{{ t.li_own_desc }}</p>
-                </div>
-            </li>
-        </ul>
-    </div>
-    <div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="200">
-        {% include app-shot.html name="client-phones" alt=t.phones_alt class="img-fluid mx-auto" %}
-    </div>
+<div class="col-lg-6" data-aos="fade-up">
+    <p>{{ t.intro }}</p>
+    <ul class="list-unstyled vh-feature-list mt-4 mb-0">
+        <li class="d-flex mb-4">
+            <div class="list-check-icon me-3 flex-shrink-0"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m7 12.9l3.143 3.6L18 7.5"></path></svg></div>
+            <div>
+                <h2 class="h6 vh-feature-title">{{ t.li_key_title }}</h2>
+                <p class="vh-feature-desc">{{ t.li_key_desc }}</p>
+            </div>
+        </li>
+        <li class="d-flex mb-4">
+            <div class="list-check-icon me-3 flex-shrink-0"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m7 12.9l3.143 3.6L18 7.5"></path></svg></div>
+            <div>
+                <h2 class="h6 vh-feature-title">{{ t.li_fast_title }}</h2>
+                <p class="vh-feature-desc">{{ t.li_fast_desc }}</p>
+            </div>
+        </li>
+        <li class="d-flex">
+            <div class="list-check-icon me-3 flex-shrink-0"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m7 12.9l3.143 3.6L18 7.5"></path></svg></div>
+            <div>
+                <h2 class="h6 vh-feature-title">{{ t.li_own_title }}</h2>
+                <p class="vh-feature-desc">{{ t.li_own_desc }}</p>
+            </div>
+        </li>
+    </ul>
+</div>
+<div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="200">
+    {% include app-shot.html name="client-phones" alt=t.phones_alt class="img-fluid mx-auto" %}
+</div>
 </div>
 
 {%- comment -%}
@@ -87,163 +66,153 @@ nav_active: self-hosted
 {%- endcomment %}
 <div class="section-space" data-aos="fade-up">
   <div class="vh-card-dark vh-feature-panel">
-    <div class="row align-items-center g-4">
-      <div class="col-lg-6">
-        <h2 class="h4">{{ t.tv_title }}</h2>
-        <p>{{ t.tv_desc }}</p>
-        <p class="mb-0"><a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/vpnhood-client/docs/tv/"><span>{{ t.tv_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></p>
-      </div>
-      <div class="col-lg-6">
-        <div class="vh-tv">
-          {% include app-shot.html name="tv-home" alt=t.tv_alt %}
-        </div>
-      </div>
+<div class="row align-items-center g-4">
+  <div class="col-lg-6">
+    <h2 class="h4">{{ t.tv_title }}</h2>
+    <p>{{ t.tv_desc }}</p>
+    <p class="mb-0"><a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/vpnhood-client/docs/tv/"><span>{{ t.tv_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></p>
+  </div>
+  <div class="col-lg-6">
+    <div class="vh-tv">
+      {% include app-shot.html name="tv-home" alt=t.tv_alt %}
     </div>
   </div>
 </div>
-
-<div class="section-space">
-  <div class="section-start-text text-center" data-aos="fade-up">
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.engine_title }}</h2>
-    <p class="section-desc">{{ t.engine_desc }}</p>
-  </div>
-  <ul class="row list-unstyled row-gap-4 mb-0">
-                    <li class="col-lg-4 col-md-6" data-aos="fade-up">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
-                        <div class="vh-feature-art">
-                          <img src="/assets/images/features/art/protocols.webp" alt="" width="468" height="480" loading="lazy" />
-                        </div>
-                        <div class="vh-feature-body">
-                          <h3 class="h5 mb-2">
-                            <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/protocols/">{{ t.engine_protocols_title }}</a>
-                          </h3>
-                          <p class="mb-0">{{ t.engine_protocols_desc }}</p>
-                        </div>
-                      </div>
-                    </li>
-                    <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
-                        <div class="vh-feature-art">
-                          <img src="/assets/images/features/art/cloak-mode.webp" alt="" width="468" height="480" loading="lazy" />
-                        </div>
-                        <div class="vh-feature-body">
-                          <h3 class="h5 mb-2">
-                            <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/cloak-mode/">{{ t.engine_cloak_title }}</a>
-                          </h3>
-                          <p class="mb-0">{{ t.engine_cloak_desc }}</p>
-                        </div>
-                      </div>
-                    </li>
-                    <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
-                        <div class="vh-feature-art">
-                          <img src="/assets/images/features/art/proxies.webp" alt="" width="468" height="480" loading="lazy" />
-                        </div>
-                        <div class="vh-feature-body">
-                          <h3 class="h5 mb-2">
-                            <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/proxies/">{{ t.engine_proxies_title }}</a>
-                          </h3>
-                          <p class="mb-0">{{ t.engine_proxies_desc }}</p>
-                        </div>
-                      </div>
-                    </li>
-                    <li class="col-lg-4 col-md-6" data-aos="fade-up">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
-                        <div class="vh-feature-art">
-                          <img src="/assets/images/features/art/split-overview.webp" alt="" width="468" height="480" loading="lazy" />
-                        </div>
-                        <div class="vh-feature-body">
-                          <h3 class="h5 mb-2">
-                            <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/split-tunneling/">{{ t.engine_split_title }}</a>
-                          </h3>
-                          <p class="mb-0">{{ t.engine_split_desc }}</p>
-                        </div>
-                      </div>
-                    </li>
-                    <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
-                        <div class="vh-feature-art">
-                          <img src="/assets/images/features/art/private-dns.webp" alt="" width="468" height="480" loading="lazy" />
-                        </div>
-                        <div class="vh-feature-body">
-                          <h3 class="h5 mb-2">
-                            <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/private-dns/">{{ t.engine_dns_title }}</a>
-                          </h3>
-                          <p class="mb-0">{{ t.engine_dns_desc }}</p>
-                        </div>
-                      </div>
-                    </li>
-                    <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
-                        <div class="vh-feature-art">
-                          <img src="/assets/images/features/art/kill-switch.webp" alt="" width="468" height="480" loading="lazy" />
-                        </div>
-                        <div class="vh-feature-body">
-                          <h3 class="h5 mb-2">
-                            <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/kill-switch/">{{ t.engine_kill_title }}</a>
-                          </h3>
-                          <p class="mb-0">{{ t.engine_kill_desc }}</p>
-                        </div>
-                      </div>
-                    </li>
-  </ul>
-  <div class="text-center mt-5" data-aos="fade-up">
-    <a class="vh-btn vh-btn-secondary" href="{{ vh_base }}/features/">{{ t.engine_all }}</a>
   </div>
 </div>
 
 <div class="section-space">
   <div class="section-start-text text-center" data-aos="fade-up">
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.server_title }}</h2>
-    <p class="section-desc">{{ t.server_desc }}</p>
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.engine_title }}</h2>
+<p class="section-desc">{{ t.engine_desc }}</p>
+  </div>
+  <ul class="row list-unstyled row-gap-4 mb-0">
+                <li class="col-lg-4 col-md-6" data-aos="fade-up">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                    <div class="vh-feature-art">
+                      <img src="/assets/images/features/art/protocols.webp" alt="" width="468" height="480" loading="lazy" />
+                    </div>
+                    <div class="vh-feature-body">
+                      <h3 class="h5 mb-2">
+                        <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/protocols/">{{ t.engine_protocols_title }}</a>
+                      </h3>
+                      <p class="mb-0">{{ t.engine_protocols_desc }}</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                    <div class="vh-feature-art">
+                      <img src="/assets/images/features/art/cloak-mode.webp" alt="" width="468" height="480" loading="lazy" />
+                    </div>
+                    <div class="vh-feature-body">
+                      <h3 class="h5 mb-2">
+                        <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/cloak-mode/">{{ t.engine_cloak_title }}</a>
+                      </h3>
+                      <p class="mb-0">{{ t.engine_cloak_desc }}</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                    <div class="vh-feature-art">
+                      <img src="/assets/images/features/art/proxies.webp" alt="" width="468" height="480" loading="lazy" />
+                    </div>
+                    <div class="vh-feature-body">
+                      <h3 class="h5 mb-2">
+                        <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/proxies/">{{ t.engine_proxies_title }}</a>
+                      </h3>
+                      <p class="mb-0">{{ t.engine_proxies_desc }}</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="col-lg-4 col-md-6" data-aos="fade-up">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                    <div class="vh-feature-art">
+                      <img src="/assets/images/features/art/split-overview.webp" alt="" width="468" height="480" loading="lazy" />
+                    </div>
+                    <div class="vh-feature-body">
+                      <h3 class="h5 mb-2">
+                        <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/split-tunneling/">{{ t.engine_split_title }}</a>
+                      </h3>
+                      <p class="mb-0">{{ t.engine_split_desc }}</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                    <div class="vh-feature-art">
+                      <img src="/assets/images/features/art/private-dns.webp" alt="" width="468" height="480" loading="lazy" />
+                    </div>
+                    <div class="vh-feature-body">
+                      <h3 class="h5 mb-2">
+                        <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/private-dns/">{{ t.engine_dns_title }}</a>
+                      </h3>
+                      <p class="mb-0">{{ t.engine_dns_desc }}</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline h-100">
+                    <div class="vh-feature-art">
+                      <img src="/assets/images/features/art/kill-switch.webp" alt="" width="468" height="480" loading="lazy" />
+                    </div>
+                    <div class="vh-feature-body">
+                      <h3 class="h5 mb-2">
+                        <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/features/kill-switch/">{{ t.engine_kill_title }}</a>
+                      </h3>
+                      <p class="mb-0">{{ t.engine_kill_desc }}</p>
+                    </div>
+                  </div>
+                </li>
+  </ul>
+  <div class="text-center mt-5" data-aos="fade-up">
+<a class="vh-btn vh-btn-secondary" href="{{ vh_base }}/features/">{{ t.engine_all }}</a>
+  </div>
+</div>
+
+<div class="section-space">
+  <div class="section-start-text text-center" data-aos="fade-up">
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.server_title }}</h2>
+<p class="section-desc">{{ t.server_desc }}</p>
   </div>
   <div class="row row-gap-4">
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
-                        <h3 class="h5 mb-2">
-                          <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/self-hosted-vpn/">{{ t.server_start_title }}</a>
-                        </h3>
-                        <p class="mb-0">{{ t.server_start_desc }}</p>
-                      </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
-                        <h3 class="h5 mb-2">
-                          <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/vpnhood-server/">{{ t.server_server_title }}</a>
-                        </h3>
-                        <p class="mb-0">{{ t.server_server_desc }}</p>
-                      </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                      <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
-                        <h3 class="h5 mb-2">
-                          <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/vpnhood-manager/">{{ t.server_manager_title }}</a>
-                        </h3>
-                        <p class="mb-0">{{ t.server_manager_desc }}</p>
-                      </div>
-                    </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
+                    <h3 class="h5 mb-2">
+                      <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/self-hosted-vpn/">{{ t.server_start_title }}</a>
+                    </h3>
+                    <p class="mb-0">{{ t.server_start_desc }}</p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
+                    <h3 class="h5 mb-2">
+                      <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/vpnhood-server/">{{ t.server_server_title }}</a>
+                    </h3>
+                    <p class="mb-0">{{ t.server_server_desc }}</p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                  <div class="vh-card-dark vh-feature-panel vh-feature-card h-100">
+                    <h3 class="h5 mb-2">
+                      <a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/vpnhood-manager/">{{ t.server_manager_title }}</a>
+                    </h3>
+                    <p class="mb-0">{{ t.server_manager_desc }}</p>
+                  </div>
+                </div>
   </div>
 </div>
 
 <div class="section-space" data-aos="fade-up">
   <div class="vh-card-dark vh-feature-panel">
-    <h2 class="h4">{{ t.oss_title }}</h2>
-    <p>{{ t.oss_desc }}</p>
-    <p class="mb-0 d-flex flex-wrap gap-4"><a class="vh-text-btn vh-txt-purple-300" href="https://github.com/vpnhood/VpnHood" target="_blank" rel="noopener noreferrer">{{ t.oss_link }}<span class="visually-hidden"> {{ tc.new_tab }}</span></a><a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/security-audit/"><span>{{ t.audit_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></p>
+<h2 class="h4">{{ t.oss_title }}</h2>
+<p>{{ t.oss_desc }}</p>
+<p class="mb-0 d-flex flex-wrap gap-4"><a class="vh-text-btn vh-txt-purple-300" href="https://github.com/vpnhood/VpnHood" target="_blank" rel="noopener noreferrer">{{ t.oss_link }}<span class="visually-hidden"> {{ tc.new_tab }}</span></a><a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/security-audit/"><span>{{ t.audit_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></p>
   </div>
 </div>
 
-<div class="text-center mt-5"><a class="vh-btn vh-btn-primary blue-bg" href="{{ vh_base }}/vpnhood-client/download/">{{ t.download_client }} <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"> <g fill="none"> <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path> <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path> </g> </svg> </a></div>     </div>
-
-        
-                                        </div>
-
-
-			</div>
-</div>
-</div>
-											</div>
-				</div>
-						
-	</main>
+<div class="text-center mt-5"><a class="vh-btn vh-btn-primary blue-bg" href="{{ vh_base }}/vpnhood-client/download/">{{ t.download_client }} <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"> <g fill="none"> <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path> <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path> </g> </svg> </a></div>
+  </div>
+</main>
 {% include footer.html %}

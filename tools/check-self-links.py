@@ -16,7 +16,7 @@ Three checks, all read-only:
      ending in "see <this page>". Keep the question out of that page's set in
      _data/faq_sets.yml.
 
-  2. OUTPUT. Every rendered page body (<main id="sp-main-body">) is scanned for
+  2. OUTPUT. Every rendered page body (<main id="vhMain">) is scanned for
      an <a> whose href resolves to that page's URL, which catches a self-link
      hand-written into page markup, where nothing unwraps it. Fragments (#faq)
      and query strings are NOT self-links - jumping to a section of the current
@@ -44,7 +44,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BODY_START = '<main id="sp-main-body"'
+BODY_START = '<main id="vhMain"'
 BODY_END = "</main>"
 ANCHOR = re.compile(r'<a[^>]+href="([^"]*)"[^>]*>(.*?)</a>', re.S)
 FAQ_INCLUDE = re.compile(r"\{%-?\s*include\s+faq\.html(.*?)%\}", re.S)

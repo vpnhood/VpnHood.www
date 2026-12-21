@@ -1,7 +1,7 @@
 # Language metadata: native-script display name for the selector
-# (_includes/lang-selector.html), layout direction for <html dir> + the
-# Helix ltr/rtl body class (header.html), and og_locale — the territory-
-# qualified Open Graph locale (language_TERRITORY, from Facebook's locale
+# (_includes/lang-selector.html), layout direction for <html dir>
+# (header.html), and og_locale — the territory-qualified Open Graph
+# locale (language_TERRITORY, from Facebook's locale
 # registry). og_locale feeds ONLY the og:locale / og:locale:alternate meta
 # tags (via page.locale, stamped on clones by _plugins/i18n-pages.rb, and
 # the alternates block in header.html) — it never appears in URLs,

@@ -7,95 +7,80 @@ extra_css:
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body">
-          <div class="container">
-            <div class="container-inner">
-              <div class="row">
-                <div id="sp-component" class="col-lg-12">
-                  <div class="sp-column">
-                    <div id="system-message-container" aria-live="polite"></div>
-                    <div class="com-content-article item-page">
-                      <div class="com-content-article__body">
+<main id="vhMain">
+  <div class="container">
+    <p class="mb-0">
+      <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/split-tunneling/">{{ t.back_parent }}</a>
+    </p>
 
-                        <p class="mb-0">
-                          <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/split-tunneling/">{{ t.back_parent }}</a>
-                        </p>
+    <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+      <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+        <div class="section-label">
+          <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+        </div>
+        <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+        <p class="section-desc">{{ t.lead }}</p>
+        <p class="vh-feature-platforms">
+          <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
+          {{ t.platforms }}
+        </p>
+        <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+        <div class="vh-feature-relay">
+          <img src="/assets/images/features/art/split-by-ip.webp" alt="" width="468" height="480" loading="eager" />
+        </div>
+      </div>
+    </div>
 
-                        <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
-                          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
-                            <div class="section-label">
-                              <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
-                            </div>
-                            <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
-                            <p class="section-desc">{{ t.lead }}</p>
-                            <p class="vh-feature-platforms">
-                              <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
-                              {{ t.platforms }}
-                            </p>
-                            <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
-                          </div>
-                          <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
-                            <div class="vh-feature-relay">
-                              <img src="/assets/images/features/art/split-by-ip.webp" alt="" width="468" height="480" loading="eager" />
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="section-space">
-                          <h2 class="h3 vh-txt-grad-purple-400 mb-4" data-aos="fade-up">{{ t.ways_title }}</h2>
-                          <div class="row row-gap-4">
-                            <div class="col-lg-6" data-aos="fade-up">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <span class="vh-feature-icon">{% include icons/split-via-device.svg %}</span>
-                                <h3 class="h5 mb-2">{{ t.device_title }}</h3>
-                                <p class="mb-0">{{ t.device_desc }}</p>
-                              </div>
-                            </div>
-                            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <span class="vh-feature-icon">{% include icons/split-via-app.svg %}</span>
-                                <h3 class="h5 mb-2">{{ t.app_title }}</h3>
-                                <p class="mb-0">{{ t.app_desc }}</p>
-                              </div>
-                            </div>
-                          </div>
-                          <p class="mt-4 mb-0" data-aos="fade-up">{{ t.ways_hint }}</p>
-                        </div>
-
-                        <div class="row section-space align-items-center gap-lg-0 gap-5">
-                          <div class="col-lg-7 order-lg-2">
-                            <div class="d-flex flex-column gap-4">
-                              <div class="vh-card-dark vh-feature-panel" data-aos="fade-up">
-                                <h2 class="h4">{{ t.how_title }}</h2>
-                                <p class="mb-0">{{ t.how_desc }}</p>
-                              </div>
-                              <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="100">
-                                <h2 class="h4">{{ t.when_title }}</h2>
-                                <p class="mb-0">{{ t.when_desc }}</p>
-                              </div>
-                              <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="200">
-                                <h2 class="h4">{{ t.cost_title }}</h2>
-                                <p class="mb-0">{{ t.cost_desc }}</p>
-                              </div>
-                            </div>
-                          </div>
-                          <div class="col-lg-5 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
-                            <div class="vh-feature-shot">
-                              {% include app-shot.html name="split-ips" alt=t.shot_alt %}
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="section-space text-center" data-aos="fade-up">
-                          <a class="vh-btn vh-btn-secondary" href="{{ vh_base }}/features/split-tunneling/">{{ t.back_parent }}</a>
-                        </div>
-
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+    <div class="section-space">
+      <h2 class="h3 vh-txt-grad-purple-400 mb-4" data-aos="fade-up">{{ t.ways_title }}</h2>
+      <div class="row row-gap-4">
+        <div class="col-lg-6" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <span class="vh-feature-icon">{% include icons/split-via-device.svg %}</span>
+            <h3 class="h5 mb-2">{{ t.device_title }}</h3>
+            <p class="mb-0">{{ t.device_desc }}</p>
           </div>
-        </main>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <span class="vh-feature-icon">{% include icons/split-via-app.svg %}</span>
+            <h3 class="h5 mb-2">{{ t.app_title }}</h3>
+            <p class="mb-0">{{ t.app_desc }}</p>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 mb-0" data-aos="fade-up">{{ t.ways_hint }}</p>
+    </div>
+
+    <div class="row section-space align-items-center gap-lg-0 gap-5">
+      <div class="col-lg-7 order-lg-2">
+        <div class="d-flex flex-column gap-4">
+          <div class="vh-card-dark vh-feature-panel" data-aos="fade-up">
+            <h2 class="h4">{{ t.how_title }}</h2>
+            <p class="mb-0">{{ t.how_desc }}</p>
+          </div>
+          <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="h4">{{ t.when_title }}</h2>
+            <p class="mb-0">{{ t.when_desc }}</p>
+          </div>
+          <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="200">
+            <h2 class="h4">{{ t.cost_title }}</h2>
+            <p class="mb-0">{{ t.cost_desc }}</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
+        <div class="vh-feature-shot">
+          {% include app-shot.html name="split-ips" alt=t.shot_alt %}
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space text-center" data-aos="fade-up">
+      <a class="vh-btn vh-btn-secondary" href="{{ vh_base }}/features/split-tunneling/">{{ t.back_parent }}</a>
+    </div>
+  </div>
+</main>
 {% include footer.html %}

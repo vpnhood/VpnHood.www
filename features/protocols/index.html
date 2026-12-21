@@ -7,122 +7,107 @@ extra_css:
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body">
-          <div class="container">
-            <div class="container-inner">
-              <div class="row">
-                <div id="sp-component" class="col-lg-12">
-                  <div class="sp-column">
-                    <div id="system-message-container" aria-live="polite"></div>
-                    <div class="com-content-article item-page">
-                      <div class="com-content-article__body">
+<main id="vhMain">
+  <div class="container">
+    <p class="mb-0">
+      <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
+    </p>
 
-                        <p class="mb-0">
-                          <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
-                        </p>
+    <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+      <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+        <div class="section-label">
+          <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+        </div>
+        <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+        <p class="section-desc">{{ t.lead }}</p>
+        <p class="vh-feature-platforms">
+          <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
+          {{ t.platforms }}
+        </p>
+        <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+        <div class="vh-feature-relay">
+          <img src="/assets/images/features/art/protocols.webp" alt="" width="468" height="480" loading="eager" />
+        </div>
+      </div>
+    </div>
 
-                        <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
-                          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
-                            <div class="section-label">
-                              <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
-                            </div>
-                            <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
-                            <p class="section-desc">{{ t.lead }}</p>
-                            <p class="vh-feature-platforms">
-                              <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
-                              {{ t.platforms }}
-                            </p>
-                            <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
-                          </div>
-                          <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
-                            <div class="vh-feature-relay">
-                              <img src="/assets/images/features/art/protocols.webp" alt="" width="468" height="480" loading="eager" />
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="section-space pt-4">
-                          <div class="section-start-text" data-aos="fade-up">
-                            <h2 class="section-title vh-txt-grad-purple-400">{{ t.pick_title }}</h2>
-                            <p class="section-desc small-width">{{ t.pick_desc }}</p>
-                          </div>
-                          <ul class="row list-unstyled row-gap-4 mb-0">
-                            <li class="col-lg-4" data-aos="fade-up">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h4 d-flex align-items-center gap-2 mb-3">{{ t.tcp_title }} <span class="vh-feature-chip">{{ t.default_label }}</span></h3>
-                                <ul class="list-unstyled vh-feature-points mb-0">
-                                  <li>{% include icons/check-circle.svg %}<span>{{ t.tcp_good }}</span></li>
-                                  <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.tcp_limit }}</span></li>
-                                </ul>
-                              </div>
-                            </li>
-                            <li class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h4 d-flex align-items-center gap-2 mb-3">{{ t.udp_title }}</h3>
-                                <ul class="list-unstyled vh-feature-points mb-0">
-                                  <li>{% include icons/check-circle.svg %}<span>{{ t.udp_good }}</span></li>
-                                  <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.udp_limit }}</span></li>
-                                </ul>
-                              </div>
-                            </li>
-                            <li class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                              <div class="vh-card-dark vh-feature-panel h-100">
-                                <h3 class="h4 d-flex align-items-center gap-2 mb-3">{{ t.quic_title }}</h3>
-                                <ul class="list-unstyled vh-feature-points mb-0">
-                                  <li>{% include icons/check-circle.svg %}<span>{{ t.quic_good }}</span></li>
-                                  <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.quic_limit }}</span></li>
-                                </ul>
-                              </div>
-                            </li>
-                          </ul>
-                          <div class="row align-items-center gap-lg-0 gap-5 mt-5">
-                            <div class="col-lg-7 order-lg-2">
-                              <div class="d-flex flex-column gap-4">
-                                <div class="vh-card-dark vh-feature-panel" data-aos="fade-up">
-                                  <h2 class="h4">{{ t.when_title }}</h2>
-                                  <p class="mb-0">{{ t.when_desc }}</p>
-                                </div>
-                                <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="100">
-                                  <h2 class="h4">{{ t.cost_title }}</h2>
-                                  <p class="mb-0">{{ t.cost_desc }}</p>
-                                </div>
-                                <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="200">
-                                  <h2 class="h4">{{ t.block_title }}</h2>
-                                  <p class="mb-0">{{ t.block_desc }}</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-5 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
-                              <div class="vh-feature-shot">
-                                {% include app-shot.html name="protocols" alt=t.shot_alt %}
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="section-space pt-0">
-                          <div class="section-start-text" data-aos="fade-up">
-                            {%- assign vh_ti = site.data.i18n[vh_lang].features_index %}
-                            <h2 class="section-title vh-txt-grad-purple-400 mb-0">{{ vh_ti.more_title }}</h2>
-                          </div>
-                          {%- assign vh_tc = site.data.i18n[vh_lang].features_cloak_mode -%}
-                          {%- assign vh_td = site.data.i18n[vh_lang].self_hosted_vpn_docs_vpn_detection -%}
-                          {%- assign vh_th = site.data.i18n[vh_lang].self_hosted_vpn_docs_how_it_works %}
-                          <ul class="row list-unstyled row-gap-4 mb-0">
-                            {% include feature-more-card.html href="/features/cloak-mode/" title=vh_ti.cloak_mode_title text=vh_ti.cloak_mode_short %}
-                            {% include feature-more-card.html href="/self-hosted-vpn/docs/vpn-detection/" title=vh_td.title text=vh_tc.more_detect_desc delay="100" %}
-                            {% include feature-more-card.html href="/self-hosted-vpn/docs/how-it-works/" title=vh_th.title text=t.more_how_desc delay="200" %}
-                          </ul>
-                        </div>
-
-                        {% include feature-end.html %}
-
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+    <div class="section-space pt-4">
+      <div class="section-start-text" data-aos="fade-up">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.pick_title }}</h2>
+        <p class="section-desc small-width">{{ t.pick_desc }}</p>
+      </div>
+      <ul class="row list-unstyled row-gap-4 mb-0">
+        <li class="col-lg-4" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h4 d-flex align-items-center gap-2 mb-3">{{ t.tcp_title }} <span class="vh-feature-chip">{{ t.default_label }}</span></h3>
+            <ul class="list-unstyled vh-feature-points mb-0">
+              <li>{% include icons/check-circle.svg %}<span>{{ t.tcp_good }}</span></li>
+              <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.tcp_limit }}</span></li>
+            </ul>
+          </div>
+        </li>
+        <li class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h4 d-flex align-items-center gap-2 mb-3">{{ t.udp_title }}</h3>
+            <ul class="list-unstyled vh-feature-points mb-0">
+              <li>{% include icons/check-circle.svg %}<span>{{ t.udp_good }}</span></li>
+              <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.udp_limit }}</span></li>
+            </ul>
+          </div>
+        </li>
+        <li class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h4 d-flex align-items-center gap-2 mb-3">{{ t.quic_title }}</h3>
+            <ul class="list-unstyled vh-feature-points mb-0">
+              <li>{% include icons/check-circle.svg %}<span>{{ t.quic_good }}</span></li>
+              <li class="vh-feature-point-limit">{% include icons/alert.svg %}<span>{{ t.quic_limit }}</span></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+      <div class="row align-items-center gap-lg-0 gap-5 mt-5">
+        <div class="col-lg-7 order-lg-2">
+          <div class="d-flex flex-column gap-4">
+            <div class="vh-card-dark vh-feature-panel" data-aos="fade-up">
+              <h2 class="h4">{{ t.when_title }}</h2>
+              <p class="mb-0">{{ t.when_desc }}</p>
+            </div>
+            <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="100">
+              <h2 class="h4">{{ t.cost_title }}</h2>
+              <p class="mb-0">{{ t.cost_desc }}</p>
+            </div>
+            <div class="vh-card-dark vh-feature-panel" data-aos="fade-up" data-aos-delay="200">
+              <h2 class="h4">{{ t.block_title }}</h2>
+              <p class="mb-0">{{ t.block_desc }}</p>
             </div>
           </div>
-        </main>
+        </div>
+        <div class="col-lg-5 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
+          <div class="vh-feature-shot">
+            {% include app-shot.html name="protocols" alt=t.shot_alt %}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space pt-0">
+      <div class="section-start-text" data-aos="fade-up">
+        {%- assign vh_ti = site.data.i18n[vh_lang].features_index %}
+        <h2 class="section-title vh-txt-grad-purple-400 mb-0">{{ vh_ti.more_title }}</h2>
+      </div>
+      {%- assign vh_tc = site.data.i18n[vh_lang].features_cloak_mode -%}
+      {%- assign vh_td = site.data.i18n[vh_lang].self_hosted_vpn_docs_vpn_detection -%}
+      {%- assign vh_th = site.data.i18n[vh_lang].self_hosted_vpn_docs_how_it_works %}
+      <ul class="row list-unstyled row-gap-4 mb-0">
+        {% include feature-more-card.html href="/features/cloak-mode/" title=vh_ti.cloak_mode_title text=vh_ti.cloak_mode_short %}
+        {% include feature-more-card.html href="/self-hosted-vpn/docs/vpn-detection/" title=vh_td.title text=vh_tc.more_detect_desc delay="100" %}
+        {% include feature-more-card.html href="/self-hosted-vpn/docs/how-it-works/" title=vh_th.title text=t.more_how_desc delay="200" %}
+      </ul>
+    </div>
+
+    {% include feature-end.html %}
+  </div>
+</main>
 {% include footer.html %}

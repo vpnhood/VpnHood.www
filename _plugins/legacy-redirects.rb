@@ -36,7 +36,7 @@ module VhLegacyRedirects
     # rename it as Vpnhood! CLOUD"), to the word of the console's own page; the terms stay, as a /legal/ address is never renamed.
     "/vpnhood-manager/docs/rent-servers/" => "/vpnhood-manager/docs/cloud-servers/",
     "/vpnhood-manager/docs/hosted-servers/" => "/vpnhood-manager/docs/cloud-servers/",
-    # Addresses of the old Joomla site that Google still crawled in November 2026 and
+    # Addresses of the old site that Google still crawled in November 2026 and
     # reported as 404s: its home alias and CONNECT's product page.
     "/home/" => "/",
     "/products/vpnhood-connect/" => "/free-vpn/",
@@ -55,7 +55,7 @@ module VhLegacyRedirects
     "/legal/vpnhood-connect-terms-of-use/" => "/legal/vpnhood-connect/terms-of-use/",
     "/legal/vpnhood-client-terms-of-use/" => "/legal/vpnhood-client/terms-of-use/",
     "/legal/vpnhood-manager-terms-of-use/" => "/legal/vpnhood-manager/terms-of-use/",
-    # The old Joomla site's STORE privacy policy, still linked from the unpublished STORE
+    # The old site's STORE privacy policy, still linked from the unpublished STORE
     # listing on the old Play account.
     "/products/vpnhood-store/privacy-policy/" => "/legal/vpnhood-seller/privacy-policy/",
     # VpnHood! STORE became VpnHood! SELLER on 2026-11-24; its sign-up page linked these.
@@ -69,7 +69,7 @@ module VhLegacyRedirects
   # Paths that only ever existed in English. Posts were never translated, so a
   # /<lang>/blog/ URL never existed and a stub there would be pure noise; legal pages
   # are English only by policy, and Google reports only the English addresses of the old
-  # Joomla pages.
+  # site's pages.
   ENGLISH_ONLY = ["/blog/", "/blog/welcome-to-the-vpnhood-blog/",
                   "/blog/what-is-split-tunneling/",
                   "/privacy-policy/", "/terms-of-use/", "/legal/privacy-policy/",

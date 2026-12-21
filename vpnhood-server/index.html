@@ -8,208 +8,176 @@ nav_active: self-hosted
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body" >
-
-										<div class="container">
-					<div class="container-inner">
-
-
-<div class="row">
-
-<div id="sp-component" class="col-lg-12 ">
-	<div class="sp-column ">
-		<div id="system-message-container" aria-live="polite"></div>
-
-
-
-		<div class="com-content-article item-page">
-
-
-
-
-
-
-
-                                    <div class="com-content-article__body">
-        <div class="row align-items-center gap-lg-0 gap-5 pb-4 mb-5">
-    <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
-        <h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
-        <p class="section-desc mb-0">{{ t.page_desc }}</p>
-        <div class="d-flex flex-wrap gap-3 mt-4 pt-2">
-            <a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener" data-vh-track="server-hero-manager"><span>{{ t.hero_manager_btn }}</span><span class="visually-hidden"> {{ t.new_tab }}</span>{% include icons/arrow-right.svg %}</a>
-            <a class="vh-btn vh-btn-secondary" href="#standalone">{{ t.hero_solo_btn }}</a>
-        </div>
+<main id="vhMain">
+  <div class="container">
+    <div class="row align-items-center gap-lg-0 gap-5 pb-4 mb-5">
+<div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+    <h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
+    <p class="section-desc mb-0">{{ t.page_desc }}</p>
+    <div class="d-flex flex-wrap gap-3 mt-4 pt-2">
+        <a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener" data-vh-track="server-hero-manager"><span>{{ t.hero_manager_btn }}</span><span class="visually-hidden"> {{ t.new_tab }}</span>{% include icons/arrow-right.svg %}</a>
+        <a class="vh-btn vh-btn-secondary" href="#standalone">{{ t.hero_solo_btn }}</a>
     </div>
-    <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
-        <div class="vh-feature-hero-art vh-server-hero-art">
-            <img src="/assets/images/vpnhood-server/server.svg" alt="{{ t.hero_alt }}" width="1000" height="1000" loading="eager" />
-        </div>
+</div>
+<div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+    <div class="vh-feature-hero-art vh-server-hero-art">
+        <img src="/assets/images/vpnhood-server/server.svg" alt="{{ t.hero_alt }}" width="1000" height="1000" loading="eager" />
     </div>
+</div>
 </div>
 <div class="section-start-text" data-aos="fade-up" data-aos-duration="1000">
-    <div class="section-label">
-        <p class="vh-txt-grad-purple-400">{{ t.features_label }}</p>
-    </div>
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.features_title }}</h2>
+<div class="section-label">
+    <p class="vh-txt-grad-purple-400">{{ t.features_label }}</p>
+</div>
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.features_title }}</h2>
 </div>
 <ul class="row row-cols-1 row-cols-md-2 g-4 list-unstyled mb-0">
-    <li class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
-            <div class="vh-feature-art"><img src="/assets/images/vpnhood-server/docs/hero-install.svg" alt="" width="1000" height="1000" loading="lazy" /></div>
-            <div class="vh-feature-body">
-                <h3 class="h5 mb-2">{{ t.f_anywhere_title }}</h3>
-                <p class="mb-0">{% include copy.html s=t.f_anywhere_desc %}</p>
-            </div>
+<li class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
+        <div class="vh-feature-art"><img src="/assets/images/vpnhood-server/docs/hero-install.svg" alt="" width="1000" height="1000" loading="lazy" /></div>
+        <div class="vh-feature-body">
+            <h3 class="h5 mb-2">{{ t.f_anywhere_title }}</h3>
+            <p class="mb-0">{% include copy.html s=t.f_anywhere_desc %}</p>
         </div>
-    </li>
-    <li class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
-            <div class="vh-feature-art"><img src="/assets/images/features/art/cloak-mode.webp" alt="" width="468" height="480" loading="lazy" /></div>
-            <div class="vh-feature-body">
-                <h3 class="h5 mb-2">{{ t.f_stealth_title }}</h3>
-                <p>{{ t.f_stealth_desc }}</p>
-                <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/cloak-mode/"><span>{{ t.cloak_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-            </div>
+    </div>
+</li>
+<li class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
+        <div class="vh-feature-art"><img src="/assets/images/features/art/cloak-mode.webp" alt="" width="468" height="480" loading="lazy" /></div>
+        <div class="vh-feature-body">
+            <h3 class="h5 mb-2">{{ t.f_stealth_title }}</h3>
+            <p>{{ t.f_stealth_desc }}</p>
+            <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/cloak-mode/"><span>{{ t.cloak_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
         </div>
-    </li>
-    <li class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
-            <div class="vh-feature-art"><img src="/assets/images/features/art/protocols.webp" alt="" width="468" height="480" loading="lazy" /></div>
-            <div class="vh-feature-body">
-                <h3 class="h5 mb-2">{{ t.f_engine_title }}</h3>
-                <p>{{ t.f_engine_desc }}</p>
-                <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/protocols/"><span>{{ t.protocols_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-            </div>
+    </div>
+</li>
+<li class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
+        <div class="vh-feature-art"><img src="/assets/images/features/art/protocols.webp" alt="" width="468" height="480" loading="lazy" /></div>
+        <div class="vh-feature-body">
+            <h3 class="h5 mb-2">{{ t.f_engine_title }}</h3>
+            <p>{{ t.f_engine_desc }}</p>
+            <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/protocols/"><span>{{ t.protocols_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
         </div>
-    </li>
-    <li class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
-            <div class="vh-feature-art"><img src="/assets/images/security-audit/audit.svg" alt="" width="1000" height="1000" loading="lazy" /></div>
-            <div class="vh-feature-body">
-                <h3 class="h5 mb-2">{{ t.f_open_title }}</h3>
-                <p>{{ t.f_open_desc }}</p>
-                <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/security-audit/"><span>{{ t.audit_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-            </div>
+    </div>
+</li>
+<li class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-dark vh-feature-panel vh-feature-card vh-feature-inline vh-server-why h-100">
+        <div class="vh-feature-art"><img src="/assets/images/security-audit/audit.svg" alt="" width="1000" height="1000" loading="lazy" /></div>
+        <div class="vh-feature-body">
+            <h3 class="h5 mb-2">{{ t.f_open_title }}</h3>
+            <p>{{ t.f_open_desc }}</p>
+            <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/security-audit/"><span>{{ t.audit_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
         </div>
-    </li>
+    </div>
+</li>
 </ul>
 <div class="section-start-text mt-5 pt-5" data-aos="fade-up" data-aos-duration="1000">
-    <div class="section-label">
-        <p class="vh-txt-grad-purple-400">{{ t.install_label }}</p>
-    </div>
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.install_title }}</h2>
-    <p class="section-desc">{{ t.install_desc }}</p>
+<div class="section-label">
+    <p class="vh-txt-grad-purple-400">{{ t.install_label }}</p>
+</div>
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.install_title }}</h2>
+<p class="section-desc">{{ t.install_desc }}</p>
 </div>
 <div class="vh-server-managed" data-aos="fade-up" data-aos-duration="1000">
-    <img class="vh-server-managed-art" src="/assets/images/vpnhood-manager/docs/promo-manager.svg" data-vh-light-src="/assets/images/vpnhood-manager/docs/promo-manager-light.svg" alt="" width="1000" height="1000" loading="lazy">
-    <div>
-        <span class="vh-server-managed-chip">{{ t.install_manager_chip }}</span>
-        <h3 class="h4">{{ t.install_manager_title }}</h3>
-        <p>{{ t.install_manager_desc }}</p>
-        <div class="d-flex flex-wrap align-items-center gap-3 gap-sm-4">
-            <a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener" data-vh-track="server-install-manager"><span>{{ t.install_manager_btn }}</span><span class="visually-hidden"> {{ t.new_tab }}</span>{% include icons/arrow-right.svg %}</a>
-            <a class="vh-text-btn vh-txt-purple-300 d-inline-flex" href="{{ vh_base }}/vpnhood-manager/docs/add-server/"><span>{{ t.install_manager_guide }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-        </div>
+<img class="vh-server-managed-art" src="/assets/images/vpnhood-manager/docs/promo-manager.svg" data-vh-light-src="/assets/images/vpnhood-manager/docs/promo-manager-light.svg" alt="" width="1000" height="1000" loading="lazy">
+<div>
+    <span class="vh-server-managed-chip">{{ t.install_manager_chip }}</span>
+    <h3 class="h4">{{ t.install_manager_title }}</h3>
+    <p>{{ t.install_manager_desc }}</p>
+    <div class="d-flex flex-wrap align-items-center gap-3 gap-sm-4">
+        <a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener" data-vh-track="server-install-manager"><span>{{ t.install_manager_btn }}</span><span class="visually-hidden"> {{ t.new_tab }}</span>{% include icons/arrow-right.svg %}</a>
+        <a class="vh-text-btn vh-txt-purple-300 d-inline-flex" href="{{ vh_base }}/vpnhood-manager/docs/add-server/"><span>{{ t.install_manager_guide }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
     </div>
+</div>
 </div>
 <div class="vh-server-standalone" data-aos="fade-up" data-aos-duration="1000">
-    <h3 id="standalone" class="h4">{{ t.install_solo_title }}</h3>
-    <p>{{ t.install_solo_desc }}</p>
-    {% capture vh_install_cmd %}sudo bash -c 'u=https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-linux.sh; if command -v curl >/dev/null; then s=$(curl -fsSL $u); else s=$(wget -qO- $u); fi || { echo "Could not download $u" >&2; exit 1; }; bash -c "$s" vpnhood-install'{% endcapture %}
-    {% include terminal.html
-        caption=t.install_caption_install cmd=vh_install_cmd
-        caption2=t.install_caption_key cmd2='sudo /opt/VpnHoodServer/vhserver gen' %}
-    <p class="mt-4 mb-0">
-        <a class="vh-text-btn vh-txt-purple-300 d-inline-flex" href="{{ vh_base }}/vpnhood-server/docs/install/"><span>{{ t.install_guide }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-    </p>
+<h3 id="standalone" class="h4">{{ t.install_solo_title }}</h3>
+<p>{{ t.install_solo_desc }}</p>
+{% capture vh_install_cmd %}sudo bash -c 'u=https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-linux.sh; if command -v curl >/dev/null; then s=$(curl -fsSL $u); else s=$(wget -qO- $u); fi || { echo "Could not download $u" >&2; exit 1; }; bash -c "$s" vpnhood-install'{% endcapture %}
+{% include terminal.html
+    caption=t.install_caption_install cmd=vh_install_cmd
+    caption2=t.install_caption_key cmd2='sudo /opt/VpnHoodServer/vhserver gen' %}
+<p class="mt-4 mb-0">
+    <a class="vh-text-btn vh-txt-purple-300 d-inline-flex" href="{{ vh_base }}/vpnhood-server/docs/install/"><span>{{ t.install_guide }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+</p>
 </div>
 <p class="section-desc text-center mt-5 mb-0" data-aos="fade-up" data-aos-duration="1000">
-    {{ t.run_note }}
-    <a class="vh-text-btn vh-txt-purple-300 d-inline-flex ms-1" href="{{ vh_base }}/reseller/white-label/"><span>{{ t.run_note_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+{{ t.run_note }}
+<a class="vh-text-btn vh-txt-purple-300 d-inline-flex ms-1" href="{{ vh_base }}/reseller/white-label/"><span>{{ t.run_note_link }}</span><svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
 </p>
 <div class="section-start-text mt-5 pt-5" data-aos="fade-up" data-aos-duration="1000">
-    <div class="section-label">
-        <p class="vh-txt-grad-purple-400">{{ t.prod_label }}</p>
-    </div>
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.prod_title }}</h2>
-    <p class="section-desc">{{ t.prod_desc }}</p>
+<div class="section-label">
+    <p class="vh-txt-grad-purple-400">{{ t.prod_label }}</p>
+</div>
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.prod_title }}</h2>
+<p class="section-desc">{{ t.prod_desc }}</p>
 </div>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
-    <div class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
-            <div class="vh-feature-head">
-              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 4v5h5"></path></svg></span>
-              <h3 class="h5">{{ t.prod_1_title }}</h3>
-            </div>
-            <p class="mb-0">{{ t.prod_1 }}</p>
+<div class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
+        <div class="vh-feature-head">
+          <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 4v5h5"></path></svg></span>
+          <h3 class="h5">{{ t.prod_1_title }}</h3>
         </div>
+        <p class="mb-0">{{ t.prod_1 }}</p>
     </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
-            <div class="vh-feature-head">
-              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="M9 12h6"></path><path d="M12 12v4"></path></svg></span>
-              <h3 class="h5">{{ t.prod_2_title }}</h3>
-            </div>
-            <p class="mb-0">{% include copy.html s=t.prod_2 %}</p>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
+        <div class="vh-feature-head">
+          <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="M9 12h6"></path><path d="M12 12v4"></path></svg></span>
+          <h3 class="h5">{{ t.prod_2_title }}</h3>
         </div>
+        <p class="mb-0">{% include copy.html s=t.prod_2 %}</p>
     </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
-            <div class="vh-feature-head">
-              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M5 5l3 3"></path><path d="M19 5l-3 3"></path><path d="M5 19l3-3"></path><path d="M19 19l-3-3"></path></svg></span>
-              <h3 class="h5">{{ t.prod_3_title }}</h3>
-            </div>
-            <p class="mb-0">{{ t.prod_3 }}</p>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
+        <div class="vh-feature-head">
+          <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M5 5l3 3"></path><path d="M19 5l-3 3"></path><path d="M5 19l3-3"></path><path d="M19 19l-3-3"></path></svg></span>
+          <h3 class="h5">{{ t.prod_3_title }}</h3>
         </div>
+        <p class="mb-0">{{ t.prod_3 }}</p>
     </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
-            <div class="vh-feature-head">
-              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path><path d="M12 13v5"></path></svg></span>
-              <h3 class="h5">{{ t.prod_4_title }}</h3>
-            </div>
-            <p class="mb-0">{{ t.prod_4 }}</p>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
+        <div class="vh-feature-head">
+          <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path><path d="M12 13v5"></path></svg></span>
+          <h3 class="h5">{{ t.prod_4_title }}</h3>
         </div>
+        <p class="mb-0">{{ t.prod_4 }}</p>
     </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
-            <div class="vh-feature-head">
-              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 1 8-8"></path><path d="m12 12 4-3"></path></svg></span>
-              <h3 class="h5">{{ t.prod_5_title }}</h3>
-            </div>
-            <p class="mb-0">{{ t.prod_5 }}</p>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 h-100">
+        <div class="vh-feature-head">
+          <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 1 8-8"></path><path d="m12 12 4-3"></path></svg></span>
+          <h3 class="h5">{{ t.prod_5_title }}</h3>
         </div>
+        <p class="mb-0">{{ t.prod_5 }}</p>
     </div>
+</div>
 </div>
 <div class="vh-card-light rounded-4 p-4 p-md-5 text-center mt-5" data-aos="fade-up" data-aos-duration="1000">
-    <p class="section-desc h4 fw-normal mb-4">{{ t.cta }}</p>
-    <a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener" data-vh-track="server-cta-manager"><span>{{ t.hero_manager_btn }}</span><span class="visually-hidden"> {{ t.new_tab }}</span>{% include icons/arrow-right.svg %}</a>
-    <a class="vh-btn vh-btn-secondary ms-sm-2 mt-3 mt-sm-0" href="https://github.com/vpnhood/VpnHood" target="_blank" rel="noopener">
-        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-            <path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"></path>
-        </svg>
-        <span class="ms-2">{{ t.github_btn }}</span>
-        <span class="visually-hidden"> {{ t.new_tab }}</span>
-        <svg class="vh-rtl-mirror ms-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5">
-                <path stroke-linejoin="round" d="m13 11l9-9m0 0h-5.344M22 2v5.344"></path>
-                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10" opacity="0.5"></path>
-            </g>
-        </svg>
-    </a>
+<p class="section-desc h4 fw-normal mb-4">{{ t.cta }}</p>
+<a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener" data-vh-track="server-cta-manager"><span>{{ t.hero_manager_btn }}</span><span class="visually-hidden"> {{ t.new_tab }}</span>{% include icons/arrow-right.svg %}</a>
+<a class="vh-btn vh-btn-secondary ms-sm-2 mt-3 mt-sm-0" href="https://github.com/vpnhood/VpnHood" target="_blank" rel="noopener">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"></path>
+    </svg>
+    <span class="ms-2">{{ t.github_btn }}</span>
+    <span class="visually-hidden"> {{ t.new_tab }}</span>
+    <svg class="vh-rtl-mirror ms-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5">
+            <path stroke-linejoin="round" d="m13 11l9-9m0 0h-5.344M22 2v5.344"></path>
+            <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10" opacity="0.5"></path>
+        </g>
+    </svg>
+</a>
 </div>
 {% include faq.html set="server" schema=false wrapper_class="section-space-top" %}
-     </div>
-
-
-                                        </div>
-
-
-			</div>
-</div>
-</div>
-											</div>
-				</div>
-
-	</main>
+  </div>
+</main>
 {% include footer.html %}

@@ -7,77 +7,62 @@ extra_css:
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body">
-          <div class="container">
-            <div class="container-inner">
-              <div class="row">
-                <div id="sp-component" class="col-lg-12">
-                  <div class="sp-column">
-                    <div id="system-message-container" aria-live="polite"></div>
-                    <div class="com-content-article item-page">
-                      <div class="com-content-article__body">
+<main id="vhMain">
+  <div class="container">
+    <p class="mb-0">
+      <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
+    </p>
 
-                        <p class="mb-0">
-                          <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/">{{ t.all_features }}</a>
-                        </p>
+    <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+      <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+        <div class="section-label">
+          <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+        </div>
+        <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+        <p class="section-desc">{{ t.lead }}</p>
+        <p class="vh-feature-platforms">
+          <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
+          {{ t.platforms }}
+        </p>
+        <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+        <div class="vh-feature-shot">
+          {% include app-shot.html name="always-on" alt=t.shot_alt loading="eager" %}
+        </div>
+      </div>
+    </div>
 
-                        <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
-                          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
-                            <div class="section-label">
-                              <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
-                            </div>
-                            <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
-                            <p class="section-desc">{{ t.lead }}</p>
-                            <p class="vh-feature-platforms">
-                              <span class="vh-feature-platforms-label">{{ t.platforms_label }}</span>
-                              {{ t.platforms }}
-                            </p>
-                            <a class="vh-btn vh-btn-primary mt-4" href="{{ vh_base }}/free-vpn/download/">{{ t.cta }}</a>
-                          </div>
-                          <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
-                            <div class="vh-feature-shot">
-                              {% include app-shot.html name="always-on" alt=t.shot_alt loading="eager" %}
-                            </div>
-                          </div>
-                        </div>
+    <div class="section-space" data-aos="fade-up">
+      <div class="vh-card-dark vh-feature-panel">
+        <h2 class="h4">{{ t.pair_title }}</h2>
+        <p>{{ t.pair_desc }}</p>
+        <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/kill-switch/">{{ t.pair_link }}</a>
+      </div>
+    </div>
 
-                        <div class="section-space" data-aos="fade-up">
-                          <div class="vh-card-dark vh-feature-panel">
-                            <h2 class="h4">{{ t.pair_title }}</h2>
-                            <p>{{ t.pair_desc }}</p>
-                            <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/features/kill-switch/">{{ t.pair_link }}</a>
-                          </div>
-                        </div>
+    <div class="row section-space gap-lg-0 gap-5">
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="vh-card-dark vh-feature-panel h-100">
+          <h2 class="h4">{{ t.how_title }}</h2>
+          <p class="mb-0">{{ t.how_desc }}</p>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="vh-card-dark vh-feature-panel h-100">
+          <h2 class="h4">{{ t.when_title }}</h2>
+          <p class="mb-0">{{ t.when_desc }}</p>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="vh-card-dark vh-feature-panel h-100">
+          <h2 class="h4">{{ t.cost_title }}</h2>
+          <p class="mb-0">{{ t.cost_desc }}</p>
+        </div>
+      </div>
+    </div>
 
-                        <div class="row section-space gap-lg-0 gap-5">
-                          <div class="col-lg-4" data-aos="fade-up">
-                            <div class="vh-card-dark vh-feature-panel h-100">
-                              <h2 class="h4">{{ t.how_title }}</h2>
-                              <p class="mb-0">{{ t.how_desc }}</p>
-                            </div>
-                          </div>
-                          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                            <div class="vh-card-dark vh-feature-panel h-100">
-                              <h2 class="h4">{{ t.when_title }}</h2>
-                              <p class="mb-0">{{ t.when_desc }}</p>
-                            </div>
-                          </div>
-                          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                            <div class="vh-card-dark vh-feature-panel h-100">
-                              <h2 class="h4">{{ t.cost_title }}</h2>
-                              <p class="mb-0">{{ t.cost_desc }}</p>
-                            </div>
-                          </div>
-                        </div>
-
-                        {% include feature-end.html %}
-
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </main>
+    {% include feature-end.html %}
+  </div>
+</main>
 {% include footer.html %}

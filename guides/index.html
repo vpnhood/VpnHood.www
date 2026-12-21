@@ -8,109 +8,95 @@ nav_active: resources
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body">
+<main id="vhMain">
   <div class="container">
-    <div class="container-inner">
-      <div class="row">
-        <div id="sp-component" class="col-lg-12">
-          <div class="sp-column">
-            <div id="system-message-container" aria-live="polite"></div>
-            <div class="com-content-article item-page">
-              <div class="com-content-article__body">
-
-                <div class="row align-items-center gap-lg-0 gap-5 pb-5">
-                  <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
-                    <div class="section-label">
-                      <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
-                    </div>
-                    <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
-                    <p class="section-desc">{{ t.lead }}</p>
-                  </div>
-                  <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
-                    <div class="vh-guide-art">
-                      <img src="/assets/images/guides/guides-hero.svg" data-vh-light-src="/assets/images/guides/guides-hero-light.svg" alt="{{ t.art_alt }}" width="1000" height="1000" loading="eager" />
-                    </div>
-                  </div>
-                </div>
-
-                <ul class="list-unstyled vh-guide-list section-space-bottom mb-0">
-                  <li data-aos="fade-up">
-                    <div class="vh-card-dark vh-guide-row">
-                      <img class="vh-guide-thumb" src="/assets/images/vpnhood-client/docs/hero-windows.svg" alt="" width="112" height="112" loading="lazy" />
-                      <div class="vh-guide-row-text">
-                        <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/windows-microsoft-store-or-website/">{{ t.windows_title }}</a></h2>
-                        <p class="mb-0">{{ t.windows_desc }}</p>
-                      </div>
-                      <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
-                    </div>
-                  </li>
-                  <li data-aos="fade-up">
-                    <div class="vh-card-dark vh-guide-row">
-                      <img class="vh-guide-thumb" src="/assets/images/guides/vpn-speed.svg" data-vh-light-src="/assets/images/guides/vpn-speed-light.svg" alt="" width="112" height="112" loading="lazy" />
-                      <div class="vh-guide-row-text">
-                        <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/vpn-speed/">{{ t.speed_title }}</a></h2>
-                        <p class="mb-0">{{ t.speed_desc }}</p>
-                      </div>
-                      <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
-                    </div>
-                  </li>
-                  <li data-aos="fade-up">
-                    <div class="vh-card-dark vh-guide-row">
-                      <img class="vh-guide-thumb" src="/assets/images/guides/split-tunneling.svg" data-vh-light-src="/assets/images/guides/split-tunneling-light.svg" alt="" width="112" height="112" loading="lazy" />
-                      <div class="vh-guide-row-text">
-                        <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/what-is-split-tunneling/">{{ t.split_title }}</a></h2>
-                        <p class="mb-0">{{ t.split_desc }}</p>
-                      </div>
-                      <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
-                    </div>
-                  </li>
-                  <li data-aos="fade-up">
-                    <div class="vh-card-dark vh-guide-row">
-                      <img class="vh-guide-thumb" src="/assets/images/guides/webrtc-ip-leak.svg" data-vh-light-src="/assets/images/guides/webrtc-ip-leak-light.svg" alt="" width="112" height="112" loading="lazy" />
-                      <div class="vh-guide-row-text">
-                        <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/webrtc-ip-leak/">{{ t.webrtc_title }}</a></h2>
-                        <p class="mb-0">{{ t.webrtc_desc }}</p>
-                      </div>
-                      <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
-                    </div>
-                  </li>
-                  <li data-aos="fade-up">
-                    <div class="vh-card-dark vh-guide-row">
-                      <img class="vh-guide-thumb" src="/assets/images/guides/google-location.svg" data-vh-light-src="/assets/images/guides/google-location-light.svg" alt="" width="112" height="112" loading="lazy" />
-                      <div class="vh-guide-row-text">
-                        <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/google-location/">{{ t.google_title }}</a></h2>
-                        <p class="mb-0">{{ t.google_desc }}</p>
-                      </div>
-                      <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
-                    </div>
-                  </li>
-                  <li data-aos="fade-up">
-                    <div class="vh-card-dark vh-guide-row">
-                      <img class="vh-guide-thumb" src="/assets/images/guides/what-can-a-vpn-see.svg" data-vh-light-src="/assets/images/guides/what-can-a-vpn-see-light.svg" alt="" width="112" height="112" loading="lazy" />
-                      <div class="vh-guide-row-text">
-                        <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/what-can-a-vpn-see/">{{ t.see_title }}</a></h2>
-                        <p class="mb-0">{{ t.see_desc }}</p>
-                      </div>
-                      <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
-                    </div>
-                  </li>
-                  <li data-aos="fade-up">
-                    <div class="vh-card-dark vh-guide-row">
-                      <img class="vh-guide-thumb" src="/assets/images/guides/why-we-block-torrents.svg" data-vh-light-src="/assets/images/guides/why-we-block-torrents-light.svg" alt="" width="112" height="112" loading="lazy" />
-                      <div class="vh-guide-row-text">
-                        <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/why-we-block-torrents/">{{ t.torrents_title }}</a></h2>
-                        <p class="mb-0">{{ t.torrents_desc }}</p>
-                      </div>
-                      <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
+    <div class="row align-items-center gap-lg-0 gap-5 pb-5">
+      <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+        <div class="section-label">
+          <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+        </div>
+        <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+        <p class="section-desc">{{ t.lead }}</p>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+        <div class="vh-guide-art">
+          <img src="/assets/images/guides/guides-hero.svg" data-vh-light-src="/assets/images/guides/guides-hero-light.svg" alt="{{ t.art_alt }}" width="1000" height="1000" loading="eager" />
         </div>
       </div>
     </div>
+
+    <ul class="list-unstyled vh-guide-list section-space-bottom mb-0">
+      <li data-aos="fade-up">
+        <div class="vh-card-dark vh-guide-row">
+          <img class="vh-guide-thumb" src="/assets/images/vpnhood-client/docs/hero-windows.svg" alt="" width="112" height="112" loading="lazy" />
+          <div class="vh-guide-row-text">
+            <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/windows-microsoft-store-or-website/">{{ t.windows_title }}</a></h2>
+            <p class="mb-0">{{ t.windows_desc }}</p>
+          </div>
+          <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
+        </div>
+      </li>
+      <li data-aos="fade-up">
+        <div class="vh-card-dark vh-guide-row">
+          <img class="vh-guide-thumb" src="/assets/images/guides/vpn-speed.svg" data-vh-light-src="/assets/images/guides/vpn-speed-light.svg" alt="" width="112" height="112" loading="lazy" />
+          <div class="vh-guide-row-text">
+            <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/vpn-speed/">{{ t.speed_title }}</a></h2>
+            <p class="mb-0">{{ t.speed_desc }}</p>
+          </div>
+          <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
+        </div>
+      </li>
+      <li data-aos="fade-up">
+        <div class="vh-card-dark vh-guide-row">
+          <img class="vh-guide-thumb" src="/assets/images/guides/split-tunneling.svg" data-vh-light-src="/assets/images/guides/split-tunneling-light.svg" alt="" width="112" height="112" loading="lazy" />
+          <div class="vh-guide-row-text">
+            <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/what-is-split-tunneling/">{{ t.split_title }}</a></h2>
+            <p class="mb-0">{{ t.split_desc }}</p>
+          </div>
+          <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
+        </div>
+      </li>
+      <li data-aos="fade-up">
+        <div class="vh-card-dark vh-guide-row">
+          <img class="vh-guide-thumb" src="/assets/images/guides/webrtc-ip-leak.svg" data-vh-light-src="/assets/images/guides/webrtc-ip-leak-light.svg" alt="" width="112" height="112" loading="lazy" />
+          <div class="vh-guide-row-text">
+            <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/webrtc-ip-leak/">{{ t.webrtc_title }}</a></h2>
+            <p class="mb-0">{{ t.webrtc_desc }}</p>
+          </div>
+          <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
+        </div>
+      </li>
+      <li data-aos="fade-up">
+        <div class="vh-card-dark vh-guide-row">
+          <img class="vh-guide-thumb" src="/assets/images/guides/google-location.svg" data-vh-light-src="/assets/images/guides/google-location-light.svg" alt="" width="112" height="112" loading="lazy" />
+          <div class="vh-guide-row-text">
+            <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/google-location/">{{ t.google_title }}</a></h2>
+            <p class="mb-0">{{ t.google_desc }}</p>
+          </div>
+          <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
+        </div>
+      </li>
+      <li data-aos="fade-up">
+        <div class="vh-card-dark vh-guide-row">
+          <img class="vh-guide-thumb" src="/assets/images/guides/what-can-a-vpn-see.svg" data-vh-light-src="/assets/images/guides/what-can-a-vpn-see-light.svg" alt="" width="112" height="112" loading="lazy" />
+          <div class="vh-guide-row-text">
+            <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/what-can-a-vpn-see/">{{ t.see_title }}</a></h2>
+            <p class="mb-0">{{ t.see_desc }}</p>
+          </div>
+          <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
+        </div>
+      </li>
+      <li data-aos="fade-up">
+        <div class="vh-card-dark vh-guide-row">
+          <img class="vh-guide-thumb" src="/assets/images/guides/why-we-block-torrents.svg" data-vh-light-src="/assets/images/guides/why-we-block-torrents-light.svg" alt="" width="112" height="112" loading="lazy" />
+          <div class="vh-guide-row-text">
+            <h2 class="h5 mb-2"><a class="vh-feature-card-link stretched-link" href="{{ vh_base }}/guides/why-we-block-torrents/">{{ t.torrents_title }}</a></h2>
+            <p class="mb-0">{{ t.torrents_desc }}</p>
+          </div>
+          <span class="vh-guide-row-arrow" aria-hidden="true">{% include icons/arrow-right.svg %}</span>
+        </div>
+      </li>
+    </ul>
   </div>
 </main>
 {% include footer.html %}

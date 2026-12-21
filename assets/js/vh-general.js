@@ -500,7 +500,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // A command or a file wider than its box scrolls sideways, which the keyboard can only do
     // once the box takes the focus (WCAG 2.1.1). A box that overflows gets tabindex, and loses
     // it when the window grows wide enough, so a short command adds no Tab stop.
-    const codeBoxes = document.querySelectorAll('#sp-main-body pre, .vh-terminal pre');
+    const codeBoxes = document.querySelectorAll('#vhMain pre, .vh-terminal pre');
     if (codeBoxes.length) {
         const markScrollable = () => codeBoxes.forEach(pre => {
             if (pre.scrollWidth > pre.clientWidth + 1) pre.setAttribute('tabindex', '0');

@@ -1,15 +1,15 @@
 // The bottom padding is the gap above the footer: one and a quarter section gaps, so the page
 // ends clearly apart from the footer instead of reading as one more section boundary.
-#sp-main-body{padding:100px 0 calc(var(--vh-section-gap) * 1.25)}
+#vhMain{padding:100px 0 calc(var(--vh-section-gap) * 1.25)}
 @media (min-width: 992px){
-    #sp-main-body{padding-top:200px}
+    #vhMain{padding-top:200px}
 }
-#sp-main-body{
+#vhMain{
     position: relative;
     z-index: 0;
 }
-#sp-main-body:before,
-#sp-main-body:after{
+#vhMain:before,
+#vhMain:after{
     content: "";
     position: fixed;
     z-index: 1;
@@ -20,24 +20,24 @@
     background-size: cover;
     opacity: .8;
 }
-#sp-main-body:before{
+#vhMain:before{
     background-image: url("/assets/images/general/light-bg-left.svg");
     background-position: bottom right;
     top: 0;
     left: -10%;
 }
-#sp-main-body:after{
+#vhMain:after{
     background-image: url("/assets/images/general/light-bg-right.svg");
     background-position: top left;
     bottom: 0;
     right: -10%;
 }
 @media (max-width: 1199px) {
-    #sp-main-body:before{
+    #vhMain:before{
         top: -30%;
         left: 0;
     }
-    #sp-main-body:after{
+    #vhMain:after{
         bottom: -30%;
         right: 0;
     }
@@ -542,9 +542,8 @@
     position: relative;
     z-index: 0;
 }
-// Decorative animated glow behind the contact-info cards (restores the
-// original Helix "vh-circle-animation"): a pulsing purple radial glow with
-// two expanding ripple rings. Purely decorative — aria-hidden in the markup.
+// Decorative animated glow behind the contact-info cards: a pulsing purple radial glow
+// with two expanding ripple rings. Purely decorative — aria-hidden in the markup.
 .vh-circle-animation{
     position: absolute;
     top: 50%;
@@ -2618,7 +2617,7 @@ img.vh-reseller-logo{
     font-size: .9rem;
     color: var(--vh-text-muted);
 }
-// A link inside a step is running text: underlined, as #sp-main-body p a is (WCAG 1.4.1).
+// A link inside a step is running text: underlined, as #vhMain p a is (WCAG 1.4.1).
 .vh-num-steps a:not([class]){
     text-decoration: underline;
 }

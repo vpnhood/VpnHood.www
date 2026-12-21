@@ -166,7 +166,7 @@
 // ---------------------------------------------------------------------------
 // Chrome — header, mega menu, off-canvas, footer
 // ---------------------------------------------------------------------------
-[data-theme="light"] #sp-header{
+[data-theme="light"] #vhHeader{
     border-bottom: 1px solid var(--vh-hairline-soft);
 }
 // The panel is opaque white now, so it needs a shadow to lift off the page instead of
@@ -186,12 +186,7 @@
         box-shadow: 0 0 40px rgba(23, 18, 58, 0.18);
     }
 }
-// Helix draws the burger in white.
-[data-theme="light"] .burger-icon > span{
-    background-color: var(--vh-text);
-}
-[data-theme="light"] .sp-scroll-up{
-    color: var(--vh-text);
+[data-theme="light"] .vh-scroll-up{
     box-shadow: 0 6px 18px rgba(23, 18, 58, 0.12);
 }
 // The accordion's +/- glyphs are data-URI SVGs stroked in white.
@@ -316,8 +311,8 @@
 [data-theme="light"] .vh-bg-purple-300-blur{
     opacity: 0.45;
 }
-[data-theme="light"] #sp-main-body:before,
-[data-theme="light"] #sp-main-body:after{
+[data-theme="light"] #vhMain:before,
+[data-theme="light"] #vhMain:after{
     opacity: 0.45;
 }
 

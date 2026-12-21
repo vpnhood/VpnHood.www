@@ -9,9 +9,8 @@ sitemap: false
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body">
-	<div class="container">
-		<div class="container-inner">
+<main id="vhMain">
+  <div class="container">
 			<div class="row justify-content-center">
 				<div class="col-lg-8 col-xl-7">
 					<div class="text-center section-space">
@@ -32,7 +31,6 @@ sitemap: false
 					</div>
 				</div>
 			</div>
-		</div>
-	</div>
+  </div>
 </main>
 {% include footer.html %}

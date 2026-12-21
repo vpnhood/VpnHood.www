@@ -4,47 +4,33 @@
 (function () {
   'use strict';
 
-  document.addEventListener('DOMContentLoaded', function () {
-    // ---- Sticky header ----
-    // #sp-header is position:fixed from the start (helix-theme.css), so .header-sticky only
-    // raises it and fades it in. Nothing holds its place: Helix's placeholder, sized to the
-    // header once a visitor had scrolled 100px, pushed the whole page 65px down at that moment,
-    // a layout shift on every page (CLS over 0.1 in Search Console, 2026-11-19).
-    var header = document.getElementById('sp-header');
-    if (header && document.body.classList.contains('sticky-header')) {
-      var offsetTop = header.getBoundingClientRect().top + window.pageYOffset;
-      var STICKY_OFFSET = 100;
+  var start = function () {
+    // ---- Header, once the page has moved ----
+    // #vhHeader is fixed from the first paint, so .is-scrolled only raises it and fades it in.
+    // Add no placeholder for it: one sized to the header pushed the whole page down as it
+    // appeared, a layout shift on every page.
+    var header = document.getElementById('vhHeader');
+    if (header) {
       var onScroll = function () {
-        if (window.pageYOffset >= offsetTop + STICKY_OFFSET) {
-          header.classList.add('header-sticky');
-        } else if (header.classList.contains('header-sticky')) {
-          header.classList.remove('header-sticky');
-        }
+        header.classList.toggle('is-scrolled', window.pageYOffset >= 100);
       };
       onScroll();
       window.addEventListener('scroll', onScroll, { passive: true });
     }
 
-    // ---- Scroll-to-top button (.sp-scroll-up is display:none until shown) ----
-    var scrollUp = document.querySelector('.sp-scroll-up');
+    // ---- Back to the top (.vh-scroll-up shows once the page has moved) ----
+    var scrollUp = document.querySelector('.vh-scroll-up');
     if (scrollUp) {
-      var setVisible = function (visible) {
-        if (visible) {
-          scrollUp.style.display = 'flex';
-          scrollUp.style.opacity = '1';
-        } else {
-          scrollUp.style.opacity = '0';
-          window.setTimeout(function () {
-            if (scrollUp.style.opacity === '0') scrollUp.style.display = 'none';
-          }, 300);
-        }
+      var showScrollUp = function () {
+        scrollUp.classList.toggle('is-visible', window.pageYOffset > 100);
       };
-      window.addEventListener('scroll', function () {
-        setVisible(window.pageYOffset > 100);
-      }, { passive: true });
+      showScrollUp();
+      window.addEventListener('scroll', showScrollUp, { passive: true });
+      // No behavior given: the page's own scroll-behavior decides, smooth unless the visitor asks
+      // for reduced motion.
       scrollUp.addEventListener('click', function (e) {
         e.preventDefault();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0 });
       });
     }
 
@@ -55,25 +41,24 @@
     // header burger so it animates into an X, and lift the header above the backdrop
     // so the burger stays the visible close control while the drawer is open). ----
     var drawer = document.getElementById('mobileMenu');
-    var burger = document.getElementById('offcanvas-toggler');
-    var header = document.getElementById('sp-header');
+    var burger = document.getElementById('vhMenuToggle');
     if (drawer && burger) {
-      drawer.addEventListener('show.bs.offcanvas', function () {
-        burger.classList.add('is-open');
-        if (header) header.classList.add('menu-open');
-      });
-      drawer.addEventListener('hide.bs.offcanvas', function () {
-        burger.classList.remove('is-open');
-        if (header) header.classList.remove('menu-open');
-      });
+      var markMenu = function (open) {
+        burger.classList.toggle('is-open', open);
+        if (header) header.classList.toggle('menu-open', open);
+      };
+      drawer.addEventListener('show.bs.offcanvas', function () { markMenu(true); });
+      drawer.addEventListener('hide.bs.offcanvas', function () { markMenu(false); });
+      // Bootstrap answers a tap before this file runs: a drawer already open has sent its event.
+      if (drawer.classList.contains('show') || drawer.classList.contains('showing')) markMenu(true);
     }
 
     // ---- Docs drawer (_includes/docs.html, below 992px). Bootstrap puts its backdrop
-    // beside it, inside #sp-main-body, whose z-index: 0 (_custom.scss) holds both under
+    // beside it, inside #vhMain, whose z-index: 0 (_custom.scss) holds both under
     // the fixed header. Lift that main above the header while the drawer is open, so the
     // drawer covers the header and the backdrop dims it, and drop it once it has slid out. ----
     var docsSide = document.getElementById('vhDocsSide');
-    var docsMain = docsSide && docsSide.closest('#sp-main-body');
+    var docsMain = docsSide && docsSide.closest('#vhMain');
     if (docsMain) {
       docsSide.addEventListener('show.bs.offcanvas', function () {
         docsMain.classList.add('vh-docs-drawer-open');
@@ -81,16 +66,23 @@
       docsSide.addEventListener('hidden.bs.offcanvas', function () {
         docsMain.classList.remove('vh-docs-drawer-open');
       });
+      if (docsSide.classList.contains('show') || docsSide.classList.contains('showing')) docsMain.classList.add('vh-docs-drawer-open');
     }
 
     // ---- Optional Bootstrap tooltips/popovers (no-op unless a page opts in) ----
     if (window.bootstrap) {
-      document.querySelectorAll('[data-bs-toggle="tooltip"], .hasTooltip').forEach(function (el) {
+      document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
         new bootstrap.Tooltip(el, { html: true });
       });
-      document.querySelectorAll('[data-bs-toggle="popover"], .hasPopover').forEach(function (el) {
+      document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function (el) {
         new bootstrap.Popover(el);
       });
     }
-  });
+  };
+
+  // This file is deferred, so the page is parsed when it runs: start at once. DOMContentLoaded
+  // also waits for every deferred script after this one, the home page's 500KB globe among them,
+  // and until then the header would not follow the page and an open menu would get no X.
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
 })();

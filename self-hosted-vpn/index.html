@@ -8,187 +8,155 @@ nav_active: self-hosted
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
-<main id="sp-main-body" >
-
-										<div class="container">
-					<div class="container-inner">
-						
-	
-<div class="row">
-	
-<div id="sp-component" class="col-lg-12 ">
-	<div class="sp-column ">
-		<div id="system-message-container" aria-live="polite"></div>
-
-
-		
-		<div class="com-content-article item-page">
-    
-    
-        
-        
-    
-    
-        
-                                    <div class="com-content-article__body">
-        <div class="section-start-text mb-5 pb-5" data-aos="fade-up" data-aos-duration="1000">
-    <h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
-    <p class="section-desc">{{ t.page_desc }}</p>
+<main id="vhMain">
+  <div class="container">
+    <div class="section-start-text mb-5 pb-5" data-aos="fade-up" data-aos-duration="1000">
+<h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
+<p class="section-desc">{{ t.page_desc }}</p>
 </div>
 <div class="section-start-text mb-5" data-aos="fade-up" data-aos-duration="1000">
-    <div class="section-label">
-        <p class="vh-txt-grad-purple-400">{{ t.stack_label }}</p>
-    </div>
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.stack_title }}</h2>
-    <p class="section-desc">{{ t.stack_desc }}</p>
+<div class="section-label">
+    <p class="vh-txt-grad-purple-400">{{ t.stack_label }}</p>
+</div>
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.stack_title }}</h2>
+<p class="section-desc">{{ t.stack_desc }}</p>
 </div>
 <figure class="vh-topology" data-aos="fade-up" data-aos-duration="1000">
-    {% include diagrams/self-hosted-topology.svg %}
+{% include diagrams/self-hosted-topology.svg %}
 </figure>
 <div class="row row-cols-1 row-cols-md-3 g-4">
-    <div class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 d-flex flex-column">
-            <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg></span>
-            <h3 class="h5">{{ t.stack_manager_title }}</h3>
-            <p class="mb-0">{{ t.stack_manager_desc }}</p>
-            <a class="vh-text-btn vh-txt-purple-300 mt-auto pt-3 align-self-start" href="{{ vh_base }}/vpnhood-manager/">
-                <span>{{ t.learn_more }}</span><span class="visually-hidden"> {{ t.learn_more_manager }}</span>
-                <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                    <g fill="none">
-                        <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path>
-                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path>
-                    </g>
-                </svg>
-            </a>
-        </div>
-    </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 d-flex flex-column">
-            <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect><path d="M6 6h.01"></path><path d="M6 18h.01"></path></svg></span>
-            <h3 class="h5">{{ t.stack_server_title }}</h3>
-            <p class="mb-0">{{ t.stack_server_desc }}</p>
-            <a class="vh-text-btn vh-txt-purple-300 mt-auto pt-3 align-self-start" href="{{ vh_base }}/vpnhood-server/">
-                <span>{{ t.learn_more }}</span><span class="visually-hidden"> {{ t.learn_more_server }}</span>
-                <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                    <g fill="none">
-                        <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path>
-                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path>
-                    </g>
-                </svg>
-            </a>
-        </div>
-    </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="300">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4 d-flex flex-column">
-            <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"></rect><path d="M12 18h.01"></path></svg></span>
-            <h3 class="h5">{{ t.stack_client_title }}</h3>
-            <p class="mb-0">{{ t.stack_client_desc }}</p>
-            <a class="vh-text-btn vh-txt-purple-300 mt-auto pt-3 align-self-start" href="{{ vh_base }}/vpnhood-client/">
-                <span>{{ t.learn_more }}</span><span class="visually-hidden"> {{ t.learn_more_client }}</span>
-                <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                    <g fill="none">
-                        <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path>
-                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path>
-                    </g>
-                </svg>
-            </a>
-        </div>
+<div class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 d-flex flex-column">
+        <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg></span>
+        <h3 class="h5">{{ t.stack_manager_title }}</h3>
+        <p class="mb-0">{{ t.stack_manager_desc }}</p>
+        <a class="vh-text-btn vh-txt-purple-300 mt-auto pt-3 align-self-start" href="{{ vh_base }}/vpnhood-manager/">
+            <span>{{ t.learn_more }}</span><span class="visually-hidden"> {{ t.learn_more_manager }}</span>
+            <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                <g fill="none">
+                    <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path>
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path>
+                </g>
+            </svg>
+        </a>
     </div>
 </div>
-<div class="section-start-text mt-5 pt-5 mb-5" data-aos="fade-up" data-aos-duration="1000">
-    <div class="section-label">
-        <p class="vh-txt-grad-purple-400">{{ t.need_label }}</p>
+<div class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 d-flex flex-column">
+        <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect><path d="M6 6h.01"></path><path d="M6 18h.01"></path></svg></span>
+        <h3 class="h5">{{ t.stack_server_title }}</h3>
+        <p class="mb-0">{{ t.stack_server_desc }}</p>
+        <a class="vh-text-btn vh-txt-purple-300 mt-auto pt-3 align-self-start" href="{{ vh_base }}/vpnhood-server/">
+            <span>{{ t.learn_more }}</span><span class="visually-hidden"> {{ t.learn_more_server }}</span>
+            <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                <g fill="none">
+                    <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path>
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path>
+                </g>
+            </svg>
+        </a>
     </div>
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.need_title }}</h2>
-    <p class="section-desc">{{ t.need_desc }}</p>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="300">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4 d-flex flex-column">
+        <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"></rect><path d="M12 18h.01"></path></svg></span>
+        <h3 class="h5">{{ t.stack_client_title }}</h3>
+        <p class="mb-0">{{ t.stack_client_desc }}</p>
+        <a class="vh-text-btn vh-txt-purple-300 mt-auto pt-3 align-self-start" href="{{ vh_base }}/vpnhood-client/">
+            <span>{{ t.learn_more }}</span><span class="visually-hidden"> {{ t.learn_more_client }}</span>
+            <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                <g fill="none">
+                    <path fill="currentColor" d="M4 11.25a.75.75 0 0 0 0 1.5zm0 1.5h16v-1.5H4z" opacity="0.5"></path>
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m14 6l6 6l-6 6"></path>
+                </g>
+            </svg>
+        </a>
+    </div>
+</div>
+</div>
+<div class="section-start-text mt-5 pt-5 mb-5" data-aos="fade-up" data-aos-duration="1000">
+<div class="section-label">
+    <p class="vh-txt-grad-purple-400">{{ t.need_label }}</p>
+</div>
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.need_title }}</h2>
+<p class="section-desc">{{ t.need_desc }}</p>
 </div>
 <div class="row row-cols-1 row-cols-md-2 g-4">
-    <div class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <h3 class="h5">{{ t.need_server_title }}</h3>
-            <p class="mb-0">{% include copy.html s=t.need_server_desc %}</p>
-        </div>
+<div class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <h3 class="h5">{{ t.need_server_title }}</h3>
+        <p class="mb-0">{% include copy.html s=t.need_server_desc %}</p>
     </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <h3 class="h5">{{ t.need_account_title }}</h3>
-            <p class="mb-0">{{ t.need_account_desc }}</p>
-        </div>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <h3 class="h5">{{ t.need_account_title }}</h3>
+        <p class="mb-0">{{ t.need_account_desc }}</p>
     </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <h3 class="h5">{{ t.need_skills_title }}</h3>
-            <p class="mb-0">{{ t.need_skills_desc }}</p>
-        </div>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <h3 class="h5">{{ t.need_skills_title }}</h3>
+        <p class="mb-0">{{ t.need_skills_desc }}</p>
     </div>
-    <div class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <h3 class="h5">{{ t.need_domain_title }}</h3>
-            <p class="mb-0">{{ t.need_domain_desc }}</p>
-        </div>
+</div>
+<div class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <h3 class="h5">{{ t.need_domain_title }}</h3>
+        <p class="mb-0">{{ t.need_domain_desc }}</p>
     </div>
+</div>
 </div>
 <div class="section-start-text mt-5 pt-5 mb-5" data-aos="fade-up" data-aos-duration="1000">
-    <div class="section-label">
-        <p class="vh-txt-grad-purple-400">{{ t.steps_label }}</p>
-    </div>
-    <h2 class="section-title vh-txt-grad-purple-400">{{ t.steps_title }}</h2>
+<div class="section-label">
+    <p class="vh-txt-grad-purple-400">{{ t.steps_label }}</p>
+</div>
+<h2 class="section-title vh-txt-grad-purple-400">{{ t.steps_title }}</h2>
 </div>
 <ol class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 list-unstyled">
-    <li class="col" data-aos="fade-up" data-aos-delay="100">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <span class="vh-step-num" aria-hidden="true">1</span>
-            <h3 class="h5">{{ t.step1_title }}</h3>
-            <p class="mb-0">{{ t.step1_desc }}</p>
-        </div>
-    </li>
-    <li class="col" data-aos="fade-up" data-aos-delay="200">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <span class="vh-step-num" aria-hidden="true">2</span>
-            <h3 class="h5">{{ t.step2_title }}</h3>
-            <p class="mb-0">{{ t.step2_desc }}</p>
-        </div>
-    </li>
-    <li class="col" data-aos="fade-up" data-aos-delay="300">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <span class="vh-step-num" aria-hidden="true">3</span>
-            <h3 class="h5">{{ t.step3_title }}</h3>
-            <p class="mb-0">{{ t.step3_desc }}</p>
-        </div>
-    </li>
-    <li class="col" data-aos="fade-up" data-aos-delay="400">
-        <div class="vh-card-light vh-feature-card rounded-4 p-4">
-            <span class="vh-step-num" aria-hidden="true">4</span>
-            <h3 class="h5">{{ t.step4_title }}</h3>
-            <p class="mb-0">{{ t.step4_desc }}</p>
-        </div>
-    </li>
+<li class="col" data-aos="fade-up" data-aos-delay="100">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <span class="vh-step-num" aria-hidden="true">1</span>
+        <h3 class="h5">{{ t.step1_title }}</h3>
+        <p class="mb-0">{{ t.step1_desc }}</p>
+    </div>
+</li>
+<li class="col" data-aos="fade-up" data-aos-delay="200">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <span class="vh-step-num" aria-hidden="true">2</span>
+        <h3 class="h5">{{ t.step2_title }}</h3>
+        <p class="mb-0">{{ t.step2_desc }}</p>
+    </div>
+</li>
+<li class="col" data-aos="fade-up" data-aos-delay="300">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <span class="vh-step-num" aria-hidden="true">3</span>
+        <h3 class="h5">{{ t.step3_title }}</h3>
+        <p class="mb-0">{{ t.step3_desc }}</p>
+    </div>
+</li>
+<li class="col" data-aos="fade-up" data-aos-delay="400">
+    <div class="vh-card-light vh-feature-card rounded-4 p-4">
+        <span class="vh-step-num" aria-hidden="true">4</span>
+        <h3 class="h5">{{ t.step4_title }}</h3>
+        <p class="mb-0">{{ t.step4_desc }}</p>
+    </div>
+</li>
 </ol>
 <p class="text-center small mt-4 mb-0" data-aos="fade-up">{% include copy.html s=t.manual_note %}</p>
 <div class="vh-card-light rounded-4 p-4 p-md-5 text-center mt-5 pt-md-5" data-aos="fade-up" data-aos-duration="1000">
-    <p class="section-desc h4 fw-normal mb-4">{{ t.cta }}</p>
-    <a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener">
-        {{ t.cta_btn }}
-        <span class="visually-hidden"> {{ t.new_tab }}</span>
-        <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5">
-                <path stroke-linejoin="round" d="m13 11l9-9m0 0h-5.344M22 2v5.344"></path>
-                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10" opacity="0.5"></path>
-            </g>
-        </svg>
-    </a>
+<p class="section-desc h4 fw-normal mb-4">{{ t.cta }}</p>
+<a class="vh-btn vh-btn-primary" href="https://console.vpnhood.com/" target="_blank" rel="noopener">
+    {{ t.cta_btn }}
+    <span class="visually-hidden"> {{ t.new_tab }}</span>
+    <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5">
+            <path stroke-linejoin="round" d="m13 11l9-9m0 0h-5.344M22 2v5.344"></path>
+            <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10" opacity="0.5"></path>
+        </g>
+    </svg>
+</a>
 </div>
-     </div>
-
-        
-                                        </div>
-
-
-			</div>
-</div>
-</div>
-											</div>
-				</div>
-						
-	</main>
+  </div>
+</main>
 {% include footer.html %}

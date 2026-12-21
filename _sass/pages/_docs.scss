@@ -99,12 +99,10 @@
     margin-inline: auto;
 }
 
-// The sidebar: the section's pages, sticky. It is a Bootstrap .offcanvas-lg, which
+// The sidebar: the section's pages. It is a Bootstrap .offcanvas-lg, which
 // from 992px up lays its body out as a flex row: a column here.
 @media (min-width: 992px){
     .vh-docs-side{
-        position: sticky;
-        top: 9.5rem;
         padding-inline-end: 1.5rem;
         border-inline-end: 1px solid var(--vh-hairline);
     }
@@ -145,8 +143,13 @@
         padding: .75rem 1.25rem 2rem;
     }
     // Above the fixed header (99) while the drawer is open (main.js).
-    #sp-main-body.vh-docs-drawer-open{
+    #vhMain.vh-docs-drawer-open{
         z-index: 1045;
+    }
+    // A header raised because the page had moved goes back under the open drawer, whose title
+    // and close button it would cover. A weight above #vhHeader.is-scrolled, wherever it is read.
+    body:has(#vhMain.vh-docs-drawer-open) #vhHeader{
+        z-index: 99;
     }
     [dir="rtl"] .vh-docs-side.offcanvas-start{
         right: 0;
@@ -167,10 +170,8 @@
 
 // The site search box (_includes/search-form.html), in the docs' breadcrumb row and atop
 // /search/: a field with its magnifier button inside the end, the field's own clear button
-// hidden. The field is a .form-control, which keeps Helix's white input[type="search"] rule
-// (with its !important padding) off it, and is styled through .vh-search to outrank
-// Bootstrap's. Helix also forces box-shadow: none on every search field, so focus shows as
-// an outline.
+// hidden. The field is a .form-control, styled through .vh-search to outrank Bootstrap's, and
+// shows its focus as an outline in place of Bootstrap's glow.
 .vh-search{
     position: relative;
 }
@@ -192,6 +193,7 @@
 
 .vh-search .vh-search-input:focus{
     border-color: var(--vh-border-strong);
+    box-shadow: none;
     outline: 2px solid rgba(var(--purple-300-rgb), .45);
     outline-offset: 1px;
     background-color: var(--vh-surface-raised);
