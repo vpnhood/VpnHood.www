@@ -69,6 +69,38 @@
       if (docsSide.classList.contains('show') || docsSide.classList.contains('showing')) docsMain.classList.add('vh-docs-drawer-open');
     }
 
+    // ---- Docs sidebar (_docs.scss): where it stays in sight, its list scrolls by itself on a
+    // screen shorter than the list. Bring the reader's page into the part of it that is on the
+    // screen: when the page opens, when a turned tablet or a resized window makes the sidebar
+    // that column, and once the fonts are in, which can change the list's height. At no other
+    // time, and not after the reader has moved the list: its scroll is theirs. ----
+    var docsHere = docsSide && docsSide.querySelector('[aria-current]');
+    if (docsHere) {
+      var docsSideSticks = false;
+      var docsSideSetTo = -1;
+      var showDocsHere = function () {
+        var side = docsSide.getBoundingClientRect();
+        var here = docsHere.getBoundingClientRect();
+        // At a page's top the sidebar's box still reaches below the screen's end.
+        var bottom = Math.min(side.bottom, document.documentElement.clientHeight);
+        if (here.top < side.top || here.bottom > bottom)
+          docsSide.scrollTop += here.top - side.top - (bottom - side.top - here.height) / 2;
+        docsSideSetTo = docsSide.scrollTop;
+      };
+      var onDocsLayout = function () {
+        var sticks = getComputedStyle(docsSide).position === 'sticky';
+        if (sticks && !docsSideSticks) showDocsHere();
+        docsSideSticks = sticks;
+      };
+      onDocsLayout();
+      window.addEventListener('resize', onDocsLayout);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () {
+          if (docsSideSticks && Math.abs(docsSide.scrollTop - docsSideSetTo) < 1) showDocsHere();
+        });
+      }
+    }
+
     // ---- Bootstrap tooltips, on whatever asks for one. A popover would need its start here and
     // its styles in assets/css/bootstrap.scss, which leaves them out. ----
     if (window.bootstrap) {

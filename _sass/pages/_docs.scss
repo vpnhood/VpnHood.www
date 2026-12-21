@@ -110,6 +110,35 @@
         display: block;
     }
 }
+// On a screen tall enough to show a fair part of it, that column stays in sight as the reader
+// goes down the page, its list starting under the header at the height where an anchor lands
+// (scroll-margin-top). A list taller than the screen scrolls by itself, or its last pages could
+// not be reached before the page's end; main.js brings the reader's page into sight. On a
+// shorter screen, and on paper, it goes by with the page: a box of a link or two helps nobody.
+@media screen and (min-width: 992px) and (min-height: 30em){
+    .vh-docs-side{
+        position: sticky;
+        top: 9.5rem;
+        max-height: calc(100vh - 10.5rem);
+        max-height: calc(100dvh - 10.5rem);
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: var(--vh-border) transparent;
+        // A box that scrolls cuts off what reaches past it, the focus ring of a link at its edge
+        // too: 4px of room inside for it at the start side and under the last link, taken back
+        // outside, so the list stands where it does without. None above the first: that room
+        // would scroll away with the list, and no link stands at its top.
+        padding-bottom: 4px;
+        padding-inline-start: 4px;
+        margin-bottom: -4px;
+        margin-inline-start: -4px;
+    }
+    // Asks for the same room under a link that the keyboard brings into sight, so that its ring
+    // need not end at the box's very edge.
+    .vh-docs-side a{
+        scroll-margin-bottom: 4px;
+    }
+}
 
 // Below 992px it is a drawer from the start side, coloured as the site menu's.
 // Bootstrap is compiled left-to-right, so the Persian and Arabic trees move it to

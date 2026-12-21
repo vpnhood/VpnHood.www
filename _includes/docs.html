@@ -22,8 +22,9 @@
   Below 992px the sidebar is a drawer (Bootstrap's responsive .offcanvas-lg), opened by
   the button at the start of the breadcrumb row, so a phone opens every page at its
   title rather than at the page list. One copy of the links serves both widths; from
-  992px up Bootstrap hides the drawer's header and the button, and the sidebar is the
-  plain column it always was. The drawer is named after the section, as its index is.
+  992px up Bootstrap hides the drawer's header and the button, and the sidebar is a
+  column that stays in sight as the page goes by (_docs.scss). The drawer is named
+  after the section, as its index is.
 {%- endcomment -%}
 {%- assign vh_dn_section = vh_base_url | split: "/" | where_exp: "s", "s != ''" | first -%}
 {%- assign vh_dn = site.data.docs_nav[vh_dn_section] -%}
