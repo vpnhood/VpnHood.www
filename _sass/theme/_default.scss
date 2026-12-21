@@ -757,20 +757,38 @@ pre[tabindex]:focus-visible{
 .vh-offcanvas{
     // Small phones: full-width drawer covers the header burger, so the in-drawer
     // close (X) is the only close control.
-    width: 100%;
+    // Through Bootstrap's variable: its own .offcanvas.offcanvas-start outweighs a width set here.
+    --bs-offcanvas-width: 100%;
     background-color: var(--vh-drawer-bg);
     color: var(--vh-text);
 }
 // From ~400px up the drawer is a fixed 320px, leaving the header burger clear on the
 // right — it serves as the close (X), so the in-drawer close is hidden to avoid showing
-// two close buttons next to each other.
+// two close buttons next to each other. Only up to 992px, where the burger goes: a drawer
+// left open while the window is widened past that keeps its own close.
 @media (min-width: 400px){
     .vh-offcanvas{
-        width: 320px;
+        --bs-offcanvas-width: 320px;
     }
+}
+@media (min-width: 400px) and (max-width: 991.98px){
     .vh-offcanvas .offcanvas-header{
         display: none;
     }
+}
+// Bootstrap is compiled left to right. On a right-to-left page the drawer comes from the right,
+// where that page's menu starts, and leaves the burger, at the left there, in sight to close it.
+[dir="rtl"] .vh-offcanvas.offcanvas-start{
+    right: 0;
+    left: auto;
+    border-right: 0;
+    border-left: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color);
+    transform: translateX(100%);
+}
+// Must follow the rule above: as heavy as Bootstrap's own, which brings the open drawer in.
+[dir="rtl"] .vh-offcanvas.offcanvas-start.showing,
+[dir="rtl"] .vh-offcanvas.offcanvas-start.show:not(.hiding){
+    transform: none;
 }
 .vh-offcanvas .offcanvas-header{
     padding: 1rem 1.25rem 0.25rem;
