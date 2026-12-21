@@ -12,8 +12,9 @@ extra_css:
   left menu's Project group since 2026-12-19, Billing for the project's owners alone (BillingRead). The numbers are _data/manager_plans.yml's. What counts as an
   active device is DeviceLimitService's; the order, the renewal and the cancel are BillingService's and RenewalService's:
   an order's month starts when it is paid, less the unused part of the one before; a smaller plan and Free wait for the paid
-  month's end; a month not paid ends the plan after BillingPolicy.GraceTime (7 days). With Renew automatically the payment
-  page offers only what it can charge again (PaymentHood's recurring), so no crypto. The rules are VpnHood.Marketing's
+  month's end; a month not paid ends the plan after BillingPolicy.GraceTime (7 days). The payer chooses on PaymentHood's page
+  (recurring optional): Recurring Payment keeps a card or PayPal account, One-Time Payment, crypto too, leaves the next month to
+  pay by hand. The rules are VpnHood.Marketing's
   business/manager/pricing.md. MANAGER's screen text is a placeholder from _data/code.yml, filled in by copy.html.
 {%- endcomment -%}
 {% capture vh_article %}
