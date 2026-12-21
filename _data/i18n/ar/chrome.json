@@ -95,6 +95,7 @@
   "theme_light": "فاتح",
   "theme_dark": "داكن",
   "skip_to_content": "انتقل إلى المحتوى",
+  "scroll_up": "العودة إلى الأعلى",
   "motion_pause": "إيقاف الحركة مؤقتًا",
   "copy_to_clipboard": "نسخ إلى الحافظة",
   "output_caption": "عند الانتهاء، يعرض شيئًا كهذا:",

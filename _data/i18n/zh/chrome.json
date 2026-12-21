@@ -95,6 +95,7 @@
   "theme_light": "浅色",
   "theme_dark": "深色",
   "skip_to_content": "跳到内容",
+  "scroll_up": "返回顶部",
   "motion_pause": "暂停动画",
   "copy_to_clipboard": "复制到剪贴板",
   "output_caption": "完成后，它会显示类似以下内容：",

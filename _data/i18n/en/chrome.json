@@ -95,6 +95,7 @@
   "theme_light": "Light",
   "theme_dark": "Dark",
   "skip_to_content": "Skip to content",
+  "scroll_up": "Back to top",
   "motion_pause": "Pause animation",
   "copy_to_clipboard": "Copy to clipboard",
   "output_caption": "When it finishes, it prints something like this:",

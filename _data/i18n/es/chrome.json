@@ -95,6 +95,7 @@
   "theme_light": "Claro",
   "theme_dark": "Oscuro",
   "skip_to_content": "Saltar al contenido",
+  "scroll_up": "Volver arriba",
   "motion_pause": "Pausar la animación",
   "copy_to_clipboard": "Copiar al portapapeles",
   "output_caption": "Al terminar, muestra algo parecido a esto:",

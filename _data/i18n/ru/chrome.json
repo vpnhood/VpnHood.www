@@ -95,6 +95,7 @@
   "theme_light": "Светлая",
   "theme_dark": "Темная",
   "skip_to_content": "Перейти к содержимому",
+  "scroll_up": "Наверх",
   "motion_pause": "Приостановить анимацию",
   "copy_to_clipboard": "Скопировать",
   "output_caption": "По завершении он выводит примерно следующее:",

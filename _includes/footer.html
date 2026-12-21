@@ -60,17 +60,15 @@
       </div>
       <div class="vh-footer-legal py-4">
         <div class="container">
-          <div class="row align-items-center">
-            <div class="col-sm-6 px-sm-0">
-              <ul class="vh-footer-links d-flex align-items-center justify-content-sm-start justify-content-center gap-4 mb-0 list-unstyled">
-                <li><a href="/legal/#privacy-policy">{{ tc.privacy_policy }}</a></li>
-                <li><span class="vh-footer-dot fs-4">.</span></li>
-                <li><a href="/legal/#terms-of-use">{{ tc.terms_of_use }}</a></li>
-                <li class="vh-consent-settings" hidden><span class="vh-footer-dot fs-4">.</span></li>
-                <li class="vh-consent-settings" hidden><button type="button" id="vhConsentSettings" class="vh-consent-link">{{ tc.consent_settings }}</button></li>
-              </ul>
-            </div>
-            <div class="col-sm-6 px-sm-0 text-center text-sm-end">{{ tc.copyright }}</div>
+          <div class="vh-footer-legal-row">
+            <ul class="vh-footer-links vh-footer-legal-links list-unstyled mb-0">
+              <li><a href="/legal/#privacy-policy">{{ tc.privacy_policy }}</a></li>
+              <li class="vh-footer-sep" aria-hidden="true"><span class="vh-footer-dot fs-4">.</span></li>
+              <li><a href="/legal/#terms-of-use">{{ tc.terms_of_use }}</a></li>
+              <li class="vh-footer-sep vh-consent-settings" aria-hidden="true" hidden><span class="vh-footer-dot fs-4">.</span></li>
+              <li class="vh-consent-settings" hidden><button type="button" id="vhConsentSettings" class="vh-consent-link">{{ tc.consent_settings }}</button></li>
+            </ul>
+            <p class="vh-footer-copy mb-0">{{ tc.copyright }}</p>
           </div>
         </div>
       </div>
@@ -156,7 +154,7 @@
     {% include motion-toggle.html %}
 
     <!-- Back to the top: shown once the page has moved (main.js) -->
-    <a href="#" class="vh-scroll-up" aria-label="Scroll Up">
+    <a href="#" class="vh-scroll-up" aria-label="{{ tc.scroll_up | default: site.data.i18n.en.chrome.scroll_up | escape }}">
       <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19 15l-7-6l-7 6"/></svg>
     </a>
 

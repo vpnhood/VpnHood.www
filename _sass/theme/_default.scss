@@ -184,9 +184,9 @@ body{
     overflow-x: hidden;
     overflow-x: clip;
 }
-// The same for the footer, whose legal row runs over on a small phone in a long language. hidden
-// here: nothing slides in below it, and Safari then brings a link that is cut off into sight when
-// the keyboard reaches it, which clip would forbid.
+// The same for the footer, should a long word of some language ever run past its side. hidden
+// here: nothing slides in below it, and Safari brings a link that is cut off into sight when the
+// keyboard reaches it, which clip would forbid.
 #vhFooter{
     overflow-x: hidden;
 }
@@ -897,13 +897,14 @@ pre[tabindex]:focus-visible{
         padding-right: 8px;
     }
 }
-// ---- Back to the top: shown once the page has moved (main.js), never on a phone ----
+// ---- Back to the top: shown once the page has moved (main.js), never on a phone: from 576px up,
+// the width from which the footer's legal links keep clear of it ----
 .vh-scroll-up{
     position: fixed;
     bottom: 60px;
     right: 30px;
     z-index: 1000;
-    display: flex;
+    display: none;
     align-items: center;
     justify-content: center;
     width: 36px;
@@ -933,9 +934,9 @@ pre[tabindex]:focus-visible{
 .vh-scroll-up:focus{
     border-color: rgba(var(--purple-200-rgb), 1);
 }
-@media (max-width: 575px) {
+@media (min-width: 576px){
     .vh-scroll-up{
-        display: none;
+        display: flex;
     }
 }
 /*-------------- General --------------*/
@@ -1884,11 +1885,76 @@ h1, .h1, h2, .h2{
 .vh-footer-menu a{
     display: block;
 }
+// The last row: the legal links and the copyright.
 .vh-footer-legal{
     font-size: 13px;
 }
 .vh-footer-dot{
     line-height: 14px;
+}
+// Below 992px the links and the copyright are centred, one under the other. A link that does not
+// fit beside the others goes to the next line whole: a row that cannot wrap runs past a phone's
+// side or breaks its links between their words. The dots between the links are left out there:
+// one would end a line.
+@media (max-width: 991.98px){
+    .vh-footer-legal-row{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: .5rem;
+        text-align: center;
+    }
+    .vh-footer-legal-links{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 1.5rem;
+    }
+    .vh-footer-sep{
+        display: none;
+    }
+    // Room for a finger, as each link may stand on a line of its own.
+    .vh-footer-legal-links a,
+    .vh-footer-legal-links button{
+        display: block;
+        padding-block: .25rem;
+    }
+    .vh-footer-copy{
+        text-wrap: balance;
+    }
+}
+// Where the button to the top shows (.vh-scroll-up, from the same width), it floats over the end
+// of the links' lines once the page is at its end: 66px from the screen's side, of which the
+// container's own margin covers 18px at its least. The links keep clear of it, on both sides so
+// that they stay centred. In px, as the button's place is.
+@media (min-width: 576px) and (max-width: 991.98px){
+    .vh-footer-legal-links{
+        padding-inline: 56px;
+    }
+}
+// From 992px up one line as wide as the lines above it: the links at its start, and the copyright
+// at its end by its auto margin, which holds it there on a line of its own too. Each takes the
+// width of its own words, not half the row: a half is too narrow for the links of the longer
+// languages. Should the two not fit beside each other, the copyright goes below; should the
+// links alone not fit, they wrap, each still whole.
+@media (min-width: 992px){
+    .vh-footer-legal-row{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: .5rem 1.5rem;
+        margin-inline: calc(var(--bs-gutter-x) * -.5);
+    }
+    .vh-footer-legal-links{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0 1.5rem;
+        white-space: nowrap;
+    }
+    .vh-footer-copy{
+        margin-inline-start: auto;
+    }
 }
 #countdown{
     display: flex;
