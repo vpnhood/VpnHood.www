@@ -14,7 +14,7 @@
   "agreed": "À convenir",
   "plans_keys": "Chaque offre permet 10 clés d'accès pour chaque appareil actif qu'elle couvre, soit 1 000 avec l'offre gratuite. Les clés expirées et désactivées ne comptent pas.",
   "plans_fair": "Un usage raisonnable s'applique à tout le reste d'un projet, comme les fermes de serveurs, les profils et les certificats. Si vous y atteignez une limite, <a href=\"/contact-us/\">écrivez-nous</a> et nous la relevons gratuitement.",
-  "plans_one_free": "Chaque compte peut posséder un projet gratuit. Tout autre projet qu'il possède a une offre payante : vous la choisissez en créant le projet, qui est prêt dès que vous payez.",
+  "plans_one_free": "Chaque compte peut posséder deux projets gratuits. Tout autre projet qu'il possède a une offre payante : vous la choisissez en créant le projet, qui est prêt dès que vous payez.",
   "plans_enterprise": "Pour plus de 50 000 appareils actifs, écrivez à <a href=\"mailto:sales@vpnhood.com\">sales@vpnhood.com</a>. Nous convenons des limites et du prix avec vous.",
   "devices_title": "Qu'est-ce qu'un appareil actif ?",
   "devices_desc": "Un appareil actif s'est connecté au projet au cours des 30 derniers jours et est revenu au moins une fois après son premier jour. Un appareil venu une seule fois ne compte jamais, et un appareil compte une fois, quels que soient les clés et les serveurs qu'il utilise. MANAGER les compte une fois par jour.",

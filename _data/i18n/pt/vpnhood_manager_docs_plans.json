@@ -14,7 +14,7 @@
   "agreed": "A combinar",
   "plans_keys": "Cada plano permite 10 chaves de acesso por cada dispositivo ativo que abrange, ou seja, 1.000 no plano gratuito. As chaves expiradas e as desativadas não contam.",
   "plans_fair": "A tudo o resto num projeto, como as farms de servidores, os perfis e os certificados, aplica-se uma utilização razoável. Se aí atingir um limite, <a href=\"/contact-us/\">contacte-nos</a> e aumentamo-lo gratuitamente.",
-  "plans_one_free": "Cada conta pode ter um projeto gratuito. Qualquer outro projeto seu tem um plano pago: ao criá-lo, escolhe o plano, e o projeto fica pronto assim que pagar.",
+  "plans_one_free": "Cada conta pode ter dois projetos gratuitos. Qualquer outro projeto seu tem um plano pago: ao criá-lo, escolhe o plano, e o projeto fica pronto assim que pagar.",
   "plans_enterprise": "Para mais de 50.000 dispositivos ativos, escreva para <a href=\"mailto:sales@vpnhood.com\">sales@vpnhood.com</a>. Acordamos consigo os limites e o preço.",
   "devices_title": "O que é um dispositivo ativo?",
   "devices_desc": "Um dispositivo ativo ligou-se ao projeto nos últimos 30 dias e voltou pelo menos uma vez depois do primeiro dia. Um dispositivo que veio uma só vez nunca conta, e cada dispositivo conta uma vez, sejam quais forem as chaves e os servidores que usa. O MANAGER conta-os uma vez por dia.",

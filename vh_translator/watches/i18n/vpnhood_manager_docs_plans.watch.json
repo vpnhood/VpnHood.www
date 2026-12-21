@@ -16,7 +16,7 @@
     "agreed": "Agreed with you",
     "plans_keys": "Every plan allows 10 access keys for each active device it covers, so 1,000 on the free plan. Expired and disabled keys don't count.",
     "plans_fair": "Everything else in a project, such as server farms, profiles and certificates, is under fair use. If you reach a limit there, <a href=\"/contact-us/\">ask us</a> and we raise it for free.",
-    "plans_one_free": "Each account may own one free project. Any other project it owns is on a paid plan: when you create one, you choose its plan, and it is ready as soon as you pay.",
+    "plans_one_free": "Each account may own two free projects. Any other project it owns is on a paid plan: when you create one, you choose its plan, and it is ready as soon as you pay.",
     "plans_enterprise": "For more than 50,000 active devices, write to <a href=\"mailto:sales@vpnhood.com\">sales@vpnhood.com</a>. We agree the limits and the price with you.",
     "devices_title": "What is an active device?",
     "devices_desc": "An active device connected to the project in the last 30 days, and came back at least once after its first day. A device that came only once never counts, and a device counts once, whatever keys and servers it uses. MANAGER counts them once a day.",
