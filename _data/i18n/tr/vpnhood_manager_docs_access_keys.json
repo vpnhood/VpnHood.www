@@ -9,7 +9,7 @@
   "list_caption": "Erişim Anahtarları listesi: Anahtarı açmak için adını seçin",
   "expire_title": "Bir anahtarı belirli bir tarihte durdurun",
   "expire_desc": "Anahtarı açın ve <b>[manager_expiration_date]</b> yanındaki kalem simgesini seçin. Bir tarih seçip <b>[manager_save]</b> öğesini seçin; MANAGER tarihi hemen kaydeder. Anahtar o gün başlayana, yani saat diliminize göre gece yarısına kadar bağlanır: bu, hesap menünüzdeki <b>[manager_personalization]</b> altında seçtiğiniz saat dilimi, seçmediyseniz bilgisayarınızınkidir. Ardından durur: Hâlâ bağlı olan bir cihazın bağlantısı kesilir ve uygulama, kullanıcısına anahtarın süresinin dolduğunu bildirir.",
-  "card_alt": "VpnHood! MANAGER'da Private 1 erişim anahtarının sayfası: Son Kullanma Tarihi alanı işaretli",
+  "card_alt": "VpnHood! MANAGER'da Private 1 erişim anahtarının sayfası, Son Kullanma Tarihi alanıyla birlikte",
   "card_caption": "Bir anahtarın sayfası: Kalem simgesiyle değiştirilen <b>[manager_expiration_date]</b>",
   "expire_new": "Yeni bir anahtarın tarihi yoktur ve siz bir tarih verene kadar çalışır. <b>[manager_key_profile]</b> olarak seçilen profilde bir <b>[manager_lifetime]</b> tanımlıysa, tarihi olmayan bir anahtar ilk bağlantısında bir tarih alır: Bu bağlantıdan o kadar gün sonrası.",
   "renew_title": "Kullanıcı yenilediğinde anahtarı yeniden açın",

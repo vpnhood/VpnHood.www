@@ -8,7 +8,7 @@
   "where_farm": "<b>[manager_server_farms]</b> 中的集群页面会在 <b>[manager_server_profile]</b> 下显示其配置方案的名称：选择该名称即可打开配置方案，或编辑此项，为集群换用另一个配置方案。",
   "settings_title": "更改配置方案的设置",
   "settings_card": "配置方案页面可在 <b>[manager_general]</b>、<b>[manager_protocols]</b>、<b>[manager_network_filter]</b> 和 <b>[manager_tracking]</b> 下设置常用选项。如需更改任何其他设置，请选择 <b>[manager_advanced_edit]</b>：它会以 JSON 格式显示服务器的设置，名称与独立服务器上的相同，<a href=\"/vpnhood-server/docs/configuration/\">服务器配置</a>逐一说明了这些设置。修改后选择 <b>[manager_save]</b>。",
-  "shot_alt": "VpnHood! MANAGER 中的“[manager_server_profile]”卡片：顶部标出了“[manager_advanced_edit]”按钮，其下方是“[manager_general]”面板的设置以及“[manager_protocols]”、“[manager_network_filter]”和“[manager_tracking]”面板",
+  "shot_alt": "VpnHood! MANAGER 中某个服务器配置方案的页面：顶部标出了“[manager_advanced_edit]”按钮，其下方是“[manager_general]”面板的设置以及“[manager_protocols]”、“[manager_network_filter]”和“[manager_tracking]”面板",
   "shot_caption": "配置方案页面：常用设置位于各自的面板中，每项设置都有自己的铅笔图标，其他所有设置则通过 <b>[manager_advanced_edit]</b> 修改",
   "settings_send": "MANAGER 会将新设置发送到使用该配置方案的各个集群中的每台服务器。",
   "settings_refused": "MANAGER 会拒绝接受它为每台服务器自行设定的少数几项设置，并在提示信息中指明是哪项设置。<code>[setting_udp_endpoints]</code> 和 <code>[setting_quic_endpoints]</code> 只接受 <code>[json_empty_list]</code>，这会在使用该配置方案的服务器上关闭 UDP 或 QUIC：它们的端口属于每台服务器自身，在该服务器的<a href=\"/vpnhood-manager/docs/access-points/\">接入点</a>中设置。",

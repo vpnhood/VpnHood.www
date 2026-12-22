@@ -854,11 +854,11 @@
 .vh-browser.vh-manager-servers{
     max-width: 960px;
 }
-// The overview ends under its Sessions chart on a wide screen: y 1396 of the 2128x1860 picture, in the gap before the
+// The overview ends under its Sessions chart on a wide screen: y 1382 of the 2128x1860 picture, in the gap before the
 // Transfer Speed chart, the same in every language. A phone shows it whole, as it is small there anyway.
 @media (min-width: 992px){
     .vh-manager-crop{
-        aspect-ratio: 2128 / 1396;
+        aspect-ratio: 2128 / 1382;
         overflow: hidden;
     }
 }

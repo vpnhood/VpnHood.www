@@ -18,7 +18,7 @@
   "choice_caption": "设置项的选项及其各自的作用",
   "profile_title": "为配置方案指定策略集",
   "profile_desc": "在 <b>[manager_access_tokens]</b> 下打开 <b>[manager_access_token_profiles]</b>，再打开某个配置方案，通过铅笔图标选择其 <b>[manager_policy_set]</b>。该配置方案下的所有访问密钥都会遵循该策略集，对策略集的更改会作用于所有使用它的配置方案。在您选择之前，配置方案会使用其类型的默认策略集。配置方案列表中也会显示每个方案所用的策略集。",
-  "profile_alt": "VpnHood! MANAGER 中的“[manager_access_token_profile]”卡片，标出了其“[manager_policy_set]”：Free, with ads",
+  "profile_alt": "VpnHood! MANAGER 中某个访问密钥配置方案的页面，标出了其“[manager_policy_set]”：Free, with ads",
   "profile_caption": "配置方案的 <b>[manager_policy_set]</b>：选择名称即可打开该策略集，选择铅笔图标则可换用另一个策略集",
   "where_apply": "您的服务器会在用户下次连接时应用更改。若集群的 <b>[manager_push_token]</b> 处于开启状态，应用连接后便会展示新选项：其保存的访问密钥正是通过这种方式完成更新的。",
   "decide_title": "用户会看到哪些选项",

@@ -18,7 +18,7 @@
   "choice_caption": "Le opzioni di un'impostazione, ognuna con ciò che fa",
   "profile_title": "Assegna un set a un profilo",
   "profile_desc": "In <b>[manager_access_tokens]</b>, apri <b>[manager_access_token_profiles]</b>, seleziona un profilo e scegli il suo <b>[manager_policy_set]</b> con l'icona a matita. Tutte le chiavi di accesso del profilo seguono il set, e una modifica al set raggiunge tutti i profili che lo usano. Finché non ne scegli uno, il profilo usa il set predefinito per il suo tipo. Anche l'elenco dei profili mostra il set di ciascuno.",
-  "profile_alt": "La scheda [manager_access_token_profile] in VpnHood! MANAGER, con il suo campo [manager_policy_set], Free, with ads, evidenziato",
+  "profile_alt": "La pagina di un profilo di chiave di accesso in VpnHood! MANAGER, con il suo campo [manager_policy_set], Free, with ads, evidenziato",
   "profile_caption": "Il <b>[manager_policy_set]</b> di un profilo: seleziona il nome per aprire il set, oppure l'icona a matita per sceglierne un altro",
   "where_apply": "I server applicano le modifiche alla successiva connessione dell'utente. L'app mostra le nuove opzioni una volta connessa, se l'opzione <b>[manager_push_token]</b> della farm è attiva: è così che la chiave in uso viene aggiornata.",
   "decide_title": "Cosa viene offerto all'utente",

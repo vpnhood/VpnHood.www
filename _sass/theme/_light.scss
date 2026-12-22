@@ -537,7 +537,7 @@
 }
 
 // A docs screenshot is real app UI too, in the console's light scheme on a light page where it has one (since
-// 2026-12-20; speed-test stays dark): lifted the same way, the shadow standing in for the hairline edge it has on
+// 2026-12-20): lifted the same way, the shadow standing in for the hairline edge it has on
 // the dark page.
 [data-theme="light"] .vh-docs-shot img{
     border-color: transparent;

@@ -9,7 +9,7 @@
   "list_caption": "A lista Chaves de acesso: selecione um nome para abrir a chave",
   "expire_title": "Fazer expirar uma chave numa data",
   "expire_desc": "Abra a chave e selecione o lápis ao lado de <b>[manager_expiration_date]</b>. Escolha uma data e selecione <b>[manager_save]</b>, e o MANAGER guarda-a de imediato. A chave liga-se até ao início desse dia, à meia-noite no seu fuso horário: o que escolheu em <b>[manager_personalization]</b>, no menu da conta, ou então o do seu computador. Depois, deixa de funcionar: um dispositivo ainda ligado é desligado, e a app informa o respetivo utilizador de que a chave expirou.",
-  "card_alt": "A página da chave de acesso Private 1 do VpnHood! MANAGER, com a respetiva Data de expiração assinalada",
+  "card_alt": "A página da chave de acesso Private 1 do VpnHood! MANAGER, com a respetiva Data de expiração",
   "card_caption": "A página de uma chave: a respetiva <b>[manager_expiration_date]</b>, que se altera com o lápis",
   "expire_new": "Uma chave nova não tem data e funciona até lhe dar uma. Se o <b>[manager_key_profile]</b> da chave tiver a opção <b>[manager_lifetime]</b> definida, uma chave sem data recebe uma na primeira ligação: esse número de dias mais tarde.",
   "renew_title": "Voltar a ativá-la quando o utilizador renovar",

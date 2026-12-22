@@ -18,7 +18,7 @@
   "choice_caption": "Les options d'un paramètre, chacune avec son effet",
   "profile_title": "Attribuer un ensemble de règles à un profil",
   "profile_desc": "Dans <b>[manager_access_tokens]</b>, ouvrez <b>[manager_access_token_profiles]</b>, puis un profil, et choisissez son <b>[manager_policy_set]</b> avec l'icône de crayon. Chaque clé d'accès du profil applique l'ensemble de règles, et une modification de l'ensemble de règles s'applique à chaque profil qui l'utilise. Tant que vous n'en choisissez pas un, le profil utilise l'ensemble par défaut pour son type. La liste des profils indique aussi l'ensemble de règles de chacun.",
-  "profile_alt": "La carte [manager_access_token_profile] dans VpnHood! MANAGER, avec son champ [manager_policy_set], « Free, with ads », marqué",
+  "profile_alt": "La page d'un profil de clé d'accès dans VpnHood! MANAGER, avec son champ [manager_policy_set], « Free, with ads », marqué",
   "profile_caption": "Le paramètre <b>[manager_policy_set]</b> d'un profil : sélectionnez le nom pour ouvrir l'ensemble de règles, ou l'icône de crayon pour en choisir un autre",
   "where_apply": "Vos serveurs appliquent les modifications lors de la prochaine connexion de l'utilisateur. L'application affiche les nouvelles options après la connexion si l'option <b>[manager_push_token]</b> de la ferme est activée : c'est ainsi que sa clé est mise à jour.",
   "decide_title": "Ce qui est proposé à l'utilisateur",

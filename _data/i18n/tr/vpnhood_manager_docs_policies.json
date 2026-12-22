@@ -18,7 +18,7 @@
   "choice_caption": "Bir ayarın seçenekleri ve her birinin ne yaptığı",
   "profile_title": "Bir profile ilke kümesi atayın",
   "profile_desc": "<b>[manager_access_tokens]</b> altında <b>[manager_access_token_profiles]</b> bölümünü açın, bir profil seçin ve kalem simgesiyle profilin <b>[manager_policy_set]</b> ayarını belirleyin. Profildeki tüm erişim anahtarları bu kümeye uyar ve kümede yapılan bir değişiklik, kümeyi kullanan her profile yansır. Siz bir küme seçene kadar profil, türünün varsayılan kümesini kullanır. Profil listesi de her profilin kümesini gösterir.",
-  "profile_alt": "VpnHood! MANAGER'daki [manager_access_token_profile] kartı: Değeri Free, with ads olan [manager_policy_set] alanı işaretli",
+  "profile_alt": "VpnHood! MANAGER'da bir erişim anahtarı profilinin sayfası: Değeri Free, with ads olan [manager_policy_set] alanı işaretli",
   "profile_caption": "Bir profilin <b>[manager_policy_set]</b> alanı: Kümeyi açmak için adını, başka bir küme seçmek için kalem simgesini seçin",
   "where_apply": "Sunucularınız değişiklikleri kullanıcının bir sonraki bağlantısında uygular. Çiftliğin <b>[manager_push_token]</b> ayarı açıksa, uygulama bağlandıktan sonra yeni seçenekleri gösterir; cihazdaki anahtar bu şekilde güncellenir.",
   "decide_title": "Kullanıcıya neler sunulur?",

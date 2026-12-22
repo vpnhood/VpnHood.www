@@ -9,7 +9,7 @@
   "list_caption": "La lista Claves de acceso: selecciona un nombre para abrir la clave",
   "expire_title": "Poner fecha de caducidad a una clave",
   "expire_desc": "Abre la clave y selecciona el lápiz de edición junto a <b>[manager_expiration_date]</b>. Elige una fecha y selecciona <b>[manager_save]</b>, y MANAGER la guarda al instante. La clave conecta hasta que empieza ese día, a medianoche en tu zona horaria: la que elegiste en <b>[manager_personalization]</b>, en tu menú de la cuenta, o si no la de tu equipo. Entonces deja de funcionar: un dispositivo que siga conectado se desconecta, y la aplicación le indica a su usuario que la clave ha caducado.",
-  "card_alt": "La página de la clave de acceso Private 1 en VpnHood! MANAGER, con su Fecha de caducidad marcada",
+  "card_alt": "La página de la clave de acceso Private 1 en VpnHood! MANAGER, con su Fecha de caducidad",
   "card_caption": "La página de una clave: su <b>[manager_expiration_date]</b>, que se cambia con el lápiz de edición",
   "expire_new": "Una clave nueva no tiene fecha y funciona hasta que le pongas una. Si su <b>[manager_key_profile]</b> tiene una <b>[manager_lifetime]</b>, una clave sin fecha recibe una en su primera conexión: ese número de días más tarde.",
   "renew_title": "Volver a activarla cuando el usuario renueve",

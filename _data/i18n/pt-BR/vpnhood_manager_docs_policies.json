@@ -18,7 +18,7 @@
   "choice_caption": "As opções de uma configuração, cada uma com o que faz",
   "profile_title": "Atribuir um conjunto a um perfil",
   "profile_desc": "Em <b>[manager_access_tokens]</b>, abra <b>[manager_access_token_profiles]</b>, depois um perfil, e escolha o <b>[manager_policy_set]</b> dele com o lápis de edição. Todas as chaves de acesso do perfil seguem o conjunto, e uma alteração no conjunto chega a todos os perfis que o usam. Enquanto você não escolher um, o perfil usa o conjunto padrão do seu tipo. A lista de perfis também mostra o conjunto de cada um.",
-  "profile_alt": "O cartão [manager_access_token_profile] do VpnHood! MANAGER, com o seu campo [manager_policy_set], Free, with ads, marcado",
+  "profile_alt": "A página de um perfil de chave de acesso no VpnHood! MANAGER, com o seu campo [manager_policy_set], Free, with ads, marcado",
   "profile_caption": "O <b>[manager_policy_set]</b> de um perfil: selecione o nome para abrir o conjunto, ou o lápis de edição para escolher outro",
   "where_apply": "Seus servidores aplicam as alterações na próxima conexão do usuário. O aplicativo exibe as novas opções assim que se conectar, desde que o <b>[manager_push_token]</b> do farm esteja ativado: é assim que a chave instalada é atualizada.",
   "decide_title": "O que é exibido para o usuário",
