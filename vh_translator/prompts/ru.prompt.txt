@@ -9,6 +9,7 @@ Private DNS = Частный DNS
 Split DNS = Раздельный DNS (the app's label; never Split DNS in a Russian sentence)
 Split tunneling = Раздельное туннелирование
 Go premium = Перейти на Premium
+The app's Connect and Disconnect buttons = Подключиться and Отключиться, as the app shows them (never Подключить, never Отключить)
 Premium Pricing = Тарифы Premium
 Features = Возможности
 Self-Hosted VPN = Собственный VPN-сервер
