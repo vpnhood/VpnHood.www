@@ -28,9 +28,9 @@ are responsible for what is done over it.
   claims: we have no control over it. The network speed is the most a server can reach, not a promise. A server that uses so much
   that its hosting company limits it may be slowed down or stopped until its next month, and an attack on it can make it
   unreachable until the attack ends. Neither is a reason for a refund.
-- **Traffic.** We count what a server's users download plus what they upload, each once, together with what the network adds to
-  carry it: the encryption, the packet headers and the server's own small traffic. Hosting companies and mobile carriers count
-  these too. The server measures them on its own network, where they are usually 4 to 13% of what its users transfer. The reports of
+- **Traffic.** We count what a server's users download plus what they upload, each once, plus a fixed 12% for what the network
+  adds to carry it: the encryption, the packet headers and the server's own small traffic. Hosting companies and mobile carriers
+  count these too; the real amount differs a little from server to server. The reports of
   VpnHood! MANAGER show this count, and the monthly traffic we show for a CLOUD server is counted the same way, from the first day
   of each calendar month in UTC. Traffic from an attack on the server may count too. When a server's traffic for the month reaches
   the monthly traffic we show for it, or its hosting company slows it down or stops it for its traffic, we may stop the server and
