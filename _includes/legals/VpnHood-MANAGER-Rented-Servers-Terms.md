@@ -23,19 +23,18 @@ are responsible for what is done over it.
   port 25, its local network and network scans, its limits for each user, and its connection log. VpnHood! MANAGER lists them as
   "Locked settings", before you add a server and on its page. You cannot change them, and you agree not to work around them. A
   block does not catch everything, so you stay responsible for what passes.
-- **Networks.** Our servers come from several hosting providers. We show each provider's network by a name we give it, not by the
-  provider's own. A network is shared with the provider's other customers, and the speed we show for it is what the provider
-  claims: we have no control over it. The network speed is the most a server can reach, not a promise. A server that uses so much
-  that its hosting company limits it may be slowed down or stopped until its next month, and an attack on it can make it
+- **Networks.** A server's network is shared, and the speed we show for it is the most a server can reach, not a promise. A server
+  that uses so much that its network limits it may be slowed down or stopped until its next month, and an attack on it can make it
   unreachable until the attack ends. Neither is a reason for a refund.
 - **Traffic.** We count what a server's users download plus what they upload, each once, plus a fixed 12% for what the network
   adds to carry it: the encryption, the packet headers and the server's own small traffic. Hosting companies and mobile carriers
   count these too; the real amount differs a little from server to server. The reports of
   VpnHood! MANAGER show this count, and the monthly traffic we show for a CLOUD server is counted the same way, from the first day
-  of each calendar month in UTC. Traffic from an attack on the server may count too. When a server's traffic for the month reaches
-  the monthly traffic we show for it, or its hosting company slows it down or stops it for its traffic, we may stop the server and
-  end its connections until the first day of the next month. Traffic not used in a month does not carry over, and a stop for traffic
-  does not add to the server's paid time and is not a reason for a refund.
+  of each calendar month in UTC. The infrastructure a server runs on may report different traffic. Traffic from an attack on the
+  server may count too. When a server's traffic for the month reaches the monthly traffic we show for it, or its hosting company
+  slows it down or stops it for its traffic, we may stop the server and end its connections until the first day of the next month.
+  Traffic not used in a month does not carry over, and a stop for traffic does not add to the server's paid time and is not a reason
+  for a refund.
 - **Its IP address is never yours.** You cannot keep it or take it with you, and once the server is deleted it may go to someone
   else.
 
