@@ -4,7 +4,7 @@
   "title": "Установка VpnHood! CLIENT на OpenWrt",
   "lead": "Установите VpnHood! CLIENT на роутер и подключите его к серверу VpnHood с помощью ключа доступа.",
   "nav_link": "Настройка VpnHood! CLIENT на OpenWrt",
-  "connect": "В приложении CLIENT <a href=\"/vpnhood-client/docs/first-key/\">добавьте ключ доступа</a>, выберите локацию и нажмите <b>Подключиться</b>.",
+  "connect": "В приложении CLIENT <a href=\"/vpnhood-client/docs/first-key/\">добавьте ключ доступа</a>, выберите локацию и нажмите <b>Подключить</b>.",
   "before_need": "<a href=\"/vpnhood-client/docs/first-key/\">Ключ доступа</a> от администратора вашего сервера VpnHood.",
   "memory_measurement": "На тестовой виртуальной машине x86-64 с 512 МБ памяти CLIENT потреблял около 210–280 МБ при активном подключении. Пиковое потребление наблюдалось при открытой панели управления в браузере."
 }

@@ -4,7 +4,7 @@
   "title": "OpenWrt पर VpnHood! CLIENT इंस्टॉल करें",
   "lead": "अपने राउटर पर VpnHood! CLIENT सेटअप करें और एक्सेस की की मदद से इसे VpnHood सर्वर से कनेक्ट करें।",
   "nav_link": "OpenWrt पर VpnHood! CLIENT सेटअप करें",
-  "connect": "CLIENT में, <a href=\"/vpnhood-client/docs/first-key/\">अपनी एक्सेस की जोड़ें</a>, लोकेशन चुनें और <b>Connect</b> पर क्लिक करें।",
+  "connect": "CLIENT में, <a href=\"/vpnhood-client/docs/first-key/\">अपनी एक्सेस की जोड़ें</a>, लोकेशन चुनें और <b>कनेक्ट करें</b> पर क्लिक करें।",
   "before_need": "अपने VpnHood सर्वर ऑपरेटर से प्राप्त एक <a href=\"/vpnhood-client/docs/first-key/\">एक्सेस की</a>।",
   "memory_measurement": "हमारे 512 MB x86-64 टेस्ट VM में, कनेक्ट रहने के दौरान CLIENT ने लगभग 210–280 MB मेमोरी का इस्तेमाल किया। ब्राउज़र कंट्रोल्स खुले होने पर यह उपयोग सबसे अधिक था।"
 }
