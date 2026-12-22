@@ -16,7 +16,7 @@
   "add_how": "<b>[manager_team]</b> altında <b>[manager_add_member]</b> öğesini seçin, kişinin MANAGER'a giriş yaptığı e-posta adresini girin, rolünü belirleyin ve <b>[manager_add]</b> öğesini seçin. Kişi zaten ekipteyse MANAGER bunu bildirir ve rolünü korur.",
   "add_tell": "MANAGER kişiye e-posta göndermez, bu yüzden ona kendiniz haber verin. Kişi bu adresle MANAGER'a Google ile ya da e-posta ve parolayla giriş yaptığında proje listesinde görünür. Kişi projeyi açana kadar ekip yalnızca e-posta adresini görür.",
   "change_title": "Bir rolü değiştirin",
-  "change_how": "Kişiyi ekipte seçin, <b>[manager_role]</b> alanını düzenleyin, yeni rolü seçin ve <b>[manager_ok]</b> öğesini seçin. Bir kişinin tek bir rolü olur, bu yüzden yeni rol eskisinin yerini alır.",
+  "change_how": "Kişiyi ekipte seçin, <b>[manager_role]</b> alanını düzenleyin, yeni rolü seçin ve <b>[manager_save]</b> öğesini seçin. Bir kişinin tek bir rolü olur, bu yüzden yeni rol eskisinin yerini alır.",
   "remove_title": "Bir kişiyi kaldırın",
   "remove_how": "Kişiyi ekipte seçin, <b>[manager_remove]</b> öğesini seçin ve onaylayın. Kişi projeye erişimini kaybeder; MANAGER hesabını ve kendi projelerini ise korur.",
   "owner_title": "Proje sahibi",

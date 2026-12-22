@@ -13,7 +13,7 @@
     "why_title": "When to add a farm",
     "why_desc": "A key works only on the servers of its farm. Add a farm for servers whose users should not reach your other servers, or for servers that need their own domain or settings: a farm's keys carry one certificate, and its servers share one <a href=\"/vpnhood-manager/docs/server-profiles/\">server profile</a>.",
     "create_title": "Create a farm",
-    "create_how": "Open <b>[manager_server_farms]</b>, select <b>[manager_add]</b>, name the farm and select <b>[manager_ok]</b>. MANAGER opens the new farm's page.",
+    "create_how": "Open <b>[manager_server_farms]</b>, select <b>[manager_add]</b>, name the farm and select <b>[manager_add]</b>. MANAGER opens the new farm's page.",
     "create_starts": "A new farm uses the project's default server profile, has <b>[manager_push_token]</b> on, and has a self-signed certificate with a made-up name, which its keys carry until you <a href=\"/vpnhood-manager/docs/certificates/#domain\">use your own domain</a>.",
     "create_empty": "It cannot give out keys until it has a server: MANAGER builds the keys from its servers' addresses. Until one of them is installed, the farm's page shows a red message under its name.",
     "servers_title": "Its servers",

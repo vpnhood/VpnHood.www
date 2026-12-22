@@ -1,7 +1,6 @@
 {
   "manager_servers": "سرورها",
   "manager_add": "افزودن",
-  "manager_create": "ایجاد",
   "manager_install": "نصب",
   "manager_reinstall": "نصب مجدد",
   "manager_next": "بعدی",
@@ -102,7 +101,6 @@
   "manager_include_ips": "IPهای مشمول از طریق برنامه",
   "manager_exclude_ips": "IPهای مستثنا از طریق برنامه",
   "manager_tracking": "ردیابی",
-  "manager_ok": "تأیید",
   "manager_priority": "اولویت",
   "manager_priority_normal": "عادی",
   "manager_priority_low": "پایین",

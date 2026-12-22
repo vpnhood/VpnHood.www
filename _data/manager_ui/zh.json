@@ -1,7 +1,6 @@
 {
   "manager_servers": "服务器",
   "manager_add": "添加",
-  "manager_create": "创建",
   "manager_install": "安装",
   "manager_reinstall": "重新安装",
   "manager_next": "下一步",
@@ -102,7 +101,6 @@
   "manager_include_ips": "通过应用包含 IP",
   "manager_exclude_ips": "通过应用排除 IP",
   "manager_tracking": "跟踪",
-  "manager_ok": "确定",
   "manager_priority": "优先级",
   "manager_priority_normal": "普通",
   "manager_priority_low": "低",

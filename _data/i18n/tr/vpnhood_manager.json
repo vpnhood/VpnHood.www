@@ -54,7 +54,7 @@
   "step_2_desc": "Herhangi bir sağlayıcıda kontrolünüzdeki herhangi bir Linux veya Windows sunucusu ya da bir OpenWrt yönlendirici: MANAGER'ın gösterdiği tek komutu yapıştırın ya da sunucunun SSH giriş bilgilerini verin, her şeyi kendisi kursun. Henüz sunucunuz yok mu? Bizim barındırdığımız, kullanıma hazır bir VpnHood! CLOUD sunucusu ekleyin.",
   "step_3_title": "Her kullanıcıya bir anahtar gönderin",
   "step_3_desc": "Her kullanıcı için bir erişim anahtarı oluşturun. Kullanıcılar VpnHood! CLIENT uygulamasını kurar, anahtarı ekler ve bağlanır.",
-  "steps_alt": "VpnHood! MANAGER'daki Sunucu Ekle sihirbazı: benim için kur, Linux'ta, Windows'ta veya OpenWrt yönlendiricide komut çalıştır ya da elle ayarla",
+  "steps_alt": "VpnHood! MANAGER'daki Sunucu ekle sihirbazı: benim için kur, Linux'ta, Windows'ta veya OpenWrt yönlendiricide komut çalıştır ya da elle ayarla",
   "steps_guide": "Kurulum kılavuzunu okuyun",
   "plans_label": "Planlar",
   "plans_title": "Ücretsiz başlayın, ihtiyaç duydukça büyüyün",

@@ -11,7 +11,7 @@
   "why_title": "Quando aggiungere una farm",
   "why_desc": "Una chiave funziona solo sui server della sua farm. Aggiungi una farm per i server i cui utenti non devono raggiungere gli altri tuoi server, o per i server che hanno bisogno di un proprio dominio o di impostazioni proprie: le chiavi di una farm contengono un solo certificato, e i suoi server condividono un unico <a href=\"/vpnhood-manager/docs/server-profiles/\">profilo server</a>.",
   "create_title": "Crea una farm",
-  "create_how": "Apri <b>[manager_server_farms]</b>, seleziona <b>[manager_add]</b>, dai un nome alla farm e seleziona <b>[manager_ok]</b>. MANAGER apre la pagina della nuova farm.",
+  "create_how": "Apri <b>[manager_server_farms]</b>, seleziona <b>[manager_add]</b>, dai un nome alla farm e seleziona <b>[manager_add]</b>. MANAGER apre la pagina della nuova farm.",
   "create_starts": "Una nuova farm usa il profilo server predefinito del progetto, ha <b>[manager_push_token]</b> attivo e ha un certificato autofirmato con un nome fittizio, contenuto nelle sue chiavi finché non <a href=\"/vpnhood-manager/docs/certificates/#domain\">usi il tuo dominio</a>.",
   "create_empty": "Non può distribuire chiavi finché non ha un server: MANAGER crea le chiavi dagli indirizzi dei suoi server. Finché uno di essi non è installato, la pagina della farm mostra un messaggio in rosso sotto il nome.",
   "servers_title": "I server della farm",

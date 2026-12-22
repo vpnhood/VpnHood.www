@@ -11,7 +11,7 @@
   "why_title": "Wann Sie eine Farm hinzufügen",
   "why_desc": "Ein Schlüssel funktioniert nur auf den Servern seiner Farm. Fügen Sie eine Farm für Server hinzu, deren Nutzer Ihre anderen Server nicht erreichen sollen, oder für Server, die eine eigene Domain oder eigene Einstellungen brauchen: Die Schlüssel einer Farm enthalten ein Zertifikat, und ihre Server teilen sich ein <a href=\"/vpnhood-manager/docs/server-profiles/\">Serverprofil</a>.",
   "create_title": "Farm erstellen",
-  "create_how": "Öffnen Sie <b>[manager_server_farms]</b>, wählen Sie <b>[manager_add]</b>, geben Sie der Farm einen Namen und wählen Sie <b>[manager_ok]</b>. MANAGER öffnet die Seite der neuen Farm.",
+  "create_how": "Öffnen Sie <b>[manager_server_farms]</b>, wählen Sie <b>[manager_add]</b>, geben Sie der Farm einen Namen und wählen Sie <b>[manager_add]</b>. MANAGER öffnet die Seite der neuen Farm.",
   "create_starts": "Eine neue Farm nutzt das Standardprofil des Projekts, hat <b>[manager_push_token]</b> aktiviert und ein selbstsigniertes Zertifikat mit generiertem Namen, das ihre Schlüssel enthalten, bis Sie <a href=\"/vpnhood-manager/docs/certificates/#domain\">eine eigene Domain verwenden</a>.",
   "create_empty": "Sie kann erst Schlüssel ausgeben, wenn sie einen Server hat: MANAGER erstellt die Schlüssel aus den Adressen ihrer Server. Bis einer davon installiert ist, zeigt die Seite der Farm unter ihrem Namen eine rote Meldung.",
   "servers_title": "Die Server der Farm",

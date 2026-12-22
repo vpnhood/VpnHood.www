@@ -16,7 +16,7 @@
   "add_how": "Under <b>[manager_team]</b>, select <b>[manager_add_member]</b>, enter the email address the person signs in to MANAGER with, pick their role and select <b>[manager_add]</b>. If they are already on the team, MANAGER says so and keeps their role.",
   "add_tell": "MANAGER does not email them, so tell them yourself. The project is in their list once they sign in to MANAGER with that address, with Google or with an email and password. Until they open it, the team sees only their email address.",
   "change_title": "Change a role",
-  "change_how": "Select the person in the team, edit their <b>[manager_role]</b>, choose the new one and select <b>[manager_ok]</b>. A person has one role, so the new one replaces the old.",
+  "change_how": "Select the person in the team, edit their <b>[manager_role]</b>, choose the new one and select <b>[manager_save]</b>. A person has one role, so the new one replaces the old.",
   "remove_title": "Remove a person",
   "remove_how": "Select them in the team, select <b>[manager_remove]</b> and confirm. They lose access to the project, and keep their MANAGER account and their own projects.",
   "owner_title": "The owner",

@@ -16,7 +16,7 @@
   "add_how": "Wählen Sie unter <b>[manager_team]</b> die Option <b>[manager_add_member]</b>, geben Sie die E-Mail-Adresse ein, mit der sich die Person bei MANAGER anmeldet, legen Sie ihre Rolle fest und wählen Sie <b>[manager_add]</b>. Ist die Person schon im Team, weist MANAGER darauf hin und behält ihre Rolle bei.",
   "add_tell": "MANAGER schickt ihr keine E-Mail, geben Sie ihr also selbst Bescheid. Das Projekt steht in ihrer Liste, sobald sie sich mit dieser Adresse bei MANAGER anmeldet, mit Google oder mit E-Mail und Passwort. Bis sie es öffnet, sieht das Team nur ihre E-Mail-Adresse.",
   "change_title": "Rolle ändern",
-  "change_how": "Wählen Sie die Person im Team aus, bearbeiten Sie ihre <b>[manager_role]</b>, wählen Sie die neue Rolle und dann <b>[manager_ok]</b>. Eine Person hat nur eine Rolle, die neue ersetzt also die alte.",
+  "change_how": "Wählen Sie die Person im Team aus, bearbeiten Sie ihre <b>[manager_role]</b>, wählen Sie die neue Rolle und dann <b>[manager_save]</b>. Eine Person hat nur eine Rolle, die neue ersetzt also die alte.",
   "remove_title": "Person entfernen",
   "remove_how": "Wählen Sie die Person im Team aus, wählen Sie <b>[manager_remove]</b> und bestätigen Sie. Die Person verliert den Zugang zum Projekt und behält ihr MANAGER-Konto und ihre eigenen Projekte.",
   "owner_title": "Der Inhaber",

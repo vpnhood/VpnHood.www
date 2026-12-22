@@ -11,7 +11,7 @@
   "why_title": "Quand ajouter une ferme",
   "why_desc": "Une clé ne fonctionne que sur les serveurs de sa ferme. Ajoutez une ferme pour des serveurs dont les utilisateurs ne doivent pas atteindre vos autres serveurs, ou pour des serveurs qui ont besoin de leur propre domaine ou de leurs propres paramètres : les clés d'une ferme contiennent un seul certificat, et ses serveurs partagent un même <a href=\"/vpnhood-manager/docs/server-profiles/\">profil de serveur</a>.",
   "create_title": "Créer une ferme",
-  "create_how": "Ouvrez <b>[manager_server_farms]</b>, sélectionnez <b>[manager_add]</b>, donnez un nom à la ferme et sélectionnez <b>[manager_ok]</b>. MANAGER ouvre la page de la nouvelle ferme.",
+  "create_how": "Ouvrez <b>[manager_server_farms]</b>, sélectionnez <b>[manager_add]</b>, donnez un nom à la ferme et sélectionnez <b>[manager_add]</b>. MANAGER ouvre la page de la nouvelle ferme.",
   "create_starts": "Une nouvelle ferme utilise le profil de serveur par défaut du projet, a <b>[manager_push_token]</b> activé et dispose d'un certificat auto-signé avec un nom fictif, que ses clés contiennent jusqu'à ce que vous <a href=\"/vpnhood-manager/docs/certificates/#domain\">utilisiez votre propre domaine</a>.",
   "create_empty": "Elle ne peut pas distribuer de clés tant qu'elle n'a pas de serveur : MANAGER construit les clés à partir des adresses de ses serveurs. Tant qu'aucun d'eux n'est installé, la page de la ferme affiche un message en rouge sous son nom.",
   "servers_title": "Les serveurs de la ferme",

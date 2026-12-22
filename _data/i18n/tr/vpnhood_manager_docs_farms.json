@@ -11,7 +11,7 @@
   "why_title": "Ne zaman çiftlik eklenmeli?",
   "why_desc": "Bir anahtar yalnızca kendi çiftliğinin sunucularında çalışır. Kullanıcılarının diğer sunucularınıza erişmemesi gereken sunucular ya da kendi alan adına veya ayarlarına ihtiyaç duyan sunucular için çiftlik ekleyin: Bir çiftliğin anahtarları tek bir sertifika taşır ve sunucuları tek bir <a href=\"/vpnhood-manager/docs/server-profiles/\">sunucu profilini</a> paylaşır.",
   "create_title": "Çiftlik oluşturun",
-  "create_how": "<b>[manager_server_farms]</b> bölümünü açın, <b>[manager_add]</b> seçeneğini seçin, çiftliğe bir ad verin ve <b>[manager_ok]</b> seçeneğini seçin. MANAGER yeni çiftliğin sayfasını açar.",
+  "create_how": "<b>[manager_server_farms]</b> bölümünü açın, <b>[manager_add]</b> seçeneğini seçin, çiftliğe bir ad verin ve <b>[manager_add]</b> seçeneğini seçin. MANAGER yeni çiftliğin sayfasını açar.",
   "create_starts": "Yeni bir çiftlik projenin varsayılan sunucu profilini kullanır, <b>[manager_push_token]</b> açıktır ve rastgele adlı, kendinden imzalı bir sertifikaya sahiptir; siz <a href=\"/vpnhood-manager/docs/certificates/#domain\">kendi alan adınızı kullanana</a> kadar anahtarları bu sertifikayı taşır.",
   "create_empty": "Bir sunucusu olana kadar anahtar veremez: MANAGER anahtarları sunucularının adreslerinden oluşturur. Bunlardan biri kurulana kadar çiftliğin sayfasında adının altında kırmızı bir mesaj görünür.",
   "servers_title": "Çiftliğin sunucuları",

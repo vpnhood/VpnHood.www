@@ -40,6 +40,7 @@ LABEL_KEYS = {
     'manager_add': 'Resource.Add',  # the lists' Add buttons, not a CLOUD server's
     'manager_rent': 'Resource.Rent',  # a CLOUD server's, not the other Add buttons'
     'manager_location': 'Resource.RentLocation',  # the CLOUD servers' filter, not a server's own place
+    'manager_save': 'CommonResource.Save',  # a dialog's, the same words as the console's own
     'manager_role': 'CommonResource.Role',  # the team page's, which is the shared library's
     'manager_personalization': 'CommonResource.Personalization',  # the account menu's; its page's title reads the same
 }

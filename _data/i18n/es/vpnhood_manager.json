@@ -54,7 +54,7 @@
   "step_2_desc": "Cualquier servidor Linux o Windows que controles, en cualquier proveedor, o un router OpenWrt: pega el comando que te muestra MANAGER, o dale los datos de acceso SSH del servidor y lo instalará todo por sí solo. ¿Aún no tienes servidor? Añade un servidor VpnHood! CLOUD, alojado por nosotros y listo para usar.",
   "step_3_title": "Envía una clave a cada usuario",
   "step_3_desc": "Crea una clave de acceso para cada usuario. Instalan VpnHood! CLIENT, añaden la clave y se conectan.",
-  "steps_alt": "El asistente Añadir un servidor de VpnHood! MANAGER: lo instalamos por ti, ejecutar un comando en Linux, Windows o un router OpenWrt, o configurarlo a mano",
+  "steps_alt": "El asistente Añadir servidor de VpnHood! MANAGER: lo instalamos por ti, ejecutar un comando en Linux, Windows o un router OpenWrt, o configurarlo a mano",
   "steps_guide": "Leer la guía de configuración",
   "plans_label": "Planes",
   "plans_title": "Empieza gratis y crece cuando lo necesites",

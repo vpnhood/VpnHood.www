@@ -16,7 +16,7 @@
   "add_how": "在 <b>[manager_team]</b> 中选择 <b>[manager_add_member]</b>，输入此人登录 MANAGER 所用的电子邮件地址，选好角色，然后选择 <b>[manager_add]</b>。如果此人已在团队中，MANAGER 会给出提示并保留其角色。",
   "add_tell": "MANAGER 不会向此人发送电子邮件，请您亲自告知。此人使用该地址登录 MANAGER 后（通过 Google 或电子邮件和密码），项目就会出现在其列表中。在此人打开项目之前，团队只能看到其电子邮件地址。",
   "change_title": "更改角色",
-  "change_how": "在团队中选择此人，编辑其 <b>[manager_role]</b>，选择新角色，然后选择 <b>[manager_ok]</b>。每人只有一个角色，因此新角色会取代旧角色。",
+  "change_how": "在团队中选择此人，编辑其 <b>[manager_role]</b>，选择新角色，然后选择 <b>[manager_save]</b>。每人只有一个角色，因此新角色会取代旧角色。",
   "remove_title": "移除人员",
   "remove_how": "在团队中选择此人，选择 <b>[manager_remove]</b> 并确认。此人将失去对项目的访问权限，但会保留其 MANAGER 账户和自己的项目。",
   "owner_title": "所有者",

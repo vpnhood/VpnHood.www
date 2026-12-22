@@ -11,7 +11,7 @@
   "why_title": "Cuándo añadir una granja",
   "why_desc": "Una clave solo funciona en los servidores de su granja. Añade una granja para servidores cuyos usuarios no deban llegar a tus otros servidores, o para servidores que necesiten su propio dominio o sus propios ajustes: las claves de una granja llevan un solo certificado, y sus servidores comparten un <a href=\"/vpnhood-manager/docs/server-profiles/\">perfil de servidor</a>.",
   "create_title": "Crear una granja",
-  "create_how": "Abre <b>[manager_server_farms]</b>, selecciona <b>[manager_add]</b>, ponle un nombre a la granja y selecciona <b>[manager_ok]</b>. MANAGER abre la página de la nueva granja.",
+  "create_how": "Abre <b>[manager_server_farms]</b>, selecciona <b>[manager_add]</b>, ponle un nombre a la granja y selecciona <b>[manager_add]</b>. MANAGER abre la página de la nueva granja.",
   "create_starts": "Una granja nueva usa el perfil de servidor predeterminado del proyecto, tiene <b>[manager_push_token]</b> activado y tiene un certificado autofirmado con un nombre generado, que llevan sus claves hasta que <a href=\"/vpnhood-manager/docs/certificates/#domain\">uses tu propio dominio</a>.",
   "create_empty": "No puede dar claves hasta que tenga un servidor: MANAGER crea las claves a partir de las direcciones de sus servidores. Hasta que uno de ellos esté instalado, la página de la granja muestra un mensaje en rojo bajo su nombre.",
   "servers_title": "Los servidores de la granja",

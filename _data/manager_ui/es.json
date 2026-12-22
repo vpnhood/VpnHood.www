@@ -1,7 +1,6 @@
 {
   "manager_servers": "Servidores",
   "manager_add": "Añadir",
-  "manager_create": "Crear",
   "manager_install": "Instalar",
   "manager_reinstall": "Reinstalar",
   "manager_next": "Siguiente",
@@ -102,7 +101,6 @@
   "manager_include_ips": "Incluir IP por aplicación",
   "manager_exclude_ips": "Excluir IP por aplicación",
   "manager_tracking": "Seguimiento",
-  "manager_ok": "OK",
   "manager_priority": "Prioridad",
   "manager_priority_normal": "Normal",
   "manager_priority_low": "Baja",

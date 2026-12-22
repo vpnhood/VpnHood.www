@@ -16,7 +16,7 @@
   "add_how": "In <b>[manager_team]</b>, seleziona <b>[manager_add_member]</b>, inserisci l'indirizzo email con cui la persona accede a MANAGER, scegli il suo ruolo e seleziona <b>[manager_add]</b>. Se la persona è già nel team, MANAGER te lo segnala e mantiene il suo ruolo.",
   "add_tell": "MANAGER non le invia alcuna email, quindi avvisala tu. Il progetto compare nel suo elenco appena accede a MANAGER con quell'indirizzo, con Google o con email e password. Finché non lo apre, il team vede solo il suo indirizzo email.",
   "change_title": "Cambia un ruolo",
-  "change_how": "Seleziona la persona nel team, modifica il suo <b>[manager_role]</b>, scegli quello nuovo e seleziona <b>[manager_ok]</b>. Una persona ha un solo ruolo, quindi quello nuovo sostituisce il vecchio.",
+  "change_how": "Seleziona la persona nel team, modifica il suo <b>[manager_role]</b>, scegli quello nuovo e seleziona <b>[manager_save]</b>. Una persona ha un solo ruolo, quindi quello nuovo sostituisce il vecchio.",
   "remove_title": "Rimuovi una persona",
   "remove_how": "Seleziona la persona nel team, seleziona <b>[manager_remove]</b> e conferma. La persona perde l'accesso al progetto e conserva il suo account MANAGER e i suoi progetti.",
   "owner_title": "Il proprietario",

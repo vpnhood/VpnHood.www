@@ -1,7 +1,6 @@
 {
   "manager_servers": "الخوادم",
   "manager_add": "إضافة",
-  "manager_create": "إنشاء",
   "manager_install": "تثبيت",
   "manager_reinstall": "إعادة التثبيت",
   "manager_next": "التالي",
@@ -102,7 +101,6 @@
   "manager_include_ips": "إدراج عناوين IP عبر التطبيق",
   "manager_exclude_ips": "استثناء عناوين IP عبر التطبيق",
   "manager_tracking": "التتبع",
-  "manager_ok": "موافق",
   "manager_priority": "الأولوية",
   "manager_priority_normal": "عادية",
   "manager_priority_low": "منخفضة",

@@ -16,7 +16,7 @@
   "add_how": "Em <b>[manager_team]</b>, selecione <b>[manager_add_member]</b>, digite o endereço de e-mail com que a pessoa faz login no MANAGER, escolha a função dela e selecione <b>[manager_add]</b>. Se a pessoa já estiver na equipe, o MANAGER avisa você e mantém a função dela.",
   "add_tell": "O MANAGER não envia e-mail para ela, então avise-a você mesmo. O projeto aparece na lista dela assim que ela fizer login no MANAGER com esse endereço, com o Google ou com e-mail e senha. Até ela abri-lo, a equipe vê só o endereço de e-mail dela.",
   "change_title": "Alterar uma função",
-  "change_how": "Selecione a pessoa na equipe, edite a <b>[manager_role]</b> dela, escolha a nova e selecione <b>[manager_ok]</b>. Uma pessoa tem uma só função, então a nova substitui a antiga.",
+  "change_how": "Selecione a pessoa na equipe, edite a <b>[manager_role]</b> dela, escolha a nova e selecione <b>[manager_save]</b>. Uma pessoa tem uma só função, então a nova substitui a antiga.",
   "remove_title": "Remover uma pessoa",
   "remove_how": "Selecione a pessoa na equipe, selecione <b>[manager_remove]</b> e confirme. Ela perde o acesso ao projeto e mantém a conta no MANAGER e os próprios projetos.",
   "owner_title": "O proprietário",

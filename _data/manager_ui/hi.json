@@ -1,7 +1,6 @@
 {
   "manager_servers": "सर्वर",
   "manager_add": "जोड़ें",
-  "manager_create": "बनाएं",
   "manager_install": "इंस्टॉल करें",
   "manager_reinstall": "फिर से इंस्टॉल करें",
   "manager_next": "आगे",
@@ -102,7 +101,6 @@
   "manager_include_ips": "ऐप द्वारा IP शामिल करें",
   "manager_exclude_ips": "ऐप द्वारा IP बाहर रखें",
   "manager_tracking": "ट्रैकिंग",
-  "manager_ok": "ठीक है",
   "manager_priority": "प्राथमिकता",
   "manager_priority_normal": "सामान्य",
   "manager_priority_low": "कम",

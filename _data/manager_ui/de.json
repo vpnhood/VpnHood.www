@@ -1,7 +1,6 @@
 {
   "manager_servers": "Server",
   "manager_add": "Hinzufügen",
-  "manager_create": "Erstellen",
   "manager_install": "Installieren",
   "manager_reinstall": "Neu installieren",
   "manager_next": "Weiter",
@@ -102,7 +101,6 @@
   "manager_include_ips": "IPs über App einschließen",
   "manager_exclude_ips": "IPs über App ausschließen",
   "manager_tracking": "Erfassung",
-  "manager_ok": "OK",
   "manager_priority": "Priorität",
   "manager_priority_normal": "Normal",
   "manager_priority_low": "Niedrig",

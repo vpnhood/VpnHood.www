@@ -1,7 +1,6 @@
 {
   "manager_servers": "Серверы",
   "manager_add": "Добавить",
-  "manager_create": "Создать",
   "manager_install": "Установить",
   "manager_reinstall": "Переустановить",
   "manager_next": "Далее",
@@ -102,7 +101,6 @@
   "manager_include_ips": "Включить IP через приложение",
   "manager_exclude_ips": "Исключить IP через приложение",
   "manager_tracking": "Отслеживание",
-  "manager_ok": "ОК",
   "manager_priority": "Приоритет",
   "manager_priority_normal": "Обычный",
   "manager_priority_low": "Низкий",

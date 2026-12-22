@@ -11,7 +11,7 @@
   "why_title": "何时添加集群",
   "why_desc": "密钥只能在其所属集群的服务器上使用。如果某些服务器的用户不应访问您的其他服务器，或某些服务器需要自己的域名或设置，请为它们添加集群：一个集群的密钥只包含一个证书，其服务器共用一个<a href=\"/vpnhood-manager/docs/server-profiles/\">服务器配置方案</a>。",
   "create_title": "创建集群",
-  "create_how": "打开 <b>[manager_server_farms]</b>，选择 <b>[manager_add]</b>，为集群命名，然后选择 <b>[manager_ok]</b>。MANAGER 会打开新集群的页面。",
+  "create_how": "打开 <b>[manager_server_farms]</b>，选择 <b>[manager_add]</b>，为集群命名，然后选择 <b>[manager_add]</b>。MANAGER 会打开新集群的页面。",
   "create_starts": "新集群使用项目的默认服务器配置方案，开启了 <b>[manager_push_token]</b>，并带有一个随机名称的自签名证书，其密钥会一直包含该证书，直到您<a href=\"/vpnhood-manager/docs/certificates/#domain\">使用自定义域名</a>。",
   "create_empty": "集群在有服务器之前无法签发密钥：MANAGER 会根据其服务器的地址生成密钥。在其中一台服务器安装完成之前，集群页面会在其名称下方显示一条红色消息。",
   "servers_title": "集群的服务器",
