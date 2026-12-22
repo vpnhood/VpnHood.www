@@ -43,6 +43,7 @@ LABEL_KEYS = {
     'manager_save': 'CommonResource.Save',  # a dialog's, the same words as the console's own
     'manager_role': 'CommonResource.Role',  # the team page's, which is the shared library's
     'manager_personalization': 'CommonResource.Personalization',  # the account menu's; its page's title reads the same
+    'manager_language': 'CommonResource.Language',  # the account menu's
 }
 
 
