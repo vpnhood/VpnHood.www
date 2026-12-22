@@ -1,6 +1,6 @@
 # VpnHood! CLOUD - Terms of Use
 
-*Effective: 2026-12-19.*
+*Effective: 2026-12-21.*
 
 ## Summary
 
@@ -8,8 +8,9 @@ VpnHood! CLOUD servers are VPN servers that we host for a project in VpnHood! MA
 servers alone. They add to the [VpnHood! MANAGER Terms of Use](https://www.vpnhood.com/legal/vpnhood-manager/terms-of-use/), which
 you accepted already, and where the two differ about a CLOUD server, these apply. You accept them when you add a CLOUD server. In
 short: we host and operate the server, and you manage it in VpnHood! MANAGER and run your VPN service with it; some of its settings
-are ours; you pay each month, and a server that isn't paid stops at once; a server may move or change its address; and you are
-responsible for what is done over it.
+are ours; you pay each month, and a server that isn't paid stops at once; traffic is counted with what the network adds to carry
+it, and a server that uses up its monthly traffic may stop until the next month; a server may move or change its address; and you
+are responsible for what is done over it.
 
 ## What You Get
 
@@ -23,14 +24,18 @@ responsible for what is done over it.
   "Locked settings", before you add a server and on its page. You cannot change them, and you agree not to work around them. A
   block does not catch everything, so you stay responsible for what passes.
 - **Networks.** Our servers come from several hosting providers. We show each provider's network by a name we give it, not by the
-  provider's own. A network is shared with the provider's other customers, and the speed and traffic we show for it are what the
-  provider claims: we have no control over them. The network speed is the most a server can reach, not a promise. A server that
-  uses more traffic than we show, or so much that its hosting company limits it, may be slowed down or stopped until its next
-  month, and an attack on it can make it unreachable until the attack ends. Neither is a reason for a refund.
-- **Traffic.** A server's machine sends and receives a little more than the VPN traffic VpnHood! MANAGER counts: the machine's own
-  traffic, such as its updates and our checks, and what its network adds to every packet. So a monthly traffic limit runs out a
-  little sooner than the VPN usage VpnHood! MANAGER reports for the server. Where the network reports a server's traffic, the
-  VpnHood! CLOUD page shows the network's count.
+  provider's own. A network is shared with the provider's other customers, and the speed we show for it is what the provider
+  claims: we have no control over it. The network speed is the most a server can reach, not a promise. A server that uses so much
+  that its hosting company limits it may be slowed down or stopped until its next month, and an attack on it can make it
+  unreachable until the attack ends. Neither is a reason for a refund.
+- **Traffic.** We count what a server's users download plus what they upload, each once, together with what the network adds to
+  carry it: the encryption, the packet headers and the server's own small traffic. Hosting companies and mobile carriers count
+  these too. The server measures them on its own network, where they are usually 4 to 13% of what its users transfer. The reports of
+  VpnHood! MANAGER show this count, and the monthly traffic we show for a CLOUD server is counted the same way, from the first day
+  of each calendar month in UTC. Traffic from an attack on the server may count too. When a server's traffic for the month reaches
+  the monthly traffic we show for it, or its hosting company slows it down or stops it for its traffic, we may stop the server and
+  end its connections until the first day of the next month. Traffic not used in a month does not carry over, and a stop for traffic
+  does not add to the server's paid time and is not a reason for a refund.
 - **Its IP address is never yours.** You cannot keep it or take it with you, and once the server is deleted it may go to someone
   else.
 
@@ -41,9 +46,9 @@ responsible for what is done over it.
 - **After it,** one invoice a month covers all the project's CLOUD servers. We email it to the project's owners 7 days before it
   has to be paid. The first time, a server's line is an adjustment: it covers the days from the end of its first month to the 1st
   of the next month, so it is not the monthly price. An adjustment of $4 or less goes on the next month's invoice.
-- **Automatic payment.** If you pay with automatic renewal on, you agree that we charge your saved payment method for these servers
-  each month, 3 days before their paid time ends, until you cancel them or turn it off. The invoice's email tells you the amount
-  and the day first.
+- **Automatic payment.** If you choose Recurring Payment on the payment page, you agree that we charge the payment method you pay
+  with for these servers each month, 3 days before their paid time ends, until you cancel them or turn it off. The invoice's email
+  tells you the amount and the day first. If you choose One-Time Payment, each month's invoice is yours to pay.
 - **Not paid, a server stops at once** when its paid time ends, and nobody can connect to it. If you pay within 7 days, it starts
   again, and the new month counts from when the old one ended. After 7 days we delete it, and you owe nothing for it. We email the
   owners before it stops, when it stops, and before we delete it.

@@ -353,6 +353,7 @@ manager_key_profile: "Key Profile"
 manager_expiration_date: "Expiration Date"
 manager_max_cycle_traffic: "Max Cycle Traffic"
 manager_max_total_traffic: "Max Total Traffic"
+manager_max_month_traffic: "Max Monthly Traffic"
 manager_lifetime: "Lifetime"
 manager_count: "Count"
 # and its messages, quoted mid-sentence, so without their final stop

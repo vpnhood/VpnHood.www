@@ -161,6 +161,7 @@
   "manager_expiration_date": "تاریخ انقضا",
   "manager_max_cycle_traffic": "حداکثر ترافیک دوره",
   "manager_max_total_traffic": "حداکثر ترافیک کل",
+  "manager_max_month_traffic": "حداکثر ترافیک ماهانه",
   "manager_lifetime": "مدت اعتبار",
   "manager_count": "تعداد",
   "manager_try_again": "تلاش مجدد"

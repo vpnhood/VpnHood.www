@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>: Er hat MANAGER noch nicht erreicht.",
   "st_configuring": "<b>[manager_configuring]</b>: Er übernimmt neue Einstellungen, was ein bis zwei Minuten dauert.",
   "st_working": "<b>[manager_idle]</b> oder <b>[manager_active]</b>: Er funktioniert und ist <b>[manager_active]</b>, solange Geräte verbunden sind.",
-  "st_disabled": "<b>[manager_disabled]</b>: Sein Schalter <b>[manager_enabled]</b> ist ausgeschaltet.",
+  "st_disabled": "<b>[manager_disabled]</b>: Sein Schalter <b>[manager_enabled]</b> ist ausgeschaltet, oder er hat seinen monatlichen Datenverkehr aufgebraucht, was seine Seite dann sagt.",
   "st_lost": "<b>[manager_lost]</b>: Er meldet sich nicht mehr bei MANAGER.",
   "st_error": "<b>[manager_error]</b>: Er konnte seine Einstellungen nicht anwenden.",
   "status_new": "Neue Verbindungen erhält nur ein Server, der <b>[manager_idle]</b>, <b>[manager_active]</b> oder <b>[manager_configuring]</b> ist.",

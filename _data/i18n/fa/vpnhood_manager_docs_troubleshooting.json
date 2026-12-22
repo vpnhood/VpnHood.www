@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>: سرور هنوز به MANAGER وصل نشده است.",
   "st_configuring": "<b>[manager_configuring]</b>: سرور در حال اعمال تنظیمات جدید است؛ این کار یکی دو دقیقه طول می‌کشد.",
   "st_working": "<b>[manager_idle]</b> یا <b>[manager_active]</b>: سرور کار می‌کند و وقتی دستگاه‌هایی به آن وصل باشند، <b>[manager_active]</b> است.",
-  "st_disabled": "<b>[manager_disabled]</b>: گزینه <b>[manager_enabled]</b> آن خاموش است.",
+  "st_disabled": "<b>[manager_disabled]</b>: گزینه <b>[manager_enabled]</b> آن خاموش است، یا ترافیک ماهانه‌اش تمام شده که در این صورت صفحه‌اش همین را می‌گوید.",
   "st_lost": "<b>[manager_lost]</b>: سرور دیگر به MANAGER گزارش نمی‌دهد.",
   "st_error": "<b>[manager_error]</b>: سرور نتوانسته است تنظیماتش را به کار بگیرد.",
   "status_new": "اتصال‌های جدید فقط به سروری هدایت می‌شوند که در وضعیت <b>[manager_idle]</b> یا <b>[manager_active]</b> یا <b>[manager_configuring]</b> باشد.",

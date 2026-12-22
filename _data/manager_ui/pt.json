@@ -161,6 +161,7 @@
   "manager_expiration_date": "Data de expiração",
   "manager_max_cycle_traffic": "Tráfego máximo por ciclo",
   "manager_max_total_traffic": "Tráfego total máximo",
+  "manager_max_month_traffic": "Tráfego mensal máximo",
   "manager_lifetime": "Validade",
   "manager_count": "Quantidade",
   "manager_try_again": "Tentar novamente"

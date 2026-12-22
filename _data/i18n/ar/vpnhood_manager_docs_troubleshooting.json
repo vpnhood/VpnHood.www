@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>: لم يتصل الخادم بـ MANAGER بعد.",
   "st_configuring": "<b>[manager_configuring]</b>: يتلقى الخادم إعدادات جديدة، وهو ما يستغرق دقيقة أو دقيقتين.",
   "st_working": "<b>[manager_idle]</b> أو <b>[manager_active]</b>: يعمل الخادم، ويكون <b>[manager_active]</b> ما دامت هناك أجهزة متصلة به.",
-  "st_disabled": "<b>[manager_disabled]</b>: خيار <b>[manager_enabled]</b> الخاص به غير مفعّل.",
+  "st_disabled": "<b>[manager_disabled]</b>: خيار <b>[manager_enabled]</b> الخاص به غير مفعّل، أو أنه استهلك حركة مروره الشهرية، وعندها تذكر صفحته ذلك.",
   "st_lost": "<b>[manager_lost]</b>: توقف الخادم عن إرسال التقارير إلى MANAGER.",
   "st_error": "<b>[manager_error]</b>: تعذّر على الخادم استخدام إعداداته.",
   "status_new": "لا تُوجَّه الاتصالات الجديدة إلا إلى خادم حالته <b>[manager_idle]</b> أو <b>[manager_active]</b> أو <b>[manager_configuring]</b>.",

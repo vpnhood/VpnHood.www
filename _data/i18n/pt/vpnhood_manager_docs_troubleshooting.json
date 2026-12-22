@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>: ainda não se ligou ao MANAGER.",
   "st_configuring": "<b>[manager_configuring]</b>: está a receber novas definições, o que demora um ou dois minutos.",
   "st_working": "<b>[manager_idle]</b> ou <b>[manager_active]</b>: funciona, e está <b>[manager_active]</b> enquanto houver dispositivos ligados.",
-  "st_disabled": "<b>[manager_disabled]</b>: a opção <b>[manager_enabled]</b> está desativada.",
+  "st_disabled": "<b>[manager_disabled]</b>: a opção <b>[manager_enabled]</b> está desativada, ou o servidor esgotou o tráfego mensal, o que a página dele indica nesse caso.",
   "st_lost": "<b>[manager_lost]</b>: deixou de enviar relatórios ao MANAGER.",
   "st_error": "<b>[manager_error]</b>: não conseguiu usar as suas definições.",
   "status_new": "As novas ligações só vão para um servidor que esteja <b>[manager_idle]</b>, <b>[manager_active]</b> ou <b>[manager_configuring]</b>.",

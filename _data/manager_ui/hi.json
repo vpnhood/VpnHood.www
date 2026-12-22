@@ -161,6 +161,7 @@
   "manager_expiration_date": "समाप्ति तिथि",
   "manager_max_cycle_traffic": "अधिकतम साइकिल ट्रैफ़िक",
   "manager_max_total_traffic": "अधिकतम कुल ट्रैफ़िक",
+  "manager_max_month_traffic": "अधिकतम मासिक ट्रैफ़िक",
   "manager_lifetime": "वैधता अवधि",
   "manager_count": "संख्या",
   "manager_try_again": "फिर से कोशिश करें"

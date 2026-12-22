@@ -161,6 +161,7 @@
   "manager_expiration_date": "تاريخ الانتهاء",
   "manager_max_cycle_traffic": "الحد الأقصى لحركة المرور في الدورة",
   "manager_max_total_traffic": "الحد الأقصى لإجمالي حركة المرور",
+  "manager_max_month_traffic": "الحد الأقصى لحركة المرور الشهرية",
   "manager_lifetime": "مدة الصلاحية",
   "manager_count": "العدد",
   "manager_try_again": "إعادة المحاولة"

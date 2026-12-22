@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>：服务器尚未连接到 MANAGER。",
   "st_configuring": "<b>[manager_configuring]</b>：服务器正在应用新设置，这需要一两分钟。",
   "st_working": "<b>[manager_idle]</b> 或 <b>[manager_active]</b>：服务器运行正常，有设备连接时显示为 <b>[manager_active]</b>。",
-  "st_disabled": "<b>[manager_disabled]</b>：服务器的 <b>[manager_enabled]</b> 开关已关闭。",
+  "st_disabled": "<b>[manager_disabled]</b>：服务器的 <b>[manager_enabled]</b> 开关已关闭，或者它已用完每月流量，此时其页面会说明。",
   "st_lost": "<b>[manager_lost]</b>：服务器已停止向 MANAGER 上报。",
   "st_error": "<b>[manager_error]</b>：服务器无法应用其设置。",
   "status_new": "新连接只会分配给状态为 <b>[manager_idle]</b>、<b>[manager_active]</b> 或 <b>[manager_configuring]</b> 的服务器。",

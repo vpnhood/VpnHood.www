@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>: यह अभी तक MANAGER तक नहीं पहुंचा है।",
   "st_configuring": "<b>[manager_configuring]</b>: यह नई सेटिंग्स लागू कर रहा है, जिसमें एक-दो मिनट लगते हैं।",
   "st_working": "<b>[manager_idle]</b> या <b>[manager_active]</b>: यह काम कर रहा है, और जब तक डिवाइस कनेक्ट रहते हैं, तब तक <b>[manager_active]</b> रहता है।",
-  "st_disabled": "<b>[manager_disabled]</b>: इसका <b>[manager_enabled]</b> स्विच बंद है।",
+  "st_disabled": "<b>[manager_disabled]</b>: इसका <b>[manager_enabled]</b> स्विच बंद है, या इसका मासिक ट्रैफ़िक खत्म हो गया है, जो तब इसका पेज बताता है।",
   "st_lost": "<b>[manager_lost]</b>: इसने MANAGER को रिपोर्ट करना बंद कर दिया है।",
   "st_error": "<b>[manager_error]</b>: यह अपनी सेटिंग्स लागू नहीं कर पाया।",
   "status_new": "नए कनेक्शन सिर्फ़ उसी सर्वर पर जाते हैं जो <b>[manager_idle]</b>, <b>[manager_active]</b> या <b>[manager_configuring]</b> हो।",

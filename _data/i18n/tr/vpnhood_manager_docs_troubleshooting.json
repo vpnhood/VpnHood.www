@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>: Sunucu henüz MANAGER'a ulaşmadı.",
   "st_configuring": "<b>[manager_configuring]</b>: Sunucu yeni ayarlarını uyguluyor; bu bir iki dakika sürer.",
   "st_working": "<b>[manager_idle]</b> veya <b>[manager_active]</b>: Sunucu çalışıyor; cihazlar bağlıyken durumu <b>[manager_active]</b> olur.",
-  "st_disabled": "<b>[manager_disabled]</b>: Sunucunun <b>[manager_enabled]</b> düğmesi kapalı.",
+  "st_disabled": "<b>[manager_disabled]</b>: Sunucunun <b>[manager_enabled]</b> düğmesi kapalı ya da aylık trafiği tükenmiş; bu durumda sayfası bunu söyler.",
   "st_lost": "<b>[manager_lost]</b>: Sunucu MANAGER'a rapor göndermeyi bıraktı.",
   "st_error": "<b>[manager_error]</b>: Sunucu ayarlarını uygulayamadı.",
   "status_new": "Yeni bağlantılar yalnızca durumu <b>[manager_idle]</b>, <b>[manager_active]</b> veya <b>[manager_configuring]</b> olan bir sunucuya gider.",

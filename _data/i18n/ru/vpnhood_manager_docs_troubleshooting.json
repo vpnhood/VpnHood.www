@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b>: сервер еще не подключился к MANAGER.",
   "st_configuring": "<b>[manager_configuring]</b>: сервер принимает новые настройки — это занимает минуту-другую.",
   "st_working": "<b>[manager_idle]</b> или <b>[manager_active]</b>: сервер работает, а пока к нему подключены устройства, его статус — <b>[manager_active]</b>.",
-  "st_disabled": "<b>[manager_disabled]</b>: у сервера выключен переключатель <b>[manager_enabled]</b>.",
+  "st_disabled": "<b>[manager_disabled]</b>: у сервера выключен переключатель <b>[manager_enabled]</b> или израсходован месячный трафик, о чём тогда говорит его страница.",
   "st_lost": "<b>[manager_lost]</b>: сервер перестал отправлять отчеты в MANAGER.",
   "st_error": "<b>[manager_error]</b>: сервер не смог применить свои настройки.",
   "status_new": "Новые подключения получает только сервер со статусом <b>[manager_idle]</b>, <b>[manager_active]</b> или <b>[manager_configuring]</b>.",

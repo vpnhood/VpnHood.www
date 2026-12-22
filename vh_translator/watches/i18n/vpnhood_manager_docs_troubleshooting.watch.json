@@ -11,7 +11,7 @@
     "st_not_installed": "<b>[manager_not_installed]</b>: it has not reached MANAGER yet.",
     "st_configuring": "<b>[manager_configuring]</b>: it is taking new settings, which takes a minute or two.",
     "st_working": "<b>[manager_idle]</b> or <b>[manager_active]</b>: it works, and is <b>[manager_active]</b> while devices are connected.",
-    "st_disabled": "<b>[manager_disabled]</b>: its <b>[manager_enabled]</b> switch is off.",
+    "st_disabled": "<b>[manager_disabled]</b>: its <b>[manager_enabled]</b> switch is off, or it has used up its monthly traffic, which its page then says.",
     "st_lost": "<b>[manager_lost]</b>: it has stopped reporting to MANAGER.",
     "st_error": "<b>[manager_error]</b>: it could not use its settings.",
     "status_new": "New connections go only to a server that is <b>[manager_idle]</b>, <b>[manager_active]</b> or <b>[manager_configuring]</b>.",

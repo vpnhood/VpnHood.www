@@ -9,7 +9,7 @@
   "st_not_installed": "<b>[manager_not_installed]</b> : il n'a pas encore joint MANAGER.",
   "st_configuring": "<b>[manager_configuring]</b> : il applique de nouveaux paramètres, ce qui prend une minute ou deux.",
   "st_working": "<b>[manager_idle]</b> ou <b>[manager_active]</b> : il fonctionne, et il est <b>[manager_active]</b> tant que des appareils sont connectés.",
-  "st_disabled": "<b>[manager_disabled]</b> : son interrupteur <b>[manager_enabled]</b> est désactivé.",
+  "st_disabled": "<b>[manager_disabled]</b> : son interrupteur <b>[manager_enabled]</b> est désactivé, ou il a épuisé son trafic mensuel, ce que sa page indique alors.",
   "st_lost": "<b>[manager_lost]</b> : il n'envoie plus de rapports à MANAGER.",
   "st_error": "<b>[manager_error]</b> : il n'a pas pu appliquer ses paramètres.",
   "status_new": "Seul un serveur <b>[manager_idle]</b>, <b>[manager_active]</b> ou <b>[manager_configuring]</b> reçoit de nouvelles connexions.",
