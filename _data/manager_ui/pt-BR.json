@@ -162,6 +162,7 @@
   "manager_max_cycle_traffic": "Tráfego máx. por ciclo",
   "manager_max_total_traffic": "Tráfego máx. total",
   "manager_max_month_traffic": "Tráfego mensal máx.",
+  "manager_traffic_reset_day": "Dia de reinício do tráfego",
   "manager_lifetime": "Validade",
   "manager_count": "Quantidade",
   "manager_try_again": "Tentar novamente"

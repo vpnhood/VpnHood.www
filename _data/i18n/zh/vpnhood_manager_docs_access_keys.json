@@ -20,7 +20,7 @@
   "stop_message": "当其用户尝试连接时，应用会提示其访问已被锁定。如需改为显示您自己的文字，请在密钥的 <b>[manager_description]</b> 开头写上 <code>#message</code>，后接文字内容，例如 <code>#message Your plan has ended. Renew it at example.com.</code>",
   "traffic_title": "流量限制",
   "traffic_desc": "如果密钥所属配置方案的 <b>[manager_availability]</b> 为 <b>[manager_private]</b>，该密钥还有两项设置，单位均为兆字节（MB）：<b>[manager_max_cycle_traffic]</b>，即其每月流量，从每月 1 日（UTC）起重新计算；以及 <b>[manager_max_total_traffic]</b>，即其整个使用期内的总流量。留空则采用配置方案的值，0 表示不限制。达到某项限制的密钥将停止连接，直到您调高该限制；若是每月限制，则到下个月为止。流量是指密钥的用户下载的加上上传的，并为传输所需的加密和数据包头固定加计 12%。",
-  "traffic_server": "您自己的服务器也可以有上限。在它的页面上，将 <b>[manager_max_month_traffic]</b> 设为主机服务商每月给它的流量，单位为千兆字节（GB）。用完后，服务器会停止到下个月 1 日（UTC），其用户转到集群的其他服务器。VpnHood! CLOUD 服务器的每月流量就是购买时的流量。",
+  "traffic_server": "您自己的服务器也可以有上限。在它的页面上，将 <b>[manager_max_month_traffic]</b> 设为主机服务商每月给它的流量，单位为千兆字节（GB）。用完后，服务器会停止到它的下一个月开始，其用户转到集群的其他服务器。每月从 1 日（UTC）开始。如果主机服务商从别的日子开始，例如您购买服务器的日期，请将 <b>[manager_traffic_reset_day]</b> 设为那一天。VpnHood! CLOUD 服务器的每月流量就是购买时的流量。",
   "next_title": "后续步骤",
   "next_client": "让您的用户安装 VpnHood! CLIENT 并添加其密钥"
 }

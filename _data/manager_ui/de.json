@@ -162,6 +162,7 @@
   "manager_max_cycle_traffic": "Max. Datenverkehr pro Zyklus",
   "manager_max_total_traffic": "Max. Datenverkehr gesamt",
   "manager_max_month_traffic": "Max. monatlicher Datenverkehr",
+  "manager_traffic_reset_day": "Tag der Datenverkehr-Rücksetzung",
   "manager_lifetime": "Laufzeit",
   "manager_count": "Anzahl",
   "manager_try_again": "Erneut versuchen"

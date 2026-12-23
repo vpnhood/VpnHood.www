@@ -162,6 +162,7 @@
   "manager_max_cycle_traffic": "الحد الأقصى لحركة المرور في الدورة",
   "manager_max_total_traffic": "الحد الأقصى لإجمالي حركة المرور",
   "manager_max_month_traffic": "الحد الأقصى لحركة المرور الشهرية",
+  "manager_traffic_reset_day": "يوم تجديد حركة المرور",
   "manager_lifetime": "مدة الصلاحية",
   "manager_count": "العدد",
   "manager_try_again": "إعادة المحاولة"

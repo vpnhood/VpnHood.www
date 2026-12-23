@@ -162,6 +162,7 @@
   "manager_max_cycle_traffic": "Макс. трафик за цикл",
   "manager_max_total_traffic": "Макс. общий трафик",
   "manager_max_month_traffic": "Макс. трафик в месяц",
+  "manager_traffic_reset_day": "День сброса трафика",
   "manager_lifetime": "Срок действия",
   "manager_count": "Количество",
   "manager_try_again": "Повторить попытку"

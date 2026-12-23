@@ -162,6 +162,7 @@
   "manager_max_cycle_traffic": "En Fazla Dönem Trafiği",
   "manager_max_total_traffic": "En Fazla Toplam Trafik",
   "manager_max_month_traffic": "En Fazla Aylık Trafik",
+  "manager_traffic_reset_day": "Trafik Sıfırlama Günü",
   "manager_lifetime": "Geçerlilik Süresi",
   "manager_count": "Adet",
   "manager_try_again": "Tekrar dene"
