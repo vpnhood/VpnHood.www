@@ -1833,11 +1833,11 @@ def farm_token_new() -> None:
 # ===========================================================================
 POLICIES = ("vpnhood_manager_docs_policies", "vh_policies_en")
 
-# the app's page of choices: each row's label, its line under it, and its chalk
-POLICY_ROWS = (("diagram_free", "diagram_free_sub", CHALK), ("diagram_free_ad", "diagram_free_ad_sub", CHALK),
-               None,
-               ("diagram_watch", "diagram_watch_sub", VIOLET), ("diagram_try", "diagram_try_sub", VIOLET),
-               ("diagram_go", "diagram_go_sub", MINT))
+# the app's page of choices, as PromoteView draws it: each side's title and its chalk, then its rows, what a row gives over
+# what it takes
+POLICY_SIDES = (("diagram_free", VIOLET, (("diagram_free_time", None), ("diagram_free_ad_time", "diagram_watch"))),
+                ("diagram_premium", MINT, (("diagram_watch_time", "diagram_watch"), ("diagram_try_time", "diagram_try"),
+                                           ("diagram_go_time", "diagram_go"))))
 
 
 def policy_inputs(T, x, ys, size, sub):
@@ -1851,20 +1851,24 @@ def policy_inputs(T, x, ys, size, sub):
 
 
 def policy_page(T, x, y, w, h, row_w):
-    """The app's page of choices for a location that is free with premium: two free rows, then three premium ones."""
+    """The app's page of choices for a location that is free with premium: the free side's rows, "or", then premium's."""
     cx = x + w / 2
     parts = [box(x, y, w, h, CHALK, 3.2), line(cx - 12, y + 14, cx + 12, y + 14), line(cx - 18, y + h - 14, cx + 18, y + h - 14),
-             txt(cx, y + 48, T("diagram_screen_1"), 15, CHALK_DIM), txt(cx, y + 72, T("diagram_screen_2"), 19, CHALK)]
-    ry = y + 92
-    for row in POLICY_ROWS:
-        if row is None:
-            parts.append(txt(cx, ry + 18, T("diagram_or"), 15, CHALK_DIM))
-            ry += 30
-            continue
-        label, sub, chalk = row
-        parts += [box(cx - row_w / 2, ry, row_w, 48, chalk, 2.6), txt(cx, ry + 21, T(label), 17, chalk),
-                  txt(cx, ry + 40, T(sub), 13, CHALK_DIM)]
-        ry += 58
+             txt(cx, y + 44, T("diagram_screen"), 18, CHALK)]
+    ry = y + 58
+    for n, (title, chalk, rows) in enumerate(POLICY_SIDES):
+        if n:
+            parts.append(txt(cx, ry + 14, T("diagram_or"), 15, CHALK_DIM))
+            ry += 24
+        parts.append(txt(cx, ry + 19, T(title), 17, chalk))
+        ry += 29
+        for gives, takes in rows:
+            parts.append(box(cx - row_w / 2, ry, row_w, 46, chalk, 2.6))
+            if takes:
+                parts += [txt(cx, ry + 20, T(gives), 16), txt(cx, ry + 38, T(takes), 13, CHALK_DIM)]
+            else:
+                parts.append(txt(cx, ry + 29, T(gives), 16))
+            ry += 54
     return parts
 
 
