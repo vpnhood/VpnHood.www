@@ -6,7 +6,7 @@
   "q_why_vpnhood": "为什么选择 VpnHood？",
   "a_why_vpnhood": "VpnHood 由 VpnHood 团队自主研发的 <b>VpnHood! ENGINE</b> 驱动。它结合了开源的客户端与服务端代码、灵活的分流功能以及伪装模式，后者旨在让 VPN 流量融入普通的加密网页浏览。VpnHood! CONNECT 在 Android 上提供无限免费流量，无需注册账号。",
   "q_is_vpnhood_free": "VpnHood 是一款免费 VPN 吗？",
-  "a_is_vpnhood_free": "是的，VpnHood 提供完全免费的 VPN 服务，无任何时长、流量或速度限制。当然，您也可以升级高级版解锁更多功能。高级版套餐支持更多国家的服务器节点、更快的连接速度以及更多专属高级功能。如需了解详情，请访问<a href=\"/free-vpn/go-premium/\" class=\"text-decoration-underline\">套餐详情</a>页面。",
+  "a_is_vpnhood_free": "是的。免费版不限流量，也不限速。它由广告赞助支持，因此并非在所有国家和地区都可用，每次免费连接可使用一段固定时长，到时后您可以重新连接。免费服务器由许多人共用，因此速度不如高级版服务器。高级版提供更多国家的服务器，服务器更快、更空闲，无广告，不限时长。详情请访问<a href=\"/free-vpn/go-premium/\" class=\"text-decoration-underline\">套餐详情</a>页面。",
   "q_connect_vs_client": "VpnHood! CONNECT 与 VpnHood! CLIENT 有何区别？",
   "a_connect_vs_client": "VpnHood! CONNECT 是一款开箱即用、自带服务器的免费 VPN。而 VpnHood! CLIENT 虽然同样免费，但本身不附带直连服务器；它需要配合您自己或受信任者搭建的 VpnHood! 服务器，并通过其提供的访问密钥（也称服务器密钥）连接使用。",
   "q_supported_platforms": "VpnHood 支持哪些平台？",
