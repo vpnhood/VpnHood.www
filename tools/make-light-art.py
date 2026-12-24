@@ -187,6 +187,9 @@ SVGS = {
     "guides/why-we-block-torrents-lookup.svg": GUIDE_ART,
     "guides/why-we-block-torrents-swarm.svg": GUIDE_ART,
 }
+# The drawings of BUILDER's docs (tools/make-publish-art.py), each with the same map
+SVGS.update({f"vpnhood-builder/docs/{p.name}": GUIDE_ART for p in sorted((IMAGES / "vpnhood-builder" / "docs").glob("*.svg"))
+             if not p.stem.endswith("-light")})
 
 
 def light_raster(im: Image.Image, blur: float = 0.0) -> Image.Image:
@@ -284,7 +287,7 @@ def main() -> int:
         out = recolour_svg(text, swaps)
         if out == text:
             print(f"WARNING: no colour matched in {rel}", file=sys.stderr)
-        dst.write_text(out, encoding="utf-8")
+        dst.write_text(out, encoding="utf-8", newline="\n")
         print(f"{rel} -> {light_name(rel)}")
 
     if missing:

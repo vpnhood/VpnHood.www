@@ -1,0 +1,17 @@
+{%- comment -%}
+  A ready-made text to copy, with when to use it.
+
+    {% include publish/template.html key="apple_notes" %}
+
+  key  its text in _data/publish_templates.yml, English on every page, and the beginning of its words in the page's file: apple_notes_title and
+       apple_notes_desc. Its anchor is the key with dashes. The box is the site's one copy box (terminal.html), without a terminal's look.
+{%- endcomment -%}
+{%- capture vh_g_key %}{{ include.key }}_title{% endcapture -%}
+{%- assign vh_g_title = t[vh_g_key] | default: t_en[vh_g_key] -%}
+{%- capture vh_g_key %}{{ include.key }}_desc{% endcapture -%}
+{%- assign vh_g_text = t[vh_g_key] | default: t_en[vh_g_key] %}
+<div class="vh-docs-template">
+  <h3 id="{{ include.key | replace: "_", "-" }}">{{ vh_g_title }}</h3>
+  <p>{% include publish/copy.html s=vh_g_text %}</p>
+  {% assign vh_gt_text = site.data.publish_templates[include.key] %}{% include terminal.html code=vh_gt_text %}
+</div>

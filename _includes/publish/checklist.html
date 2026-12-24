@@ -1,0 +1,43 @@
+{%- comment -%}
+  What to do and what not to do, a card each.
+
+    {% include publish/checklist.html do=5 dont=3 %}
+
+  id     the heading's anchor and the beginning of its keys, "checklist" when left out: checklist_title, checklist_desc
+  do     how many things to do: checklist_do_1_title and checklist_do_1_desc
+  dont   how many not to do: checklist_dont_1_title and checklist_dont_1_desc
+
+  Only advice for the reader. Never that something happened to us, when, how often or for how long (owner, 2026-12-23).
+{%- endcomment -%}
+{%- assign vh_gl_id = include.id | default: "checklist" -%}
+{%- assign vh_gk = vh_gl_id | replace: "-", "_" -%}
+{%- capture vh_gk_title %}{{ vh_gk }}_title{% endcapture -%}
+{%- capture vh_gk_desc %}{{ vh_gk }}_desc{% endcapture -%}
+{%- assign vh_g_desc = t[vh_gk_desc] | default: t_en[vh_gk_desc] -%}
+<section class="vh-docs-part">
+  <h2 id="{{ vh_gl_id }}">{{ t[vh_gk_title] | default: t_en[vh_gk_title] }}</h2>
+  {%- if vh_g_desc %}
+  <p>{% include publish/copy.html s=vh_g_desc %}</p>
+  {%- endif %}
+  {%- assign vh_gl_lists = "do,dont" | split: "," %}
+  {%- for vh_gl_list in vh_gl_lists %}
+  {%- assign vh_gl_count = include[vh_gl_list] -%}
+  {%- unless vh_gl_count %}{% continue %}{% endunless -%}
+  {%- capture vh_gl_label %}{{ vh_gl_list }}_label{% endcapture %}
+  <div class="vh-docs-checklist vh-docs-checklist--{{ vh_gl_list }}">
+    <h3>{% if vh_gl_list == "do" %}<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"></circle><path d="m8 12.5 2.7 2.7L16 9.5"></path></svg>{% else %}<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"></circle><path d="m15 9-6 6M9 9l6 6"></path></svg>{% endif %}<span>{{ vh_gs[vh_gl_label] | default: vh_gs_en[vh_gl_label] }}</span></h3>
+    <ul>
+      {%- for vh_g_i in (1..vh_gl_count) %}
+      {%- capture vh_g_key %}{{ vh_gk }}_{{ vh_gl_list }}_{{ vh_g_i }}_title{% endcapture -%}
+      {%- assign vh_g_title = t[vh_g_key] | default: t_en[vh_g_key] -%}
+      {%- capture vh_g_key %}{{ vh_gk }}_{{ vh_gl_list }}_{{ vh_g_i }}_desc{% endcapture -%}
+      {%- assign vh_g_text = t[vh_g_key] | default: t_en[vh_g_key] %}
+      <li>
+        <h4>{% include publish/copy.html s=vh_g_title %}</h4>
+        <p>{% include publish/copy.html s=vh_g_text %}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+</section>

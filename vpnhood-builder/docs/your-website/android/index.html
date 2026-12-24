@@ -1,0 +1,27 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_android
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/android.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  A web build: a VPN app as an APK on its owner's website, with what the phone asks people and Google's check of developers from
+  2027.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="android" kind="web" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="ways" art="android-ways" points=3 %}
+{% include publish/section.html id="install" art="website-android" points=4 steps=true %}
+{% include publish/section.html id="identity" art="android-identity" points=2 %}
+{% include publish/section.html id="verification" art="website-dates" points=5 %}
+{% include publish/web-parts.html %}
+{% include publish/builder.html shot="android" track="publish-android-builder" points=3 %}
+{% include publish/next.html %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

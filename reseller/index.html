@@ -90,7 +90,7 @@ nav_active: reseller
           <div class="vh-route-art"><img src="/assets/images/reseller/white-label.svg" alt="" aria-hidden="true" width="1000" height="1000" loading="lazy" /></div>
           <h3 class="h5">{{ t.route_brand_title }}</h3>
           <p class="vh-route-best">{{ t.route_brand_best }}</p>
-          <p>{{ t.route_brand_desc }}</p>
+          <p>{{ t.route_brand_desc }} <a href="{{ vh_base }}/vpnhood-builder/docs/publish-vpn-app/">{{ t.route_brand_guide | default: site.data.i18n.en.reseller.route_brand_guide }}</a>.</p>
           <dl class="vh-route-facts mt-auto mb-0">
             <dt>{{ t.route_runs_label }}</dt>
             <dd>{{ t.route_brand_runs }}</dd>

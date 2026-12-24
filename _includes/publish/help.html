@@ -1,0 +1,8 @@
+{%- comment -%}
+  We are here to help, with the way to write to us: under the hero of the docs' start page and of the overview, and at the end of every
+  other publishing page (publish/next.html).
+
+    {% include publish/help.html %}
+{%- endcomment -%}
+{%- assign vh_gh_help = vh_gs.help_desc | default: vh_gs_en.help_desc %}
+<p class="vh-docs-help">{% include icons/headset.svg %}<span><b>{{ vh_gs.help_title | default: vh_gs_en.help_title }}.</b> {% include publish/copy.html s=vh_gh_help %}</span></p>

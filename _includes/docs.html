@@ -6,6 +6,9 @@
     {% capture vh_article %} ...headings, steps, terminal blocks... {% endcapture %}
     {% include docs.html article=vh_article %}
 
+  wide=true lets a page's comparison table (.vh-docs-compare) take the whole width beside the
+  sidebar, its text keeping the reading column.
+
   Not a Jekyll layout: a layout renders after the page body, so the variables
   header.html assigns would not exist yet when the copy needs them. The sidebar is
   _data/docs_nav.yml keyed by the product folder; a section with no entry gets the
@@ -57,7 +60,7 @@
         </div>
       </div>
       {%- endif %}
-      <article class="vh-docs-article">
+      <article class="vh-docs-article{% if include.wide %} vh-docs-article--wide{% endif %}">
 {{ include.article }}
       </article>
     </div>

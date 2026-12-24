@@ -1,0 +1,20 @@
+{%- comment -%}
+  One string of copy on a publishing page (/vpnhood-builder/docs/): every [name] of _data/store_links.yml becomes its
+  address, and every link inside the site gets the language prefix, as copy.html does for the other docs, except one to
+  /legal/, whose pages are English only.
+
+    {% include publish/copy.html s=t.policy_desc %}
+
+  A file and an include of their own, so that copy.html's long list is not walked for every string of these pages, nor
+  theirs for every string of the docs.
+{%- endcomment -%}
+{%- assign vh_gc = include.s | replace: 'href="/', vh_href_lang -%}
+{%- capture vh_gc_legal %}href="{{ vh_base }}/legal/{% endcapture -%}
+{%- assign vh_gc = vh_gc | replace: vh_gc_legal, 'href="/legal/' | replace: 'D-U-N-S', '<span class="text-nowrap">D-U-N-S</span>' | replace: '64-bit', '<span class="text-nowrap">64-bit</span>' -%}
+{%- if vh_gc contains '[' -%}
+  {%- for vh_gc_link in site.data.store_links -%}
+    {%- assign vh_gc_token = '[' | append: vh_gc_link[0] | append: ']' -%}
+    {%- assign vh_gc = vh_gc | replace: vh_gc_token, vh_gc_link[1] -%}
+  {%- endfor -%}
+{%- endif -%}
+{{ vh_gc }}

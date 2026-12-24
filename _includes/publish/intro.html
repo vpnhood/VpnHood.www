@@ -1,0 +1,31 @@
+{%- comment -%}
+  How the work is shared, at the start of the overview (owner, 2026-12-23): BUILDER makes the app, which is easy; the stores want paperwork
+  that only their company can do; and we have prepared what can be prepared, and help. Three cards, each with three lines or four.
+
+    {% include publish/intro.html %}
+
+  Reads intro_title, intro_desc and, for each card, intro_1_title and intro_1_1 to intro_1_4.
+{%- endcomment -%}
+{%- assign vh_gi_arts = "builder-work,your-work,templates-use" | split: "," %}
+<section class="vh-docs-part">
+  <h2 id="work">{{ t.intro_title | default: t_en.intro_title }}</h2>
+  <p>{% assign vh_g_text = t.intro_desc | default: t_en.intro_desc %}{% include publish/copy.html s=vh_g_text %}</p>
+  {% include publish/help.html %}
+  <ul class="vh-docs-intro">
+    {%- for vh_gi in (1..3) %}
+    {%- capture vh_g_key %}intro_{{ vh_gi }}_title{% endcapture %}
+    <li>
+      <img src="/assets/images/vpnhood-builder/docs/{{ vh_gi_arts[forloop.index0] }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/{{ vh_gi_arts[forloop.index0] }}-light.svg" alt="" width="900" height="780" loading="lazy" />
+      <h3>{{ t[vh_g_key] | default: t_en[vh_g_key] }}</h3>
+      <ul>
+        {%- for vh_gi_line in (1..4) %}
+        {%- capture vh_g_key %}intro_{{ vh_gi }}_{{ vh_gi_line }}{% endcapture -%}
+        {%- assign vh_g_text = t[vh_g_key] | default: t_en[vh_g_key] %}
+        {%- unless vh_g_text %}{% continue %}{% endunless %}
+        <li>{% include publish/copy.html s=vh_g_text %}</li>
+        {%- endfor %}
+      </ul>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

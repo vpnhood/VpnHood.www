@@ -1,0 +1,35 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_your_website
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/your-website.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  What every web build needs, whatever it runs on: a page where people get it, updates, selling. The first way is the download page of the
+  person's shop at VpnHood! SELLER, which BUILDER's panel leads to; a website of their own is the second. It leads to a page for each of the four
+  (owner, 2026-12-23: "for router, mention it is web build, not store. also we need windows web, and linux too. create for all
+  of our output"), and each of those leads back here for these parts (publish/web-parts.html).
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="your-website" kind="web" %}
+{% include publish/facts.html %}
+<section class="vh-docs-part">
+  <h2 id="builds">{{ t.builds_title | default: t_en.builds_title }}</h2>
+  <p>{{ t.builds_desc | default: t_en.builds_desc }}</p>
+  {% include publish/places.html kind="web" %}
+</section>
+{% capture vh_shot %}{% include publish/shot.html shot="download" %}{% endcapture %}
+{% include publish/section.html id="download" art="website-download" points=4 steps=true after=vh_shot %}
+{% include publish/section.html id="page" art="website-page" points=4 %}
+{% include publish/section.html id="updates" art="website-updates" points=6 %}
+{% include publish/section.html id="selling" art="website-selling" %}
+{% include publish/section.html id="handout" art="website-handout" %}
+{% include publish/builder.html shot="files" track="publish-your-website-builder" points=3 %}
+{% include publish/next.html %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

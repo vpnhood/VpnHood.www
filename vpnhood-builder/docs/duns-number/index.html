@@ -1,0 +1,27 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_duns_number
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/duns-number.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  The D-U-N-S number, which four stores ask a company for, and the record behind it, which Samsung reads: how to get it, what
+  has to stand there, how to put a wrong one right, and what to do and not to do.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="duns-number" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="who" art="duns-who" points=5 %}
+{% include publish/section.html id="get" art="duns-get" points=4 steps=true %}
+{% include publish/section.html id="record" art="duns-record" points=5 %}
+{% capture vh_after %}{% include publish/template.html key="dnb_website" %}{% endcapture %}
+{% include publish/section.html id="fix" art="duns-fix" points=5 steps=true after=vh_after %}
+{% include publish/checklist.html do=6 dont=4 %}
+{% include publish/next.html count=3 %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

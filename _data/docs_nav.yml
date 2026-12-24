@@ -21,6 +21,8 @@ self-hosted-vpn:
         label: vpnhood-manager
       - url: /vpnhood-client/docs/
         label: vpnhood-client
+      - url: /vpnhood-builder/docs/
+        label: vpnhood-builder
   # Another site: its summary is a key in this section's page text, as it has no page here.
   - group: for-developers
     pages:
@@ -90,6 +92,49 @@ vpnhood-client:
   - group: help
     pages:
       - url: /vpnhood-client/docs/diagnose/
+# BUILDER's docs show how to publish the app it makes (owner, 2026-12-23: "it should be in builder doc not guide"): what to
+# settle first, then a page for each place, in the owner's two kinds, stores and web builds. A store with a second page of
+# its own is one entry, as a platform of CLIENT's is.
+vpnhood-builder:
+  - group: getting-started
+    pages:
+      - url: /vpnhood-builder/docs/publish-vpn-app/
+      - url: /vpnhood-builder/docs/duns-number/
+      - url: /vpnhood-builder/docs/countries/
+      - url: /vpnhood-builder/docs/laws/
+      - url: /vpnhood-builder/docs/templates/
+  - group: stores
+    pages:
+      - url: /vpnhood-builder/docs/google-play/
+        pages:
+          - url: /vpnhood-builder/docs/google-play/
+            label: step-by-step
+          - url: /vpnhood-builder/docs/google-play/vpnservice-policy/
+          - url: /vpnhood-builder/docs/google-play/texts/
+      - url: /vpnhood-builder/docs/app-store/
+        pages:
+          - url: /vpnhood-builder/docs/app-store/
+            label: step-by-step
+          - url: /vpnhood-builder/docs/app-store/rejected/
+          - url: /vpnhood-builder/docs/app-store/texts/
+      - url: /vpnhood-builder/docs/apple-tv/
+      - url: /vpnhood-builder/docs/galaxy-store/
+        pages:
+          - url: /vpnhood-builder/docs/galaxy-store/
+            label: step-by-step
+          - url: /vpnhood-builder/docs/galaxy-store/texts/
+      - url: /vpnhood-builder/docs/microsoft-store/
+        pages:
+          - url: /vpnhood-builder/docs/microsoft-store/
+            label: step-by-step
+          - url: /vpnhood-builder/docs/microsoft-store/texts/
+  - group: web-builds
+    pages:
+      - url: /vpnhood-builder/docs/your-website/
+      - url: /vpnhood-builder/docs/your-website/android/
+      - url: /vpnhood-builder/docs/your-website/windows/
+      - url: /vpnhood-builder/docs/your-website/linux/
+      - url: /vpnhood-builder/docs/your-website/routers/
 free-vpn:
   - group: platforms
     pages:

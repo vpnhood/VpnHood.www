@@ -1,0 +1,31 @@
+# Where a VPN app can go, in the order BUILDER's docs list it (_includes/publish/places.html), in the owner's two kinds
+# (2026-12-23): a store, which reviews the app, and a web build, a file that its owner hands out on their own website.
+# Each has a page under /vpnhood-builder/docs/ at its path. The path's last part names its hero, which is its picture in the
+# lists. Its words are place_<key>_name and _title in _data/i18n/<lang>/vpnhood_builder_docs_shared.json.
+- key: google_play
+  kind: store
+  path: google-play
+- key: app_store
+  kind: store
+  path: app-store
+- key: apple_tv
+  kind: store
+  path: apple-tv
+- key: galaxy_store
+  kind: store
+  path: galaxy-store
+- key: microsoft_store
+  kind: store
+  path: microsoft-store
+- key: android
+  kind: web
+  path: your-website/android
+- key: windows
+  kind: web
+  path: your-website/windows
+- key: linux
+  kind: web
+  path: your-website/linux
+- key: routers
+  kind: web
+  path: your-website/routers

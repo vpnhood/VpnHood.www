@@ -1,0 +1,32 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_templates
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/templates.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  A privacy policy, terms of use and the line on what the servers keep, for every VPN app; the stores' own texts stand under each store
+  (<store>/texts/). All of them are in _data/publish_templates.yml. BUILDER makes the first two from its person's details, so the texts
+  here are the ones that it has: change both together. Its panel leads to the anchors of the three texts.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="templates" %}
+{% capture vh_shot %}{% include publish/shot.html shot="documents" %}{% endcapture %}
+{% include publish/section.html id="made" art="templates-made" points=3 after=vh_shot %}
+<section class="vh-docs-part">
+  <h2 id="texts">{{ t.texts_title | default: t_en.texts_title }}</h2>
+  <p>{% assign vh_text = vh_gs.texts_how | default: vh_gs_en.texts_how %}{% include publish/copy.html s=vh_text %}</p>
+  <div class="vh-docs-note"><p>{% assign vh_text = t.legal_desc | default: t_en.legal_desc %}{% include publish/copy.html s=vh_text %}</p></div>
+  {% include publish/template.html key="servers_keep" %}
+  {% include publish/template.html key="privacy_policy" %}
+  {% include publish/template.html key="terms_of_use" %}
+</section>
+{% include publish/section.html id="stores" art="templates-use" %}
+{% include publish/next.html count=2 %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

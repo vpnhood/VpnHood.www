@@ -1,0 +1,31 @@
+{%- comment -%}
+  VpnHood! BUILDER on a publishing page: what it gives for the place the page is about, with a picture of it.
+
+    {% include publish/builder.html shot="google-play" track="publish-google-play-builder" points=3 %}
+
+  Reads the page's builder_title and builder_desc, and with points=N builder_1 to builder_N, a line each on what the file is and
+  isn't, so that the reader knows which part of the page is theirs. ask="store" or ask="web" adds that BUILDER turns this file on for an
+  account when its person asks, as every one but the website's Android app; the button's word is the group's. `shot` is its picture (publish/shot.html). BUILDER builds the files and the person uploads them: never write that it
+  publishes, and name no price.
+{%- endcomment -%}
+{%- assign vh_gb_text = t.builder_desc | default: t_en.builder_desc -%}
+<section class="vh-docs-part">
+  <h2 id="builder">{{ t.builder_title | default: t_en.builder_title }}</h2>
+  <p>{% include publish/copy.html s=vh_gb_text %}</p>
+  {%- if include.points %}
+  <ul class="vh-docs-builder-points">
+    {%- for vh_g_i in (1..include.points) %}
+    {%- capture vh_g_key %}builder_{{ vh_g_i }}{% endcapture -%}
+    {%- assign vh_g_text = t[vh_g_key] | default: t_en[vh_g_key] %}
+    <li>{% include icons/check-circle.svg %}<span>{% include publish/copy.html s=vh_g_text %}</span></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- if include.ask %}
+  {%- capture vh_gb_ask %}builder_ask_{{ include.ask }}{% endcapture -%}
+  {%- assign vh_gb_text = vh_gs[vh_gb_ask] | default: vh_gs_en[vh_gb_ask] %}
+  <p>{% include publish/copy.html s=vh_gb_text %}</p>
+  {%- endif %}
+  {% include publish/shot.html shot=include.shot %}
+  <p class="vh-docs-builder-cta"><a class="vh-btn vh-btn-primary" href="{{ site.data.store_links.builder }}" target="_blank" rel="noopener" data-vh-track="{{ include.track }}"><span>{{ vh_gs.builder_cta | default: vh_gs_en.builder_cta }}</span><span class="visually-hidden"> {{ tc.new_tab }}</span>{% include icons/arrow-right.svg %}</a></p>
+</section>

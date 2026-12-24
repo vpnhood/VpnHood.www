@@ -1,0 +1,32 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_app_store
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/app-store.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  The App Store for a VPN app: guideline 5.4, the account, who may send the app in, the steps, the forms and the money, and
+  what to do and not to do. The reasons for a rejection are the page under it (rejected/). The Apple TV has a
+  page of its own.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="app-store" kind="store" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="rule" art="apple-rule" points=5 %}
+{% include publish/section.html id="account" art="apple-company" points=4 %}
+{% include publish/section.html id="builder-rule" art="apple-builder" points=2 %}
+{% include publish/section.html id="steps" art="apple-connect" points=7 steps=true %}
+{% include publish/section.html id="signing" art="apple-signing" points=7 steps=true %}
+{% include publish/section.html id="forms" art="apple-forms" points=4 %}
+{% include publish/checklist.html do=5 dont=4 %}
+{% include publish/section.html id="selling" art="apple-share" points=4 %}
+{% include publish/section.html id="time" art="apple-hours" %}
+{% include publish/builder.html shot="app-store" track="publish-app-store-builder" points=3 ask="store" %}
+{% include publish/next.html count=2 %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

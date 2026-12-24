@@ -1,0 +1,19 @@
+{%- comment -%}
+  What a web build's page doesn't say, as it is the same for each: the download page, the updates and the selling, three
+  links to those parts of /vpnhood-builder/docs/your-website/, in that page's own titles.
+
+    {% include publish/web-parts.html %}
+{%- endcomment -%}
+{%- assign vh_gw = site.data.i18n[vh_lang].vpnhood_builder_docs_your_website -%}
+{%- assign vh_gw_en = site.data.i18n.en.vpnhood_builder_docs_your_website -%}
+{%- assign vh_gw_parts = "page,updates,selling" | split: "," %}
+<section class="vh-docs-part">
+  <h2 id="every-web-build">{{ vh_gs.web_title | default: vh_gs_en.web_title }}</h2>
+  <p>{{ vh_gs.web_desc | default: vh_gs_en.web_desc }}</p>
+  <ul class="vh-docs-places">
+    {%- for vh_gw_part in vh_gw_parts %}
+    {%- capture vh_gw_title %}{{ vh_gw_part }}_title{% endcapture %}
+    <li><a href="{{ vh_base }}/vpnhood-builder/docs/your-website/#{{ vh_gw_part }}"><img src="/assets/images/vpnhood-builder/docs/website-{{ vh_gw_part }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/website-{{ vh_gw_part }}-light.svg" alt="" width="900" height="780" loading="lazy" /><span>{{ vh_gw[vh_gw_title] | default: vh_gw_en[vh_gw_title] }}</span></a></li>
+    {%- endfor %}
+  </ul>
+</section>

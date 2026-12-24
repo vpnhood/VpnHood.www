@@ -1,0 +1,26 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_app_store_rejected
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/app-store-rejected.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Why App Review rejects VPN apps, its three questions, the error that names no reason, and how to answer: from Apple's
+  guidelines and VpnHood's docs/publish-your-app.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="app-store-rejected" kind="store" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="questions" art="rejected-questions" points=5 %}
+{% include publish/section.html id="reasons" art="rejected-reasons" points=10 signs="reason" %}
+{% include publish/section.html id="silent" art="rejected-silent" points=4 %}
+{% include publish/section.html id="reply" art="rejected-reply" points=5 %}
+{% include publish/builder.html shot="design-phone" track="publish-app-store-rejected-builder" %}
+{% include publish/next.html %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

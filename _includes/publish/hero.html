@@ -1,0 +1,28 @@
+{%- comment -%}
+  The top of a page on publishing in VpnHood! BUILDER's docs (/vpnhood-builder/docs/): the docs' own hero
+  (docs-hero.html's markup and look), with a word above the title on where the app goes.
+
+    {% include publish/hero.html art="google-play" kind="store" %}
+
+  Reads the page's title and lead. `art` is one of assets/images/vpnhood-builder/docs/ (tools/make-publish-art.py), each
+  with a light version. `kind` says whether the page is about a store or a web build, "store" or "web", with a line on
+  what that means; a page about neither has nothing there. The lead goes through publish/copy.html, as its links may be a
+  store's. It also loads the group's shared words, vh_gs, for the page's other parts, so it comes first.
+{%- endcomment -%}
+{%- assign vh_gs = site.data.i18n[vh_lang].vpnhood_builder_docs_shared | default: site.data.i18n.en.vpnhood_builder_docs_shared -%}
+{%- assign vh_gs_en = site.data.i18n.en.vpnhood_builder_docs_shared -%}
+{%- assign t_en = site.data.i18n.en[page.i18n] %}
+<header class="vh-docs-hero">
+  <div class="vh-docs-hero-text">
+    {%- if include.kind %}
+    {%- capture vh_gh_kind %}kind_{{ include.kind }}{% endcapture -%}
+    {%- capture vh_gh_text %}kind_{{ include.kind }}_text{% endcapture %}
+    <p class="vh-docs-kind"><span class="vh-docs-kind-chip vh-docs-kind-chip--{{ include.kind }}">
+      {%- if include.kind == "web" -%}{% include icons/download-web.svg %}{%- else -%}{% include icons/store.svg %}{%- endif -%}
+      <span>{{ vh_gs[vh_gh_kind] | default: vh_gs_en[vh_gh_kind] }}</span></span> <span class="vh-docs-kind-text">{{ vh_gs[vh_gh_text] | default: vh_gs_en[vh_gh_text] }}</span></p>
+    {%- endif %}
+    <h1 class="vh-txt-grad-purple-400">{{ t.title | default: t_en.title }}</h1>
+    <p class="vh-docs-lead">{% assign vh_gh_lead = t.lead | default: t_en.lead %}{% include publish/copy.html s=vh_gh_lead %}</p>
+  </div>
+  <img class="vh-docs-hero-art" src="/assets/images/vpnhood-builder/docs/{{ include.art }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/{{ include.art }}-light.svg" alt="" width="1000" height="1000">
+</header>

@@ -1,0 +1,30 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_galaxy_store
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/galaxy-store.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Samsung's Galaxy Store for a VPN app: the check of the company, the package and its key, the steps in Seller Portal, and
+  what to do and not to do. The company's record has a page of its own (duns-number/).
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="galaxy-store" kind="store" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="seller" art="galaxy-seller" points=5 %}
+{% include publish/checklist.html do=5 dont=4 %}
+{% include publish/section.html id="public" art="galaxy-public" points=1 %}
+{% include publish/section.html id="packages" art="galaxy-two-apps" points=2 %}
+{% include publish/section.html id="verify" art="galaxy-registry" points=2 %}
+{% include publish/section.html id="steps" art="galaxy-console" points=9 steps=true %}
+{% include publish/section.html id="refused" art="galaxy-refused" points=6 signs="reason" %}
+{% include publish/section.html id="money" art="galaxy-share" %}
+{% include publish/builder.html shot="galaxy-store" track="publish-galaxy-store-builder" points=2 ask="store" %}
+{% include publish/next.html count=1 %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

@@ -1,0 +1,52 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_countries
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/countries.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Where a VPN app may be offered: the countries that license or block VPNs, how each store takes the list, and sanctions.
+  The public record behind it is VpnHood's docs/legal/developer/APP_STORE_TERRITORIES.md: keep the two in
+  step. A country stands here only with an official source or a named report behind it, and the page gives
+  no advice on which sanctions somebody may leave aside.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="countries" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="kinds" art="laws-countries" points=3 %}
+<section class="vh-docs-part">
+  <h2 id="list">{{ t.list_title | default: t_en.list_title }}</h2>
+  <p>{{ t.list_desc | default: t_en.list_desc }}</p>
+  {%- assign vh_cols = "where,what,do" | split: "," %}
+  <table class="vh-docs-prose-table vh-docs-cards">
+    <thead><tr>{% for vh_col in vh_cols %}{% assign vh_key = "list_col_" | append: vh_col %}<th scope="col">{{ t[vh_key] | default: t_en[vh_key] }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {%- for vh_i in (1..5) %}
+      <tr>
+        {%- for vh_col in vh_cols %}
+        {%- capture vh_key %}list_{{ vh_i }}_{{ vh_col }}{% endcapture %}
+        {%- assign vh_text = t[vh_key] | default: t_en[vh_key] %}
+        {%- if vh_col == "where" %}
+        <th scope="row">{{ vh_text }}</th>
+        {%- else %}
+        <td>{% include publish/copy.html s=vh_text %}</td>
+        {%- endif %}
+        {%- endfor %}
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+  <p>{% assign vh_text = t.list_after | default: t_en.list_after %}{% include publish/copy.html s=vh_text %}</p>
+</section>
+{% include publish/section.html id="choose" art="countries-choose" points=5 %}
+{% include publish/section.html id="shield" art="countries-shield" points=3 %}
+{% include publish/section.html id="sanctions" art="countries-sanctions" points=5 %}
+{% include publish/checklist.html do=6 dont=3 %}
+{% include publish/next.html count=1 %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

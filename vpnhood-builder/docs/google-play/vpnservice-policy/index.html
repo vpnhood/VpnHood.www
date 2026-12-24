@@ -1,0 +1,29 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_google_play_policy
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/google-play-policy.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Google's VpnService policy in plain words, the declaration with its videos, the notice in the app, data safety, and why
+  VPN apps are refused. An app
+  that BUILDER makes shows its summary on data at the first start in every file, Google Play's too (owner, 2026-12-23).
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="google-play-policy" kind="store" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="rules" art="policy-tunnel" points=4 %}
+{% include publish/section.html id="video" art="policy-video" points=5 %}
+{% include publish/section.html id="notice" art="policy-notice" points=3 %}
+{% include publish/section.html id="safety" art="policy-data" points=3 %}
+{% include publish/section.html id="refused" art="policy-refused" points=8 signs="reason" %}
+{% include publish/section.html id="answer" art="policy-answer" points=4 %}
+{% include publish/builder.html shot="design" track="publish-google-play-policy-builder" points=2 ask="store" %}
+{% include publish/next.html %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

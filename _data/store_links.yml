@@ -1,0 +1,178 @@
+# The addresses that the pages on publishing an app link (/vpnhood-builder/docs/), each under the name the copy uses as its
+# placeholder: "Google has <a href="[g_vpn]">a policy</a> for it". _includes/publish/copy.html fills them in.
+#
+# STRUCTURE, not copy, as code.yml is: the translator walks _data/i18n/en alone, so an address cannot come back changed, and
+# one that a store moves is put right here, once, for the thirteen languages.
+#
+# Every rule, sum and time that these pages state stands on the page named here, and was read there in December 2026. When one
+# of them changes, look at the pages that name it: grep _data/i18n/en for its name.
+
+# Google Play
+g_vpn: https://support.google.com/googleplay/android-developer/answer/12564964
+g_account: https://support.google.com/googleplay/android-developer/answer/13634885
+g_details: https://support.google.com/googleplay/android-developer/answer/13628312
+g_fee: https://support.google.com/googleplay/android-developer/answer/6112435
+g_testers: https://support.google.com/googleplay/android-developer/answer/14151465
+g_target: https://support.google.com/googleplay/android-developer/answer/11926878
+g_review: https://support.google.com/googleplay/android-developer/answer/9859751
+g_consent: https://support.google.com/googleplay/android-developer/answer/10144311
+g_safety: https://support.google.com/googleplay/android-developer/answer/10787469
+g_content: https://support.google.com/googleplay/android-developer/answer/9859455
+g_deletion: https://support.google.com/googleplay/android-developer/answer/13327111
+g_metadata: https://support.google.com/googleplay/android-developer/answer/9898842
+g_spam: https://support.google.com/googleplay/android-developer/answer/9899034
+g_brands: https://support.google.com/googleplay/android-developer/answer/15884185
+g_pictures: https://support.google.com/googleplay/android-developer/answer/9866151
+g_create: https://support.google.com/googleplay/android-developer/answer/9859152
+g_free: https://support.google.com/googleplay/android-developer/answer/6334373
+g_signing: https://support.google.com/googleplay/android-developer/answer/9842756
+g_rollout: https://support.google.com/googleplay/android-developer/answer/6346149
+g_share: https://support.google.com/googleplay/android-developer/answer/112622
+g_payments: https://support.google.com/googleplay/android-developer/answer/9858738
+g_export: https://support.google.com/googleplay/android-developer/answer/113770
+g_trader: https://support.google.com/googleplay/android-developer/answer/17594752
+g_japan: https://support.google.com/paymentscenter/answer/17595997
+g_families: https://support.google.com/googleplay/android-developer/answer/9867159
+g_ages: https://support.google.com/googleplay/android-developer/answer/16569691
+g_tax: https://support.google.com/googleplay/android-developer/answer/138000
+g_enforcement: https://support.google.com/googleplay/android-developer/answer/2477981
+g_bundle: https://developer.android.com/guide/app-bundle
+g_tv: https://developer.android.com/training/tv/publishing/distribute
+g_badge: https://android-developers.googleblog.com/2025/01/helping-users-find-trusted-apps-on-google-play.html
+
+# Android, outside Google Play
+an_unknown: https://developer.android.com/distribute/marketing-tools/alternative-distribution#unknown-sources
+an_verify: https://developer.android.com/developer-verification/guides
+an_faq: https://developer.android.com/developer-verification/guides/faq
+an_2027: https://developer.android.com/blog/posts/android-developer-verification-2027
+an_stores: https://developer.android.com/developer-verification/guides/distributor-resources
+an_console: https://developer.android.com/developer-verification/guides/android-developer-console
+an_protect: https://support.google.com/googleplay/answer/2812853
+an_vpn: https://developer.android.com/develop/connectivity/vpn
+
+# Apple
+a_54: https://developer.apple.com/app-store/review/guidelines/#5.4
+a_426: https://developer.apple.com/app-store/review/guidelines/#4.2.6
+a_41: https://developer.apple.com/app-store/review/guidelines/#4.1
+a_43: https://developer.apple.com/app-store/review/guidelines/#4.3
+a_2310: https://developer.apple.com/app-store/review/guidelines/#2.3.10
+a_243: https://developer.apple.com/app-store/review/guidelines/#2.4.3
+a_311: https://developer.apple.com/app-store/review/guidelines/#3.1.1
+a_511: https://developer.apple.com/app-store/review/guidelines/#5.1.1
+a_5: https://developer.apple.com/app-store/review/guidelines/#legal
+a_enroll: https://developer.apple.com/programs/enroll/
+a_duns: https://developer.apple.com/help/account/membership/D-U-N-S/
+a_review: https://developer.apple.com/distribute/app-review/
+a_status: https://developer.apple.com/help/app-review/after-submitting-for-review/review-status
+a_privacy: https://developer.apple.com/app-store/app-privacy-details/
+a_export: https://developer.apple.com/help/app-store-connect/manage-app-information/overview-of-export-compliance/
+a_france: https://developer.apple.com/help/app-store-connect/reference/app-information/export-compliance-documentation-for-encryption
+a_availability: https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/manage-availability-for-your-app-on-the-app-store/
+a_sub_availability: https://developer.apple.com/help/app-store-connect/manage-subscriptions/set-availability-for-an-auto-renewable-subscription/
+a_transparency: https://www.apple.com/legal/app-store/transparency/2025/
+a_eula: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+a_age: https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions
+a_info: https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information
+a_pictures: https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/
+a_small: https://developer.apple.com/app-store/small-business-program/
+a_subscriptions: https://developer.apple.com/app-store/subscriptions/
+a_trader: https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/
+a_upload: https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/
+a_submit: https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review/
+a_tvos: https://developer.apple.com/documentation/technotes/tn3134-network-extension-provider-deployment
+a_icons: https://developer.apple.com/design/human-interface-guidelines/app-icons
+a_web: https://developer.apple.com/support/web-distribution-eu/
+
+# Samsung
+s_start: https://developer.samsung.com/galaxy-store/prepare.html
+s_faq: https://developer.samsung.com/galaxy-store/faq.html
+s_rules: https://developer.samsung.com/galaxy-store/distribution-guide.html
+s_packages: https://developer.samsung.com/galaxy-store/cross-store-updates.html
+s_ages: https://developer.samsung.com/galaxy-store/galaxy-store-content-provider-api/get-age-signals.html
+s_verify: https://seller.samsungapps.com/notice/getNoticeDetail.as?csNoticeID=0000011990
+
+# Microsoft, without a language in the address, so each reader gets their own
+m_company: https://learn.microsoft.com/windows/apps/publish/whats-new-company-developer
+m_policies: https://learn.microsoft.com/windows/apps/publish/store-policies
+m_permission: https://learn.microsoft.com/windows/apps/package-and-deploy/app-capability-declarations#restricted-capability-approval-process
+m_certification: https://learn.microsoft.com/windows/apps/publish/publish-your-app/msix/app-certification-process
+m_markets: https://learn.microsoft.com/windows/apps/publish/publish-your-app/msix/market-selection
+m_name: https://learn.microsoft.com/windows/apps/publish/publish-your-app/msix/reserve-your-apps-name
+m_pictures: https://learn.microsoft.com/windows/apps/publish/publish-your-app/msix/screenshots-and-images
+m_agreement: https://go.microsoft.com/fwlink/?linkid=528905
+m_smartscreen: https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation
+m_signing: https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options
+m_uac: https://learn.microsoft.com/windows/security/application-security/application-control/user-account-control/how-it-works
+m_timestamp: https://learn.microsoft.com/windows/win32/seccrypto/time-stamping-authenticode-signatures
+m_smart_app: https://support.microsoft.com/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
+m_submission: https://www.microsoft.com/wdsi/filesubmission
+
+# The company's number
+d_manager: https://www.dnb.com/duns/duns-manager.html
+
+# Countries: an official text where there is one, else a newspaper of record that quotes the notice
+n_china: https://www.bbc.com/news/technology-40772375
+n_russia: https://techcrunch.com/2024/07/08/apple-removes-vpn-apps-at-request-of-russian-authorities-say-app-makers/
+n_uae: https://www.khaleejtimes.com/uae/legal/is-vpn-banned-in-uae-rules-fines-what-you-need-to-know
+n_india: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf
+
+# Sanctions, by the United States' own office for them
+us_who: https://ofac.treasury.gov/faqs/11
+us_programs: https://ofac.treasury.gov/sanctions-programs-and-country-information
+us_search: https://sanctionssearch.ofac.treas.gov/
+us_licence: https://www.federalregister.gov/documents/2022/10/13/2022-22233/publication-of-iranian-transactions-and-sanctions-regulations-web-general-license-d-2
+
+# The European Union's laws, each by its own text or by the Commission
+eu_cra: https://digital-strategy.ec.europa.eu/en/policies/cra-summary
+eu_cra_page: https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act
+eu_cra_reporting: https://digital-strategy.ec.europa.eu/en/policies/cra-reporting
+eu_cra_text: https://eur-lex.europa.eu/eli/reg/2024/2847/oj#anx_III
+eu_pld: https://eur-lex.europa.eu/eli/dir/2024/2853/oj
+eu_dsa: https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+
+# The law
+l_gdpr: https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en
+l_promises: https://www.ftc.gov/business-guidance/privacy-security/consumer-privacy
+l_withdrawal: https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm
+l_export: https://www.bis.gov/learn-support/encryption-controls
+l_report: https://www.bis.gov/learn-support/encryption-controls/annual-self-classification
+l_report_end: https://www.bis.gov/media/documents/table-changes-enc-wa2019-rule-final-version.pdf
+l_names: https://www.wipo.int/en/web/global-brand-database
+
+# OpenWrt
+o_apk: https://openwrt.org/docs/guide-user/additional-software/apk
+o_packages: https://github.com/openwrt/packages/blob/master/CONTRIBUTING.md
+
+# Our own
+builder: https://builder.vpnhood.com/
+dev_ads: https://github.com/vpnhood/VpnHood/blob/develop/docs/ads.md#adding-an-ad-network
+dev_territories: https://github.com/vpnhood/VpnHood/blob/develop/docs/legal/developer/APP_STORE_TERRITORIES.md
+dev_export: https://github.com/vpnhood/VpnHood/blob/develop/docs/legal/developer/EXPORT_COMPLIANCE.md
+dev_microsoft: https://github.com/vpnhood/VpnHood/blob/develop/docs/publish-your-app/microsoft-store.md
+
+# Added with BUILDER's updates and signature (December 2026)
+m_artifact: https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart
+m_artifact_roles: https://learn.microsoft.com/en-us/azure/artifact-signing/tutorial-assign-roles
+m_entra_app: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app
+an_register: https://support.google.com/android-developer-console/answer/16640821
+a_appid: https://developer.apple.com/help/account/identifiers/register-an-app-id/
+a_group: https://developer.apple.com/help/account/identifiers/register-an-app-group/
+a_csr: https://developer.apple.com/help/account/certificates/create-a-certificate-signing-request/
+a_profile: https://developer.apple.com/help/account/provisioning-profiles/create-an-app-store-provisioning-profile/
+a_certificates: https://developer.apple.com/help/account/certificates/certificates-overview/
+n_india_apps: https://techcrunch.com/2025/01/02/cloudflares-vpn-app-among-half-dozen-pulled-from-indian-app-stores/
+
+# Code in the copy, in its <code> tags
+c_package: com.example.myvpn
+c_vpnservice: VpnService
+c_capability: networkingVpnProvider
+c_apk: .apk
+c_aab: .aab
+c_untrusted: --allow-untrusted
+c_x64: x86-64
+c_x64_arch: x86_64
+c_arm64: ARM64
+c_arm64_arch: aarch64
+c_group: group.com.example.myvpn.ios
+c_extension: .networkextension
+c_p12: .p12

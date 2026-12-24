@@ -1,0 +1,343 @@
+# The texts to copy of BUILDER's docs (publish/template.html), each copied whole: a page for each store (owner, 2026-12-23: "categorized for
+# each store instead of add all of them in one page"), cut to its fields, and one for the policy and the terms. They stay in English on
+# every page: the stores' reviewers read it, and a policy is translated by whoever answers for it. What stands in [CAPITALS] is the reader's to
+# fill in. A line is only here if it is true for every app that BUILDER makes (its first page, VpnHood.Builder's Stamping/Consent/en.md, says
+# the same of the data), or says that it has to be true. The words on buttons are the app's own (VpnHood.AppUi.Assets.Classic, en.json).
+
+# Google Play: google-play/texts/
+google_play_short: |
+  A private, encrypted connection to the internet, with one button and no ads.
+google_play_description: |
+  [APP NAME] is a VPN from [COMPANY]. Press one button, and your internet traffic goes through an encrypted tunnel to our servers. People on the same network can't read it, and the websites you visit see our server's address in place of yours.
+
+  WHAT YOU GET
+  - One button to connect
+  - Servers in [COUNTRIES]
+  - Choose which apps use the VPN and which don't
+  - Choose countries whose sites open without the VPN
+  - No ads
+  - [WHAT YOUR SERVICE IS GOOD AT]
+
+  YOUR DATA
+  [WHAT YOUR SERVERS KEEP, AND FOR HOW LONG]. We never sell it. The whole privacy policy: [LINK]
+
+  HELP
+  Write to [SUPPORT EMAIL].
+
+  ANDROID'S VPNSERVICE
+  [APP NAME] uses Android's VpnService to create the encrypted tunnel from your device to our servers. That tunnel is what the app is for. It is on only while you are connected.
+google_play_declaration: |
+  The app is a VPN, and that is its core function. When the user presses Connect, it uses VpnService to send the device's traffic through an encrypted tunnel to servers of [COMPANY]. It starts only when the user asks for it or has set it to start by itself. It doesn't change or redirect the traffic of other apps to earn money, and it doesn't sell user data.
+google_play_video: |
+  Record the phone's own screen, 90 seconds at most.
+
+  1. The home screen. Open [APP NAME].
+  2. The first page, which says what happens to data. Scroll through it slowly, then press Accept and continue.
+  3. Press Connect. Android asks whether to allow the VPN: allow it.
+  4. Wait until the app says Connected, and hold the picture for three seconds.
+  5. Open the browser and load a web page.
+  6. Go back to the app and press Disconnect.
+google_play_access: |
+  No sign-in is needed: the app has its server built in.
+  1. Open the app and press Accept and continue.
+  2. Press Connect and allow the VPN.
+  3. The app says Connected. Open any website.
+  To see what a premium code opens: press Go Premium, then I have a Premium Code, enter [PREMIUM CODE] and press Activate.
+  Questions: [EMAIL]
+google_play_appeal: |
+  Our app [APP NAME], [PACKAGE NAME], was refused under [THE RULE THAT GOOGLE'S MESSAGE NAMES].
+
+  The app keeps this rule: [WHY, IN ONE OR TWO SENTENCES].
+  The screenshots show it: [WHAT EACH OF THEM SHOWS].
+
+  The app is a VPN, and that is its core function. It says what happens to data on its first page, before the first connection, and the user agrees there. The store page and the form on data safety say the same.
+
+  If something is still missing, please tell us which screen or which field you mean.
+
+  [NAME], [COMPANY]
+
+# App Store and Apple TV: app-store/texts/
+app_store_subtitle: |
+  Private, encrypted, one button
+app_store_keywords: |
+  privacy,secure,security,encryption,tunnel,wifi,hotspot,travel,online,protection,internet,safe
+app_store_promo: |
+  Press one button, and your internet traffic goes through an encrypted tunnel. No ads, and no account to make.
+app_store_description: |
+  [APP NAME] is a VPN from [COMPANY]. Press one button, and your internet traffic goes through an encrypted tunnel to our servers. People on the same network can't read it, and the websites you visit see our server's address in place of yours.
+
+  WHAT YOU GET
+  - One button to connect
+  - For iPhone and iPad [IF YOU HAVE THE TV APP: and Apple TV]
+  - Servers in [COUNTRIES]
+  - Choose countries whose sites open without the VPN
+  - No ads, and no account to make
+  - [WHAT YOUR SERVICE IS GOOD AT]
+
+  YOUR DATA
+  Before the first connection the app says what it sends, and what our servers keep: [WHAT YOUR SERVERS KEEP, AND FOR HOW LONG]. We never sell it or pass it on.
+
+  Privacy policy: [LINK]
+  Terms of use: [LINK]
+  Help: [SUPPORT EMAIL]
+app_store_notes: |
+  [APP NAME] is a VPN app from [COMPANY], [WEBSITE].
+
+  HOW TO TEST
+  No account and no key is needed: the app has its server built in. It sells nothing, takes no codes and has no ads.
+  1. Open the app, read its first page and press Accept and continue.
+  2. Press Connect and allow the VPN configuration.
+  3. The app says Connected. Open any website.
+
+  THE THREE QUESTIONS ON VPN DATA
+  1. What user information does the app collect using the VPN?
+  To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
+
+  2. For what purposes do you collect this information?
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. For nothing else.
+
+  3. Will the data be shared with any third parties? Where will it be stored?
+  It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
+
+  HOW IT WORKS
+  The app uses NEVPNManager with a Network Extension. It has no analytics and no advertising. Its privacy policy is at [LINK], and can be opened in the app.
+
+  CONTACT
+  [NAME], [EMAIL], [PHONE]
+apple_tv_notes: |
+  This is the Apple TV version of [APP NAME], a VPN app from [COMPANY], [WEBSITE].
+
+  HOW TO TEST WITH THE SIRI REMOTE
+  The remote is all you need. Nothing has to be typed, and nothing comes from a phone: the app has its server built in.
+  1. Open the app, read its first page and select Accept and continue.
+  2. Select Connect and allow the VPN configuration.
+  3. The app says Connected. Open any other app that uses the internet.
+  4. Come back and select Disconnect.
+
+  THE THREE QUESTIONS ON VPN DATA
+  1. What user information does the app collect using the VPN?
+  To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
+
+  2. For what purposes do you collect this information?
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. For nothing else.
+
+  3. Will the data be shared with any third parties? Where will it be stored?
+  It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
+
+  The app sells nothing, takes no codes, and has no ads and no analytics.
+
+  CONTACT
+  [NAME], [EMAIL], [PHONE]
+app_store_reply: |
+  Thank you for looking at our app. Here are the answers to your questions.
+
+  1. What user information does the app collect using the VPN?
+  To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
+
+  2. For what purposes do you collect this information?
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. For nothing else.
+
+  3. Will the data be shared with any third parties? Where will it be stored?
+  It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
+
+  The answers are in the review notes of this version now, too. We have changed nothing in the app, so this build can be reviewed as it is. If something is still open, please tell us.
+
+  [NAME], [COMPANY]
+
+# Galaxy Store: galaxy-store/texts/
+galaxy_store_request: |
+  [COMPANY] plans to publish [APP NAME], a VPN app for Galaxy phones and tablets. It is made for [YOUR CUSTOMERS, SUCH AS: people who travel and use public Wi-Fi], in [COUNTRIES]. The app is free, and [HOW YOU EARN, SUCH AS: we sell premium codes on our website]. Our website is [WEBSITE], and our support answers at [SUPPORT EMAIL]. [IF SO: The app is on Google Play already: LINK]
+galaxy_store_description: |
+  [APP NAME] is a VPN from [COMPANY]. Press one button, and your internet traffic goes through an encrypted tunnel to our servers. People on the same network can't read it, and the websites you visit see our server's address in place of yours.
+
+  WHAT YOU GET
+  - One button to connect
+  - Servers in [COUNTRIES]
+  - Choose which apps use the VPN and which don't
+  - Choose countries whose sites open without the VPN
+  - No ads
+  - [WHAT YOUR SERVICE IS GOOD AT]
+
+  YOUR DATA
+  [WHAT YOUR SERVERS KEEP, AND FOR HOW LONG]. We never sell it. The privacy policy can be read in the app, and here: [LINK]
+
+  HELP
+  Write to [SUPPORT EMAIL].
+galaxy_store_search: |
+  vpn
+  privacy
+  security
+  encryption
+  wifi
+galaxy_store_notes: |
+  No sign-in is needed: the app has its server built in.
+  1. Open the app and press Accept and continue.
+  2. Press Connect and allow the VPN.
+  3. The app says Connected. Open any website.
+  To see what a premium code opens: press Go Premium, then I have a Premium Code, enter [PREMIUM CODE] and press Activate.
+  Questions: [EMAIL]
+
+# Microsoft Store: microsoft-store/texts/
+microsoft_store_short: |
+  A private, encrypted connection to the internet for your PC. Press one button, and your traffic goes through a secure tunnel to servers of [COMPANY]. No ads.
+microsoft_store_description: |
+  [APP NAME] is a VPN from [COMPANY] for Windows. [IF IT NEEDS SOMETHING THAT DOESN'T COME WITH IT, SAY SO HERE, SUCH AS: To connect, you need a code from our website.]
+
+  Press one button, and your internet traffic goes through an encrypted tunnel to our servers. People on the same network can't read it, and the websites you visit see our server's address in place of yours.
+
+  - One button to connect
+  - Servers in [COUNTRIES]
+  - Choose countries whose sites open without the VPN
+  - No ads
+  - [WHAT YOUR SERVICE IS GOOD AT]
+
+  [WHAT YOUR SERVERS KEEP, AND FOR HOW LONG]. We never sell it. The link to our privacy policy is on this page.
+microsoft_store_search: |
+  vpn
+  privacy
+  secure connection
+  encryption
+  public wifi
+  online security
+  encrypted tunnel
+microsoft_store_reason: |
+  [COMPANY] publishes this VPN app: [WEBSITE], [SUPPORT EMAIL]. It uses networkingVpnProvider for its Windows VPN plug-in, which sends the device's traffic through an encrypted tunnel to our servers once the user presses Connect. The app runs in an AppContainer, where this capability is the only way to provide a VPN. It is used for nothing else.
+microsoft_store_notes: |
+  [COMPANY], [ADDRESS], publishes this app.
+  Website: [WEBSITE]
+  Support: [SUPPORT EMAIL]
+  Privacy policy: [LINK]
+  Terms of use: [LINK]
+
+  WHY IT NEEDS networkingVpnProvider
+  The app is a VPN. Its Windows VPN plug-in sends the device's traffic through an encrypted tunnel to our servers once the user presses Connect. The app runs in an AppContainer, where this capability is the only way to provide a VPN. It is used for nothing else.
+
+  HOW TO TEST
+  1. Start the app. If a first page opens, read it and press Accept and continue.
+  2. [IF A CODE IS NEEDED: Press Go Premium, then I have a Premium Code, enter the code that is under Credentials, and press Activate.]
+  3. Press Connect. The app says Connected.
+  4. Open any website. Then press Disconnect.
+
+  If anything doesn't work, please write to [EMAIL].
+microsoft_store_question: |
+  To: reportapp@microsoft.com
+  Subject: [APP NAME], Store ID [STORE ID]: which field is missing something?
+
+  Hello,
+
+  our app [APP NAME] was refused in certification on [DATE], under policy [THE NUMBER IN THE REPORT].
+
+  Store ID: [STORE ID]
+  Seller ID: [SELLER ID]
+
+  Our company, our website and our support address stand in the reason for networkingVpnProvider, in the app's own support details, and at the beginning of the notes for certification.
+
+  Which field is missing something, and what should it say?
+
+  Thank you,
+  [NAME], [COMPANY]
+
+# Dun & Bradstreet: duns-number/#fix
+dnb_website: |
+  Please add the website [WEBSITE] to the record of [COMPANY], D-U-N-S [NUMBER].
+
+  The website belongs to the company. Its contact page shows the company's legal name and address: [LINK].
+  A page that isn't ours shows both as well: [LINK TO YOUR APP IN A STORE, OR TO A REGISTER].
+  You can reach me at [PHONE], or at [EMAIL ON THE SAME DOMAIN].
+
+# For every app: templates/
+servers_keep: |
+  For [NUMBER] days we keep your IP address and the times you connect, to find faults and to stop abuse.
+privacy_policy: |
+  [APP NAME] - Privacy Policy
+  Effective: [DATE]
+
+  [COMPANY] ("we") offers the VPN app [APP NAME] and runs the servers it connects to. This policy says what we do with your data.
+
+  1. What the app sends
+  To connect, the app sends our servers the access it uses, a Client ID, the app's ID and version, your operating system, and the rating you last gave in the app, if any. Like any server on the internet, ours also see the IP address you connect from.
+
+  The Client ID is made by the app. It is not your name, but it stays the same on your device, and on some devices after a new installation too. The app never sends your name, your email address or your contacts.
+
+  2. What our servers keep
+  [WHAT YOUR SERVERS KEEP, SUCH AS: For 7 days we keep your IP address and the times you connect, to find faults and to stop abuse.]
+
+  3. What we use it for
+  To run the connection, to keep to the limits of your plan, to find faults and to stop abuse.
+
+  4. Who else gets it
+  We don't sell your data, and don't share it for advertising. Companies that host our servers or our pages process it for us, under a contract, and use it for nothing else. We give data to an authority only where the law obliges us to.
+
+  [IF PEOPLE GET THE APP FROM YOUR PAGE, NOT ONLY FROM STORES: The company that builds the app for us also keeps its files at an address of its own. When you download the app from our page and not from a store, your device asks there, and that app looks there for new versions of itself. That company's storage provider sees the IP address your device asks from. The company keeps no record of it.]
+
+  5. When you buy from us
+  If you buy from us, we keep your email address and what you bought, for as long as the law on taxes wants it. A payment company handles the payment, and we never see the number of your card. If our shop asks you to sign in, the account is one of the service that runs the shop's sign-in, which has a privacy policy of its own.
+
+  6. Why we may do this
+  To give you the service you asked for, and because we have a legitimate interest in a service that is safe and works.
+
+  7. Where your data is
+  Our servers, and the companies that work for us, may be in other countries than yours. Where the law asks for a safeguard before data goes to another country, we use one that it accepts.
+
+  8. Your rights
+  You may ask us what we have about you, have it corrected or deleted, get a copy of it, or object to its use. Write to [EMAIL]. You may also complain to the data protection authority where you live. If an authority or a court orders us to keep something, we can delete it only after that.
+
+  9. Children
+  The app is not made for children, and we don't knowingly keep data about them.
+
+  10. Changes
+  The current policy is always on this page, with its date.
+
+  Contact
+  [COMPANY], [ADDRESS], [EMAIL]
+terms_of_use: |
+  [APP NAME] - License Agreement and Terms of Use
+  Effective: [DATE]
+
+  1. Who we are
+  [COMPANY], [ADDRESS] ("we"), offers the VPN app [APP NAME] and the servers it connects to (together the "Service"). By installing or using it you agree to these terms. If you don't agree, don't use it, and delete the app.
+
+  2. Your license
+  We give you a personal license to install the app on your own devices and to use it there, for as long as you keep to these terms. You may not sell it or pass it on. The app stays ours and that of those who license parts of it to us.
+
+  The app is built on open-source software, VpnHood's engine (https://github.com/vpnhood/VpnHood), under the GNU Lesser General Public License 2.1. These terms don't limit what that license lets you do with that software.
+
+  3. Who may use it
+  You must be at least 18 years old, or have the agreement of a parent or guardian. You may not use the Service where the law forbids it, or if sanctions that bind us name you or the place you are in.
+
+  4. What you may not do
+  Don't use the Service to break the law, to attack, spam or defraud anyone, to spread harmful software, or to copy or share what you have no right to. Don't get around its limits or its protections, and don't resell it, or give your code to others, without our agreement. If you do, we may limit or end your use of it, and give no money back.
+
+  5. When you buy from us
+  Where we sell something for the app, such as a premium code, we show its price, how long it runs, and whether it renews by itself, before you pay. You can stop one that renews at any time, and it runs to the end of the time that is paid for.
+
+  [IF YOU GIVE MONEY BACK: We give your money back if you ask for it within [NUMBER] days of the purchase.] [IF NOT: We give money back where the law gives you that right.]
+
+  What you bought in a store, such as Google Play or the App Store, is paid for and given back by that store's rules.
+
+  6. Keep the app up to date
+  We may change the app and the Service, and an old version of the app may stop connecting. Install its updates.
+
+  7. What we don't promise
+  We work to keep the Service running, but it may have errors, be slow, stop or be blocked, and no VPN works everywhere and always. No VPN makes you completely anonymous or safe, so don't rely on it where a failure could endanger somebody. As far as the law permits, we offer the Service as it is, without any warranty.
+
+  8. Liability
+  As far as the law permits, we are not liable for indirect damage, lost data or lost profit, and in all for no more than what you paid us in the 12 months before. This doesn't limit our liability for harm that we cause on purpose or by gross negligence, nor the rights that the law gives you as a consumer.
+
+  9. If you got the app from Apple's App Store
+  These terms are between you and us, not Apple, and Apple is not responsible for the app or for what is in it. Your license is for the Apple devices that you own or control, as the App Store's terms allow. We alone are responsible for the app's maintenance, its support and any warranty. If the app doesn't keep to a warranty, you may tell Apple, which gives back the price that you paid for it, if any, and has no other duty for it. We, not Apple, deal with claims about the app, such as those on product liability, consumer protection, privacy or somebody's intellectual property. You confirm that you are not in a country under a U.S. Government embargo, and not on a U.S. Government list of prohibited or restricted parties. Apple and its subsidiaries are third-party beneficiaries of these terms, and may enforce them against you.
+
+  10. Your data
+  What we do with your data stands in our privacy policy: [LINK]
+
+  11. Ending
+  You may stop at any time: delete the app. We may end your use if you break these terms, and we may end the Service. If we end it through no fault of yours, we give back what you paid for the time that is left.
+
+  12. Complaints
+  If someone uses the Service to harm you or your rights, write to [EMAIL], with the server's address, the port and the time.
+
+  13. Changes and law
+  The current terms are always on this page, with their date. They are governed by the law of [COUNTRY OR STATE]. If a part of them can't be applied, the rest stays as it is.
+
+  Contact
+  [COMPANY], [ADDRESS], [EMAIL]

@@ -1,0 +1,32 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_windows
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/windows.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  A web build: a VPN app's setup for Windows on its owner's website, with SmartScreen's warning, the signature, and what an
+  antivirus program may do.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="windows" kind="web" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="warning" art="website-windows" points=4 %}
+{% capture vh_after %}
+{% include publish/shot.html shot="signature" %}
+<p>{% assign vh_text = t.sign_other | default: t_en.sign_other %}{% include publish/copy.html s=vh_text %}</p>
+{% assign vh_caption = t.sign_caption | default: t_en.sign_caption %}{% include terminal.html caption=vh_caption cmd="signtool sign /fd SHA256 /tr https://timestamp.example.com /td SHA256 /a MyApp.exe" %}
+{% endcapture %}
+{% include publish/section.html id="sign" art="windows-sign" points=7 steps=true after=vh_after %}
+{% include publish/section.html id="choice" art="windows-choice" points=2 %}
+{% include publish/section.html id="alarm" art="windows-alarm" points=2 %}
+{% include publish/web-parts.html %}
+{% include publish/builder.html shot="windows" track="publish-windows-builder" points=3 ask="web" %}
+{% include publish/next.html %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

@@ -1,0 +1,32 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_laws
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/laws.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  What the law can ask of whoever publishes a VPN app: which kinds of rule there are and where to check, general and careful,
+  never advice (owner, 2026-12-23: "i want art images on [each] section, such laws"). Countries and sanctions have a page of
+  their own (countries/). Every law stands with its official text.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="laws" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="countries" art="hub-laws" %}
+{% include publish/section.html id="privacy" art="laws-privacy" points=4 %}
+{% include publish/section.html id="no-logs" art="laws-no-logs" points=3 %}
+{% include publish/section.html id="consumer" art="laws-consumer" points=4 %}
+{% include publish/section.html id="maker" art="laws-maker" points=6 %}
+{% include publish/section.html id="encryption" art="laws-encryption" points=5 %}
+{% include publish/section.html id="names" art="laws-names" points=4 %}
+{% include publish/section.html id="age" art="laws-age" points=3 %}
+{% include publish/section.html id="misuse" art="laws-misuse" points=4 %}
+{% include publish/checklist.html id="list" do=9 dont=4 %}
+{% include publish/next.html %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

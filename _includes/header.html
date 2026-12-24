@@ -289,11 +289,19 @@
          let a link preview render on the FIRST share, instead of showing blank until the
          crawler has fetched and measured the file; the *:alt strings are what LinkedIn
          reads out, and X ignores og:image:alt so twitter:image:alt is emitted too.
-         Guarded on the site-default image: a page that overrides `image:` in its front
-         matter has different dimensions, so it must supply its own tags rather than
-         inherit these. Keep the numbers in step with assets/images/og-image.png. -->
+         Guarded on the site-default image and on a guide's own, in an og folder, which
+         tools/make-publish-og.js draws at the same size: its title and its hero. Any other
+         `image:` in a page's front matter has different dimensions, so that page must supply
+         its own tags rather than inherit these. Keep the numbers in step with
+         assets/images/og-image.png. -->
+    {% assign vh_og_alt = nil %}
     {% if page.image == '/assets/images/og-image.png' %}
     {% assign vh_og_alt = tc.og_image_alt | default: site.data.i18n.en.chrome.og_image_alt %}
+    {% elsif page.image contains '/og/' %}
+    {% assign vh_og_copy = site.data.i18n[vh_page_lang][page.i18n] %}{% assign vh_og_en = site.data.i18n.en[page.i18n] %}
+    {% capture vh_og_alt %}{{ vh_og_copy.title | default: vh_og_en.title | escape }}. {{ vh_og_copy.hero_alt | default: vh_og_en.hero_alt | escape }}{% endcapture %}
+    {% endif %}
+    {% if vh_og_alt %}
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="{{ vh_og_alt }}" />

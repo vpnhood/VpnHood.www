@@ -14,6 +14,7 @@ The apps and what they do|/;/about-us/;/features/;/security-audit/;/faq/
 VpnHood! CONNECT, the VPN service|/free-vpn/
 VpnHood! CLIENT, the app for a server you run|/vpnhood-client/
 Running your own VPN: SERVER and MANAGER|/self-hosted-vpn/;/vpnhood-server/;/vpnhood-manager/
+A VPN app of your own brand: BUILDER, and publishing it|/vpnhood-builder/
 Reselling VpnHood!|/reseller/
 Guides|/guides/
 Contact and legal|/contact-us/;/user-account-deletion-request/;/legal/
@@ -23,9 +24,10 @@ Contact and legal|/contact-us/;/user-account-deletion-request/;/legal/
 > A free, open-source VPN built for privacy that resists DPI: its traffic looks like ordinary browsing. VpnHood! CONNECT
 > is the VPN service, free on Android and Android TV, with Premium on iOS, Apple TV, Windows and Linux. VpnHood! CLIENT
 > is the free app for a VPN server you run yourself, connected with an access key. VpnHood! SERVER is the open-source
-> server for Linux, Windows and Docker, and VpnHood! MANAGER runs a VPN service of your own from one panel. Resellers
-> sell VpnHood! through premium codes, a store of their own, a white-label brand or affiliate commission. It was audited
-> by Include Security, in an engagement commissioned by the Open Technology Fund's Red Team Lab; the report is public.
+> server for Linux, Windows and Docker, and VpnHood! MANAGER runs a VPN service of your own from one panel. VpnHood!
+> BUILDER makes a VPN app of your own brand in the browser. Resellers sell VpnHood! through premium codes, a store of
+> their own, a white-label brand or affiliate commission. It was audited by Include Security, in an engagement
+> commissioned by the Open Technology Fund's Red Team Lab; the report is public.
 
 Website: {{ site.url }}/ · Source code: https://github.com/vpnhood/VpnHood · Developer site (build your own VPN app, the
 libraries, the MANAGER API): https://developer.vpnhood.com/, with its own index for AI tools at

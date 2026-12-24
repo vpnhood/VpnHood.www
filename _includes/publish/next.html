@@ -1,0 +1,23 @@
+{%- comment -%}
+  The end of a publishing page: its next steps, as every docs page has them (only what the reader does once this page's task
+  is done), and the line on when its rules were checked.
+
+    {% include publish/next.html count=2 %}
+
+  Reads next_1 to next_N, each a sentence with its link; none on a page with nothing to do after it. Before that line stands that we
+  are here to help; help=false on the page that has it at its start.
+{%- endcomment -%}
+{%- if include.count %}
+<h2>{{ vh_gs.next_title | default: vh_gs_en.next_title }}</h2>
+<ul>
+  {%- for vh_g_i in (1..include.count) %}
+  {%- capture vh_g_key %}next_{{ vh_g_i }}{% endcapture -%}
+  {%- assign vh_g_text = t[vh_g_key] | default: t_en[vh_g_key] %}
+  <li>{% include publish/copy.html s=vh_g_text %}</li>
+  {%- endfor %}
+</ul>
+{%- endif %}
+{%- unless include.help == false %}
+{% include publish/help.html %}
+{%- endunless %}
+<p class="vh-docs-checked">{{ vh_gs.checked | default: vh_gs_en.checked }}</p>

@@ -1,0 +1,49 @@
+{%- comment -%}
+  A section of a publishing page: its heading, its drawing at the end of the reading column with the words around it, and
+  its points.
+
+    {% include publish/section.html id="account" art="google-account" points=4 %}
+
+  id      the heading's anchor, and the beginning of its keys: account_title, account_desc, account_alt, and for each
+          point account_1_title and account_1_desc. A dash in the id is an underscore in the keys.
+  art     its drawing, one of assets/images/vpnhood-builder/docs/ (tools/make-publish-art.py)
+  points  how many points it has; none for a title and a text alone
+  steps   true makes the points numbered steps, one after the other
+  signs   "reason" puts the sign for something sent back before each point
+  after   HTML under the points
+  photo   a real picture in place of the drawing, as HTML; its alt is the section's too
+  Every key falls back to English.
+{%- endcomment -%}
+{%- assign vh_gk = include.id | replace: "-", "_" -%}
+{%- capture vh_gk_title %}{{ vh_gk }}_title{% endcapture -%}
+{%- capture vh_gk_desc %}{{ vh_gk }}_desc{% endcapture -%}
+{%- capture vh_gk_alt %}{{ vh_gk }}_alt{% endcapture -%}
+{%- assign vh_g_desc = t[vh_gk_desc] | default: t_en[vh_gk_desc] %}
+<section class="vh-docs-part">
+  <h2 id="{{ include.id }}">{{ t[vh_gk_title] | default: t_en[vh_gk_title] }}</h2>
+  {%- if include.photo %}
+  <div class="vh-docs-board">{{ include.photo }}</div>
+  {%- elsif include.art %}
+  <div class="vh-docs-board"><img src="/assets/images/vpnhood-builder/docs/{{ include.art }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/{{ include.art }}-light.svg" alt="{{ t[vh_gk_alt] | default: t_en[vh_gk_alt] }}" width="900" height="780" loading="lazy" /></div>
+  {%- endif %}
+  {%- if vh_g_desc %}
+  <p>{% include publish/copy.html s=vh_g_desc %}</p>
+  {%- endif %}
+  {%- if include.points %}
+  <{% if include.steps %}ol class="vh-docs-points vh-docs-steps"{% else %}ul class="vh-docs-points{% if include.signs %} vh-docs-points--{{ include.signs }}{% endif %}"{% endif %}>
+    {%- for vh_g_i in (1..include.points) %}
+    {%- capture vh_g_key %}{{ vh_gk }}_{{ vh_g_i }}_title{% endcapture -%}
+    {%- assign vh_g_title = t[vh_g_key] | default: t_en[vh_g_key] -%}
+    {%- capture vh_g_key %}{{ vh_gk }}_{{ vh_g_i }}_desc{% endcapture -%}
+    {%- assign vh_g_text = t[vh_g_key] | default: t_en[vh_g_key] %}
+    <li>
+      {%- if include.steps %}<span class="vh-docs-step-num" aria-hidden="true">{{ vh_g_i }}</span>{% endif %}
+      {%- if include.signs == "reason" %}<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"></circle><path d="m15 9-6 6M9 9l6 6"></path></svg>{% endif %}
+      <h3>{% include publish/copy.html s=vh_g_title %}</h3>
+      <p>{% include publish/copy.html s=vh_g_text %}</p>
+    </li>
+    {%- endfor %}
+  </{% if include.steps %}ol{% else %}ul{% endif %}>
+  {%- endif %}
+  {{- include.after }}
+</section>

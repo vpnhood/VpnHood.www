@@ -1,0 +1,26 @@
+---
+layout: none
+i18n: vpnhood_builder_docs_apple_tv
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+image: /assets/images/vpnhood-builder/docs/og/apple-tv.jpg
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  The Apple TV version of a VPN app: what it shares with the iPhone's and what is its own. The App Store page has the rest.
+{%- endcomment -%}
+{% capture vh_article %}
+{% include publish/hero.html art="apple-tv" kind="store" %}
+{% include publish/facts.html %}
+{% include publish/section.html id="record" art="tv-record" points=2 %}
+{% include publish/section.html id="remote" art="tv-remote" points=3 %}
+{% include publish/section.html id="steps" art="tv-steps" points=6 steps=true %}
+{% include publish/section.html id="field" art="tv-field" %}
+{% include publish/section.html id="icon" art="tv-layers" points=2 %}
+{% include publish/builder.html shot="design-tv" track="publish-apple-tv-builder" ask="store" %}
+{% include publish/next.html %}
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

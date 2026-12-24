@@ -1,0 +1,17 @@
+{%- comment -%}
+  Four facts under a publishing page's title, for the reader who wants the numbers first: each a short value and what it is.
+
+    {% include publish/facts.html %}
+
+  Reads fact_1 to fact_4, each with its fact_N_label.
+{%- endcomment %}
+<ul class="vh-docs-facts">
+  {%- for vh_gf_i in (1..4) %}
+  {%- capture vh_gf_key %}fact_{{ vh_gf_i }}{% endcapture -%}
+  {%- capture vh_gf_label %}fact_{{ vh_gf_i }}_label{% endcapture %}
+  <li>
+    <span class="vh-docs-fact vh-txt-grad-purple-400" dir="auto">{{ t[vh_gf_key] | default: t_en[vh_gf_key] }}</span>
+    <span class="vh-docs-fact-label">{{ t[vh_gf_label] | default: t_en[vh_gf_label] }}</span>
+  </li>
+  {%- endfor %}
+</ul>
