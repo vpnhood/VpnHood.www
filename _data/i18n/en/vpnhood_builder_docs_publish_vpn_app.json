@@ -146,7 +146,7 @@
   "brand_1_title": "Not one more of the same",
   "brand_1_desc": "Google refuses apps that <a href=\"[g_spam]\">give the same experience as one already on Play</a>, and Apple refuses <a href=\"[a_43]\">apps that can't be told from what is there</a>. Your own name, icon, colour, words and pictures are the least of it. Say what your service is good at, too.",
   "brand_2_title": "Made by a service? Publish it yourself",
-  "brand_2_desc": "Apple refuses an app from an app service <a href=\"[a_426]\">unless the business it belongs to sends it in</a>. Google advises white-label brands to have <a href=\"[g_brands]\">an account for each brand</a>. So whoever builds your app, the account is yours.",
+  "brand_2_desc": "Apple accepts an app made by a service <a href=\"[a_426]\">only from the account of the company it belongs to</a>. Google advises white-label brands to have <a href=\"[g_brands]\">an account for each brand</a>. So whoever builds your app, the account is yours.",
   "brand_3_title": "A name nobody else owns",
   "brand_3_desc": "Search for it before you print it on anything. <a href=\"/vpnhood-builder/docs/laws/#names\">Where to look</a>.",
   "brand_alt": "Rows of VPN apps that look alike, two of them turned away as copies, and one with a look of its own",
