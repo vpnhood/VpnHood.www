@@ -2560,7 +2560,7 @@ img.vh-reseller-logo{
     display: grid;
     gap: 1rem;
 }
-// The Apple note: a sign beside the steps, in a box that stands out from the cards around it.
+// The Apple note: the logo beside the steps, in a box that stands out from the cards around it.
 .vh-reseller-apple{
     display: flex;
     align-items: flex-start;
@@ -2569,12 +2569,10 @@ img.vh-reseller-logo{
     margin-inline: auto;
     border: 1px solid var(--vh-border-strong);
 }
-.vh-reseller-apple-icon{
+.vh-reseller-apple-logo{
     flex: none;
-    svg{
-        width: 60px;
-        height: 60px;
-    }
+    width: 60px;
+    height: 60px;
 }
 @media (max-width: 575.98px){
     .vh-reseller-apple{

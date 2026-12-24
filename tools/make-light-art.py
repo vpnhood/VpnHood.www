@@ -157,7 +157,7 @@ SVGS = {
     # flip (near-black into the brand purple).
     "general/android-icon-grad-purple-300.svg": {"white": "#241858"},
     "general/windows-icon-grad-purple-300.svg": {"white": "#241858"},
-    "general/ios-icon-grad-purple-300.svg": {"white": "#241858"},
+    "general/apple-icon-grad-purple-300.svg": {"white": "#241858"},
     # Off-canvas "Log In" and "Go Premium" glyphs. Both ride a .vh-btn-secondary, which
     # is a light chip in light mode, so their white has to come down with it.
     # (download-icon.svg is NOT here: it rides the primary button, which stays brand
