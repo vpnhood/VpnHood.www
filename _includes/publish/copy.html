@@ -1,7 +1,8 @@
 {%- comment -%}
   One string of copy on a publishing page (/vpnhood-builder/docs/): every [name] of _data/store_links.yml becomes its
   address, and every link inside the site gets the language prefix, as copy.html does for the other docs, except one to
-  /legal/, whose pages are English only.
+  /legal/, whose pages are English only. A link out of the site opens in a new tab, as people follow it in the middle of a step, and
+  says so to a screen reader; one to a page of ours stays in the same tab.
 
     {% include publish/copy.html s=t.policy_desc %}
 
@@ -16,5 +17,14 @@
     {%- assign vh_gc_token = '[' | append: vh_gc_link[0] | append: ']' -%}
     {%- assign vh_gc = vh_gc | replace: vh_gc_token, vh_gc_link[1] -%}
   {%- endfor -%}
+{%- endif -%}
+{%- if vh_gc contains '<a href="https://' -%}
+  {%- capture vh_gc_end %}<span class="visually-hidden"> {{ tc.new_tab }}</span></a>{% endcapture -%}
+  {%- assign vh_gc_parts = vh_gc | split: '<a href="https://' -%}
+  {%- capture vh_gc -%}
+    {%- for vh_gc_part in vh_gc_parts -%}
+      {%- if forloop.first -%}{{ vh_gc_part }}{%- else -%}<a target="_blank" rel="noopener" href="https://{{ vh_gc_part | replace_first: '</a>', vh_gc_end }}{%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
 {%- endif -%}
 {{ vh_gc }}

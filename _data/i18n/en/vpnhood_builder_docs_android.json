@@ -55,5 +55,5 @@
   "builder_desc": "VpnHood! BUILDER makes the APK of your VPN in less than a minute, with your server built in. It has an app ID of its own, so it can stand beside your Google Play app.",
   "builder_1": "BUILDER makes the app's key with your first build and keeps it. It hands the key to nobody, you included, so every new version comes from BUILDER",
   "builder_2": "If you delete the app in BUILDER, you can bring it back for 30 days. After that its key is gone, and what you handed out can never be updated",
-  "builder_3": "<b>Publish</b> puts a version on your download page, and offers it to everyone who has the app. You need nobody's leave for that. <a href=\"/vpnhood-builder/docs/your-website/#updates\">How updates work</a>"
+  "builder_3": "<b>Publish</b> puts a version on your download page, and offers it to everyone who has the app. You don't have to ask us for that. <a href=\"/vpnhood-builder/docs/your-website/#updates\">How updates work</a>"
 }

@@ -45,7 +45,7 @@ SHOTS = {
     "routers": ("build-ready-router", RIGHT),
     "signature": ("signature", (312, 30, 968, 768)),   # a dialog, with some of the page behind it
     "download": ("published", (240, 56, 1280, 644)),   # a published version, and the way to its download page
-    "documents": ("terms", (328, 100, 952, 1030)),
+    "documents": ("terms", (328, 98, 952, 1132)),
 }
 
 
