@@ -45,7 +45,7 @@
   "credentials_6_what": "Le texte de Google pour la validation du développeur",
   "credentials_6_for": "Android, uniquement si Google demande une preuve",
   "credentials_6_how": "<a href=\"/vpnhood-builder/docs/your-website/android/#verification\">D'où il vient</a>.",
-  "credentials_after": "Vous téléversez vous-même les fichiers dans les magasins\u00A0: il vous faut donc aussi un compte chez chacun d'eux. <a href=\"/vpnhood-builder/docs/duns-number/\">Le numéro D-U-N-S</a> passe en premier, car presque tous le demandent.",
+  "credentials_after": "Les applications paraissent sous votre propre nom\u00A0: il vous faut donc aussi un compte dans chaque store. <a href=\"/vpnhood-builder/docs/duns-number/\">Le numéro D-U-N-S</a> vient en premier, car presque tous le demandent.",
   "compare_title": "Ce que chacun coûte et demande",
   "compare_desc": "Le coût, l'attente et le fichier, côte à côte. Chaque page renvoie à la page officielle d'où viennent ses chiffres.",
   "table_caption": "Cinq magasins et quatre téléchargements directs pour une application VPN, comparés selon le coût, qui peut publier, la durée de l'examen, le fichier et ce qu'ils ont de particulier",

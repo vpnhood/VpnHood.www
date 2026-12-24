@@ -10,7 +10,7 @@ image: /assets/images/vpnhood-builder/docs/og/google-play.jpg
 {% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
   Google Play for a VPN app: the account, the VPN declaration in short, the steps in Play Console, one account for each brand,
-  what it costs, and what to do and not to do. The policy and its videos are the page under it
+  what it costs, how BUILDER sends the next versions, and what to do and not to do. The policy and its videos are the page under it
   (vpnservice-policy/).
 {%- endcomment -%}
 {% capture vh_article %}
@@ -22,6 +22,7 @@ image: /assets/images/vpnhood-builder/docs/og/google-play.jpg
 {% include publish/checklist.html do=3 dont=3 %}
 {% include publish/section.html id="brands" art="google-brands" points=3 %}
 {% include publish/section.html id="money" art="google-money" points=4 %}
+{% include publish/section.html id="send" points=5 steps=true %}
 {% include publish/section.html id="after" art="google-badge" points=4 %}
 {% include publish/builder.html shot="google-play" track="publish-google-play-builder" points=3 ask="store" %}
 {% include publish/next.html count=2 %}
