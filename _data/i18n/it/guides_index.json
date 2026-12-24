@@ -19,5 +19,7 @@
   "windows_title": "Le nostre app su Windows: Microsoft Store o sito web?",
   "windows_desc": "La stessa app, in due modi: da Microsoft Store, senza autorizzazioni di amministratore, o dal nostro sito web, con Always On e la riga di comando. Le differenze, a confronto.",
   "torrents_title": "Perché alcuni dei nostri server bloccano i torrent?",
-  "torrents_desc": "Cosa fa a un server VPN un torrent condiviso, come funziona il nostro blocco, dove sbaglia e cosa puoi fare."
+  "torrents_desc": "Cosa fa a un server VPN un torrent condiviso, come funziona il nostro blocco, dove sbaglia e cosa puoi fare.",
+  "publish_title": "Pubblicare un'app VPN negli store",
+  "publish_desc": "Con un tuo brand VPN: cinque store e quattro download web, quanto costa e cosa chiede ognuno, e perché le app VPN vengono rifiutate."
 }

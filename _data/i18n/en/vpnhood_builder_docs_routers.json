@@ -51,7 +51,7 @@
   "upkeep_1_title": "Updates",
   "upkeep_1_desc": "An app from VpnHood! BUILDER takes the version that you publish <a href=\"/vpnhood-builder/docs/your-website/#updates\">by itself</a>. By hand, the same command with the new file does it. The settings stay either way.",
   "upkeep_2_title": "New router software",
-  "upkeep_2_desc": "When people update OpenWrt itself, the app is gone and has to be installed again. Say so on the download page, or they will write to you.",
+  "upkeep_2_desc": "When people update OpenWrt itself, the app is gone and has to be installed again. Say so where they download it, or they will write to you.",
   "upkeep_3_title": "One VPN at a time",
   "upkeep_3_desc": "A router has room for one VPN app as its way out. An older one has to go first.",
   "upkeep_4_title": "If the VPN stops",

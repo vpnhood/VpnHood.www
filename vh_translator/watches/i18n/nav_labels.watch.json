@@ -54,6 +54,26 @@
     "commands": "Commands and options",
     "openwrt": "OpenWrt",
     "platforms": "Platforms",
-    "tv": "TV"
+    "tv": "TV",
+    "vpnhood-builder": "VpnHood! BUILDER",
+    "publish-vpn-app": "Publish a VPN app",
+    "duns-number": "D-U-N-S number",
+    "countries": "Countries and sanctions",
+    "laws": "The laws",
+    "templates": "Privacy policy and terms",
+    "texts": "Texts to copy",
+    "stores": "Stores",
+    "step-by-step": "Step by step",
+    "google-play": "Google Play",
+    "vpnservice-policy": "VpnService policy",
+    "app-store": "App Store",
+    "rejected": "Rejections",
+    "apple-tv": "Apple TV",
+    "galaxy-store": "Galaxy Store",
+    "microsoft-store": "Microsoft Store",
+    "web-builds": "Web builds",
+    "your-website": "Your own website",
+    "routers": "Routers",
+    "android": "Android"
   }
 }

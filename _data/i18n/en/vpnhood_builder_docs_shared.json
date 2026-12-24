@@ -6,7 +6,7 @@
   "group_store": "Stores",
   "group_store_desc": "They review your app, list it for people who search, and keep it up to date.",
   "group_web": "Web builds",
-  "group_web_desc": "Files that people get from your download page, or from a website of your own. No store reviews them. <a href=\"/vpnhood-builder/docs/your-website/\">What every web build needs</a>.",
+  "group_web_desc": "Files that you hand out yourself, on a website of your own or in your shop. No store reviews them. <a href=\"/vpnhood-builder/docs/your-website/\">What every web build needs</a>.",
   "checked": "We checked the rules, fees and times on this page with the official pages in December 2026. They change, so open the link before you rely on one. This page is no legal advice.",
   "do_label": "Do",
   "dont_label": "Don't",
@@ -50,7 +50,7 @@
   "builder_download_alt": "The card Your download page in VpnHood! BUILDER, with the button Open my shop",
   "builder_shop_alt": "The download page of a made-up brand's shop: Windows, the visitor's own device, stands first with a download button, and Android beside it with Google Play, the Galaxy Store and the file",
   "builder_documents_alt": "The dialog of VpnHood! BUILDER for an app's terms, filled in with a made-up company's name, address, email address, country, phone number and days for money back",
-  "help_title": "We are here to help",
+  "help_title": "We are here to help.",
   "help_desc": "If a step doesn't work, or you don't know what a store wants from you, <a href=\"/contact-us/\">write to us</a>.",
   "texts_how": "Copy a text with the button in its corner, fill in what stands in [BRACKETS], and take out what isn't true for you. The stores compare it with your app, your forms and your policy. Leave what the reviewers read in English, and translate what your customers read."
 }

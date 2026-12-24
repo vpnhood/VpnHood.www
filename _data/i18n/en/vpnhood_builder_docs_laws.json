@@ -64,7 +64,7 @@
   "encryption_title": "Encryption is an export",
   "encryption_desc": "A VPN app encrypts, and encryption falls under export rules. Google Play runs on servers in the United States, so <a href=\"[g_export]\">each download from abroad counts as an export from there</a>, wherever your company is. Apple asks about it as well.",
   "encryption_1_title": "Mostly a form, not a permit",
-  "encryption_1_desc": "An app with ordinary, published encryption can often be classified by its own maker. The <a href=\"[l_export]\">US export office</a> goes through it step by step. For an app from VpnHood! BUILDER the list is written: <a href=\"[dev_export]\">our public statement</a> names every method that the engine uses, and its class under the US rules. The declaration is still your own.",
+  "encryption_1_desc": "An app with ordinary, published encryption can often be classified by its own maker. The <a href=\"[l_export]\">US export office</a> goes through it step by step. For an app from VpnHood! BUILDER the list is written: <a href=\"[dev_export]\">our public statement</a> names every method that the engine uses, and the engine's class under the US rules. The declaration is still your own.",
   "encryption_2_title": "A yearly report, for some",
   "encryption_2_desc": "Some products have to be reported once a year, <a href=\"[l_report]\">by February 1</a> for the year before. An app with ordinary encryption that anyone can get <a href=\"[l_report_end]\">has needed none since 2021</a>.",
   "encryption_3_title": "What the stores ask",

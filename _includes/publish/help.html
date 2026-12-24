@@ -5,4 +5,4 @@
     {% include publish/help.html %}
 {%- endcomment -%}
 {%- assign vh_gh_help = vh_gs.help_desc | default: vh_gs_en.help_desc %}
-<p class="vh-docs-help">{% include icons/headset.svg %}<span><b>{{ vh_gs.help_title | default: vh_gs_en.help_title }}.</b> {% include publish/copy.html s=vh_gh_help %}</span></p>
+<p class="vh-docs-help">{% include icons/headset.svg %}<span><b>{{ vh_gs.help_title | default: vh_gs_en.help_title }}</b> {% include publish/copy.html s=vh_gh_help %}</span></p>

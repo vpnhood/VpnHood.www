@@ -54,7 +54,7 @@
   "packages_1_title": "A package of its own",
   "packages_1_desc": "This is what <a href=\"[s_packages]\">Samsung recommends</a>. The two apps can stand side by side on a phone, and neither store writes over the other's.",
   "packages_2_title": "The same package as on Google Play",
-  "packages_2_desc": "Then it is one app, and either store can update it. It works only if both versions are signed with the same key. Google signs an app with a key of its own unless you gave it yours, and then every update across the stores fails.",
+  "packages_2_desc": "Then it is one app, and either store can update it. It works only if both versions are signed with the same key. Google signs an app with a key of its own, unless you gave it yours. With Google's own key every update across the stores fails.",
   "packages_alt": "Two stores with a package each put two apps side by side on a phone; two stores with the same package and the same key update one app",
   "verify_title": "Google has to know the app",
   "verify_desc": "Google is linking Android apps to developers it has verified, and the Galaxy Store takes part. Since September 2, 2026, Samsung <a href=\"[s_verify]\">blocks new apps and updates</a> whose package isn't registered.",

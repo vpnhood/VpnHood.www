@@ -60,5 +60,5 @@
   "sign_6_desc": "On the Publish page, under Windows app, <b>Signature</b>: endpoint, signing account, certificate profile, tenant ID, client ID and client secret.",
   "sign_7_title": "Look at it yourself",
   "sign_7_desc": "Build the app, right-click the file, open Properties, and find your company's name under Digital Signatures. Trust belongs to that name, so stay with it. Microsoft speaks of several weeks and hundreds of installs until a new file is known.",
-  "sign_other": "If Microsoft's service isn't open to you, a certificate from somebody else costs US$150 to 300 a year. The dearest kind, EV, no longer skips the warning. With it you sign the finished setup yourself, by Microsoft's SignTool, and the programs inside stay unsigned. <a href=\"[m_timestamp]\">Without a time stamp</a> the signature ends when the certificate does."
+  "sign_other": "If Microsoft's service isn't open to you, a certificate from somebody else costs US$150 to 300 a year. The dearest kind, EV, no longer skips the warning. With any of these certificates you sign the finished setup yourself, by Microsoft's SignTool, and the programs inside stay unsigned. <a href=\"[m_timestamp]\">Without a time stamp</a> the signature ends when the certificate does."
 }

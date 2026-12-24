@@ -47,7 +47,7 @@
   "verification_3_title": "What to do",
   "verification_3_desc": "Have your company verified, then register the app's ID and the fingerprint of the key that signs it. BUILDER has both: the package name on the Publish page, the key's SHA-256 in Settings. If you have a Play account, register in Play Console. If not, open the <a href=\"[an_console]\">Android Developer Console</a>, which costs US$25, once. A company needs its <a href=\"/vpnhood-builder/docs/duns-number/\">D-U-N-S number</a>.",
   "verification_4_title": "Do it before anybody has the app",
-  "verification_4_desc": "<a href=\"[an_register]\">While no phone has the app yet</a>, the fingerprint is enough. After that Google wants proof that the key is yours: an app signed with it, with a short text of Google's inside. In VpnHood! BUILDER you paste that text under Settings, <b>Google developer verification</b>. The next Android app you build is the proof, so upload it there.",
+  "verification_4_desc": "<a href=\"[an_register]\">While no phone has the app yet</a>, the fingerprint is enough. After that Google wants proof that the key is yours: an app signed with it, with a short text of Google's inside. In VpnHood! BUILDER you paste that text under Settings, <b>Google developer verification</b>. The next Android app you build is the proof. Upload that file to Google.",
   "verification_5_title": "If you don't",
   "verification_5_desc": "People can still install the app, but only after they have changed a setting made for experts and <a href=\"[an_faq]\">waited a day</a>. Without that it takes no update either. Don't count on it.",
   "verification_alt": "Two globes on a line of time: in 2026 a small part of the world and the stores in it, in 2027 all of it, a website's app too",
