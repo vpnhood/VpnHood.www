@@ -74,6 +74,8 @@ jobs:
           sync_repo vpnhood-id-terms-of-use VpnHood-ID-Terms-of-Use
           sync_repo vpnhood-seller-privacy-policy VpnHood-SELLER-Privacy-Policy
           sync_repo vpnhood-seller-terms-of-use VpnHood-SELLER-Terms-of-Use
+          sync_repo vpnhood-builder-privacy-policy VpnHood-BUILDER-Privacy-Policy
+          sync_repo vpnhood-builder-terms-of-use VpnHood-BUILDER-Terms-of-Use
           sync_repo website-privacy-policy VpnHood-WEBSITE-Privacy-Policy
 
       # Translate anything stale (source copy edited without running the translator
