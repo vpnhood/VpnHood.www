@@ -23,7 +23,7 @@
   "download_3_title": "Ce que l'on y trouve",
   "download_3_desc": "L'appareil du visiteur vient en premier, avec le fichier qui lui correspond, sa version, sa taille et les étapes pour l'installer. Pour Linux et les routeurs, il y a une commande à copier.",
   "download_4_title": "Indiquez-lui quels magasins ont l'application",
-  "download_4_desc": "Sur la page «\u00A0Publier\u00A0» de BUILDER, choisissez <b>Oui</b> sous <b>Dans le magasin</b> dès que l'application y est visible. Pour l'App Store, donnez l'adresse de l'application. La page de téléchargement mène alors aussi au magasin.",
+  "download_4_desc": "Sur la page «\u00A0Publication\u00A0» de BUILDER, choisissez <b>Oui</b> sous <b>Dans le magasin</b> dès que l'application y est visible. Pour l'App Store, donnez l'adresse de l'application. La page de téléchargement mène alors aussi au magasin.",
   "download_alt": "La page d'une boutique avec l'icône de l'application, où l'appareil du visiteur vient en premier avec un bouton de téléchargement, et les autres appareils et un magasin à côté",
   "page_title": "Sur un site web à vous\u00A0: une page qui inspire confiance",
   "page_desc": "Vous pouvez aussi mettre les fichiers sur votre propre site web. Téléchargez-les dans BUILDER. Celui qui arrive sur votre page se pose une question\u00A0: est-ce vraiment leur application\u00A0? Répondez-y à côté du bouton.",
@@ -61,5 +61,5 @@
   "builder_desc": "VpnHood! BUILDER crée les quatre à votre nom\u00A0: l'APK pour Android en moins d'une minute, et le fichier d'installation Windows, le programme d'installation Linux et les paquets pour routeurs en trois minutes environ chacun. Avec chaque fichier, il affiche l'empreinte SHA-256.",
   "builder_1": "Chacun accepte les codes Premium que vous vendez, et mène à votre propre boutique, si la clé d'accès de vos serveurs en indique une",
   "builder_2": "Aucun n'a de publicité, de compte ni de mesure d'audience",
-  "builder_3": "Tout le monde a le droit de générer et de publier l'application Android. Nous activons les trois autres pour votre compte quand vous le demandez\u00A0: cliquez sur <b>Faire la demande</b> sur la page «\u00A0Publier\u00A0»"
+  "builder_3": "Tout le monde a le droit de générer et de publier l'application Android. Nous activons les trois autres pour votre compte quand vous le demandez\u00A0: cliquez sur <b>Faire la demande</b> sur la page «\u00A0Publication\u00A0»"
 }

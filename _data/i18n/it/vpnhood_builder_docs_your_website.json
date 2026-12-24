@@ -23,7 +23,7 @@
   "download_3_title": "Cosa trovano lì le persone",
   "download_3_desc": "Per primo c'è il loro dispositivo, con il file adatto, la sua versione, le sue dimensioni e i passaggi per installarlo. Per Linux e i router c'è un comando da copiare.",
   "download_4_title": "Indica quali store hanno l'app",
-  "download_4_desc": "Nella pagina Pubblica di BUILDER, scegli <b>Sì</b> sotto <b>Nello store</b> quando le persone trovano l'app lì. Per l'App Store, indica l'indirizzo dell'app. Da quel momento la pagina di download porta anche allo store.",
+  "download_4_desc": "Nella pagina Pubblicazione di BUILDER, scegli <b>Sì</b> sotto <b>Nello store</b> quando le persone trovano l'app lì. Per l'App Store, indica l'indirizzo dell'app. Da quel momento la pagina di download porta anche allo store.",
   "download_alt": "La pagina di un negozio con l'icona dell'app, dove per primo c'è il dispositivo di chi la visita con un pulsante di download, e accanto gli altri dispositivi e uno store",
   "page_title": "Su un tuo sito web: una pagina di cui le persone si fidano",
   "page_desc": "Puoi mettere i file anche sul tuo sito web. Scaricali in BUILDER. Chi arriva sulla tua pagina si fa una domanda sola: è davvero la loro app? Rispondi accanto al pulsante.",
@@ -61,5 +61,5 @@
   "builder_desc": "VpnHood! BUILDER li crea tutti e quattro con il tuo nome: l'APK per Android in meno di un minuto, e il file di installazione per Windows, il programma di installazione per Linux e i pacchetti per router in circa tre minuti ciascuno. Di ogni file mostra l'impronta digitale SHA-256.",
   "builder_1": "Ognuno accetta i codici Premium che vendi, e porta al tuo negozio, se la chiave di accesso dei tuoi server ne indica uno",
   "builder_2": "Nessuno ha pubblicità, account o strumenti di analisi",
-  "builder_3": "Chiunque può generare e pubblicare l'app Android. Gli altri tre li attiviamo per il tuo account su richiesta: premi <b>Chiedicelo</b> nella pagina Pubblica"
+  "builder_3": "Chiunque può generare e pubblicare l'app Android. Gli altri tre li attiviamo per il tuo account su richiesta: premi <b>Chiedicelo</b> nella pagina Pubblicazione"
 }

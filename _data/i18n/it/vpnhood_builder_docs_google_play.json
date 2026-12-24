@@ -89,7 +89,7 @@
   "send_3_title": "Fallo entrare in Play Console",
   "send_3_desc": "In <b>Users and permissions</b> (utenti e autorizzazioni) invita l'indirizzo email dell'account di servizio e consentigli di pubblicare la tua app nei canali di test e in produzione.",
   "send_4_title": "Dai la chiave a BUILDER",
-  "send_4_desc": "Nella pagina <b>Pubblica</b>, sotto Google Play, scegli il file. Lì scegli anche il canale, quanti dei tuoi utenti ricevono per primi una versione e se resta in attesa come bozza.",
+  "send_4_desc": "Nella pagina <b>Pubblicazione</b>, sotto Google Play, scegli il file. Lì scegli anche il canale, quanti dei tuoi utenti ricevono per primi una versione e se resta in attesa come bozza.",
   "send_5_title": "Pubblica",
   "send_5_desc": "BUILDER ti chiede ancora una volta, invia la versione e ti dice che cosa ha risposto Google. Finché Google sta ancora controllando una modifica precedente non invia nulla, così nessuna revisione ricomincia da capo.",
   "after_title": "Dopo il lancio",

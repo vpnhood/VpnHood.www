@@ -57,7 +57,7 @@
   "sign_5_title": "Créez une clé pour BUILDER",
   "sign_5_desc": "Dans Microsoft Entra, <a href=\"[m_entra_app]\">enregistrez une application</a> et donnez-lui un secret client. Donnez-lui ensuite le rôle <a href=\"[m_artifact_roles]\">Artifact Signing Certificate Profile Signer</a> sur votre compte de signature. Elle peut signer pour vous, et rien d'autre.",
   "sign_6_title": "Donnez les six valeurs à BUILDER",
-  "sign_6_desc": "Sur la page «\u00A0Publier\u00A0», sous «\u00A0Application Windows\u00A0», <b>Signature</b>\u00A0: point de terminaison, compte de signature, profil de certificat, ID de locataire, ID client et secret client.",
+  "sign_6_desc": "Sur la page «\u00A0Publication\u00A0», sous «\u00A0Application Windows\u00A0», <b>Signature</b>\u00A0: point de terminaison, compte de signature, profil de certificat, ID de locataire, ID client et secret client.",
   "sign_7_title": "Regardez vous-même",
   "sign_7_desc": "Générez l'application, faites un clic droit sur le fichier, ouvrez Propriétés, et trouvez le nom de votre entreprise sous Signatures numériques. La confiance s'attache à ce nom\u00A0: gardez-le donc. Microsoft parle de plusieurs semaines et de centaines d'installations avant qu'un nouveau fichier soit connu.",
   "sign_other": "Si le service de Microsoft ne vous est pas ouvert, un certificat d'un autre fournisseur coûte de 150 à 300\u00A0$\u00A0US par an. Le type le plus cher, EV, ne permet plus d'éviter l'avertissement. Avec n'importe lequel de ces certificats, vous signez vous-même le fichier d'installation terminé, avec l'outil SignTool de Microsoft, et les programmes qu'il contient restent sans signature. <a href=\"[m_timestamp]\">Sans horodatage</a>, la signature prend fin en même temps que le certificat."

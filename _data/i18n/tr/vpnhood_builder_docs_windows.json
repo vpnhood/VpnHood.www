@@ -57,7 +57,7 @@
   "sign_5_title": "BUILDER için bir anahtar oluşturun",
   "sign_5_desc": "Microsoft Entra'da <a href=\"[m_entra_app]\">bir uygulama kaydedin</a> ve ona bir istemci gizli dizisi (client secret) verin. Sonra imzalama hesabınızda ona <a href=\"[m_artifact_roles]\">Artifact Signing Certificate Profile Signer</a> rolünü verin. Bu uygulama sizin adınıza imza atabilir, başka hiçbir şey yapamaz.",
   "sign_6_title": "BUILDER'a altı değeri verin",
-  "sign_6_desc": "Yayınla sayfasında, Windows uygulaması altında, <b>İmza</b> bölümünde: uç nokta, imzalama hesabı, sertifika profili, kiracı kimliği (Tenant ID), istemci kimliği (Client ID) ve istemci gizli dizisi.",
+  "sign_6_desc": "Yayınlama sayfasında, Windows uygulaması altında, <b>İmza</b> bölümünde: uç nokta, imzalama hesabı, sertifika profili, kiracı kimliği (Tenant ID), istemci kimliği (Client ID) ve istemci gizli dizisi.",
   "sign_7_title": "Kendiniz bakın",
   "sign_7_desc": "Uygulamayı derleyin, dosyaya sağ tıklayın, Properties (özellikler) penceresini açın ve Digital Signatures (dijital imzalar) altında şirketinizin adını bulun. Güven bu ada aittir, bu yüzden onu değiştirmeyin. Microsoft, yeni bir dosyanın tanınması için birkaç haftadan ve yüzlerce kurulumdan söz eder.",
   "sign_other": "Microsoft'un hizmeti size açık değilse başkasından alınan bir sertifika yılda 150 ila 300 $ tutar. En pahalı tür olan EV, artık uyarıyı atlatmaz. Bu sertifikaların herhangi biriyle hazır kurulum dosyasını Microsoft'un SignTool aracıyla kendiniz imzalarsınız ve içindeki programlar imzasız kalır. <a href=\"[m_timestamp]\">Zaman damgası olmazsa</a> imza, sertifikayla birlikte sona erer."

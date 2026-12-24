@@ -89,7 +89,7 @@
   "send_3_title": "Donnez-lui accès à la Play Console",
   "send_3_desc": "Sous <b>Users and permissions</b> (utilisateurs et autorisations), invitez l'adresse e-mail du compte de service et autorisez-le à publier votre application sur les canaux de test et en production.",
   "send_4_title": "Donnez la clé à BUILDER",
-  "send_4_desc": "Sur la page <b>Publier</b>, sous Google Play, choisissez le fichier. Vous y choisissez aussi le canal, combien de vos utilisateurs reçoivent d'abord une version, et si elle attend en brouillon.",
+  "send_4_desc": "Sur la page <b>Publication</b>, sous Google Play, choisissez le fichier. Vous y choisissez aussi le canal, combien de vos utilisateurs reçoivent d'abord une version, et si elle attend en brouillon.",
   "send_5_title": "Publiez",
   "send_5_desc": "BUILDER vous demande une dernière confirmation, envoie la version et vous dit ce que Google a répondu. Tant que Google examine encore une modification précédente, il n'envoie rien, pour qu'aucun examen ne recommence.",
   "after_title": "Après le lancement",

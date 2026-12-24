@@ -57,7 +57,7 @@
   "sign_5_title": "أنشئ مفتاحًا لـ BUILDER",
   "sign_5_desc": "في Microsoft Entra <a href=\"[m_entra_app]\">سجّل تطبيقًا</a> وأنشئ له Client secret. ثم أعطه الدور <a href=\"[m_artifact_roles]\">Artifact Signing Certificate Profile Signer</a> على حساب التوقيع الخاص بك. عندها يستطيع أن يوقّع نيابةً عنك، ولا شيء غير ذلك.",
   "sign_6_title": "أعطِ BUILDER القيم الست",
-  "sign_6_desc": "في صفحة «نشر»، ضمن «تطبيق Windows»، <b>التوقيع</b>: Endpoint وحساب التوقيع وCertificate profile وTenant ID وClient ID وClient secret.",
+  "sign_6_desc": "في صفحة «النشر»، ضمن «تطبيق Windows»، <b>التوقيع</b>: Endpoint وحساب التوقيع وCertificate profile وTenant ID وClient ID وClient secret.",
   "sign_7_title": "تأكد بنفسك",
   "sign_7_desc": "ابنِ التطبيق، وانقر الملف بزر الماوس الأيمن، وافتح Properties (خصائص)، وابحث عن اسم شركتك ضمن Digital Signatures (التوقيعات الرقمية). والثقة مرتبطة بهذا الاسم، فابقَ عليه. وتتحدث Microsoft عن عدة أسابيع ومئات من عمليات التثبيت إلى أن يصبح الملف الجديد معروفًا.",
   "sign_other": "إذا لم تكن خدمة Microsoft متاحة لك، فالشهادة من جهة أخرى تكلّف من 150 إلى 300 دولار أمريكي في السنة. وأغلى أنواعها، EV، لم يعد يتجاوز التحذير. وبأي شهادة من هذه توقّع بنفسك ملف التثبيت الجاهز، بأداة SignTool من Microsoft، وتبقى البرامج التي بداخله غير موقّعة. و<a href=\"[m_timestamp]\">من دون طابع زمني</a> ينتهي التوقيع بانتهاء الشهادة."

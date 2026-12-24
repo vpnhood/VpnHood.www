@@ -90,7 +90,7 @@
   "send_2_title": "Trouvez le Content ID",
   "send_2_desc": "Samsung connaît votre application par un numéro\u00A0: les 12 chiffres à côté de son nom dans le Seller Portal.",
   "send_3_title": "Donnez les deux à BUILDER",
-  "send_3_desc": "Sur la page <b>Publier</b>, sous Galaxy Store. Vous y choisissez aussi si une version part tout de suite à l'examen de Samsung ou attend en brouillon.",
+  "send_3_desc": "Sur la page <b>Publication</b>, sous Galaxy Store. Vous y choisissez aussi si une version part tout de suite à l'examen de Samsung ou attend en brouillon.",
   "send_4_title": "Publiez",
   "send_4_desc": "BUILDER ne change que le fichier de l'application, et votre page du store reste telle quelle. Tant que Samsung examine encore une version précédente, il n'envoie rien, et vous le dit.",
   "refused_title": "Pourquoi Samsung refuse des applications VPN",

@@ -57,7 +57,7 @@
   "sign_5_title": "BUILDER के लिए Client secret बनाएं",
   "sign_5_desc": "Microsoft Entra में <a href=\"[m_entra_app]\">एक ऐप्लिकेशन रजिस्टर करें</a> और उसे एक Client secret दें। फिर अपने साइनिंग अकाउंट पर उसे <a href=\"[m_artifact_roles]\">Artifact Signing Certificate Profile Signer</a> रोल दें। वह आपके लिए सिर्फ़ साइन कर सकता है, और कुछ नहीं।",
   "sign_6_title": "BUILDER को छह वैल्यू दें",
-  "sign_6_desc": "“पब्लिश करें” पेज पर, Windows ऐप के नीचे, <b>सिग्नेचर</b> में: Endpoint, साइनिंग अकाउंट, Certificate profile, Tenant ID, Client ID और Client secret।",
+  "sign_6_desc": "“पब्लिशिंग” पेज पर, Windows ऐप के नीचे, <b>सिग्नेचर</b> में: Endpoint, साइनिंग अकाउंट, Certificate profile, Tenant ID, Client ID और Client secret।",
   "sign_7_title": "खुद देख लें",
   "sign_7_desc": "ऐप बिल्ड करें, फ़ाइल पर राइट-क्लिक करें, Properties (प्रॉपर्टीज़) खोलें, और Digital Signatures (डिजिटल सिग्नेचर) में अपनी कंपनी का नाम देखें। भरोसा इसी नाम से जुड़ता है, इसलिए यही नाम बनाए रखें। Microsoft के मुताबिक किसी नई फ़ाइल को पहचाने जाने में कई हफ़्ते और सैकड़ों इंस्टॉल लगते हैं।",
   "sign_other": "अगर Microsoft की सर्विस आपके लिए खुली नहीं है, तो किसी और से सर्टिफ़िकेट US$150 से US$300 प्रति वर्ष में मिलता है। सबसे महंगा टाइप, EV, भी अब चेतावनी से नहीं बचाता। इनमें से किसी भी सर्टिफ़िकेट से आप तैयार सेटअप को Microsoft के SignTool से खुद साइन करते हैं, और उसके अंदर के प्रोग्राम बिना सिग्नेचर के रहते हैं। <a href=\"[m_timestamp]\">टाइमस्टैम्प के बिना</a> सिग्नेचर भी सर्टिफ़िकेट के साथ ही खत्म हो जाता है।"

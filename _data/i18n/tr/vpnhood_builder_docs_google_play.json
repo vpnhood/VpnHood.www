@@ -89,7 +89,7 @@
   "send_3_title": "Play Console'a girmesine izin verin",
   "send_3_desc": "<b>Users and permissions</b> (kullanıcılar ve izinler) bölümünde hizmet hesabının e-posta adresini davet edin, uygulamanızı test kanallarında ve üretimde yayınlamasına izin verin.",
   "send_4_title": "Anahtarı BUILDER'a verin",
-  "send_4_desc": "<b>Yayınla</b> sayfasında, Google Play altında dosyayı seçin. Kanalı, bir sürümü önce kaç kullanıcınızın alacağını ve taslak olarak bekleyip beklemeyeceğini de orada seçersiniz.",
+  "send_4_desc": "<b>Yayınlama</b> sayfasında, Google Play altında dosyayı seçin. Kanalı, bir sürümü önce kaç kullanıcınızın alacağını ve taslak olarak bekleyip beklemeyeceğini de orada seçersiniz.",
   "send_5_title": "Yayınlayın",
   "send_5_desc": "BUILDER size bir kez daha sorar, sürümü gönderir ve Google'ın ne dediğini söyler. Google önceki bir değişikliği hâlâ inceliyorsa hiçbir şey göndermez; böylece hiçbir inceleme baştan başlamaz.",
   "after_title": "Yayından sonra",

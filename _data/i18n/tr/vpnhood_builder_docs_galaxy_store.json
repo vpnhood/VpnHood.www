@@ -90,7 +90,7 @@
   "send_2_title": "Content ID'yi bulun",
   "send_2_desc": "Samsung uygulamanızı bir numarayla tanır: Seller Portal'da adının yanındaki 12 rakam.",
   "send_3_title": "İkisini de BUILDER'a verin",
-  "send_3_desc": "<b>Yayınla</b> sayfasında, Galaxy Store altında. Bir sürümün hemen Samsung'un incelemesine mi gideceğini yoksa taslak olarak mı bekleyeceğini de orada seçersiniz.",
+  "send_3_desc": "<b>Yayınlama</b> sayfasında, Galaxy Store altında. Bir sürümün hemen Samsung'un incelemesine mi gideceğini yoksa taslak olarak mı bekleyeceğini de orada seçersiniz.",
   "send_4_title": "Yayınlayın",
   "send_4_desc": "BUILDER yalnızca uygulamanın dosyasını değiştirir, mağaza sayfanız olduğu gibi kalır. Samsung önceki bir sürümü hâlâ inceliyorsa hiçbir şey göndermez ve bunu söyler.",
   "refused_title": "Samsung VPN uygulamalarını neden reddeder",

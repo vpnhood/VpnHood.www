@@ -57,7 +57,7 @@
   "sign_5_title": "Crea una chiave per BUILDER",
   "sign_5_desc": "In Microsoft Entra <a href=\"[m_entra_app]\">registra un'applicazione</a> e dalle un segreto client. Poi dalle il ruolo <a href=\"[m_artifact_roles]\">Artifact Signing Certificate Profile Signer</a> sul tuo account di firma. Può firmare per te, e nient'altro.",
   "sign_6_title": "Dai a BUILDER i sei valori",
-  "sign_6_desc": "Nella pagina Pubblica, sotto App Windows, <b>Firma</b>: endpoint, account di firma, profilo di certificato, ID tenant, ID client e segreto client.",
+  "sign_6_desc": "Nella pagina Pubblicazione, sotto App Windows, <b>Firma</b>: endpoint, account di firma, profilo di certificato, ID tenant, ID client e segreto client.",
   "sign_7_title": "Controlla di persona",
   "sign_7_desc": "Genera l'app, fai clic con il tasto destro sul file, apri Proprietà e cerca il nome della tua azienda in Firme digitali. La fiducia appartiene a quel nome, quindi non cambiarlo. Microsoft parla di diverse settimane e centinaia di installazioni prima che un nuovo file sia conosciuto.",
   "sign_other": "Se il servizio di Microsoft non è aperto a te, un certificato di un altro fornitore costa da 150 a 300 USD all'anno. Il tipo più caro, EV, non evita più l'avviso. Con uno qualsiasi di questi certificati firmi tu il file di installazione finito, con SignTool di Microsoft, e i programmi al suo interno restano senza firma. <a href=\"[m_timestamp]\">Senza una marca temporale</a>, la firma scade insieme al certificato."

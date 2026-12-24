@@ -23,7 +23,7 @@
   "download_3_title": "İnsanların orada bulacakları",
   "download_3_desc": "En başta kendi cihazları yer alır: o cihazın dosyası, sürümü, boyutu ve kurulum adımlarıyla birlikte. Linux ve yönlendiriciler için kopyalanacak bir komut vardır.",
   "download_4_title": "Uygulamanın hangi mağazalarda olduğunu belirtin",
-  "download_4_desc": "İnsanlar uygulamayı bir uygulama mağazasında bulabildiğinde, BUILDER'ın Yayınla sayfasında <b>Mağazada</b> altında <b>Evet</b>'i seçin. App Store için uygulamanın adresini verin. İndirme sayfası o zaman insanları o mağazaya da yönlendirir.",
+  "download_4_desc": "İnsanlar uygulamayı bir uygulama mağazasında bulabildiğinde, BUILDER'ın Yayınlama sayfasında <b>Mağazada</b> altında <b>Evet</b>'i seçin. App Store için uygulamanın adresini verin. İndirme sayfası o zaman insanları o mağazaya da yönlendirir.",
   "download_alt": "Kendi mağazanızın, uygulamanın simgesini taşıyan sayfası; ziyaretçinin kendi cihazı bir indirme düğmesiyle en başta, diğer cihazlar ve bir uygulama mağazası yanında duruyor",
   "page_title": "Kendi web sitenizde: insanların güvendiği bir sayfa",
   "page_desc": "Dosyaları kendi web sitenize de koyabilirsiniz. Onları BUILDER'dan indirin. Sayfanıza gelen herkes tek bir soru sorar: Bu gerçekten onların mı? Yanıtını düğmenin yanında verin.",
@@ -61,5 +61,5 @@
   "builder_desc": "VpnHood! BUILDER dördünü de sizin adınızla hazırlar: Android için APK bir dakikadan kısa sürede; Windows kurulum dosyası, Linux yükleyicisi ve yönlendirici paketleri ise her biri yaklaşık üç dakikada. Her dosyayla birlikte SHA-256 parmak izini de gösterir.",
   "builder_1": "Her biri sattığınız premium kodları kabul eder; sunucularınızın erişim anahtarında mağazanız belirtilmişse oraya da yönlendirir",
   "builder_2": "Hiçbirinde reklam, hesap veya analiz yoktur",
-  "builder_3": "Android uygulamasını herkes derleyip yayınlayabilir. Diğer üçünü hesabınız için istek üzerine açarız: Yayınla sayfasında <b>Bizden isteyin</b> düğmesine basın"
+  "builder_3": "Android uygulamasını herkes derleyip yayınlayabilir. Diğer üçünü hesabınız için istek üzerine açarız: Yayınlama sayfasında <b>Bizden isteyin</b> düğmesine basın"
 }
