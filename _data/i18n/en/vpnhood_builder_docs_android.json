@@ -22,7 +22,7 @@
   "ways_3_desc": "You sell as you like, and no store takes a share. <a href=\"/vpnhood-builder/docs/your-website/#selling\">What to think of</a>.",
   "ways_alt": "A store that leads to one phone, and a web page that leads to two, one of which has no store",
   "install_title": "What people go through",
-  "install_desc": "An app from a store takes one tap. An APK takes a few more, and whoever doesn't expect them may stop halfway. <a href=\"/vpnhood-builder/docs/your-website/#download\">Your download page</a> lists them. On a website of your own, show them with a few pictures.",
+  "install_desc": "An app from a store takes one tap. An APK takes a few more, and whoever doesn't expect them may stop halfway. <a href=\"/vpnhood-builder/docs/your-website/#download\">The download page of a shop at VpnHood! SELLER</a> lists them. On a website of your own, show them with a few pictures.",
   "install_1_title": "They download the file",
   "install_1_desc": "From your page, with the phone's browser.",
   "install_2_title": "They allow the browser to install apps",
@@ -55,5 +55,5 @@
   "builder_desc": "VpnHood! BUILDER makes the APK of your VPN in less than a minute, with your server built in. It has an app ID of its own, so it can stand beside your Google Play app.",
   "builder_1": "BUILDER makes the app's key with your first build and keeps it. It hands the key to nobody, you included, so every new version comes from BUILDER",
   "builder_2": "If you delete the app in BUILDER, you can bring it back for 30 days. After that its key is gone, and what you handed out can never be updated",
-  "builder_3": "<b>Publish</b> puts a version on your download page, and offers it to everyone who has the app. You don't have to ask us for that. <a href=\"/vpnhood-builder/docs/your-website/#updates\">How updates work</a>"
+  "builder_3": "<b>Publish</b> offers a new version to everyone who has the app, and puts it on the download page of your shop. You don't have to ask us for that. <a href=\"/vpnhood-builder/docs/your-website/#updates\">How updates work</a>"
 }

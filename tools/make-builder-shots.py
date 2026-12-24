@@ -46,6 +46,7 @@ SHOTS = {
     "signature": ("signature", (312, 30, 968, 768)),   # a dialog, with some of the page behind it
     "download": ("published", (240, 56, 1280, 644)),   # a published version, and the way to its download page
     "documents": ("terms", (328, 98, 952, 1132)),
+    "shop": ("shop", (0, 0, 1040, 756)),   # a shop's download page, to the end of its first row
 }
 
 

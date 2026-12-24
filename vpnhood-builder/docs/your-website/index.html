@@ -22,7 +22,8 @@ image: /assets/images/vpnhood-builder/docs/og/your-website.jpg
   <p>{{ t.builds_desc | default: t_en.builds_desc }}</p>
   {% include publish/places.html kind="web" %}
 </section>
-{% capture vh_shot %}{% include publish/shot.html shot="download" %}{% endcapture %}
+{% capture vh_shot %}{% include publish/shot.html shot="download" %}
+{% include publish/shot.html shot="shop" address="harborvpn.example" %}{% endcapture %}
 {% include publish/section.html id="download" art="website-download" points=4 steps=true after=vh_shot %}
 {% include publish/section.html id="page" art="website-page" points=4 %}
 {% include publish/section.html id="updates" art="website-updates" points=6 %}

@@ -44,7 +44,7 @@
   "builder_desc": "VpnHood! BUILDER makes a setup for 64-bit Windows in about three minutes. Your server is built in, so BUILDER asks you for its access key first.",
   "builder_1": "With your signing account at Microsoft it signs the setup and every program in it. <a href=\"#sign\">How to open one</a>",
   "builder_2": "Without that the file has no signature, and Windows warns people",
-  "builder_3": "After <b>Publish</b> the setup is on your download page, and the installed apps take the new version by themselves. <a href=\"/vpnhood-builder/docs/your-website/#updates\">How updates work</a>",
+  "builder_3": "After <b>Publish</b> the installed apps take the new version by themselves, and the download page of your shop has it too. <a href=\"/vpnhood-builder/docs/your-website/#updates\">How updates work</a>",
   "sign_desc": "VpnHood! BUILDER signs your app in your company's name, with an account that you open at Microsoft. That signs every program in it, not the setup alone.",
   "sign_1_title": "See whether Microsoft takes you",
   "sign_1_desc": "Its service is called Azure Artifact Signing, and costs <a href=\"[m_signing]\">about US$10 a month</a>. It is <a href=\"[m_artifact]\">open to companies</a> in the United States, Canada, the European Union, the United Kingdom, Australia, New Zealand, Japan, South Korea, Singapore, Switzerland, Norway and Israel.",

@@ -4,11 +4,11 @@
     {% include publish/shot.html shot="signature" %}
 
   `shot` is one of those that tools/make-builder-shots.py cuts, with their sizes in _data/builder_shots.yml; its words for a
-  reader who can't see it are the group's builder_<shot>_alt. A part of the panel, not its whole width, stands smaller.
+  reader who can't see it are the group's builder_<shot>_alt. `address` is what the browser's bar shows, where the page isn't BUILDER's. A part of the panel, not its whole width, stands smaller.
 {%- endcomment -%}
 {%- assign vh_gb_size = site.data.builder_shots[include.shot] -%}
 {%- capture vh_gb_alt %}builder_{{ include.shot | replace: "-", "_" }}_alt{% endcapture -%}
 <div class="vh-browser vh-browser-shot vh-docs-builder{% if vh_gb_size[0] < 1500 %} vh-docs-builder--part{% endif %}">
-    <div class="vh-browser-bar" aria-hidden="true"><span class="vh-browser-dots"><i></i><i></i><i></i></span><span class="vh-browser-url" dir="ltr">{% include icons/lock.svg %}<span>builder.vpnhood.com</span></span></div>
+    <div class="vh-browser-bar" aria-hidden="true"><span class="vh-browser-dots"><i></i><i></i><i></i></span><span class="vh-browser-url" dir="ltr">{% include icons/lock.svg %}<span>{{ include.address | default: "builder.vpnhood.com" }}</span></span></div>
     <img src="/assets/images/vpnhood-builder/docs/builder/{{ include.shot }}.webp" data-vh-light-src="/assets/images/vpnhood-builder/docs/builder/{{ include.shot }}-light.webp" alt="{{ vh_gs[vh_gb_alt] | default: vh_gs_en[vh_gb_alt] }}" width="{{ vh_gb_size[0] }}" height="{{ vh_gb_size[1] }}" loading="lazy" />
   </div>

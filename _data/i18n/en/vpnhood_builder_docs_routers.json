@@ -29,7 +29,7 @@
   "apk_2_desc": "Android and routers each get a button of their own, well away from each other. Someone will still try the wrong one on a phone, so say what happens then: nothing.",
   "apk_alt": "Two files that both end in .apk, one for an Android phone and one for a router, with a sign between them that they are not the same",
   "install_title": "How people install it",
-  "install_desc": "The router's own web pages can't install a package that OpenWrt hasn't signed, so people type a command. <a href=\"/vpnhood-builder/docs/your-website/#download\">Your download page</a> has it for each processor. On a website of your own, write each step down, and show what the screen looks like after it.",
+  "install_desc": "The router's own web pages can't install a package that OpenWrt hasn't signed, so people type a command. <a href=\"/vpnhood-builder/docs/your-website/#download\">The download page of a shop at VpnHood! SELLER</a> has it for each processor. On a website of your own, write each step down, and show what the screen looks like after it.",
   "install_1_title": "Find the router's processor",
   "install_1_desc": "Connect to the router over SSH and ask it. The answer is <code>[c_x64_arch]</code> for Intel and AMD, or <code>[c_arm64_arch]</code> for ARM64.",
   "install_2_title": "Copy the package to the router",

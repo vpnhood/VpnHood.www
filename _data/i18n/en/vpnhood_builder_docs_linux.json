@@ -13,7 +13,7 @@
   "fact_4": "0",
   "fact_4_label": "reviews to wait for",
   "command_title": "One file, one command",
-  "command_desc": "<a href=\"/vpnhood-builder/docs/your-website/#download\">Your download page</a> shows the command, ready to copy. On a website of your own, show it beside the download.",
+  "command_desc": "<a href=\"/vpnhood-builder/docs/your-website/#download\">The download page of a shop at VpnHood! SELLER</a> shows the command, ready to copy. On a website of your own, show it beside the download.",
   "command_caption": "An installer from VpnHood! BUILDER is started like this:",
   "command_after": "It sets up a system service that runs the VPN, a command for the terminal, and, where there is a desktop, the app in the menu.",
   "command_alt": "A terminal with one install command, and the three things it sets up: a service, a command and an app in the menu",
