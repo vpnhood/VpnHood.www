@@ -147,7 +147,7 @@
     {% comment %} On Apple devices the app takes no premium code (App Review 3.1.1), so the code goes in under the
        same account elsewhere. The reseller reads this page first, and must know it before it sells. {% endcomment %}
     <div class="vh-reseller-apple vh-card-light rounded-4 p-4 p-lg-5 mt-5" data-aos="fade-up" data-aos-duration="1000">
-      <img class="vh-reseller-apple-logo" src="/assets/images/general/apple-icon-grad-purple-300.svg" data-vh-light-src="/assets/images/general/apple-icon-grad-purple-300-light.svg" width="60" height="60" alt="{{ t.apple_icon_alt | default: t_en.apple_icon_alt }}" />
+      <span class="vh-reseller-apple-icon vh-txt-purple-300">{% include icons/devices.svg %}</span>
       <div>
         <h2 class="h4 mb-2">{{ t.apple_title | default: t_en.apple_title }}</h2>
         <p class="mb-3">{{ t.apple_desc | default: t_en.apple_desc }}</p>
