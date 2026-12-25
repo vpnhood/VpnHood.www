@@ -45,7 +45,7 @@
   "credentials_6_what": "Google 提供的开发者验证文本",
   "credentials_6_for": "Android，仅当 Google 要求证明时",
   "credentials_6_how": "<a href=\"/vpnhood-builder/docs/your-website/android/#verification\">它从何而来</a>。",
-  "credentials_after": "应用以您自己的名义发布，因此您在每个商店也都需要一个账号。请先申请 <a href=\"/vpnhood-builder/docs/duns-number/\">D-U-N-S 编号</a>，因为几乎所有商店都要求提供。",
+  "credentials_after": "应用将以您自己的名义发布，因此您也需要在各个应用商店注册账号。几乎所有应用商店都会要求提供 <a href=\"/vpnhood-builder/docs/duns-number/\">D-U-N-S 编码（邓白氏编码）</a>，建议优先办理。",
   "compare_title": "各渠道的费用和要求",
   "compare_desc": "费用、等待时间和文件，并排对比。各页面都附有其数字所依据的官方页面链接。",
   "table_caption": "VPN 应用的五个应用商店和四种网站安装包对比：费用、谁可以发布、审核时间、文件和特别之处",

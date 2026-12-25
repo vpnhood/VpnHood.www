@@ -45,7 +45,7 @@
   "credentials_6_what": "Google'ın geliştirici doğrulaması için verdiği metin",
   "credentials_6_for": "Android, yalnızca Google kanıt isterse",
   "credentials_6_how": "<a href=\"/vpnhood-builder/docs/your-website/android/#verification\">Nereden alınır?</a>",
-  "credentials_after": "Uygulamalar kendi adınızla yayınlanır, bu yüzden her mağazada bir hesabınız da olmalı. Önce <a href=\"/vpnhood-builder/docs/duns-number/\">D-U-N-S numarası</a> gelir, çünkü neredeyse hepsi onu ister.",
+  "credentials_after": "Uygulamalar kendi adınızla yayınlanır; bu nedenle her mağazada bir hesabınızın olması gerekir. Neredeyse tüm mağazalar talep ettiği için öncelikle <a href=\"/vpnhood-builder/docs/duns-number/\">D-U-N-S numarası</a> alınmalıdır.",
   "compare_title": "Her birinin ücreti ve istedikleri",
   "compare_desc": "Ücret, bekleme süresi ve dosya, yan yana. Her sayfada, verilen rakamların dayandığı resmi sayfaya bağlantı vardır.",
   "table_caption": "Bir VPN uygulaması için beş mağazanın ve web sitesi için dört derlemenin karşılaştırması: ücret, kimin yayınlayabildiği, inceleme süresi, dosya ve özel durumlar",
