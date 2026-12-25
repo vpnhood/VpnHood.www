@@ -9,7 +9,7 @@
   "roles_intro": "每个角色都能做上一个角色能做的所有事，并且能做更多：",
   "role_reader": "<b>[manager_project_reader]</b> 可以查看项目：其服务器、集群、访问密钥和用量。该角色不能复制访问密钥，不能更改任何内容，也不能查看团队。",
   "role_token_writer": "<b>[manager_access_token_writer]</b> 还能创建、更改和删除访问密钥，并复制密钥以分发给用户。",
-  "role_writer": "<b>[manager_project_writer]</b> 还能添加和安装服务器，并管理集群、证书、服务器配置方案和项目设置：团队以外的一切。",
+  "role_writer": "<b>[manager_project_writer]</b> 还能添加和安装服务器，管理集群、证书、服务器配置方案和项目设置，并向我们的支持团队提问：团队以外的一切。",
   "role_admin": "<b>[manager_project_admin]</b> 还能管理团队：添加人员和机器人、更改其角色并将其移除，但不能将任何人设为所有者，也不能更改所有者的角色。",
   "role_owner": "<b>[manager_project_owner]</b> 还能将他人设为所有者，并更改或移除其他所有者。",
   "add_title": "添加人员",

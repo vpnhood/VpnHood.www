@@ -44,6 +44,9 @@ LABEL_KEYS = {
     'manager_role': 'CommonResource.Role',  # the team page's, which is the shared library's
     'manager_personalization': 'CommonResource.Personalization',  # the account menu's; its page's title reads the same
     'manager_language': 'CommonResource.Language',  # the account menu's
+    'manager_go_premium_code': 'Resource.GoPremiumCode',  # a policy's setting, not the code itself
+    'manager_free': 'Resource.SubscriptionTypeFree',  # the plan, not a policy's group
+    'manager_try_again': 'Resource.TryAgain',  # the console's own, the same words as the shared library's
 }
 
 

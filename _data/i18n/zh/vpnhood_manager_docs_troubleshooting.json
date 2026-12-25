@@ -46,6 +46,9 @@
   "apps_key": "密钥已过期、已被锁定或流量已用完：请在 MANAGER 中打开该密钥。密钥一旦过期、流量用完或被停用，就会停止工作。",
   "apps_no_server": "没有可用的服务器：集群中没有任何服务器能接受新连接。请按上文所述检查它们的状态。",
   "apps_unreachable": "无法访问服务器：请检查 <b>[manager_mode]</b> 为 <b>[manager_public_in_token]</b> 的地址是否为您服务器的公网地址，以及服务器的防火墙或您云平台的防火墙是否放行了这些地址的 TCP 端口。如果应用在某些网络上能连接，在其他网络上却不能，说明这些网络封锁了该服务器：请参阅<a href=\"/vpnhood-server/docs/ip-blocking/\">防止服务器 IP 地址被封锁</a>。",
+  "ask_title": "联系我们的支持团队",
+  "ask_how": "以上内容都没有帮到您？请在项目菜单末尾选择 <b>[manager_support]</b>，然后选择 <b>[manager_new_ticket]</b>。请说明涉及哪台服务器、哪个集群或哪个密钥，以及您看到了什么；如有截图或日志，也请一并附上。请勿写入密钥本身和密码。",
+  "ask_answer": "回复会出现在同一页面，菜单中 <b>[manager_support]</b> 旁的数字表示已有回复。您的角色必须是 <b>[manager_project_writer]</b> 或更高。",
   "next_title": "后续步骤",
   "next_domain": "使用带有受信任证书的自定义域名",
   "next_blocking": "防止服务器 IP 地址被封锁"

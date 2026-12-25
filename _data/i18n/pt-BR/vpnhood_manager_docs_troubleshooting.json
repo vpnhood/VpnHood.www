@@ -46,6 +46,9 @@
   "apps_key": "A chave expirou, está bloqueada ou atingiu o limite de tráfego: abra a chave no MANAGER. Uma chave para de funcionar quando expira, atinge o limite de tráfego ou é desativada.",
   "apps_no_server": "Não há servidor disponível: nenhum dos servidores do farm pode aceitar uma nova conexão. Verifique o status deles, como explicado acima.",
   "apps_unreachable": "Não é possível acessar o servidor: verifique se os endereços cujo <b>[manager_mode]</b> é <b>[manager_public_in_token]</b> são os endereços públicos dos seus servidores e se o firewall do servidor, ou o da sua nuvem, libera a porta TCP deles. Se o aplicativo se conecta em algumas redes, mas não em outras, essas redes estão bloqueando o servidor: veja o guia <a href=\"/vpnhood-server/docs/ip-blocking/\">Evite o bloqueio do endereço IP do seu servidor</a>.",
+  "ask_title": "Fale com o nosso suporte",
+  "ask_how": "Nada aqui ajudou? Selecione <b>[manager_support]</b> no final do menu do projeto e depois <b>[manager_new_ticket]</b>. Diga de qual servidor, farm ou chave se trata e o que você vê, e adicione uma imagem ou o log, se tiver. Não escreva as próprias chaves nem senhas.",
+  "ask_answer": "A resposta chega na mesma página, e um número ao lado de <b>[manager_support]</b> no menu mostra que ela já está lá. Sua função precisa ser <b>[manager_project_writer]</b> ou superior.",
   "next_title": "Próximos passos",
   "next_domain": "Use seu próprio domínio com um certificado confiável",
   "next_blocking": "Evite o bloqueio do endereço IP do seu servidor"

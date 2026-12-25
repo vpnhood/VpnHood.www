@@ -11,7 +11,7 @@
     "roles_intro": "Each role can do everything the one above it can, and more:",
     "role_reader": "<b>[manager_project_reader]</b> sees the project: its servers, farms, access keys and usage. It cannot copy an access key, change anything or see the team.",
     "role_token_writer": "<b>[manager_access_token_writer]</b> also creates, changes and deletes access keys, and copies them to give out.",
-    "role_writer": "<b>[manager_project_writer]</b> also adds and installs servers, and manages farms, certificates, server profiles and the project's settings: everything but the team.",
+    "role_writer": "<b>[manager_project_writer]</b> also adds and installs servers, manages farms, certificates, server profiles and the project's settings, and asks our support: everything but the team.",
     "role_admin": "<b>[manager_project_admin]</b> also manages the team: it adds people and bots, changes their roles and removes them, but cannot make anyone an owner or change an owner's role.",
     "role_owner": "<b>[manager_project_owner]</b> also makes people owners, and changes or removes other owners.",
     "add_title": "Add a person",

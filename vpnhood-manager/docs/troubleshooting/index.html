@@ -40,6 +40,8 @@ extra_css:
   by copy.html. No screenshot: each state needs a broken server. No links to the GitHub wiki.
   The list of problems under the lead links to each one; each has a character drawn by
   tools/make-docs-heroes.py (trouble-<id>.svg, the id its heading's), decorative, so alt="".
+  Ask our support is the console's Support page of 2026-12-25 (the project's tickets: TicketRead and
+  TicketWrite, which ProjectWriter and higher have; the menu counts the answers nobody has read).
 {%- endcomment -%}
 {% capture vh_article %}
 {% include docs-hero.html art="vpnhood-manager/docs/hero-troubleshooting.svg" %}
@@ -117,6 +119,10 @@ extra_css:
   <li>{{ t.apps_no_server }}</li>
   <li>{% include copy.html s=t.apps_unreachable %}</li>
 </ul>
+
+<h2 id="ask">{{ t.ask_title }}</h2>
+<p>{% include copy.html s=t.ask_how %}</p>
+<p>{% include copy.html s=t.ask_answer %}</p>
 
 <h2 id="next-steps">{{ t.next_title }}</h2>
 <ul>

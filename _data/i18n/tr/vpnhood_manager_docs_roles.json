@@ -9,7 +9,7 @@
   "roles_intro": "Her rol, bir önceki rolün yapabildiği her şeyi ve daha fazlasını yapabilir:",
   "role_reader": "<b>[manager_project_reader]</b> projeyi görür: sunucularını, çiftliklerini, erişim anahtarlarını ve kullanımını. Erişim anahtarı kopyalayamaz, hiçbir şeyi değiştiremez ve ekibi göremez.",
   "role_token_writer": "<b>[manager_access_token_writer]</b> ayrıca erişim anahtarları oluşturur, değiştirir ve siler; onları dağıtmak için de kopyalar.",
-  "role_writer": "<b>[manager_project_writer]</b> ayrıca sunucu ekler ve kurar; çiftlikleri, sertifikaları, sunucu profillerini ve projenin ayarlarını yönetir: ekip dışında her şeyi.",
+  "role_writer": "<b>[manager_project_writer]</b> ayrıca sunucu ekler ve kurar; çiftlikleri, sertifikaları, sunucu profillerini ve projenin ayarlarını yönetir; desteğimize yazar: ekip dışında her şeyi yapar.",
   "role_admin": "<b>[manager_project_admin]</b> ayrıca ekibi yönetir: kişi ve bot ekler, rollerini değiştirir ve onları kaldırır; ancak kimseyi sahip yapamaz ve bir sahibin rolünü değiştiremez.",
   "role_owner": "<b>[manager_project_owner]</b> ayrıca başka kişileri sahip yapar, diğer sahiplerin rollerini değiştirir veya onları kaldırır.",
   "add_title": "Bir kişi ekleyin",
