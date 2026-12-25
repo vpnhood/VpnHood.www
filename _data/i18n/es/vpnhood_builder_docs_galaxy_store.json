@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "No dejes que Samsung firme la aplicación",
   "checklist_dont_2_desc": "Llevaría una clave distinta de la que registraste en Google, y todas las versiones posteriores tienen que llevar la clave de la primera.",
   "checklist_dont_3_title": "No uses cualquier emoji",
-  "checklist_dont_3_desc": "★ y ✔ pasan. Con 🛡 o 📧 en el texto, <b>Save</b> (guardar) solo dice que contiene algo no válido.",
+  "checklist_dont_3_desc": "★ y ✔ pasan. Con \uD83D\uDEE1 o \uD83D\uDCE7 en el texto, <b>Save</b> (guardar) solo dice que contiene algo no válido.",
   "checklist_dont_4_title": "No pongas un guion en una palabra de búsqueda",
   "checklist_dont_4_desc": "Samsung lo rechaza ahí. Escribe la palabra sin él.",
   "public_title": "Lo que verá todo el mundo",

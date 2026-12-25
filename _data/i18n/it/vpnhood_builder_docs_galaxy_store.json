@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "Non far firmare l'app a Samsung",
   "checklist_dont_2_desc": "Avrebbe una chiave diversa da quella che hai registrato presso Google, e ogni versione successiva deve avere la chiave della prima.",
   "checklist_dont_3_title": "Non usare un'emoji qualsiasi",
-  "checklist_dont_3_desc": "★ e ✔ passano. Con 🛡 o 📧 nel testo, <b>Save</b> (salva) dice soltanto che contiene qualcosa di non valido.",
+  "checklist_dont_3_desc": "★ e ✔ passano. Con \uD83D\uDEE1 o \uD83D\uDCE7 nel testo, <b>Save</b> (salva) dice soltanto che contiene qualcosa di non valido.",
   "checklist_dont_4_title": "Non mettere un trattino in una parola di ricerca",
   "checklist_dont_4_desc": "Lì Samsung lo rifiuta. Scrivi la parola senza trattino.",
   "public_title": "Cosa vedranno tutti",

@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "不要让 Samsung 为应用签名",
   "checklist_dont_2_desc": "那样，应用使用的密钥就会与您在 Google 注册的不同，而以后的每个版本都必须使用首个版本的密钥。",
   "checklist_dont_3_title": "不要随意使用表情符号",
-  "checklist_dont_3_desc": "★ 和 ✔ 可以通过。如果文本中有 🛡 或 📧，点击 <b>Save</b>（保存）后只会提示其中含有无效内容。",
+  "checklist_dont_3_desc": "★ 和 ✔ 可以通过。如果文本中有 \uD83D\uDEE1 或 \uD83D\uDCE7，点击 <b>Save</b>（保存）后只会提示其中含有无效内容。",
   "checklist_dont_4_title": "不要在搜索词中使用连字符",
   "checklist_dont_4_desc": "Samsung 不接受带连字符的搜索词。请写成不带连字符的形式。",
   "public_title": "所有人都能看到的信息",

@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "لا تدع Samsung توقّع التطبيق",
   "checklist_dont_2_desc": "فسيحمل مفتاحًا غير الذي سجّلته لدى Google، وكل إصدار لاحق يجب أن يحمل مفتاح الإصدار الأول.",
   "checklist_dont_3_title": "لا تستخدم أي رمز تعبيري يخطر ببالك",
-  "checklist_dont_3_desc": "يُقبل ★ و✔. أما مع وجود 🛡 أو 📧 في النص، فيكتفي <b>Save</b> (حفظ) بالقول إن فيه شيئًا غير صالح.",
+  "checklist_dont_3_desc": "يُقبل ★ و✔. أما مع وجود \uD83D\uDEE1 أو \uD83D\uDCE7 في النص، فيكتفي <b>Save</b> (حفظ) بالقول إن فيه شيئًا غير صالح.",
   "checklist_dont_4_title": "لا تضع واصلة في كلمة بحث",
   "checklist_dont_4_desc": "ترفضها Samsung هناك. اكتب الكلمة من دونها.",
   "public_title": "ما سيراه الجميع",

@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "Não deixe a Samsung assinar a app",
   "checklist_dont_2_desc": "A app ficaria com uma chave diferente da que registou na Google, e todas as versões seguintes têm de ter a chave da primeira.",
   "checklist_dont_3_title": "Não use um emoji qualquer",
-  "checklist_dont_3_desc": "★ e ✔ passam. Com 🛡 ou 📧 no texto, <b>Save</b> (guardar) só diz que há algo inválido.",
+  "checklist_dont_3_desc": "★ e ✔ passam. Com \uD83D\uDEE1 ou \uD83D\uDCE7 no texto, <b>Save</b> (guardar) só diz que há algo inválido.",
   "checklist_dont_4_title": "Não ponha um hífen numa palavra de pesquisa",
   "checklist_dont_4_desc": "A Samsung não o aceita aí. Escreva a palavra sem ele.",
   "public_title": "O que todos vão ver",
