@@ -20,6 +20,8 @@
   "windows_desc": "同一款应用，两种安装方式：从 Microsoft Store 安装，无需管理员权限；或从我们的官网安装，支持始终开启和命令行。两者的区别，逐项并排对比。",
   "torrents_title": "为什么我们的部分服务器会屏蔽 BT 下载？",
   "torrents_desc": "分享的种子会给 VPN 服务器带来什么，我们的屏蔽如何运作、会在哪里出错，以及您可以怎么做。",
+  "streaming_title": "为什么有些流媒体服务无法通过 VPN 使用？",
+  "streaming_desc": "Netflix、BBC iPlayer 等为什么可能拒绝 VPN，它们如何识别，以及我们为什么不对任何流媒体服务作出承诺。",
   "publish_title": "在应用商店上架 VPN 应用",
   "publish_desc": "打造您自己的 VPN 品牌：五个应用商店和四种网站安装包，各自的费用和要求，以及 VPN 应用被拒的原因。"
 }

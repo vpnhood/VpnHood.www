@@ -186,6 +186,10 @@ SVGS = {
     "guides/why-we-block-torrents-beginnings.svg": GUIDE_ART,
     "guides/why-we-block-torrents-lookup.svg": GUIDE_ART,
     "guides/why-we-block-torrents-swarm.svg": GUIDE_ART,
+    "guides/vpn-and-streaming.svg": GUIDE_ART,
+    "guides/vpn-and-streaming-addresses.svg": GUIDE_ART,
+    "guides/vpn-and-streaming-rights.svg": GUIDE_ART,
+    "guides/vpn-and-streaming-two-blocks.svg": GUIDE_ART,
 }
 # The drawings of BUILDER's docs (tools/make-publish-art.py), each with the same map
 SVGS.update({f"vpnhood-builder/docs/{p.name}": GUIDE_ART for p in sorted((IMAGES / "vpnhood-builder" / "docs").glob("*.svg"))

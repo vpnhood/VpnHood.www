@@ -20,6 +20,8 @@
   "windows_desc": "A mesma app, de duas formas: da Microsoft Store, sem direitos de administrador, ou do nosso site, com Sempre ligado e linha de comandos. O que muda, lado a lado.",
   "torrents_title": "Porque é que alguns dos nossos servidores bloqueiam torrents?",
   "torrents_desc": "O que um torrent partilhado faz a um servidor VPN, como funciona o nosso bloqueio, em que se engana e o que pode fazer.",
+  "streaming_title": "Porque é que alguns serviços de streaming não funcionam com uma VPN?",
+  "streaming_desc": "Porque é que a Netflix, o BBC iPlayer e outros podem recusar uma VPN, como a detetam e porque não prometemos nenhum serviço de streaming.",
   "publish_title": "Publicar uma app de VPN nas lojas",
   "publish_desc": "Com uma marca de VPN sua: cinco lojas e quatro ficheiros para o site, o que cada um custa e exige, e porque é que as apps de VPN são recusadas."
 }

@@ -20,6 +20,8 @@
   "windows_desc": "Aynı uygulama, iki yol: yönetici hakları gerektirmeyen Microsoft Store'dan ya da Her Zaman Açık ve komut satırı sunan web sitemizden. Farklar yan yana.",
   "torrents_title": "Bazı sunucularımız torrentleri neden engelliyor?",
   "torrents_desc": "Paylaşılan bir torrent bir VPN sunucusuna ne yapar, engelimiz nasıl çalışır ve nerede yanılır, siz ne yapabilirsiniz.",
+  "streaming_title": "Bazı yayın platformları VPN ile neden çalışmıyor?",
+  "streaming_desc": "Netflix, BBC iPlayer ve diğerleri bir VPN'i neden geri çevirebilir, bunu nasıl anlar ve biz neden hiçbir yayın platformu için söz vermiyoruz.",
   "publish_title": "Mağazalarda VPN uygulaması yayınlama",
   "publish_desc": "Kendi VPN markanız için: beş mağaza ve web sitesi için dört derleme, her birinin ücreti ve istedikleri, VPN uygulamalarının neden reddedildiği."
 }

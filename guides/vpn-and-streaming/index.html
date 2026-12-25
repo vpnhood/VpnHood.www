@@ -1,0 +1,241 @@
+---
+layout: none
+i18n: guides_streaming
+extra_css:
+  - /assets/css/custom.css
+nav_active: resources
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Why some streaming services refuse a VPN (owner, 2026-12-25). Honest, for ordinary readers: we promise no streaming service,
+  the words "unblock" and "bypass" are never used, and no way around a block is described. The services' own words, read on
+  2026-12-25: Netflix (help node 114701 and 277), Hulu (hulu-anonymous-proxy-error, hulu-home-network), Disney+ (error 73),
+  YouTube TV (answer 7129768); the BBC's site was not readable, so its words are those it wrote to viewers in October 2015, as
+  TorrentFreak printed them. How a VPN is recognized is not published by any of them: it is told as the companies that sell
+  address data tell it (MaxMind, IPinfo). Whoever wants Premium for streaming is told to try it first, then to order with the
+  30-day money-back guarantee (owner, 2026-12-25). The trial's minutes are the live policy's in MANAGER, so no number stands
+  here. No service's logo, in no picture. Pictures: tools/make-guide-art.py, then tools/make-light-art.py.
+{%- endcomment -%}
+<main id="vhMain">
+  <div class="container">
+    <p class="mb-0">
+      <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/guides/">{{ t.all_guides }}</a>
+    </p>
+
+    <div class="row align-items-center gap-lg-0 gap-5 pt-lg-4 pb-5">
+      <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+        <div class="section-label">
+          <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+        </div>
+        <h1 class="section-title vh-txt-grad-purple-400">{{ t.title }}</h1>
+        <p class="section-desc">{{ t.lead }}</p>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+        <div class="vh-feature-relay">
+          <img src="/assets/images/guides/vpn-and-streaming.svg" data-vh-light-src="/assets/images/guides/vpn-and-streaming-light.svg" alt="{{ t.hero_alt }}" width="468" height="468" loading="eager" />
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space" id="why">
+      <div class="row align-items-center gap-lg-0 gap-5">
+        <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+          <div class="vh-guide-art">
+            <img src="/assets/images/guides/vpn-and-streaming-rights.svg" data-vh-light-src="/assets/images/guides/vpn-and-streaming-rights-light.svg" alt="{{ t.rights_alt }}" width="900" height="780" loading="lazy" />
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+          <h2 class="section-title vh-txt-grad-purple-400">{{ t.why_title }}</h2>
+          <p class="section-desc">{{ t.why_desc }}</p>
+          <ul class="list-unstyled vh-guide-points mb-0">
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.why1_title }}</h3>
+                <p class="mb-0">{{ t.why1_desc }}</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.why2_title }}</h3>
+                <p class="mb-0">{{ t.why2_desc }}</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.why3_title }}</h3>
+                <p class="mb-0">{{ t.why3_desc }}</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space" id="how-they-can-tell">
+      <div class="row align-items-center gap-lg-0 gap-5">
+        <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+          <h2 class="section-title vh-txt-grad-purple-400">{{ t.how_title }}</h2>
+          <p class="section-desc">{{ t.how_desc }}</p>
+          <ul class="list-unstyled vh-guide-points mb-0">
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.how1_title }}</h3>
+                <p class="mb-0">{{ t.how1_desc }}</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.how2_title }}</h3>
+                <p class="mb-0">{{ t.how2_desc }}</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.how3_title }}</h3>
+                <p class="mb-0">{{ t.how3_desc }}</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.how4_title }}</h3>
+                <p class="mb-0">{{ t.how4_desc }}</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+          <div class="vh-guide-art">
+            <img src="/assets/images/guides/vpn-and-streaming-addresses.svg" data-vh-light-src="/assets/images/guides/vpn-and-streaming-addresses-light.svg" alt="{{ t.addresses_alt }}" width="900" height="780" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space" id="two-kinds-of-block">
+      <div class="row align-items-center gap-lg-0 gap-5">
+        <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+          <div class="vh-guide-art">
+            <img src="/assets/images/guides/vpn-and-streaming-two-blocks.svg" data-vh-light-src="/assets/images/guides/vpn-and-streaming-two-blocks-light.svg" alt="{{ t.two_alt }}" width="900" height="780" loading="lazy" />
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+          <h2 class="section-title vh-txt-grad-purple-400">{{ t.two_title }}</h2>
+          <p class="section-desc">{{ t.two_desc }}</p>
+          <ul class="list-unstyled vh-guide-points mb-0">
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.two1_title }}</h3>
+                <p class="mb-0">{{ t.two1_desc }}</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 class="h5 mb-2">{{ t.two2_title }}</h3>
+                <p class="mb-0">{{ t.two2_desc }}</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-space" id="what-they-say">
+      <div class="section-start-text" data-aos="fade-up">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.say_title }}</h2>
+        <p class="section-desc">{{ t.say_desc }}</p>
+      </div>
+      <ul class="row list-unstyled row-gap-4 mb-0">
+        <li class="col-lg-6" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.say_netflix_title }}</h3>
+            <p class="mb-0">{{ t.say_netflix }}</p>
+          </div>
+        </li>
+        <li class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">BBC iPlayer</h3>
+            <p class="mb-0">{{ t.say_bbc }}</p>
+          </div>
+        </li>
+        <li class="col-lg-6" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">Hulu</h3>
+            <p class="mb-0">{{ t.say_hulu }}</p>
+          </div>
+        </li>
+        <li class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2"><span dir="ltr">Disney+</span></h3>
+            <p class="mb-0">{{ t.say_disney }}</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section-space" id="our-promise">
+      <div class="section-start-text" data-aos="fade-up">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.promise_title }}</h2>
+        <p class="section-desc">{{ t.promise_desc }}</p>
+      </div>
+      <div class="vh-card-dark vh-feature-panel mb-4" data-aos="fade-up">
+        <ol class="vh-num-steps mb-0">
+          <li>
+            <h3 class="h5 mb-2">{{ t.try1_title }}</h3>
+            <p class="mb-0">{% include copy.html s=t.try1_desc %}</p>
+          </li>
+          <li>
+            <h3 class="h5 mb-2">{{ t.try2_title }}</h3>
+            <p class="mb-0">{{ t.try2_desc }}</p>
+          </li>
+          <li>
+            <h3 class="h5 mb-2">{{ t.try3_title }}</h3>
+            <p class="mb-0">{% include copy.html s=t.try3_desc %}</p>
+          </li>
+        </ol>
+      </div>
+      <ul class="row list-unstyled row-gap-4 mb-0">
+        <li class="col-lg-6" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.promise2_title }}</h3>
+            <p class="mb-0">{{ t.promise2_desc }}</p>
+          </div>
+        </li>
+        <li class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.promise3_title }}</h3>
+            <p class="mb-0">{{ t.promise3_desc }}</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section-space" id="what-you-can-do">
+      <div class="section-start-text" data-aos="fade-up">
+        <h2 class="section-title vh-txt-grad-purple-400">{{ t.do_title }}</h2>
+      </div>
+      <ul class="row list-unstyled row-gap-4 mb-0">
+        <li class="col-lg-4" data-aos="fade-up">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.do1_title }}</h3>
+            <p class="mb-0">{% include copy.html s=t.do1_desc %}</p>
+          </div>
+        </li>
+        <li class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.do2_title }}</h3>
+            <p class="mb-0">{% include copy.html s=t.do2_desc %}</p>
+          </div>
+        </li>
+        <li class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="vh-card-dark vh-feature-panel h-100">
+            <h3 class="h5 mb-2">{{ t.do3_title }}</h3>
+            <p class="mb-0">{% include copy.html s=t.do3_desc %}</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</main>
+{% include footer.html %}

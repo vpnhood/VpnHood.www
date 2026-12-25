@@ -20,6 +20,8 @@
   "windows_desc": "Dieselbe App auf zwei Wegen: aus dem Microsoft Store ohne Administratorrechte oder von unserer Website mit „Immer an“ und einer Befehlszeile. Die Unterschiede im direkten Vergleich.",
   "torrents_title": "Warum blockieren einige unserer Server Torrents?",
   "torrents_desc": "Was ein geteilter Torrent mit einem VPN-Server macht, wie unsere Sperre funktioniert, wo sie danebenliegt und was Sie tun können.",
+  "streaming_title": "Warum funktionieren manche Streamingdienste nicht über ein VPN?",
+  "streaming_desc": "Warum Netflix, BBC iPlayer und andere ein VPN abweisen können, woran sie es erkennen und warum wir keinen Streamingdienst versprechen.",
   "publish_title": "VPN-App in den Stores veröffentlichen",
   "publish_desc": "Mit Ihrer eigenen VPN-Marke: fünf Stores und vier Website-Downloads, was jeder kostet und verlangt und warum VPN-Apps abgelehnt werden."
 }

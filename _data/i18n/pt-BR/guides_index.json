@@ -20,6 +20,8 @@
   "windows_desc": "O mesmo aplicativo, de duas formas: pela Microsoft Store, sem direitos de administrador, ou pelo nosso site, com Sempre Ativo e linha de comando. As diferenças, lado a lado.",
   "torrents_title": "Por que alguns dos nossos servidores bloqueiam torrents?",
   "torrents_desc": "O que um torrent compartilhado faz com um servidor VPN, como nosso bloqueio funciona, onde ele erra e o que você pode fazer.",
+  "streaming_title": "Por que alguns serviços de streaming não funcionam com uma VPN?",
+  "streaming_desc": "Por que Netflix, BBC iPlayer e outros podem recusar uma VPN, como eles percebem e por que não prometemos nenhum serviço de streaming.",
   "publish_title": "Como publicar um aplicativo de VPN nas lojas",
   "publish_desc": "Para quem tem uma marca de VPN própria: cinco lojas e quatro arquivos para o site, quanto cada um custa e o que exige, e por que aplicativos de VPN são rejeitados."
 }
