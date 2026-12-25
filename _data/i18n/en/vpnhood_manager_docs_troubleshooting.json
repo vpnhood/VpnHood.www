@@ -48,7 +48,7 @@
   "apps_unreachable": "The server cannot be reached: check that the addresses whose <b>[manager_mode]</b> is <b>[manager_public_in_token]</b> are your servers' public ones, and that the server's firewall, or your cloud's, lets in their TCP port. If the app connects on some networks but not on others, those networks block the server: see <a href=\"/vpnhood-server/docs/ip-blocking/\">Keep your server's IP address from being blocked</a>.",
   "ask_title": "Ask our support",
   "ask_how": "Did nothing here help? Select <b>[manager_support]</b> at the end of the project's menu, then <b>[manager_new_ticket]</b>. Say which server, farm or key it is about and what you see, and add a picture or the log if you have one. Leave out keys and passwords.",
-  "ask_answer": "The answer comes to the same page, and a number beside <b>[manager_support]</b> in the menu says that it is there. Your role has to be <b>[manager_project_writer]</b> or higher.",
+  "ask_answer": "The answer comes to you by email and stands on the same page, where a number beside <b>[manager_support]</b> in the menu says that it is there. Your role has to be <b>[manager_project_writer]</b> or higher.",
   "next_title": "Next steps",
   "next_domain": "Use your own domain with a trusted certificate",
   "next_blocking": "Keep your server's IP address from being blocked"

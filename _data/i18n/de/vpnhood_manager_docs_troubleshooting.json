@@ -48,7 +48,7 @@
   "apps_unreachable": "Der Server ist nicht erreichbar: Prüfen Sie, ob die Adressen, deren <b>[manager_mode]</b> auf <b>[manager_public_in_token]</b> steht, die öffentlichen Adressen Ihrer Server sind und ob die Firewall des Servers oder die Ihrer Cloud den TCP-Port dieser Adressen freigibt. Verbindet sich die App in manchen Netzwerken, in anderen aber nicht, sperren die anderen Netzwerke den Server: siehe <a href=\"/vpnhood-server/docs/ip-blocking/\">Server-IP-Adresse vor Sperren schützen</a>.",
   "ask_title": "Unseren Support fragen",
   "ask_how": "Hat hier nichts geholfen? Wählen Sie am Ende des Projektmenüs <b>[manager_support]</b> und dann <b>[manager_new_ticket]</b>. Schreiben Sie, um welchen Server, welche Farm oder welchen Schlüssel es geht und was Sie sehen, und fügen Sie ein Bild oder das Log hinzu, wenn Sie eines haben. Die Schlüssel selbst und Passwörter gehören nicht hinein.",
-  "ask_answer": "Die Antwort erscheint auf derselben Seite, und eine Zahl neben <b>[manager_support]</b> im Menü zeigt, dass sie da ist. Ihre Rolle muss <b>[manager_project_writer]</b> oder höher sein.",
+  "ask_answer": "Die Antwort kommt per E-Mail zu Ihnen und erscheint auch auf derselben Seite. Eine Zahl neben <b>[manager_support]</b> im Menü zeigt, dass sie da ist. Ihre Rolle muss <b>[manager_project_writer]</b> oder höher sein.",
   "next_title": "Nächste Schritte",
   "next_domain": "Eigene Domain mit einem vertrauenswürdigen Zertifikat verwenden",
   "next_blocking": "Server-IP-Adresse vor Sperren schützen"

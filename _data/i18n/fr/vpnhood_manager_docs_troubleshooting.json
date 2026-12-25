@@ -48,7 +48,7 @@
   "apps_unreachable": "Le serveur est injoignable : vérifiez que les adresses dont le <b>[manager_mode]</b> est <b>[manager_public_in_token]</b> sont bien les adresses publiques de vos serveurs, et que le pare-feu du serveur, ou celui de votre cloud, laisse passer leur port TCP. Si l'application se connecte sur certains réseaux mais pas sur d'autres, ces derniers bloquent le serveur : voir <a href=\"/vpnhood-server/docs/ip-blocking/\">Éviter le blocage de l'adresse IP de votre serveur</a>.",
   "ask_title": "Écrire à notre support",
   "ask_how": "Rien ici ne vous a aidé ? Sélectionnez <b>[manager_support]</b> à la fin du menu du projet, puis <b>[manager_new_ticket]</b>. Indiquez le serveur, la ferme ou la clé dont il s'agit et ce que vous voyez, et joignez une image ou le journal si vous en avez un. N'y mettez ni les clés elles-mêmes ni de mots de passe.",
-  "ask_answer": "La réponse arrive sur la même page, et un nombre à côté de <b>[manager_support]</b> dans le menu indique qu'elle est là. Votre rôle doit être <b>[manager_project_writer]</b> ou supérieur.",
+  "ask_answer": "La réponse vous parvient par e-mail et figure aussi sur la même page. Un nombre à côté de <b>[manager_support]</b> dans le menu indique qu'elle est là. Votre rôle doit être <b>[manager_project_writer]</b> ou supérieur.",
   "next_title": "Étapes suivantes",
   "next_domain": "Utiliser votre propre domaine avec un certificat approuvé",
   "next_blocking": "Éviter le blocage de l'adresse IP de votre serveur"

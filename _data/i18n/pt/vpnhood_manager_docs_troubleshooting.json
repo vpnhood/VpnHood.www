@@ -48,7 +48,7 @@
   "apps_unreachable": "Não é possível chegar ao servidor: verifique se os endereços cujo <b>[manager_mode]</b> é <b>[manager_public_in_token]</b> são os endereços públicos dos seus servidores e se a firewall do servidor, ou a da sua nuvem, deixa passar a respetiva porta TCP. Se a app se ligar nalgumas redes mas não noutras, essas redes bloqueiam o servidor: consulte <a href=\"/vpnhood-server/docs/ip-blocking/\">Evite o bloqueio do endereço IP do seu servidor</a>.",
   "ask_title": "Pergunte ao nosso suporte",
   "ask_how": "Nada disto ajudou? Selecione <b>[manager_support]</b> no fim do menu do projeto e, depois, <b>[manager_new_ticket]</b>. Indique de que servidor, farm ou chave se trata e o que vê, e junte uma imagem ou o log, se tiver. Não escreva as próprias chaves nem palavras-passe.",
-  "ask_answer": "A resposta chega à mesma página, e um número ao lado de <b>[manager_support]</b> no menu indica que já lá está. A sua função tem de ser <b>[manager_project_writer]</b> ou superior.",
+  "ask_answer": "A resposta chega por e-mail e aparece também na mesma página. Um número ao lado de <b>[manager_support]</b> no menu indica que já lá está. A sua função tem de ser <b>[manager_project_writer]</b> ou superior.",
   "next_title": "Próximos passos",
   "next_domain": "Use o seu próprio domínio com um certificado fidedigno",
   "next_blocking": "Evite o bloqueio do endereço IP do seu servidor"
