@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "Don't let Samsung sign the app",
   "checklist_dont_2_desc": "It would carry another key than the one you registered with Google, and every later version has to carry the key of the first.",
   "checklist_dont_3_title": "Don't use just any emoji",
-  "checklist_dont_3_desc": "★ and ✔ pass. With 🛡 or 📧 in the text, <b>Save</b> only says that it contains something invalid.",
+  "checklist_dont_3_desc": "★ and ✔ pass. With &#x1F6E1; or &#x1F4E7; in the text, <b>Save</b> only says that it contains something invalid.",
   "checklist_dont_4_title": "Don't put a hyphen into a search word",
   "checklist_dont_4_desc": "Samsung refuses it there. Write the word without one.",
   "public_title": "What everyone will see",

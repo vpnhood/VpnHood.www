@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "Die App nicht von Samsung signieren lassen",
   "checklist_dont_2_desc": "Sie hätte dann einen anderen Schlüssel als den, den Sie bei Google registriert haben. Und jede spätere Version muss den Schlüssel der ersten tragen.",
   "checklist_dont_3_title": "Nicht jedes beliebige Emoji verwenden",
-  "checklist_dont_3_desc": "★ und ✔ gehen durch. Mit \uD83D\uDEE1 oder \uD83D\uDCE7 im Text meldet <b>Save</b> (Speichern) nur, dass er etwas Ungültiges enthält.",
+  "checklist_dont_3_desc": "★ und ✔ gehen durch. Mit &#x1F6E1; oder &#x1F4E7; im Text meldet <b>Save</b> (Speichern) nur, dass er etwas Ungültiges enthält.",
   "checklist_dont_4_title": "Keinen Bindestrich in ein Suchwort setzen",
   "checklist_dont_4_desc": "Samsung lehnt ihn dort ab. Schreiben Sie das Wort ohne.",
   "public_title": "Was alle sehen",

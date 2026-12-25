@@ -41,7 +41,7 @@
   "checklist_dont_2_title": "Uygulamayı Samsung'a imzalatmayın",
   "checklist_dont_2_desc": "O zaman uygulama, Google'a kaydettiğinizden başka bir anahtar taşır; oysa sonraki her sürüm ilkinin anahtarını taşımak zorundadır.",
   "checklist_dont_3_title": "Her emojiyi kullanmayın",
-  "checklist_dont_3_desc": "★ ve ✔ kabul edilir. Metinde \uD83D\uDEE1 veya \uD83D\uDCE7 varsa <b>Save</b> (kaydet) yalnızca geçersiz bir şey bulunduğunu söyler.",
+  "checklist_dont_3_desc": "★ ve ✔ kabul edilir. Metinde &#x1F6E1; veya &#x1F4E7; varsa <b>Save</b> (kaydet) yalnızca geçersiz bir şey bulunduğunu söyler.",
   "checklist_dont_4_title": "Arama sözcüğüne kısa çizgi koymayın",
   "checklist_dont_4_desc": "Samsung onu orada kabul etmez. Sözcüğü çizgisiz yazın.",
   "public_title": "Herkesin göreceği bilgiler",
