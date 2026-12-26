@@ -44,10 +44,9 @@ search:
   dev_endpoint: http://localhost:8787/
 
 # Contact form (/contact-us/, assets/js/contact.js): the Worker that mails its messages
-# (workers/contact/); a local build asks `wrangler dev --port 8788`. No `endpoint` yet: until
-# the Worker runs, the live form posts to FormSubmit. Switching over starts with
-# `endpoint: https://contact.vpnhood.com/` here (.docs/build-and-deploy.md, "Contact Worker").
+# (workers/contact/). A local build asks `wrangler dev --port 8788` instead.
 contact:
+  endpoint: https://contact.vpnhood.com/
   dev_endpoint: http://localhost:8788/
 
 # Per-language page trees (/fa/..., /fr/...) are generated at build time by

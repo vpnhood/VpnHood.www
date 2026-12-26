@@ -10,9 +10,8 @@ nav_active: resources
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
   contact.js posts the form to our Worker (site.contact.endpoint, workers/contact/) and shows "Message sent" in its
-  place. While production has no endpoint, the form posts itself to FormSubmit, which asks for Google's reCAPTCHA and
-  returns the visitor to /thank-you/. The day the endpoint is set, everything here that is FormSubmit's goes, and
-  /thank-you/ with it (.docs/build-and-deploy.md, "Contact Worker").
+  place. Every text is rendered here for the script, never written in it; [email] is the visitor's address, filled in
+  as text. The button is off until the script runs, as the robot check needs it.
 {%- endcomment -%}
 {%- if jekyll.environment == "production" -%}
   {%- assign vh_contact_endpoint = site.contact.endpoint -%}
@@ -38,9 +37,7 @@ nav_active: resources
       </div>
 
       <div class="vh-contact-card vh-card-dark rounded-4" data-aos="fade-up" data-aos-delay="100">
-        <form class="vh-contact-form" id="vhContactForm" method="post" aria-labelledby="vhContactTitle"
-          {%- if vh_contact_endpoint %} action="{{ vh_contact_endpoint }}" data-vh-sitekey="{{ vh_contact_sitekey }}"
-          {%- else %} action="https://formsubmit.co/support@vpnhood.com"{% endif %}>
+        <form class="vh-contact-form" id="vhContactForm" method="post" action="{{ vh_contact_endpoint }}" data-vh-sitekey="{{ vh_contact_sitekey }}" aria-labelledby="vhContactTitle">
           <h2 class="fs-3" id="vhContactTitle">{{ t.form_title }}</h2>
           <div class="vh-field-pair">
             <div class="vh-field">
@@ -58,19 +55,11 @@ nav_active: resources
             <textarea class="form-control" name="message" id="contact-message" rows="7" maxlength="5000" required data-vh-missing="{{ t.error_message_missing | escape }}"></textarea>
             <p class="vh-field-error" id="contact-message-error" hidden></p>
           </div>
-          {%- if vh_contact_endpoint %}
           <div class="vh-contact-check"></div>
           <noscript><p class="vh-field-error">{% include copy.html s=t.no_script %}</p></noscript>
-          {%- else %}
-          <input type="hidden" name="_subject" value="New VpnHood contact form message">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="true">
-          <input type="hidden" name="_next" value="https://www.vpnhood.com{{ vh_base }}/thank-you/">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-          {%- endif %}
           <p class="vh-field-error" id="vhContactFailed" role="alert" hidden>{% include copy.html s=t.error_send %}</p>
           <div class="vh-contact-send">
-            <button class="vh-btn vh-btn-primary" type="submit" data-vh-sending="{{ t.sending | escape }}"{% if vh_contact_endpoint %} disabled{% endif %}>{{ t.submit }}</button>
+            <button class="vh-btn vh-btn-primary" type="submit" data-vh-sending="{{ t.sending | escape }}" disabled>{{ t.submit }}</button>
             <p>{% include copy.html s=t.privacy_note %}</p>
           </div>
         </form>
@@ -121,8 +110,6 @@ nav_active: resources
     </section>
   </div>
 </main>
-{%- if vh_contact_endpoint %}
 <script defer src="/assets/js/turnstile.js"></script>
-{%- endif %}
 <script defer src="/assets/js/contact.js"></script>
 {% include footer.html %}

@@ -1,7 +1,6 @@
 // The contact form (/contact-us/): checks the fields, gets a Turnstile token (turnstile.js), posts the message to our
 // Worker (workers/contact/) and shows "Message sent" in the form's place. The page renders every text; the script only
 // fills in the visitor's address. Whatever goes wrong, the message stays in its box, with our email address beside it.
-// A form without a sitekey posts itself to FormSubmit (contact-us/index.html): here only its fields are checked.
 (function () {
   var form = document.getElementById('vhContactForm');
   var sent = document.getElementById('vhContactSent');
@@ -9,7 +8,6 @@
   var button = form.querySelector('[type="submit"]');
   var label = button.textContent;
   var fields = [form.elements.email, form.elements.message];
-  var sitekey = form.getAttribute('data-vh-sitekey');
 
   function problem(field) {
     if (!field.value.trim()) return field.getAttribute('data-vh-missing');
@@ -34,7 +32,8 @@
   }
 
   function send() {
-    return window.vhTurnstile(form.querySelector('.vh-contact-check'), sitekey, 'contact').then(function (token) {
+    var robotCheck = form.querySelector('.vh-contact-check');
+    return window.vhTurnstile(robotCheck, form.getAttribute('data-vh-sitekey'), 'contact').then(function (token) {
       return fetch(form.action, {
         method: 'POST',
         body: JSON.stringify({
@@ -61,7 +60,7 @@
   }
 
   form.noValidate = true;   // the messages under the fields take the place of the browser's own
-  if (sitekey) button.disabled = false;
+  button.disabled = false;
 
   fields.forEach(function (field) {
     field.setAttribute('aria-invalid', 'false');
@@ -72,10 +71,10 @@
   });
 
   form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (button.getAttribute('aria-disabled') === 'true') return;
     var wrong = fields.filter(function (field) { return !check(field); });
-    if (wrong.length || sitekey) event.preventDefault();
     if (wrong.length) return wrong[0].focus();
-    if (!sitekey || button.getAttribute('aria-disabled') === 'true') return;
 
     failed.hidden = true;
     setSending(true);
