@@ -28,8 +28,9 @@ extra_css:
   only where it shows rewarded ads, a purchase only where it sells premium, and asks when a trial or a rewarded ad is
   on offer (ServerLocationItemBuilder, PromoteView); it gets changed policies with the key the hello reply carries,
   which only a farm that pushes its token sends (SessionService.BuildFarmAccessKey).
-  The pictures come from production's console, the docs test project's set "Free, with ads" and its Public Profile,
-  800 px wide at 2x in the dark scheme with a light copy (www/.tmp/policies-doc/shots.js; .user/docs/manager-test-projects.md).
+  The pictures come from the docs test project's set "Free, with ads" and its Public Profile, at 2x in the dark scheme with a
+  light copy (www/.tmp/mgr-new-look/lang/shots.mjs; .user/docs/manager-test-projects.md). The settings stand in the four groups that
+  PolicyCard.razor has them in.
   The diagram is tools/make-docs-diagrams.py's policies_options; its labels are the app's own (en.json). AdMob's
   rule: https://support.google.com/admob/answer/7313578. No links to the GitHub wiki.
 {%- endcomment -%}
@@ -51,6 +52,10 @@ extra_css:
   <figcaption>{{ t.set_caption }}</figcaption>
 </figure>
 <p>{% include copy.html s=t.set_add %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="policy-add" light=true alt=t.add_alt %}
+  <figcaption>{{ t.add_caption }}</figcaption>
+</figure>
 <p>{% include copy.html s=t.choice_desc %}</p>
 <figure class="vh-docs-shot">
   {% include manager-shot.html name="policy-choice" light=true alt=t.choice_alt %}
@@ -83,22 +88,36 @@ extra_css:
 
 <h2 id="settings">{{ t.settings_title }}</h2>
 <p>{{ t.settings_desc }}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="policy" light=true alt=t.policy_alt %}
+  <figcaption>{{ t.policy_caption }}</figcaption>
+</figure>
 <table class="vh-docs-prose-table vh-docs-settings">
   <thead><tr><th>{{ t.th_setting }}</th><th>{{ t.th_effect }}</th></tr></thead>
   <tbody>
+    <tr class="vh-docs-settings-group"><th colspan="2" scope="rowgroup">{% include copy.html s="[manager_policy_users]" %}</th></tr>
     <tr id="countries"><td>{% include copy.html s="<b>[manager_countries]</b>" %}</td><td>{% include copy.html s=t.r_countries %}</td></tr>
     <tr id="stores"><td>{% include copy.html s="<b>[manager_stores]</b>" %}</td><td>{% include copy.html s=t.r_stores %}</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="vh-docs-settings-group"><th colspan="2" scope="rowgroup">{% include copy.html s="[manager_policy_locations]" %}</th></tr>
+    <tr id="auto-location-only"><td>{% include copy.html s="<b>[manager_auto_location_only]</b>" %}</td><td>{% include copy.html s=t.r_auto_only %}</td></tr>
+    <tr id="unblockable-locations-only"><td>{% include copy.html s="<b>[manager_unblockable_locations_only]</b>" %}</td><td>{% include copy.html s=t.r_unblockable_only %}</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="vh-docs-settings-group"><th colspan="2" scope="rowgroup">{% include copy.html s="[manager_policy_free]" %}</th></tr>
     <tr id="free-server"><td>{% include copy.html s="<b>[manager_free_server]</b>" %}</td><td>{% include copy.html s=t.r_normal %}</td></tr>
     <tr id="free-server-by-ad"><td>{% include copy.html s="<b>[manager_free_server_by_ad]</b>" %}</td><td>{% include copy.html s=t.r_normal_ad %}</td></tr>
     <tr id="more-free-time"><td>{% include copy.html s="<b>[manager_more_free_time]</b>" %}</td><td>{% include copy.html s=t.r_normal_extend_ad %}</td></tr>
     <tr id="free-locations"><td>{% include copy.html s="<b>[manager_free_locations]</b>" %}</td><td>{% include copy.html s=t.r_free_locations %}</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="vh-docs-settings-group"><th colspan="2" scope="rowgroup">{% include copy.html s="[manager_policy_premium]" %}</th></tr>
     <tr id="try-premium"><td>{% include copy.html s="<b>[manager_try_premium]</b>" %}</td><td>{% include copy.html s=t.r_trial %}</td></tr>
     <tr id="trial-daily-limit"><td>{% include copy.html s="<b>[manager_trial_daily_limit]</b>" %}</td><td>{% include copy.html s=t.r_trial_limit %}</td></tr>
     <tr id="watch-ad"><td>{% include copy.html s="<b>[manager_watch_ad]</b>" %}</td><td>{% include copy.html s=t.r_premium_ad %}</td></tr>
     <tr id="go-premium-buy"><td>{% include copy.html s="<b>[manager_go_premium_buy]</b>" %}</td><td>{% include copy.html s=t.r_purchase %}</td></tr>
     <tr id="go-premium-code"><td>{% include copy.html s="<b>[manager_go_premium_code]</b>" %}</td><td>{% include copy.html s=t.r_code %}</td></tr>
-    <tr id="auto-location-only"><td>{% include copy.html s="<b>[manager_auto_location_only]</b>" %}</td><td>{% include copy.html s=t.r_auto_only %}</td></tr>
-    <tr id="unblockable-locations-only"><td>{% include copy.html s="<b>[manager_unblockable_locations_only]</b>" %}</td><td>{% include copy.html s=t.r_unblockable_only %}</td></tr>
   </tbody>
 </table>
 

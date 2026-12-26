@@ -430,6 +430,12 @@
     white-space: nowrap;
 }
 
+// A group of settings has its name over its rows.
+.vh-docs-article .vh-docs-settings-group th{
+    padding-top: 1.1rem;
+    text-align: start;
+}
+
 // A table of settings on a phone: three columns leave the sentences a few words wide, so each row becomes a
 // card, the setting and its default on one line, labelled from the column's heading, and what it does below.
 @media (max-width: 575.98px){
@@ -450,8 +456,19 @@
         border-bottom-width: 0;
     }
 
-    .vh-docs-article .vh-docs-settings tr:last-child{
+    .vh-docs-article .vh-docs-settings tbody:last-child tr:last-child{
         border-bottom-width: 1px;
+    }
+
+    .vh-docs-article .vh-docs-settings-group{
+        background-color: rgba(var(--vh-text-rgb), .06);
+    }
+
+    .vh-docs-article .vh-docs-settings-group th{
+        display: block;
+        padding: 0;
+        border: 0;
+        background: none;
     }
 
     .vh-docs-article .vh-docs-settings td{

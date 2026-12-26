@@ -46,6 +46,10 @@ LABEL_KEYS = {
     'manager_language': 'CommonResource.Language',  # the account menu's
     'manager_go_premium_code': 'Resource.GoPremiumCode',  # a policy's setting, not the code itself
     'manager_free': 'Resource.SubscriptionTypeFree',  # the plan, not a policy's group
+    'manager_policy_users': 'Resource.PolicyUsers',  # the four groups of a policy's settings
+    'manager_policy_locations': 'Resource.PolicyLocations',
+    'manager_policy_free': 'Resource.PolicyFree',
+    'manager_policy_premium': 'Resource.PolicyPremium',
     'manager_try_again': 'Resource.TryAgain',  # the console's own, the same words as the shared library's
 }
 
