@@ -17,10 +17,10 @@ sitemap: false
 {%- endcomment -%}
 {%- if jekyll.environment == "production" -%}
   {%- assign vh_search_endpoint = site.search.endpoint -%}
-  {%- assign vh_search_sitekey = site.search.turnstile_sitekey -%}
+  {%- assign vh_search_sitekey = site.turnstile.sitekey -%}
 {%- else -%}
   {%- assign vh_search_endpoint = site.search.dev_endpoint -%}
-  {%- assign vh_search_sitekey = site.search.dev_turnstile_sitekey -%}
+  {%- assign vh_search_sitekey = site.turnstile.dev_sitekey -%}
 {%- endif %}
 {% capture vh_article %}
 <h1 class="vh-txt-grad-purple-400">{{ site.data.i18n[vh_lang].nav_labels.search | default: site.data.i18n.en.nav_labels.search }}</h1>
@@ -37,6 +37,7 @@ sitemap: false
   <p class="vh-search-status" role="status"></p>
   <ol class="vh-search-results"></ol>
 </div>
+<script defer src="/assets/js/turnstile.js"></script>
 <script defer src="/assets/js/search.js"></script>
 {% endcapture %}
 {% include docs.html article=vh_article %}

@@ -7,13 +7,13 @@ here (VpnHood.Artworks' site/contact-us/prompt.json has their prompts and drafts
 version drawn as a picture of its own (white wool, fluffy white gloves, a pale desk, the lantern unlit in
 daylight), never recoloured. This script writes assets/images/contact-us/guardian-reading.webp and
 guardian-reading-light.webp, which the page (contact-us/index.html) shows as the background of its hero's
-.vh-contact-hero-pic, the light one from _sass/theme/_light.scss, so a visitor downloads only the picture of their
+.vh-contact-pic, the light one from _sass/theme/_light.scss, so a visitor downloads only the picture of their
 own theme: a faded layer behind the title, as the authorized-reseller hero shows its guardian
 (tools/make-reseller-guardian.py), but fainter (owner, 2026-11-29: "make it more fade"):
 
-- in three widths, as each screen takes the smallest that still gives it every pixel (the image-set() in
-  _sass/pages/_custom.scss): 1440x1080 under the plain name, and -1080 and -720. The hero shows it up to 720 CSS
-  px wide on a computer and under 560 on a phone. Quality stays at 88: lower breaks skin and hair into blocks;
+- in four widths, as each screen takes the smallest that still gives it every pixel (the image-set() in
+  _sass/pages/_custom.scss): 1440x1080 under the plain name, and -1800, -1080 and -720. The hero shows it up to 900
+  CSS px wide on a computer and 560 on a phone. Quality stays at 88: lower breaks skin and hair into blocks;
 - opaque wherever the original reaches OPAQUE;
 - faded out at the edges, each picture by its own fades (fractions of the width or height, from each side):
   - the dark one only where the robe and the desk run off the picture and would end in straight lines; the page
@@ -52,7 +52,7 @@ JOBS = {
     SRC / "guardian-reading-light.png": ("guardian-reading-light", LIGHT_FADES),
 }
 
-WIDTHS = (1440, 1080, 720)  # 4:3; the first keeps the plain name
+WIDTHS = (1440, 1800, 1080, 720)  # 4:3; the first keeps the plain name
 OPAQUE = 250        # the original's alpha from here up is a figure
 QUALITY, ALPHA_QUALITY = 88, 90
 

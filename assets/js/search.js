@@ -1,48 +1,16 @@
-// Site search (/search/): reads ?q=, gets a Cloudflare Turnstile token, asks the search
+// Site search (/search/): reads ?q=, gets a Cloudflare Turnstile token (turnstile.js), asks the search
 // Worker (workers/search/) for this language's pages and lists them. The page renders every
 // message (data-vh-msg-*) and the Worker answers { results: [{ link, title, snippet }] };
 // anything else - its daily cap reached, a failed check, no network - reads as
 // "unavailable". Google's snippets are HTML, so they are parsed inert and only their text
-// and <b> survive. Turnstile can't be self-hosted: Cloudflare serves api.js itself, and only
-// this page loads it.
+// and <b> survive.
 (function () {
-  var TURNSTILE = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
-
   function msg(box, key, query) {
     return (box.getAttribute('data-vh-msg-' + key) || '').split('[query]').join(query || '');
   }
 
-  function loadTurnstile() {
-    return new Promise(function (resolve, reject) {
-      if (window.turnstile) return resolve(window.turnstile);
-      var script = document.createElement('script');
-      script.src = TURNSTILE;
-      script.async = true;
-      script.onload = function () { window.turnstile ? resolve(window.turnstile) : reject(); };
-      script.onerror = reject;
-      document.head.appendChild(script);
-    });
-  }
-
-  // Invisible unless Cloudflare wants a closer look; then it shows above the status line,
-  // in the page's theme, and goes again once it has passed.
   function getToken(box) {
-    return loadTurnstile().then(function (turnstile) {
-      return new Promise(function (resolve, reject) {
-        var check = box.querySelector('.vh-search-check');
-        turnstile.render(check, {
-          sitekey: box.getAttribute('data-vh-sitekey'),
-          action: 'search',
-          appearance: 'interaction-only',
-          theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark',
-          callback: function (token) {
-            check.hidden = true;
-            resolve(token);
-          },
-          'error-callback': function () { reject(); return true; }
-        });
-      });
-    });
+    return window.vhTurnstile(box.querySelector('.vh-search-check'), box.getAttribute('data-vh-sitekey'), 'search');
   }
 
   function textOf(html) {

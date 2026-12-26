@@ -1,0 +1,25 @@
+// The contact form's service (src/index.js), on the Workers Free plan. Deploy from this folder with
+// `npx wrangler@4 deploy`; see .docs/build-and-deploy.md. Its one secret lives only in Cloudflare
+// (`npx wrangler@4 secret put TURNSTILE_SECRET`): the secret of the website's Turnstile widget, which the site
+// search uses too. `npx wrangler@4 dev --port 8788` reads it from .dev.vars instead (gitignored), with Cloudflare's
+// always-pass test secret 1x0000000000000000000000000000000AA, whose answers carry no action and the hostname
+// example.com: TURNSTILE_ACTION= and TURNSTILE_HOSTNAMES=example.com. A mail sent there only lands in a file.
+{
+  "name": "vpnhood-contact",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "contact.vpnhood.com", "custom_domain": true }],
+  // Messages from one address per minute, counted by each Cloudflare location for itself
+  "ratelimits": [{ "name": "VISITOR_LIMIT", "namespace_id": "2601", "simple": { "limit": 3, "period": 60 } }],
+  // Email Routing on alerts.vpnhood.com (its own MX, so vpnhood.com's Google mail is untouched), and only to a
+  // destination address verified in the account
+  "send_email": [{ "name": "SUPPORT_EMAIL", "destination_address": "support@vpnhood.com" }],
+  "vars": {
+    "ALLOWED_ORIGINS": "https://www.vpnhood.com,http://localhost:4000,http://127.0.0.1:4000",
+    "TURNSTILE_ACTION": "contact",
+    "TURNSTILE_HOSTNAMES": "www.vpnhood.com",
+    "MAIL_FROM": "contact@alerts.vpnhood.com",
+    "MAIL_TO": "support@vpnhood.com"
+  }
+}

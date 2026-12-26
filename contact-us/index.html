@@ -8,73 +8,121 @@ nav_active: resources
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}
 {% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  contact.js posts the form to our Worker (site.contact.endpoint, workers/contact/) and shows "Message sent" in its
+  place. While production has no endpoint, the form posts itself to FormSubmit, which asks for Google's reCAPTCHA and
+  returns the visitor to /thank-you/. The day the endpoint is set, everything here that is FormSubmit's goes, and
+  /thank-you/ with it (.docs/build-and-deploy.md, "Contact Worker").
+{%- endcomment -%}
+{%- if jekyll.environment == "production" -%}
+  {%- assign vh_contact_endpoint = site.contact.endpoint -%}
+  {%- assign vh_contact_sitekey = site.turnstile.sitekey -%}
+{%- else -%}
+  {%- assign vh_contact_endpoint = site.contact.dev_endpoint -%}
+  {%- assign vh_contact_sitekey = site.turnstile.dev_sitekey -%}
+{%- endif %}
 <main id="vhMain">
   <div class="container">
-								{% comment %} The guardian reading a letter is a layer of the hero, behind the words, as on the
-								   authorized-reseller pages: faded and melting into the page. Decorative, so a CSS background
-								   with no words for a screen reader; the stylesheets pick her picture by theme and screen. {% endcomment %}
-								<div class="vh-contact-hero">
-									<div class="vh-contact-hero-art" data-aos="fade" data-aos-duration="1800" data-aos-delay="200">
-										<div class="vh-contact-hero-pic"></div>
-									</div>
-									<div class="vh-contact-hero-text" data-aos="fade-right" data-aos-duration="1000">
-										<h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
-										<p class="section-desc mb-0">{{ t.page_desc }}</p>
-									</div>
-								</div>
+    <div class="vh-contact-top">
+      {% comment %} The guardian reading a letter is a layer behind the words, as on the home page: the title lies on
+         her hood, and she faces the form, so she reads what the visitor writes. Decorative, so a CSS background with
+         no words for a screen reader; the stylesheets pick her picture by theme and screen. {% endcomment %}
+      <div class="vh-contact-intro">
+        <div class="vh-contact-intro-text" data-aos="fade-right" data-aos-duration="1000">
+          <h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
+          <p class="mb-0">{{ t.page_desc }}</p>
+        </div>
+        <div class="vh-contact-art" data-aos="fade" data-aos-duration="1800" data-aos-delay="200">
+          <div class="vh-contact-pic"></div>
+        </div>
+      </div>
 
-								<div class="row align-items-center g-4 g-lg-5">
-									<div class="col-xl-5 col-lg-6 contact-info-col" data-aos="fade-up" data-aos-delay="100">
-										<div class="vh-circle-animation" aria-hidden="true"></div>
-										<div class="contact-info-card vh-card-dark rounded-4 p-4 mb-4 d-flex align-items-center gap-3">
-											<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 24 24"><path fill="#9066fb" fill-rule="evenodd" d="m10.549 21.528l.25-.423c.4-.677.6-1.015.92-1.204s.736-.202 1.568-.229c.781-.025 1.306-.093 1.755-.279a3.86 3.86 0 0 0 2.086-2.086c.294-.709.294-1.607.294-3.403v-.772c0-2.524 0-3.786-.568-4.713a3.86 3.86 0 0 0-1.273-1.273c-.927-.568-2.19-.568-4.713-.568H8.554c-2.524 0-3.786 0-4.713.568A3.86 3.86 0 0 0 2.568 8.42C2 9.346 2 10.61 2 13.132v.771c0 1.797 0 2.695.293 3.404a3.86 3.86 0 0 0 2.087 2.086c.449.186.973.254 1.754.28c.833.026 1.25.039 1.569.228s.52.527.92 1.204l.25.423a.98.98 0 0 0 1.676 0m2.535-7.239a.964.964 0 1 0 0-1.928a.964.964 0 0 0 0 1.928m-2.41-.964a.964.964 0 1 1-1.927 0a.964.964 0 0 1 1.928 0m-4.337.964a.964.964 0 1 0 0-1.928a.964.964 0 0 0 0 1.928" clip-rule="evenodd"></path><path fill="#9066fb" d="M15.17 2c1.151 0 2.067 0 2.802.07c.753.071 1.39.222 1.957.57a4.34 4.34 0 0 1 1.431 1.43c.348.567.498 1.204.57 1.957c.07.736.07 1.651.07 2.803v.787c0 .82 0 1.472-.036 2c-.037.541-.114 1.006-.294 1.44a4.34 4.34 0 0 1-2.428 2.38q-.191.074-.334.122c.014-.469.014-1.003.014-1.605v-.893c0-1.201 0-2.208-.078-3.026c-.082-.857-.259-1.66-.712-2.4a5.36 5.36 0 0 0-1.768-1.768c-.738-.452-1.542-.63-2.4-.711c-.817-.078-1.824-.078-3.026-.078H8.483c-.816 0-1.542 0-2.18.024c.03-.103.07-.22.118-.36q.12-.352.315-.67a4.34 4.34 0 0 1 1.431-1.433c.568-.347 1.205-.498 1.958-.57C10.859 2 11.775 2 12.927 2z"></path></svg>
-											<div>
-												<h2 class="fs-6 fw-semibold mb-1">{{ t.support_title }}</h2>
-												<a href="mailto:support@vpnhood.com" class="vh-txt-purple-300 text-decoration-none">support@vpnhood.com</a>
-												<p class="small mb-0 mt-1">{% include copy.html s=t.support_report %}</p>
-											</div>
-										</div>
-										<div class="contact-info-card vh-card-dark rounded-4 p-4 d-flex align-items-center gap-3">
-											<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 24 24"><path fill="#9066fb" fill-rule="evenodd" d="M10.276 2.255c.083-.005.171-.005.285-.005h2.879c.113 0 .201 0 .285.005a2.75 2.75 0 0 1 2.385 1.72c.031.077.06.16.095.268l.003.01c.084.224.275.479.543.683q.045.034.09.064c2.153.003 3.278.042 4.052.673q.24.195.434.434C22 6.934 22 8.159 22 10.609c0 .622 0 .932-.15 1.175a1 1 0 0 1-.1.134c-.19.214-.487.303-1.082.482L16 13.8V13a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v.8l-4.668-1.4c-.595-.179-.893-.268-1.082-.482a1 1 0 0 1-.1-.134C2 11.541 2 11.231 2 10.609c0-2.45 0-3.675.673-4.502q.195-.24.434-.434c.775-.63 1.899-.67 4.053-.673q.045-.03.09-.064c.267-.204.459-.46.542-.683c.038-.114.066-.2.098-.279a2.75 2.75 0 0 1 2.385-1.719m4.543 2.563q.035.093.08.182H9.101q.043-.09.08-.182v-.003l.005-.01l.005-.012l.005-.012l.003-.01l.002-.005l.004-.012l.004-.012l.002-.006l.003-.008l.002-.007l.002-.006c.039-.116.051-.153.063-.181a1.25 1.25 0 0 1 1.084-.782c.032-.002.072-.002.215-.002h2.838c.143 0 .183 0 .215.002c.482.03.904.334 1.085.782c.01.028.023.063.062.181l.002.006l.002.007l.003.008l.002.006l.004.012l.004.012l.002.005l.004.01l.004.012l.005.012l.004.01zM14 12.5h-4a.5.5 0 0 0-.5.5v2.162a.5.5 0 0 0 .314.464l.7.28a4 4 0 0 0 2.972 0l.7-.28a.5.5 0 0 0 .314-.464V13a.5.5 0 0 0-.5-.5m-5.99 2.87l-5.004-1.502c.03 3.114.212 5.983 1.312 6.96C5.636 22 7.758 22 12 22s6.364 0 7.682-1.172c1.1-.977 1.282-3.846 1.312-6.96l-5.005 1.501a2 2 0 0 1-1.246 1.65l-.7.28a5.5 5.5 0 0 1-4.086 0l-.7-.28a2 2 0 0 1-1.246-1.65" clip-rule="evenodd"></path></svg>
-											<div>
-												<h2 class="fs-6 fw-semibold mb-1">{{ t.reseller_title }}</h2>
-												<a href="mailto:reseller@vpnhood.com" class="vh-txt-purple-300 text-decoration-none">reseller@vpnhood.com</a>
-											</div>
-										</div>
-									</div>
+      <div class="vh-contact-card vh-card-dark rounded-4" data-aos="fade-up" data-aos-delay="100">
+        <form class="vh-contact-form" id="vhContactForm" method="post" aria-labelledby="vhContactTitle"
+          {%- if vh_contact_endpoint %} action="{{ vh_contact_endpoint }}" data-vh-sitekey="{{ vh_contact_sitekey }}"
+          {%- else %} action="https://formsubmit.co/support@vpnhood.com"{% endif %}>
+          <h2 class="fs-3" id="vhContactTitle">{{ t.form_title }}</h2>
+          <div class="vh-field-pair">
+            <div class="vh-field">
+              <label for="contact-email">{{ t.label_email }}</label>
+              <input class="form-control" type="email" name="email" id="contact-email" dir="ltr" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="200" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required data-vh-missing="{{ t.error_email_missing | escape }}" data-vh-invalid="{{ t.error_email_invalid | escape }}">
+              <p class="vh-field-error" id="contact-email-error" hidden></p>
+            </div>
+            <div class="vh-field">
+              <label for="contact-name">{{ t.label_name }}</label>
+              <input class="form-control" type="text" name="name" id="contact-name" autocomplete="name" maxlength="100">
+            </div>
+          </div>
+          <div class="vh-field">
+            <label for="contact-message">{{ t.label_message }}</label>
+            <textarea class="form-control" name="message" id="contact-message" rows="7" maxlength="5000" required data-vh-missing="{{ t.error_message_missing | escape }}"></textarea>
+            <p class="vh-field-error" id="contact-message-error" hidden></p>
+          </div>
+          {%- if vh_contact_endpoint %}
+          <div class="vh-contact-check"></div>
+          <noscript><p class="vh-field-error">{% include copy.html s=t.no_script %}</p></noscript>
+          {%- else %}
+          <input type="hidden" name="_subject" value="New VpnHood contact form message">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_next" value="https://www.vpnhood.com{{ vh_base }}/thank-you/">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          {%- endif %}
+          <p class="vh-field-error" id="vhContactFailed" role="alert" hidden>{% include copy.html s=t.error_send %}</p>
+          <div class="vh-contact-send">
+            <button class="vh-btn vh-btn-primary" type="submit" data-vh-sending="{{ t.sending | escape }}"{% if vh_contact_endpoint %} disabled{% endif %}>{{ t.submit }}</button>
+            <p>{% include copy.html s=t.privacy_note %}</p>
+          </div>
+        </form>
 
-									<div class="col-xl-7 col-lg-6" data-aos="fade-up" data-aos-delay="200">
-										<div class="vh-card-dark rounded-4 p-4 p-md-5">
-											<h2 class="fs-3 mb-4">{{ t.form_title }}</h2>
-											<form class="contact-form" action="https://formsubmit.co/support@vpnhood.com" method="POST">
-												<div class="row">
-													<div class="col-xl-6 mb-4">
-														<label class="form-label fw-semibold txt-small-1 mb-2" for="contact-name">{{ t.label_name }}</label>
-														<input class="form-control" type="text" name="name" id="contact-name" placeholder="{{ t.placeholder_name }}" required autocomplete="name" />
-													</div>
-													<div class="col-xl-6 mb-4">
-														<label class="form-label fw-semibold txt-small-1 mb-2" for="contact-email">{{ t.label_email }}</label>
-														<input class="form-control" type="email" name="email" id="contact-email" placeholder="{{ t.placeholder_email }}" required autocomplete="email" />
-													</div>
-												</div>
-												<div class="mb-4">
-													<label class="form-label fw-semibold txt-small-1 mb-2" for="contact-message">{{ t.label_message }}</label>
-													<textarea class="form-control" name="message" id="contact-message" rows="5" placeholder="{{ t.placeholder_message }}" required></textarea>
-												</div>
+        <div class="vh-contact-sent" id="vhContactSent" hidden>
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2S2 6.477 2 12s4.477 10 10 10m4.768-12.64a1 1 0 0 0-1.536-1.28l-4.3 5.159l-1.225-1.226a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.475-.067z" clip-rule="evenodd"></path></svg>
+          <h2 class="fs-3" tabindex="-1">{{ t.sent_title }}</h2>
+          <p>{{ t.sent_desc | replace: '[email]', '<strong dir="ltr" data-vh-sent-to></strong>' }}</p>
+          <button class="vh-btn vh-btn-secondary" type="button">{{ t.sent_again }}</button>
+        </div>
+      </div>
+    </div>
 
-												<input type="hidden" name="_subject" value="New VpnHood contact form message" />
-												<input type="hidden" name="_template" value="table" />
-												<input type="hidden" name="_captcha" value="true" />
-												<input type="hidden" name="_next" value="https://www.vpnhood.com{{ vh_base }}/thank-you/" />
-												<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-
-												<div class="button-box">
-													<button class="vh-btn vh-btn-primary px-5 py-3 text-uppercase" type="submit">{{ t.submit }}</button>
-												</div>
-											</form>
-										</div>
-									</div>
-								</div>
+    <section class="vh-contact-ways" aria-labelledby="vhContactWays">
+      <h2 class="fs-4" id="vhContactWays" data-aos="fade-up">{{ t.ways_title }}</h2>
+      <div class="row row-cols-1 row-cols-lg-3 g-4">
+        <div class="col" data-aos="fade-up" data-aos-delay="100">
+          <div class="vh-card-dark vh-feature-card rounded-4 p-4 d-flex flex-column">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"></path><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"></path></svg></span>
+              <h3 class="h5">{{ t.support_title }}</h3>
+            </div>
+            <p>{% include copy.html s=t.support_desc %}</p>
+            <a class="vh-contact-address" href="mailto:support@vpnhood.com">support@vpnhood.com</a>
+          </div>
+        </div>
+        <div class="col" data-aos="fade-up" data-aos-delay="200">
+          <div class="vh-card-dark vh-feature-card rounded-4 p-4 d-flex flex-column">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg></span>
+              <h3 class="h5">{{ t.reseller_title }}</h3>
+            </div>
+            <p>{% include copy.html s=t.reseller_desc %}</p>
+            <a class="vh-contact-address" href="mailto:reseller@vpnhood.com">reseller@vpnhood.com</a>
+          </div>
+        </div>
+        <div class="col" data-aos="fade-up" data-aos-delay="300">
+          <div class="vh-card-dark vh-feature-card rounded-4 p-4 d-flex flex-column">
+            <div class="vh-feature-head">
+              <span class="vh-feature-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect><path d="M6 6h.01"></path><path d="M6 18h.01"></path></svg></span>
+              <h3 class="h5">{{ t.self_hosted_title }}</h3>
+            </div>
+            <p>{% include copy.html s=t.self_hosted_desc %}</p>
+            <a class="vh-contact-address" href="https://github.com/vpnhood/VpnHood/discussions" target="_blank" rel="noopener noreferrer">{{ t.self_hosted_link }}<span class="visually-hidden"> {{ tc.new_tab }}</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
 </main>
+{%- if vh_contact_endpoint %}
+<script defer src="/assets/js/turnstile.js"></script>
+{%- endif %}
+<script defer src="/assets/js/contact.js"></script>
 {% include footer.html %}
