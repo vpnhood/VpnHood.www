@@ -16,7 +16,9 @@ nav_active: resources
   TorrentFreak printed them. How a VPN is recognized is not published by any of them: it is told as the companies that sell
   address data tell it (MaxMind, IPinfo). Whoever wants Premium for streaming is told to try it first, then to order with the
   30-day money-back guarantee (owner, 2026-12-25). The trial's minutes are the live policy's in MANAGER, so no number stands
-  here. No service's logo, in no picture. Pictures: tools/make-guide-art.py, then tools/make-light-art.py.
+  here. Each service's own icon stands in its card (owner, 2026-12-25), in its colours on a tile that suits both themes, and in
+  no drawing of ours: iPlayer's shape is from Simple Icons (CC0), the others' from theSVG (MIT). Pictures:
+  tools/make-guide-art.py, then tools/make-light-art.py.
 {%- endcomment -%}
 <main id="vhMain">
   <div class="container">
@@ -149,25 +151,37 @@ nav_active: resources
       <ul class="row list-unstyled row-gap-4 mb-0">
         <li class="col-lg-6" data-aos="fade-up">
           <div class="vh-card-dark vh-feature-panel h-100">
-            <h3 class="h5 mb-2">{{ t.say_netflix_title }}</h3>
+            <div class="vh-feature-head">
+              <span class="vh-platform-icon">{% include icons/brands/netflix.svg %}</span>
+              <h3 class="h5">{{ t.say_netflix_title }}</h3>
+            </div>
             <p class="mb-0">{{ t.say_netflix }}</p>
           </div>
         </li>
         <li class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
           <div class="vh-card-dark vh-feature-panel h-100">
-            <h3 class="h5 mb-2">BBC iPlayer</h3>
+            <div class="vh-feature-head">
+              <span class="vh-platform-icon">{% include icons/brands/bbc-iplayer.svg %}</span>
+              <h3 class="h5">BBC iPlayer</h3>
+            </div>
             <p class="mb-0">{{ t.say_bbc }}</p>
           </div>
         </li>
         <li class="col-lg-6" data-aos="fade-up">
           <div class="vh-card-dark vh-feature-panel h-100">
-            <h3 class="h5 mb-2">Hulu</h3>
+            <div class="vh-feature-head">
+              <span class="vh-platform-icon">{% include icons/brands/hulu.svg %}</span>
+              <h3 class="h5">Hulu</h3>
+            </div>
             <p class="mb-0">{{ t.say_hulu }}</p>
           </div>
         </li>
         <li class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
           <div class="vh-card-dark vh-feature-panel h-100">
-            <h3 class="h5 mb-2"><span dir="ltr">Disney+</span></h3>
+            <div class="vh-feature-head">
+              <span class="vh-platform-icon">{% include icons/brands/disney-plus.svg %}</span>
+              <h3 class="h5"><span dir="ltr">Disney+</span></h3>
+            </div>
             <p class="mb-0">{{ t.say_disney }}</p>
           </div>
         </li>
