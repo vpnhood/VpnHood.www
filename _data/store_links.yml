@@ -102,7 +102,6 @@ m_pictures: https://learn.microsoft.com/windows/apps/publish/publish-your-app/ms
 m_agreement: https://go.microsoft.com/fwlink/?linkid=528905
 m_smartscreen: https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation
 m_signing: https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options
-m_uac: https://learn.microsoft.com/windows/security/application-security/application-control/user-account-control/how-it-works
 m_timestamp: https://learn.microsoft.com/windows/win32/seccrypto/time-stamping-authenticode-signatures
 m_smart_app: https://support.microsoft.com/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
 m_submission: https://www.microsoft.com/wdsi/filesubmission
@@ -139,10 +138,6 @@ l_report: https://www.bis.gov/learn-support/encryption-controls/annual-self-clas
 l_report_end: https://www.bis.gov/media/documents/table-changes-enc-wa2019-rule-final-version.pdf
 l_names: https://www.wipo.int/en/web/global-brand-database
 
-# OpenWrt
-o_apk: https://openwrt.org/docs/guide-user/additional-software/apk
-o_packages: https://github.com/openwrt/packages/blob/master/CONTRIBUTING.md
-
 # Our own
 builder: https://builder.vpnhood.com/
 dev_ads: https://github.com/vpnhood/VpnHood/blob/develop/docs/ads.md#adding-an-ad-network
@@ -151,6 +146,7 @@ dev_export: https://github.com/vpnhood/VpnHood/blob/develop/docs/legal/developer
 dev_microsoft: https://github.com/vpnhood/VpnHood/blob/develop/docs/publish-your-app/microsoft-store.md
 
 # Added with BUILDER's updates and signature (December 2026)
+m_artifact_home: https://azure.microsoft.com/en-us/products/artifact-signing/
 m_artifact: https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart
 m_artifact_roles: https://learn.microsoft.com/en-us/azure/artifact-signing/tutorial-assign-roles
 m_entra_app: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app
@@ -166,13 +162,8 @@ n_india_apps: https://techcrunch.com/2025/01/02/cloudflares-vpn-app-among-half-d
 c_package: com.example.myvpn
 c_vpnservice: VpnService
 c_capability: networkingVpnProvider
-c_apk: .apk
+c_linux_run: sudo bash MyVPN-linux.run
 c_aab: .aab
-c_untrusted: --allow-untrusted
-c_x64: x86-64
-c_x64_arch: x86_64
-c_arm64: ARM64
-c_arm64_arch: aarch64
 c_group: group.com.example.myvpn.ios
 c_extension: .networkextension
 c_p12: .p12

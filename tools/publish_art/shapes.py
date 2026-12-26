@@ -410,14 +410,14 @@ class Board:
         """The rounded square that a store's sign stands on."""
         self.add(f'<rect x="{n(x)}" y="{n(y)}" width="{n(s)}" height="{n(s)}" rx="{n(s * .234)}" fill="{self.url("Mark")}"/>')
 
-    def google_play(self, x, y, h, plain=False) -> None:
-        """Google Play's triangle, in its four parts; plain: white, for a tile."""
+    def google_play(self, x, y, h, plain=False, colours=(D_TEAL, D_LAV, VIOLET, D_MINT)) -> None:
+        """Google Play's triangle, in its four parts, each in its colour; plain: white, for a tile."""
         k = h / 16
-        parts = (("M1 13.396V2.603L6.846 8z", D_TEAL, 1), ("M1.03 1.27 7.583 7.32 10.627 4.51 3.333.215C2.39-.341 1.231.24 1.03 1.27z", D_LAV, .92),
-                 ("M10.627 11.49 7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055z", VIOLET, .8),
-                 ("M14.222 9.374c1.037-.610 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96z", D_MINT, .6))
+        parts = (("M1 13.396V2.603L6.846 8z", 1), ("M1.03 1.27 7.583 7.32 10.627 4.51 3.333.215C2.39-.341 1.231.24 1.03 1.27z", .92),
+                 ("M10.627 11.49 7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055z", .8),
+                 ("M14.222 9.374c1.037-.610 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96z", .6))
         self.add(f'<g transform="translate({n(x)} {n(y)}) scale({round(k, 3)})">'
-                 + "".join(f'<path d="{d}" fill="{D_WHITE if plain else c}"{f" opacity={chr(34)}{o}{chr(34)}" if plain else ""}/>' for d, c, o in parts) + "</g>")
+                 + "".join(f'<path d="{d}" fill="{D_WHITE if plain else c}"{f" opacity={chr(34)}{o}{chr(34)}" if plain else ""}/>' for (d, o), c in zip(parts, colours)) + "</g>")
 
     def app_store(self, x, y, s, c=D_WHITE) -> None:
         """The App Store's A of three strokes, on a tile of that size."""
@@ -530,16 +530,6 @@ class Board:
 
     def cursor(self, x, y, s=1.0) -> None:
         self.add(f'<path d="M0 0 L 0 52 L 13 40 L 22 62 L 34 57 L 25 36 L 42 35 Z" transform="translate({n(x)} {n(y)}) scale({s})" fill="{D_WHITE}" stroke="{D_DEEP}" stroke-width="5" stroke-linejoin="round"/>')
-
-    def chip(self, cx, cy, s, label="", c=MINT) -> None:
-        """A processor."""
-        k = s / 2
-        for i in range(4):
-            o = -k * .6 + i * k * .4
-            self.path(f"M{n(cx + o)} {n(cy - k - 16)} V {n(cy - k)} M{n(cx + o)} {n(cy + k)} V {n(cy + k + 16)} M{n(cx - k - 16)} {n(cy + o)} H {n(cx - k)} M{n(cx + k)} {n(cy + o)} H {n(cx + k + 16)}", c=c, w=7)
-        self.add(f'<rect x="{n(cx - k)}" y="{n(cy - k)}" width="{s}" height="{s}" rx="16" fill="{DEEP}" stroke="{c}" stroke-width="7"/>')
-        if label:
-            self.text(cx, cy + s * .075, label, size=round(s * .2), c=c, font=MONO)
 
     def file(self, x, y, w, ending, c=MINT, tilt=0) -> None:
         """A file to hand out, its ending on it."""

@@ -40,7 +40,7 @@
   "steps_2_title": "将首个构建版本作为测试版上传",
   "steps_2_desc": "Google Play 接受 <a href=\"[g_bundle]\">App Bundle</a>，即以 <code>[c_aab]</code> 结尾的文件。将它放入 <b>Internal testing</b>（内部测试），并安装到真实的手机上。请让 Google 保管应用的签名密钥：万一您丢失了上传时使用的密钥，<a href=\"[g_signing]\">Google 可以为您换一个新的</a>。",
   "steps_3_title": "撰写商店页面",
-  "steps_3_desc": "简短描述和完整描述、512 × 512 像素的图标、1024 × 500 像素的横幅，以及<a href=\"[g_pictures]\">至少两张截图</a>。不要写“第一”、价格和其他应用的名称。<a href=\"/vpnhood-builder/docs/google-play/texts/#store-page\">可复制的文本</a>。",
+  "steps_3_desc": "简短描述和完整描述、512 × 512 像素的图标、1024 × 500 像素的横幅，以及<a href=\"[g_pictures]\">至少两张截图</a>。不要写“第一”、价格和其他应用的名称。<a href=\"/vpnhood-builder/docs/google-play/texts/\">可复制的文本</a>。",
   "steps_4_title": "填写 App content（应用内容）中的表单",
   "steps_4_desc": "隐私政策、数据安全、广告、内容分级、目标年龄、VPN 声明，以及 <a href=\"[g_content]\"><b>App access</b></a>（应用访问权限），即审核人员如何进入应用。该字段最多 500 个字符。更长的密钥请放在审核人员能打开的页面上，并在该字段中填写链接。<a href=\"/vpnhood-builder/docs/google-play/texts/#google-play-access\">可复制的文本</a>。",
   "steps_5_title": "选择国家和地区",

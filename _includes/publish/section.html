@@ -11,7 +11,6 @@
   steps   true makes the points numbered steps, one after the other
   signs   "reason" puts the sign for something sent back before each point
   after   HTML under the points
-  photo   a real picture in place of the drawing, as HTML; its alt is the section's too
   Every key falls back to English.
 {%- endcomment -%}
 {%- assign vh_gk = include.id | replace: "-", "_" -%}
@@ -21,9 +20,7 @@
 {%- assign vh_g_desc = t[vh_gk_desc] | default: t_en[vh_gk_desc] %}
 <section class="vh-docs-part">
   <h2 id="{{ include.id }}">{{ t[vh_gk_title] | default: t_en[vh_gk_title] }}</h2>
-  {%- if include.photo %}
-  <div class="vh-docs-board">{{ include.photo }}</div>
-  {%- elsif include.art %}
+  {%- if include.art %}
   <div class="vh-docs-board"><img src="/assets/images/vpnhood-builder/docs/{{ include.art }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/{{ include.art }}-light.svg" alt="{{ t[vh_gk_alt] | default: t_en[vh_gk_alt] }}" width="900" height="780" loading="lazy" /></div>
   {%- endif %}
   {%- if vh_g_desc %}

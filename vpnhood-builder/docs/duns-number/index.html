@@ -18,7 +18,7 @@ image: /assets/images/vpnhood-builder/docs/og/duns-number.jpg
 {% include publish/section.html id="who" art="duns-who" points=5 %}
 {% include publish/section.html id="get" art="duns-get" points=4 steps=true %}
 {% include publish/section.html id="record" art="duns-record" points=5 %}
-{% capture vh_after %}{% include publish/template.html key="dnb_website" %}{% endcapture %}
+{% capture vh_after %}{% include publish/templates.html keys="dnb_website" %}{% endcapture %}
 {% include publish/section.html id="fix" art="duns-fix" points=5 steps=true after=vh_after %}
 {% include publish/checklist.html do=6 dont=4 %}
 {% include publish/next.html count=3 %}

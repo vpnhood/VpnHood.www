@@ -40,7 +40,7 @@
   "steps_2_title": "Carica la prima build come test",
   "steps_2_desc": "Play accetta <a href=\"[g_bundle]\">un app bundle</a>, un file che termina in <code>[c_aab]</code>. Mettilo in <b>Internal testing</b> (test interno) e installalo su un telefono vero. Lascia che sia Google a conservare la chiave di firma dell'app: se un giorno perdi la chiave con cui carichi, <a href=\"[g_signing]\">Google può dartene una nuova</a>.",
   "steps_3_title": "Scrivi la pagina nello store",
-  "steps_3_desc": "Una descrizione breve e una lunga, un'icona di 512 x 512 pixel, un banner di 1024 x 500 e <a href=\"[g_pictures]\">almeno due screenshot</a>. Lascia fuori «numero uno», i prezzi e i nomi di altre app. <a href=\"/vpnhood-builder/docs/google-play/texts/#store-page\">Testi da copiare</a>.",
+  "steps_3_desc": "Una descrizione breve e una lunga, un'icona di 512 x 512 pixel, un banner di 1024 x 500 e <a href=\"[g_pictures]\">almeno due screenshot</a>. Lascia fuori «numero uno», i prezzi e i nomi di altre app. <a href=\"/vpnhood-builder/docs/google-play/texts/\">Testi da copiare</a>.",
   "steps_4_title": "Compila i moduli in App content (contenuti dell'app)",
   "steps_4_desc": "L'informativa sulla privacy, la sicurezza dei dati, la pubblicità, la classificazione dei contenuti, l'età del pubblico, la dichiarazione VPN e <a href=\"[g_content]\"><b>App access</b></a> (accesso all'app): come entra un revisore. Quel campo accetta 500 caratteri. Una chiave più lunga va su una pagina che il revisore può aprire, e nel campo va il suo link. <a href=\"/vpnhood-builder/docs/google-play/texts/#google-play-access\">Un testo da copiare</a>.",
   "steps_5_title": "Scegli i paesi",

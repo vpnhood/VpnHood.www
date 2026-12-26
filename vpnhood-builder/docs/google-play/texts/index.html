@@ -9,28 +9,13 @@ image: /assets/images/vpnhood-builder/docs/og/google-play-texts.jpg
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
-  The texts to copy for this store alone, cut to its fields (owner, 2026-12-23: "categorized for each store instead of add all of them in one
-  page"). They are in _data/publish_templates.yml.
+  This store's ready-made texts, cut to its fields: titles alone, each of which opens on a click, so that all of them are in view at once
+  (owner, 2026-12-25). They are in _data/publish_templates.yml.
 {%- endcomment -%}
 {% capture vh_article %}
 {% include publish/hero.html art="google-play-texts" kind="store" %}
-{% include publish/facts.html %}
+{% include publish/templates.html keys="google_play_short,google_play_description,google_play_declaration,google_play_video,google_play_access,google_play_appeal" %}
 <p>{% assign vh_text = vh_gs.texts_how | default: vh_gs_en.texts_how %}{% include publish/copy.html s=vh_text %}</p>
-<section class="vh-docs-part">
-  <h2 id="store-page">{{ t.store_page_title | default: t_en.store_page_title }}</h2>
-  {% include publish/template.html key="google_play_short" %}
-  {% include publish/template.html key="google_play_description" %}
-</section>
-<section class="vh-docs-part">
-  <h2 id="forms">{{ t.forms_title | default: t_en.forms_title }}</h2>
-  {% include publish/template.html key="google_play_declaration" %}
-  {% include publish/template.html key="google_play_video" %}
-  {% include publish/template.html key="google_play_access" %}
-</section>
-<section class="vh-docs-part">
-  <h2 id="refusal">{{ t.refusal_title | default: t_en.refusal_title }}</h2>
-  {% include publish/template.html key="google_play_appeal" %}
-</section>
 {% include publish/next.html count=2 %}
 {% endcapture %}
 {% include docs.html article=vh_article %}

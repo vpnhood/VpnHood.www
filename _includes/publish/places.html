@@ -2,24 +2,21 @@
   Where a VPN app can go (_data/publish_places.yml), each place a card with its page's own drawing and title: the stores,
   whose symbols are in the drawings, then the web builds, each under their word.
 
-    {% include publish/places.html %}             both kinds, on the overview
-    {% include publish/places.html kind="web" %}  one kind alone, with no word over it: on the web builds' own page
+    {% include publish/places.html %}
 {%- endcomment -%}
 {%- assign vh_gp_kinds = "store,web" | split: "," %}
 {%- for vh_gp_kind in vh_gp_kinds %}
-{%- if include.kind and include.kind != vh_gp_kind %}{% continue %}{% endif %}
 {%- capture vh_gp_title %}group_{{ vh_gp_kind }}{% endcapture -%}
 {%- capture vh_gp_desc %}group_{{ vh_gp_kind }}_desc{% endcapture %}
-{%- unless include.kind %}
+
 <h3 class="vh-docs-kind-title vh-docs-kind-title--{{ vh_gp_kind }}">{% if vh_gp_kind == "web" %}{% include icons/download-web.svg %}{% else %}{% include icons/store.svg %}{% endif %}<span>{{ vh_gs[vh_gp_title] | default: vh_gs_en[vh_gp_title] }}</span></h3>
 <p>{% assign vh_gp_text = vh_gs[vh_gp_desc] | default: vh_gs_en[vh_gp_desc] %}{% include publish/copy.html s=vh_gp_text %}</p>
-{%- endunless %}
-<ul class="vh-docs-places{% if vh_gp_kind == "web" %} vh-docs-places--4{% endif %}">
+<ul class="vh-docs-places vh-docs-places--4">
   {%- for vh_gp in site.data.publish_places %}
   {%- unless vh_gp.kind == vh_gp_kind %}{% continue %}{% endunless %}
-  {%- assign vh_gp_art = vh_gp.path | split: "/" | last -%}
+  {%- assign vh_gp_last = vh_gp.path | split: "/" | last -%}{%- assign vh_gp_art = vh_gp.part | default: vh_gp_last -%}
   {%- capture vh_gp_title %}place_{{ vh_gp.key }}_title{% endcapture %}
-  <li><a href="{{ vh_base }}/vpnhood-builder/docs/{{ vh_gp.path }}/"><img src="/assets/images/vpnhood-builder/docs/{{ vh_gp_art }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/{{ vh_gp_art }}-light.svg" alt="" width="96" height="96" loading="lazy" /><span>{{ vh_gs[vh_gp_title] | default: vh_gs_en[vh_gp_title] }}</span></a></li>
+  <li><a href="{{ vh_base }}/vpnhood-builder/docs/{{ vh_gp.path }}/{% if vh_gp.part %}#{{ vh_gp.part }}{% endif %}"><img src="/assets/images/vpnhood-builder/docs/{{ vh_gp_art }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/{{ vh_gp_art }}-light.svg" alt="" width="96" height="96" loading="lazy" /><span>{{ vh_gs[vh_gp_title] | default: vh_gs_en[vh_gp_title] }}</span></a></li>
   {%- endfor %}
 </ul>
 {%- endfor %}

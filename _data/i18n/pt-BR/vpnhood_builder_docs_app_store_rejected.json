@@ -57,7 +57,7 @@
   "silent_3_title": "A categoria principal",
   "silent_3_desc": "Enquanto ela está vazia, nada indica isso. Para uma VPN, escolha Utilities (utilitários).",
   "silent_4_title": "E, em um aplicativo para Apple TV",
-  "silent_4_desc": "O texto da política de privacidade. Enquanto ele falta, <a href=\"/vpnhood-builder/docs/apple-tv/#field\">a versão do iPhone também fica parada</a>.",
+  "silent_4_desc": "O texto da política de privacidade. Enquanto ele falta, <a href=\"/vpnhood-builder/docs/app-store/apple-tv/#field\">a versão do iPhone também fica parada</a>.",
   "silent_alt": "O console de uma loja com três campos vazios que não avisam nada: o preço, o botão de publicar das respostas de privacidade e a categoria",
   "reply_title": "Como responder",
   "reply_desc": "A mensagem está no App Store Connect, e uma pessoa lê o que você responde. O que fazer em seguida depende <a href=\"[a_status]\">do que encontraram</a>.",

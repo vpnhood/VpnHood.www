@@ -63,7 +63,7 @@
   "steps_6_title": "Sube el paquete",
   "steps_6_desc": "Partner Center advierte de que el permiso de VPN necesita aprobación. Así es como debe ser.",
   "steps_7_title": "Prepara la página de la tienda",
-  "steps_7_desc": "Una descripción en cada idioma que tenga la aplicación y <a href=\"[m_pictures]\">al menos una captura de pantalla</a> de 1366 x 768 píxeles o más. Si la aplicación necesita algo que no trae, como un servidor VPN propio, dilo en las primeras líneas. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#store-page\">Textos para copiar</a>.",
+  "steps_7_desc": "Una descripción en cada idioma que tenga la aplicación y <a href=\"[m_pictures]\">al menos una captura de pantalla</a> de 1366 x 768 píxeles o más. Si la aplicación necesita algo que no trae, como un servidor VPN propio, dilo en las primeras líneas. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Textos para copiar</a>.",
   "steps_8_title": "Ayuda al evaluador y envíala",
   "steps_8_desc": "Cómo conectarse, paso a paso, con una cuenta o un código que funcione. Después empieza la <a href=\"[m_certification]\">certificación</a>. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#microsoft-store-notes\">Notas para copiar</a>.",
   "steps_alt": "Un nombre reservado durante tres meses en la consola de una tienda, y después precio, propiedades, edad, paquete y página, todo con su marca de verificación",

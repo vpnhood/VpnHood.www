@@ -301,9 +301,6 @@ def store_sign(b, name, x, y, size):
         b.google_play(56, 40, 120, plain=True)
     elif name == "app-store":
         b.app_store(0, 0, 200)
-    elif name == "apple-tv":
-        b.apple(22, 46, 92, c=D_WHITE)
-        b.tv_word(106, 52, 84, c=D_WHITE)
     elif name == "galaxy-store":
         b.path("M72 74 V 62 A 28 28 0 0 1 128 62 V 74", c=D_WHITE, w=11)
         b.add(f'<path d="M48 74 H 152 L 158 150 A 14 14 0 0 1 144 165 H 56 A 14 14 0 0 1 42 150 Z" fill="{D_WHITE}"/>',
@@ -317,9 +314,28 @@ def store_sign(b, name, x, y, size):
 
 
 def sign(name, title):
-    """A store's sign, small, for a table."""
+    """A store's sign, small, for a table: the symbol alone, with no tile behind it (owner, 2026-12-25: "remove the background and make
+    them a little bigger"). Its colours are ones that make-light-art.py deepens, and what is white on a tile is cut out, so it holds on
+    a light page as on a dark one."""
     b = Board(f"sign-{name}", f"The sign of {title}", 200, 200, haze=False)
-    store_sign(b, name, 0, 0, 200)
+    b.add(f'<defs><linearGradient id="{b.p}Ink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{LAV}"/><stop offset="1" stop-color="{TEAL}"/></linearGradient></defs>')
+    ink = b.url("Ink")
+
+    def cut(shape):
+        b.add(f'<mask id="{b.p}Cut" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><rect width="200" height="200" fill="#fff"/>{shape}</mask>')
+
+    if name == "google-play":
+        b.google_play(16, 8, 184, colours=(TEAL, LAV, VIOLET, MINT))
+    elif name == "app-store":
+        b.app_store(-36, -34, 272, c=ink)
+    elif name == "galaxy-store":
+        cut('<path d="M62 104 A 38 38 0 0 0 138 104" fill="none" stroke="#000" stroke-width="16" stroke-linecap="round"/>')
+        b.path("M62 62 V 48 A 38 38 0 0 1 138 48 V 62", c=ink, w=15)
+        b.add(f'<path d="M26 58 H 174 L 184 172 A 18 18 0 0 1 166 192 H 34 A 18 18 0 0 1 16 172 Z" fill="{ink}" mask="{b.url("Cut")}"/>')
+    else:
+        cut("".join(f'<rect x="{x}" y="{y}" width="37" height="37"/>' for x, y in ((59, 81), (104, 81), (59, 126), (104, 126))))
+        b.path("M62 56 V 46 A 38 38 0 0 1 138 46 V 56", c=ink, w=15)
+        b.add(f'<rect x="14" y="52" width="172" height="140" rx="20" fill="{ink}" mask="{b.url("Cut")}"/>')
     return b
 
 
@@ -332,7 +348,7 @@ def store_texts(name, title):
 
 
 SIGNS = tuple(partial(sign, name, title) for name, title in (
-    ("google-play", "Google Play"), ("app-store", "the App Store"), ("apple-tv", "the Apple TV"), ("galaxy-store", "the Galaxy Store"),
+    ("google-play", "Google Play"), ("app-store", "the App Store"), ("galaxy-store", "the Galaxy Store"),
     ("microsoft-store", "the Microsoft Store")))
 TEXTS = tuple(partial(store_texts, name, title) for name, title in (
     ("google-play", "Google Play"), ("app-store", "the App Store"), ("galaxy-store", "the Galaxy Store"), ("microsoft-store", "the Microsoft Store")))

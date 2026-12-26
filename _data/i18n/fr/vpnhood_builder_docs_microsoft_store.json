@@ -63,7 +63,7 @@
   "steps_6_title": "Téléversez le package",
   "steps_6_desc": "Partner Center avertit que l'autorisation VPN doit être approuvée. C'est normal.",
   "steps_7_title": "Rédigez la fiche de l'application",
-  "steps_7_desc": "Une description dans chaque langue de l'application, et <a href=\"[m_pictures]\">au moins une capture d'écran</a> de 1366 x 768 pixels ou plus. Si l'application a besoin de quelque chose qu'elle n'apporte pas, comme un serveur VPN à soi, dites-le dès les premières lignes. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#store-page\">Des textes à copier</a>.",
+  "steps_7_desc": "Une description dans chaque langue de l'application, et <a href=\"[m_pictures]\">au moins une capture d'écran</a> de 1366 x 768 pixels ou plus. Si l'application a besoin de quelque chose qu'elle n'apporte pas, comme un serveur VPN à soi, dites-le dès les premières lignes. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Des textes à copier</a>.",
   "steps_8_title": "Aidez le testeur, puis soumettez l'application",
   "steps_8_desc": "Comment se connecter, étape par étape, avec un compte ou un code qui fonctionne. Ensuite, la <a href=\"[m_certification]\">certification</a> commence. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#microsoft-store-notes\">Des notes à copier</a>.",
   "steps_alt": "Un nom réservé pour trois mois dans la console d'un magasin, puis le prix, les propriétés, l'âge, le package et la fiche, le tout coché",

@@ -53,9 +53,9 @@
   "steps_4_title": "Téléversez le fichier et essayez l'application",
   "steps_4_desc": "BUILDER peut <a href=\"#send\">l'y envoyer pour vous</a>. L'outil d'Apple pour cela est <a href=\"[a_upload]\">Transporter</a>, qui fonctionne sur Mac. L'application arrive ensuite sur votre propre téléphone par TestFlight. Utilisez-la ainsi pendant quelques jours.",
   "steps_5_title": "Ajoutez les images et les textes",
-  "steps_5_desc": "<a href=\"[a_pictures]\">Au moins une capture d'écran</a> pour l'iPhone, et une pour l'iPad si l'application y fonctionne, ce qui est le cas d'une application créée avec VpnHood! BUILDER. On ne doit y voir ni téléphone Android, ni autre magasin. <a href=\"/vpnhood-builder/docs/app-store/texts/#store-page\">Des textes à copier</a>.",
+  "steps_5_desc": "<a href=\"[a_pictures]\">Au moins une capture d'écran</a> pour l'iPhone, et une pour l'iPad si l'application y fonctionne, ce qui est le cas d'une application créée avec VpnHood! BUILDER. On ne doit y voir ni téléphone Android, ni autre magasin. <a href=\"/vpnhood-builder/docs/app-store/texts/\">Des textes à copier</a>.",
   "steps_6_title": "Rédigez les notes pour l'examinateur",
-  "steps_6_desc": "Un compte ou une clé qui fonctionne, chaque étape pour se connecter, et les réponses <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">aux trois questions qu'App Review pose aux applications VPN</a>. <a href=\"/vpnhood-builder/docs/app-store/texts/#review\">Des notes à copier</a>.",
+  "steps_6_desc": "Un compte ou une clé qui fonctionne, chaque étape pour se connecter, et les réponses <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">aux trois questions qu'App Review pose aux applications VPN</a>. <a href=\"/vpnhood-builder/docs/app-store/texts/#app-store-notes\">Des notes à copier</a>.",
   "steps_7_title": "Soumettez l'application",
   "steps_7_desc": "Choisissez le fichier et envoyez-le. Si l'application vend des abonnements, mettez-les dans la même soumission\u00A0: le premier est examiné en même temps que l'application.",
   "signing_title": "Le certificat et les profils, étape par étape",
@@ -136,6 +136,6 @@
   "builder_2": "Elle n'a ni publicité, ni compte, ni achat, et elle n'accepte aucun code, car Apple n'en autorise pas. <a href=\"#selling\">De quelle clé d'accès elle a besoin</a>",
   "builder_3": "App Privacy\u00A0: déclarez User ID (identifiant de l'utilisateur), Coarse Location (position approximative), Other Usage Data (autres données d'utilisation) et Other Diagnostic Data (autres données de diagnostic), comme le fait le fichier. Chacune sert à App Functionality (fonctionnement de l'application) et à Analytics (analyse), est liée à l'utilisateur, et ne sert pas au suivi. Ajoutez ce que vos serveurs conservent en plus. Ici, Analytics désigne ce que comptent vos propres serveurs\u00A0: l'application ne contient aucun module de mesure d'audience",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/rejected/\">Lisez ce qu'App Review demande aux applications VPN</a>, et comment répondre.",
-  "next_2": "<a href=\"/vpnhood-builder/docs/apple-tv/\">Ajoutez l'Apple TV</a> à la même application.",
+  "next_2": "<a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">Ajoutez l'Apple TV</a> à la même application.",
   "selling_desc": "Les trois premiers points concernent une application qui contient des achats. Une application créée avec VpnHood! BUILDER n'en a pas\u00A0: c'est donc le dernier point qui est pour vous."
 }

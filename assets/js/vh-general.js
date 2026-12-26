@@ -549,3 +549,21 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 });
+
+// A link to a ready-made text of BUILDER's docs (_includes/publish/templates.html) opens it: on arrival, and from the same page.
+(function () {
+    function openTarget() {
+        const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        const text = target && target.matches(".vh-docs-templates > .accordion-item") && target.querySelector(".accordion-collapse");
+        if (text)
+            bootstrap.Collapse.getOrCreateInstance(text, { toggle: false }).show();
+    }
+
+    window.addEventListener("hashchange", openTarget);
+    document.addEventListener("click", (event) => {
+        const link = event.target.closest && event.target.closest("a[href*='#']");
+        if (link && link.hash === location.hash && link.pathname === location.pathname)
+            openTarget(); // the address stays the same, so no hashchange comes
+    });
+    window.addEventListener("load", openTarget); // Bootstrap's script is deferred
+})();

@@ -23,8 +23,6 @@
     <stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   <filter id="vsgpSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
 </defs>
-<g transform="translate(0 0) scale(1.0)">
-<rect x="0" y="0" width="200" height="200" rx="46.8" fill="url(#vsgpMark)"/>
-<g transform="translate(56 40) scale(7.5)"><path d="M1 13.396V2.603L6.846 8z" fill="#ffffff" opacity="1"/><path d="M1.03 1.27 7.583 7.32 10.627 4.51 3.333.215C2.39-.341 1.231.24 1.03 1.27z" fill="#ffffff" opacity="0.92"/><path d="M10.627 11.49 7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055z" fill="#ffffff" opacity="0.8"/><path d="M14.222 9.374c1.037-.610 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96z" fill="#ffffff" opacity="0.6"/></g>
-</g>
+<defs><linearGradient id="vsgpInk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d42dc"/><stop offset="1" stop-color="#35bfa8"/></linearGradient></defs>
+<g transform="translate(16 8) scale(11.5)"><path d="M1 13.396V2.603L6.846 8z" fill="#35bfa8"/><path d="M1.03 1.27 7.583 7.32 10.627 4.51 3.333.215C2.39-.341 1.231.24 1.03 1.27z" fill="#6d42dc"/><path d="M10.627 11.49 7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055z" fill="#8257f5"/><path d="M14.222 9.374c1.037-.610 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96z" fill="#0f9c88"/></g>
 </svg>

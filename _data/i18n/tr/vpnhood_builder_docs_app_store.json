@@ -53,9 +53,9 @@
   "steps_4_title": "Derlemeyi yükleyin ve deneyin",
   "steps_4_desc": "BUILDER <a href=\"#send\">onu sizin adınıza oraya gönderebilir</a>. Apple'ın bunun için kendi uygulaması <a href=\"[a_upload]\">Transporter</a>'dır ve Mac'te çalışır. Derleme sonra TestFlight aracılığıyla kendi telefonunuza gelir. Orada birkaç gün kullanın.",
   "steps_5_title": "Görselleri ve metinleri ekleyin",
-  "steps_5_desc": "iPhone için <a href=\"[a_pictures]\">en az bir ekran görüntüsü</a>, uygulama iPad'de de çalışıyorsa iPad için de bir tane; VpnHood! BUILDER ile yapılan bir uygulama iPad'de de çalışır. Görüntülerde Android telefon ve başka bir mağaza olmasın. <a href=\"/vpnhood-builder/docs/app-store/texts/#store-page\">Kopyalanacak metinler</a>.",
+  "steps_5_desc": "iPhone için <a href=\"[a_pictures]\">en az bir ekran görüntüsü</a>, uygulama iPad'de de çalışıyorsa iPad için de bir tane; VpnHood! BUILDER ile yapılan bir uygulama iPad'de de çalışır. Görüntülerde Android telefon ve başka bir mağaza olmasın. <a href=\"/vpnhood-builder/docs/app-store/texts/\">Kopyalanacak metinler</a>.",
   "steps_6_title": "İnceleme notlarını yazın",
-  "steps_6_desc": "Çalışan bir hesap veya anahtar, bağlanmak için her adım ve <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">App Review ekibinin VPN uygulamalarına sorduğu üç sorunun</a> yanıtları. <a href=\"/vpnhood-builder/docs/app-store/texts/#review\">Kopyalanacak notlar</a>.",
+  "steps_6_desc": "Çalışan bir hesap veya anahtar, bağlanmak için her adım ve <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">App Review ekibinin VPN uygulamalarına sorduğu üç sorunun</a> yanıtları. <a href=\"/vpnhood-builder/docs/app-store/texts/#app-store-notes\">Kopyalanacak notlar</a>.",
   "steps_7_title": "İncelemeye gönderin",
   "steps_7_desc": "Derlemeyi seçip gönderin. Uygulama abonelik satıyorsa abonelikleri de aynı gönderime ekleyin: İlk abonelik uygulamayla birlikte incelenir.",
   "signing_title": "Adım adım sertifika ve profiller",
@@ -136,6 +136,6 @@
   "builder_2": "Reklam, hesap ve satın alma içermez; Apple izin vermediği için kod da kabul etmez. <a href=\"#selling\">Hangi erişim anahtarı gerekir?</a>",
   "builder_3": "App Privacy (uygulama gizliliği): Dosyada olduğu gibi User ID (kullanıcı kimliği), Coarse Location (yaklaşık konum), Other Usage Data (diğer kullanım verileri) ve Other Diagnostic Data (diğer tanılama verileri) beyan edin. Her biri App Functionality (uygulama işlevi) ve Analytics (analiz) için kullanılır, kullanıcıyla ilişkilendirilir ve izleme için kullanılmaz. Sunucularınızın bunların dışında sakladıklarını da ekleyin. Buradaki Analytics, kendi sunucularınızın saydıklarıdır: uygulamada hiçbir analiz aracı yoktur",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/rejected/\">App Review ekibinin VPN uygulamalarına ne sorduğunu</a> ve nasıl yanıt vereceğinizi okuyun.",
-  "next_2": "Aynı uygulamaya <a href=\"/vpnhood-builder/docs/apple-tv/\">Apple TV'yi ekleyin</a>.",
+  "next_2": "Aynı uygulamaya <a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">Apple TV'yi ekleyin</a>.",
   "selling_desc": "İlk üç madde, içinde satın alma olan bir uygulama içindir. VpnHood! BUILDER ile yapılan bir uygulamada satın alma yoktur, bu yüzden sizi ilgilendiren son maddedir."
 }

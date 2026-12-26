@@ -63,7 +63,7 @@
   "steps_6_title": "Paketi yükleyin",
   "steps_6_desc": "Partner Center, VPN izninin onay gerektirdiği konusunda uyarır. Böyle olması normaldir.",
   "steps_7_title": "Mağaza sayfasını yazın",
-  "steps_7_desc": "Uygulamanın her dili için bir açıklama ve 1366 x 768 piksel veya daha büyük <a href=\"[m_pictures]\">en az bir ekran görüntüsü</a>. Uygulama, kendisiyle gelmeyen bir şey gerektiriyorsa, örneğin kullanıcının kendi VPN sunucusunu, bunu ilk satırlarda söyleyin. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#store-page\">Kopyalanacak metinler</a>.",
+  "steps_7_desc": "Uygulamanın her dili için bir açıklama ve 1366 x 768 piksel veya daha büyük <a href=\"[m_pictures]\">en az bir ekran görüntüsü</a>. Uygulama, kendisiyle gelmeyen bir şey gerektiriyorsa, örneğin kullanıcının kendi VPN sunucusunu, bunu ilk satırlarda söyleyin. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Kopyalanacak metinler</a>.",
   "steps_8_title": "Test görevlisine yardım edin ve gönderin",
   "steps_8_desc": "Nasıl bağlanılacağını, çalışan bir hesap veya kodla birlikte adım adım yazın. Ardından <a href=\"[m_certification]\">sertifikasyon</a> başlar. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#microsoft-store-notes\">Kopyalanacak notlar</a>.",
   "steps_alt": "Bir mağazanın konsolunda üç aylığına ayrılmış bir ad, ardından fiyat, özellikler, yaş, paket ve sayfa; hepsi onay işaretli",

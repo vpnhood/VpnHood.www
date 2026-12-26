@@ -57,7 +57,7 @@
   "silent_3_title": "主要类别",
   "silent_3_desc": "它为空时，没有任何提示。对于 VPN，请选择 Utilities（工具）。",
   "silent_4_title": "如果有 Apple TV 应用",
-  "silent_4_desc": "隐私政策的文本。只要缺少它，<a href=\"/vpnhood-builder/docs/apple-tv/#field\">iPhone 版也会被卡住</a>。",
+  "silent_4_desc": "隐私政策的文本。只要缺少它，<a href=\"/vpnhood-builder/docs/app-store/apple-tv/#field\">iPhone 版也会被卡住</a>。",
   "silent_alt": "应用商店控制台中三个空着却没有任何提示的地方：价格、隐私答案的发布按钮、类别",
   "reply_title": "如何答复",
   "reply_desc": "消息位于 App Store Connect 中，您的答复会由真人阅读。接下来该怎么做，取决于<a href=\"[a_status]\">对方发现了什么</a>。",

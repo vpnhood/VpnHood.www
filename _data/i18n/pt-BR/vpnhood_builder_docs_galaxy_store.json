@@ -69,7 +69,7 @@
   "steps_2_title": "Envie o APK",
   "steps_2_desc": "Escolha <b>Upload APK binary</b> (enviar o binário APK), porque seu arquivo já está assinado. A Samsung pergunta então se o aplicativo usa os serviços móveis do Google. Se ele tem o login do Google, os anúncios do Google ou o Firebase, a resposta é sim. É o caso também de um aplicativo feito no VpnHood! BUILDER: o login do Google está no arquivo, embora o aplicativo nunca o use.",
   "steps_3_title": "Escreva a página na loja",
-  "steps_3_desc": "Um título, duas descrições, capturas de tela, até cinco palavras de busca, uma idade da escala da própria Samsung e um ícone de 512 x 512 pixels. A loja mostra o ícone como ele é, então arredonde os cantos você mesmo. <a href=\"/vpnhood-builder/docs/galaxy-store/texts/#store-page\">Textos para copiar</a>.",
+  "steps_3_desc": "Um título, duas descrições, capturas de tela, até cinco palavras de busca, uma idade da escala da própria Samsung e um ícone de 512 x 512 pixels. A loja mostra o ícone como ele é, então arredonde os cantos você mesmo. <a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Textos para copiar</a>.",
   "steps_4_title": "Escolha os países e o preço",
   "steps_4_desc": "No início, todos os países vêm marcados. <a href=\"/vpnhood-builder/docs/countries/\">Retire aqueles em que você não pode oferecer uma VPN</a>. Um aplicativo que continua na Rússia precisa de uma página na loja em russo.",
   "steps_5_title": "Responda às perguntas sobre segurança dos dados",

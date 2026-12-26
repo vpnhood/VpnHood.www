@@ -24,7 +24,7 @@
   "app_store_notes_title": "iPhone 版的审核备注",
   "app_store_notes_desc": "包含 <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">Apple 向 VPN 应用提出的三个问题</a>的答案。",
   "apple_tv_notes_title": "Apple TV 版的审核备注",
-  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/apple-tv/\">Apple TV 版</a>单独审核，iPhone 版的答案不会沿用过来。",
+  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">Apple TV 版</a>单独审核，iPhone 版的答案不会沿用过来。",
   "app_store_reply_title": "对方仍然提问时的答复",
   "app_store_reply_desc": "在 App Store Connect 中，写在对方的消息下方。<a href=\"/vpnhood-builder/docs/app-store/rejected/#reply\">不要为此再次提交应用</a>。",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/#steps\">在 App Store Connect 中继续</a>，按步骤操作。",

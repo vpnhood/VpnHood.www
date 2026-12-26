@@ -53,9 +53,9 @@
   "steps_4_title": "बिल्ड अपलोड करें और आज़माएं",
   "steps_4_desc": "BUILDER <a href=\"#send\">उसे आपकी ओर से वहाँ भेज सकता है</a>। Apple का अपना ऐप इसके लिए <a href=\"[a_upload]\">Transporter</a> है, जो Mac पर चलता है। फिर बिल्ड TestFlight के ज़रिए आपके अपने फ़ोन पर आ जाता है। वहाँ उसे कुछ दिन इस्तेमाल करें।",
   "steps_5_title": "तस्वीरें और टेक्स्ट जोड़ें",
-  "steps_5_desc": "iPhone के लिए <a href=\"[a_pictures]\">कम से कम एक स्क्रीनशॉट</a>, और अगर ऐप iPad पर भी चलता है, जैसे VpnHood! BUILDER से बना ऐप चलता है, तो एक iPad के लिए भी। इनमें न कोई Android फ़ोन हो, न कोई दूसरा स्टोर। <a href=\"/vpnhood-builder/docs/app-store/texts/#store-page\">तैयार टेक्स्ट कॉपी करें</a>।",
+  "steps_5_desc": "iPhone के लिए <a href=\"[a_pictures]\">कम से कम एक स्क्रीनशॉट</a>, और अगर ऐप iPad पर भी चलता है, जैसे VpnHood! BUILDER से बना ऐप चलता है, तो एक iPad के लिए भी। इनमें न कोई Android फ़ोन हो, न कोई दूसरा स्टोर। <a href=\"/vpnhood-builder/docs/app-store/texts/\">तैयार टेक्स्ट कॉपी करें</a>।",
   "steps_6_title": "रिव्यू नोट्स लिखें",
-  "steps_6_desc": "एक काम करता हुआ अकाउंट या एक्सेस की, कनेक्ट करने का हर स्टेप, और <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">VPN ऐप्स से App Review के तीन सवालों</a> के जवाब। <a href=\"/vpnhood-builder/docs/app-store/texts/#review\">तैयार नोट्स कॉपी करें</a>।",
+  "steps_6_desc": "एक काम करता हुआ अकाउंट या एक्सेस की, कनेक्ट करने का हर स्टेप, और <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">VPN ऐप्स से App Review के तीन सवालों</a> के जवाब। <a href=\"/vpnhood-builder/docs/app-store/texts/#app-store-notes\">तैयार नोट्स कॉपी करें</a>।",
   "steps_7_title": "सबमिट करें",
   "steps_7_desc": "बिल्ड चुनें और भेज दें। अगर ऐप सब्सक्रिप्शन बेचता है, तो उन्हें भी इसी सबमिशन में डालें: पहले सब्सक्रिप्शन का रिव्यू ऐप के साथ ही होता है।",
   "signing_title": "सर्टिफ़िकेट और प्रोफ़ाइलें, स्टेप बाय स्टेप",
@@ -136,6 +136,6 @@
   "builder_2": "इसमें न विज्ञापन हैं, न अकाउंट, न खरीदारी, और यह कोई कोड नहीं लेता, क्योंकि Apple इसकी अनुमति नहीं देता। <a href=\"#selling\">इसे कौन-सी एक्सेस की चाहिए</a>",
   "builder_3": "App Privacy: User ID (यूज़र ID), Coarse Location (अनुमानित लोकेशन), Other Usage Data (इस्तेमाल का दूसरा डेटा) और Other Diagnostic Data (दूसरा डायग्नोस्टिक डेटा) घोषित करें, जैसा फ़ाइल में है। इनमें से हर एक App Functionality (ऐप के काम) और Analytics (एनालिटिक्स) के लिए इस्तेमाल होता है, यूज़र से जुड़ा होता है, और ट्रैकिंग के लिए इस्तेमाल नहीं होता। इसके अलावा आपके सर्वर जो रखते हैं, वह भी जोड़ें। यहाँ Analytics का मतलब वह गिनती है जो आपके अपने सर्वर करते हैं: ऐप में कोई एनालिटिक्स किट नहीं है",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/rejected/\">पढ़ें कि VPN ऐप्स से App Review क्या पूछता है</a>, और जवाब कैसे दें।",
-  "next_2": "उसी ऐप में <a href=\"/vpnhood-builder/docs/apple-tv/\">Apple TV जोड़ें</a>।",
+  "next_2": "उसी ऐप में <a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">Apple TV जोड़ें</a>।",
   "selling_desc": "पहली तीन बातें उस ऐप के लिए हैं जिसमें खरीदारी हो। VpnHood! BUILDER से बने ऐप में खरीदारी नहीं होती, इसलिए आपके काम की बात आखिरी वाली है।"
 }

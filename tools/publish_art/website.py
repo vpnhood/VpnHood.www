@@ -76,35 +76,6 @@ def identity():
     return b
 
 
-def android():
-    """Download, allow, install."""
-    b = Board("website-android", "Three phones in a row: the download, the switch that allows apps from the browser, and the installed app")
-    for i in range(3):
-        x = 50 + i * 278
-        sx, sy, sw, sh = b.phone(x, 116, 244, 470)
-        cx = sx + sw / 2
-        if i == 0:
-            b.app(cx - 42, sy + 84, 84)
-            b.add(f'<rect x="{sx + 30:.0f}" y="{sy + 210:.0f}" width="{sw - 60:.0f}" height="54" rx="27" fill="{D_TEAL}"/>')
-            b.path(f"M{cx} {sy + 222:.0f} V {sy + 246:.0f} M{cx - 12} {sy + 236:.0f} L {cx} {sy + 249:.0f} L {cx + 12} {sy + 236:.0f}", c=D_DEEP, w=7)
-            for k in range(3):
-                b.add(f'<rect x="{sx + 30:.0f}" y="{sy + 306 + k * 32:.0f}" width="{(148, 120, 134)[k]}" height="13" rx="6" fill="{D_LAV}" opacity=".45"/>')
-        elif i == 1:
-            b.globe(cx, sy + 116, 40, c=D_LAV, w=5)
-            b.add(f'<rect x="{sx + 18:.0f}" y="{sy + 210:.0f}" width="{sw - 36:.0f}" height="96" rx="22" fill="{VIOLET}" fill-opacity=".35" stroke="{D_MINT}" stroke-width="4"/>',
-                  f'<rect x="{sx + 36:.0f}" y="{sy + 236:.0f}" width="66" height="14" rx="7" fill="{D_LAV}" opacity=".8"/><rect x="{sx + 36:.0f}" y="{sy + 264:.0f}" width="46" height="12" rx="6" fill="{D_LAV}" opacity=".5"/>',
-                  f'<rect x="{sx + sw - 96:.0f}" y="{sy + 236:.0f}" width="62" height="36" rx="18" fill="{D_TEAL}"/><circle cx="{sx + sw - 53:.0f}" cy="{sy + 254:.0f}" r="13" fill="{D_WHITE}"/>')
-            b.cursor(sx + sw - 62, sy + 262, .9)
-        else:
-            b.app(cx - 50, sy + 100, 100, glow=False)
-            b.ring(cx, sy + 300, 54, on=True)
-        b.disc(x + 122, 654, 36, c=MINT, w=6)
-        b.text(x + 122, 671, str(i + 1), size=46, c=MINT)
-        if i < 2:
-            b.path(f"M{x + 252} 340 L {x + 268} 356 L {x + 252} 372", c=MINT, w=9)
-    return b
-
-
 def dates():
     """First some stores in some places, then every app everywhere."""
     b = Board("website-dates", "Two globes on a line of time: in 2026 a small part of the world and the stores in it, in 2027 all of it, a website's app too")
@@ -227,98 +198,6 @@ def alarm():
     return b
 
 
-def linux():
-    """One command, and what it sets up."""
-    b = Board("website-linux", "A terminal with one install command, and the three things it sets up: a service, a command and an app in the menu")
-    b.terminal(48, 70, 804, 252, (("$ sudo bash MyVPN-1.0.3-linux.run", D_MINT), ("  [##############      ]", D_LAV), ("  OK", D_MINT)), size=32)
-    b.brand("linux", 724, 176, 116, c=D_LAV)
-    for i in range(3):
-        x = 48 + i * 276
-        b.arrow(f"M{x + 126} 342 V 388", (x + 126, 406), 90)
-        b.card(x, 428, 252, 266, r=28, c=LAV, o=.9, sw=5)
-        cx = x + 126
-        if i == 0:
-            b.gear(cx, 520, 44)
-        elif i == 1:
-            b.path(f"M{cx - 44} 488 L {cx - 10} 518 L {cx - 44} 548 M{cx + 6} 552 H {cx + 50}", c=LAV, w=12)
-        else:
-            b.app(cx - 48, 472, 96)
-        b.line(cx - 72, 614, 144, h=16, o=.8)
-        b.line(cx - 46, 646, 92, h=12, o=.45)
-    return b
-
-
-def linux_fits():
-    """A PC with the right processor and a service manager; a small board has another kind."""
-    b = Board("linux-fits", "A PC with an x86-64 processor and a service that starts with it, which runs the app, and a small board with an ARM processor that does not")
-    x, y, w, h = b.laptop(80, 96, 400)
-    b.brand("linux", x + 40, y + 46, 118, c=D_LAV)
-    b.app(x + w - 158, y + 50, 112, glow=True)
-    b.tick(484, 118, 42)
-    b.chip(178, 530, 140, "x86-64")
-    b.card(296, 446, 216, 168, r=26, c=MINT, o=1, sw=6)
-    b.gear(362, 530, 34, c=MINT)
-    b.switch(418, 508, True, .8)
-    b.path("M566 92 V 700", c=LAV, w=5, dash="2 22", o=.5)
-    # the small board
-    b.add(f'<rect x="622" y="196" width="226" height="164" rx="18" fill="{DEEP}" stroke="{ROSE}" stroke-width="7"/>')
-    for i in range(7):
-        b.add(f'<circle cx="{650 + i * 24}" cy="218" r="6" fill="{ROSE}" opacity=".7"/>')
-    b.chip(716, 292, 66, "", c=ROSE)
-    b.add(f'<rect x="800" y="252" width="64" height="34" rx="6" fill="{DEEP}" stroke="{ROSE}" stroke-width="6"/><rect x="800" y="304" width="64" height="34" rx="6" fill="{DEEP}" stroke="{ROSE}" stroke-width="6"/>')
-    b.text(735, 446, "ARM", size=54, c=ROSE, font=MONO)
-    b.cross(735, 530, 40)
-    return b
-
-
-def linux_check():
-    """The number on your page, and the number their own PC works out."""
-    b = Board("linux-check", "A download page with a file's fingerprint and a terminal that works the same one out from the file, joined as equal")
-    b.window(52, 54, 796, 262, address=False)
-    b.app(92, 146, 102, glow=True)
-    b.line(224, 158, 210, h=20, o=.85)
-    b.line(224, 196, 150, h=14)
-    b.add(f'<rect x="640" y="152" width="168" height="54" rx="27" fill="{TEAL}"/>')
-    b.path("M724 164 V 188 M712 178 L 724 192 L 736 178", c=D_DEEP, w=8)
-    b.text(224, 278, "SHA-256  9f3a1c2e...b07d55e1", size=30, c=MINT, font=MONO, anchor="start")
-    b.path("M450 336 V 362 M450 444 V 470", c=MINT, w=8, dash="2 17")
-    b.equal(450, 403, 36)
-    b.terminal(52, 490, 796, 206, (("$ sha256sum MyVPN-1.0.3-linux.run", D_LAV), ("  9f3a1c2e...b07d55e1", D_MINT)), size=32)
-    b.tick(788, 636, 34)
-    return b
-
-
-def linux_upkeep():
-    """The newer file takes the old one's place, the settings stay, and there is a way out."""
-    b = Board("linux-upkeep", "A newer installer that takes the old version's place while the settings stay, and the app's menu with an entry that removes it")
-    b.add('<g transform="translate(0 74)">')
-    b.file(56, 76, 150, "1.0.3", c=LAV)
-    b.arrow("M230 170 H 300", (320, 170), 0)
-    b.file(348, 76, 150, "1.0.4", c=MINT)
-    b.tick(504, 254, 34)
-    b.path("M131 282 C 131 352 180 372 240 372 M423 282 C 423 352 380 372 316 372", c=LAV, w=7, dash="2 18", o=.8)
-    b.card(96, 398, 364, 146, r=26, c=LAV, o=.9, sw=5)
-    b.gear(164, 471, 32)
-    b.line(222, 440, 180, h=16, o=.75)
-    b.line(222, 474, 120, h=13)
-    b.switch(368, 484, True, .74)
-    # the app's entry in the menu, and what a right click opens
-    b.card(574, 76, 278, 128, r=26, c=LAV, o=.8, sw=5)
-    b.app(600, 100, 80)
-    b.line(702, 118, 116, h=18, o=.85)
-    b.line(702, 150, 78, h=13)
-    b.card(598, 260, 262, 236, r=24, c=LAV, o=.95, sw=5)
-    for i in range(2):
-        b.line(638, 304 + i * 54, (150, 120)[i], h=16, o=.6)
-    b.add(f'<rect x="618" y="404" width="222" height="70" rx="18" fill="{ROSE}" fill-opacity=".16" stroke="{ROSE}" stroke-width="5"/>')
-    b.bin(660, 440, .78, c=ROSE)
-    b.line(700, 431, 104, h=16, c=ROSE, o=.95)
-    b.cursor(812, 446, 1.15)
-    b.path("M700 214 V 244", c=LAV, w=7, dash="2 15", o=.8)
-    b.add("</g>")
-    return b
-
-
 def page():
     """A download page that answers before it is asked."""
     b = Board("website-page", "A download page with the company's name, the version, the file's fingerprint and the privacy policy beside the button, each ticked")
@@ -426,4 +305,4 @@ def selling():
     return b
 
 
-ALL = (handout, ways, identity, android, dates, windows, sign, choice, alarm, linux, linux_fits, linux_check, linux_upkeep, download, page, updates, selling)
+ALL = (handout, ways, identity, dates, windows, sign, choice, alarm, download, page, updates, selling)

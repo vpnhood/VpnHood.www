@@ -116,8 +116,8 @@ vpnhood-builder:
           - url: /vpnhood-builder/docs/app-store/
             label: step-by-step
           - url: /vpnhood-builder/docs/app-store/rejected/
+          - url: /vpnhood-builder/docs/app-store/apple-tv/
           - url: /vpnhood-builder/docs/app-store/texts/
-      - url: /vpnhood-builder/docs/apple-tv/
       - url: /vpnhood-builder/docs/galaxy-store/
         pages:
           - url: /vpnhood-builder/docs/galaxy-store/
@@ -133,8 +133,6 @@ vpnhood-builder:
       - url: /vpnhood-builder/docs/your-website/
       - url: /vpnhood-builder/docs/your-website/android/
       - url: /vpnhood-builder/docs/your-website/windows/
-      - url: /vpnhood-builder/docs/your-website/linux/
-      - url: /vpnhood-builder/docs/your-website/routers/
 free-vpn:
   - group: platforms
     pages:

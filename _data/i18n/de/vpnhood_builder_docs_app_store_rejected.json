@@ -57,7 +57,7 @@
   "silent_3_title": "Die primäre Kategorie",
   "silent_3_desc": "Ist sie leer, weist nichts darauf hin. Wählen Sie für ein VPN „Utilities“ (Dienstprogramme).",
   "silent_4_title": "Und bei einer Apple-TV-App",
-  "silent_4_desc": "Der Text der Datenschutzerklärung. Solange er fehlt, <a href=\"/vpnhood-builder/docs/apple-tv/#field\">wird auch die iPhone-Version aufgehalten</a>.",
+  "silent_4_desc": "Der Text der Datenschutzerklärung. Solange er fehlt, <a href=\"/vpnhood-builder/docs/app-store/apple-tv/#field\">wird auch die iPhone-Version aufgehalten</a>.",
   "silent_alt": "Die Konsole eines Stores mit drei leeren Feldern, die nichts melden: der Preis, die Schaltfläche zum Veröffentlichen der Datenschutzangaben, die Kategorie",
   "reply_title": "Wie Sie antworten",
   "reply_desc": "Die Nachricht steht in App Store Connect, und Ihre Antwort liest ein Mensch. Was als Nächstes zu tun ist, hängt davon ab, <a href=\"[a_status]\">was die Prüfer gefunden haben</a>.",

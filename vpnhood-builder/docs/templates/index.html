@@ -21,9 +21,7 @@ image: /assets/images/vpnhood-builder/docs/og/templates.jpg
   <h2 id="texts">{{ t.texts_title | default: t_en.texts_title }}</h2>
   <p>{% assign vh_text = vh_gs.texts_how | default: vh_gs_en.texts_how %}{% include publish/copy.html s=vh_text %}</p>
   <div class="vh-docs-note"><p>{% assign vh_text = t.legal_desc | default: t_en.legal_desc %}{% include publish/copy.html s=vh_text %}</p></div>
-  {% include publish/template.html key="servers_keep" %}
-  {% include publish/template.html key="privacy_policy" %}
-  {% include publish/template.html key="terms_of_use" %}
+  {% include publish/templates.html keys="servers_keep,privacy_policy,terms_of_use" %}
 </section>
 {% include publish/section.html id="stores" art="templates-use" %}
 {% include publish/next.html count=2 %}

@@ -76,7 +76,7 @@ image: /assets/images/vpnhood-builder/docs/og/hub.jpg
     {%- unless vh_place.kind == vh_kind %}{% continue %}{% endunless %}
     {%- capture vh_name %}place_{{ vh_place.key }}_name{% endcapture %}
     <tr>
-      <th scope="row"><a href="{{ vh_base }}/vpnhood-builder/docs/{{ vh_place.path }}/">{% if vh_kind == "store" %}<img class="vh-docs-store-icon" src="/assets/images/vpnhood-builder/docs/sign-{{ vh_place.path }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/sign-{{ vh_place.path }}-light.svg" alt="" width="200" height="200" loading="lazy" />{% endif %}{{ vh_gs[vh_name] | default: vh_gs_en[vh_name] }}</a></th>
+      <th scope="row"><a href="{{ vh_base }}/vpnhood-builder/docs/{{ vh_place.path }}/{% if vh_place.part %}#{{ vh_place.part }}{% endif %}">{% if vh_kind == "store" %}<img class="vh-docs-store-icon" src="/assets/images/vpnhood-builder/docs/sign-{{ vh_place.path }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/sign-{{ vh_place.path }}-light.svg" alt="" width="200" height="200" loading="lazy" />{% endif %}{{ vh_gs[vh_name] | default: vh_gs_en[vh_name] }}</a></th>
       {%- for vh_col in vh_cols %}
       {%- capture vh_key %}{{ vh_place.key }}_{{ vh_col }}{% endcapture %}
       {%- assign vh_label = "col_" | append: vh_col %}

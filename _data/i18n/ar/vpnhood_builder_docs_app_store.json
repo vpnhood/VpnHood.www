@@ -53,9 +53,9 @@
   "steps_4_title": "ارفع النسخة وجرّبها",
   "steps_4_desc": "يمكن أن <a href=\"#send\">يرسلها BUILDER إلى هناك نيابةً عنك</a>. وتطبيق Apple نفسها لذلك هو <a href=\"[a_upload]\">Transporter</a>، ويعمل على جهاز Mac. ثم تصل النسخة إلى هاتفك عبر TestFlight. استخدمها عليه بضعة أيام.",
   "steps_5_title": "أضف الصور والنصوص",
-  "steps_5_desc": "<a href=\"[a_pictures]\">لقطة شاشة واحدة على الأقل</a> لجهاز iPhone، وواحدة لجهاز iPad إذا كان التطبيق يعمل عليه، كما هي حال التطبيقات التي يبنيها VpnHood! BUILDER. ولا يظهر فيها هاتف Android ولا متجر آخر. <a href=\"/vpnhood-builder/docs/app-store/texts/#store-page\">نصوص للنسخ</a>.",
+  "steps_5_desc": "<a href=\"[a_pictures]\">لقطة شاشة واحدة على الأقل</a> لجهاز iPhone، وواحدة لجهاز iPad إذا كان التطبيق يعمل عليه، كما هي حال التطبيقات التي يبنيها VpnHood! BUILDER. ولا يظهر فيها هاتف Android ولا متجر آخر. <a href=\"/vpnhood-builder/docs/app-store/texts/\">نصوص للنسخ</a>.",
   "steps_6_title": "اكتب ملاحظات المراجعة",
-  "steps_6_desc": "حساب أو مفتاح يعمل، وكل خطوة للاتصال، وإجابات <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">الأسئلة الثلاثة التي يطرحها App Review على تطبيقات VPN</a>. <a href=\"/vpnhood-builder/docs/app-store/texts/#review\">ملاحظات للنسخ</a>.",
+  "steps_6_desc": "حساب أو مفتاح يعمل، وكل خطوة للاتصال، وإجابات <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">الأسئلة الثلاثة التي يطرحها App Review على تطبيقات VPN</a>. <a href=\"/vpnhood-builder/docs/app-store/texts/#app-store-notes\">ملاحظات للنسخ</a>.",
   "steps_7_title": "أرسله إلى المراجعة",
   "steps_7_desc": "اختر النسخة وأرسلها. وإذا كان التطبيق يبيع اشتراكات، فضعها في طلب المراجعة نفسه: فأول اشتراك يُراجَع مع التطبيق.",
   "signing_title": "الشهادة وملفات التعريف، خطوة بخطوة",
@@ -136,6 +136,6 @@
   "builder_2": "ليس فيه إعلانات ولا حسابات ولا عمليات شراء، ولا يقبل أي رمز، لأن Apple لا تسمح بذلك. <a href=\"#selling\">أي مفتاح وصول يحتاج إليه</a>",
   "builder_3": "في App Privacy: أقرّ بـ User ID (معرّف المستخدم) وCoarse Location (الموقع التقريبي) وOther Usage Data (بيانات استخدام أخرى) وOther Diagnostic Data (بيانات تشخيص أخرى)، كما يفعل الملف. يُستخدم كل منها لغرضَي App Functionality (وظائف التطبيق) وAnalytics (التحليلات)، ويرتبط بالمستخدم، ولا يُستخدم للتتبّع. وأضف ما تحتفظ به خوادمك فوق ذلك. وتعني Analytics هنا ما تحصيه خوادمك أنت، فلا توجد أداة تحليلات في التطبيق",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/rejected/\">اقرأ الأسئلة التي يطرحها App Review على تطبيقات VPN</a>، وكيف تجيب عنها.",
-  "next_2": "<a href=\"/vpnhood-builder/docs/apple-tv/\">أضف Apple TV</a> إلى التطبيق نفسه.",
+  "next_2": "<a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">أضف Apple TV</a> إلى التطبيق نفسه.",
   "selling_desc": "النقاط الثلاث الأولى لتطبيق فيه عمليات شراء. أما التطبيق الذي يبنيه VpnHood! BUILDER فليس فيه شيء منها، لذلك تخصك أنت النقطة الأخيرة."
 }

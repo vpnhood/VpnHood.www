@@ -44,8 +44,6 @@
   "builder_app_store_alt": "VpnHood! BUILDER con il file generato per l'App Store, un .ipa, le sue dimensioni, la sua impronta digitale e un pulsante per scaricarlo",
   "builder_android_alt": "VpnHood! BUILDER con l'app Android generata per un sito web, un .apk, le sue dimensioni, la sua impronta digitale, un pulsante per scaricarla e il pulsante Pubblica",
   "builder_windows_alt": "VpnHood! BUILDER con il file di installazione generato per Windows, un .exe, la nota che non ha una firma, un pulsante per scaricarlo e il pulsante Pubblica",
-  "builder_linux_alt": "VpnHood! BUILDER con il programma di installazione generato per Linux, un file .run, le sue dimensioni, la sua impronta digitale, un pulsante per scaricarlo e il pulsante Pubblica",
-  "builder_routers_alt": "VpnHood! BUILDER con i pacchetti generati per i router, un file .zip, le sue dimensioni, la sua impronta digitale, un pulsante per scaricarlo e il pulsante Pubblica",
   "builder_signature_alt": "La finestra Firma di VpnHood! BUILDER con i sei valori dell'account di firma di un'azienda immaginaria",
   "builder_download_alt": "Il riquadro «La tua pagina di download» in VpnHood! BUILDER, con il pulsante «Apri il mio negozio»",
   "builder_shop_alt": "La pagina di download del negozio di un brand immaginario: Windows, il dispositivo del visitatore, è il primo e ha un pulsante di download; accanto c'è Android con Google Play, il Galaxy Store e il file",

@@ -44,8 +44,6 @@
   "builder_app_store_alt": "VpnHood! BUILDER وفيه الملف الجاهز لـ App Store بصيغة .ipa، مع حجمه وبصمته وزر تنزيله",
   "builder_android_alt": "VpnHood! BUILDER وفيه تطبيق Android الجاهز للموقع بصيغة .apk، مع حجمه وبصمته وزر تنزيله والزر «نشر»",
   "builder_windows_alt": "VpnHood! BUILDER وفيه ملف تثبيت Windows الجاهز بصيغة .exe، مع ملاحظة بأنه غير موقّع وزر تنزيله والزر «نشر»",
-  "builder_linux_alt": "VpnHood! BUILDER وفيه برنامج تثبيت Linux الجاهز بصيغة .run، مع حجمه وبصمته وزر تنزيله والزر «نشر»",
-  "builder_routers_alt": "VpnHood! BUILDER وفيه حزم الراوتر الجاهزة في ملف .zip، مع حجمه وبصمته وزر تنزيله والزر «نشر»",
   "builder_signature_alt": "نافذة حوار «التوقيع» في VpnHood! BUILDER وفيها القيم الست لحساب التوقيع الخاص بشركة متخيَّلة",
   "builder_download_alt": "بطاقة «صفحة التنزيل الخاصة بك» في VpnHood! BUILDER، وفيها الزر «افتح متجري»",
   "builder_shop_alt": "صفحة التنزيل في متجر علامة تجارية متخيَّلة: يأتي Windows، جهاز الزائر نفسه، أولًا مع زر تنزيل، وإلى جانبه Android مع Google Play وGalaxy Store والملف",

@@ -24,7 +24,7 @@
   "app_store_notes_title": "iPhone वाले वर्ज़न के नोट्स",
   "app_store_notes_desc": "<a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">VPN ऐप्स से पूछे जाने वाले Apple के तीन सवालों</a> के जवाबों के साथ।",
   "apple_tv_notes_title": "Apple TV वाले वर्ज़न के नोट्स",
-  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/apple-tv/\">Apple TV वाले वर्ज़न</a> का रिव्यू अलग से होता है, और iPhone के लिए दिए जवाब उस पर लागू नहीं होते।",
+  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">Apple TV वाले वर्ज़न</a> का रिव्यू अलग से होता है, और iPhone के लिए दिए जवाब उस पर लागू नहीं होते।",
   "app_store_reply_title": "एक जवाब, अगर वे फिर भी पूछें",
   "app_store_reply_desc": "App Store Connect में, उनके मैसेज के नीचे। <a href=\"/vpnhood-builder/docs/app-store/rejected/#reply\">इसके लिए ऐप दोबारा सबमिट न करें</a>।",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/#steps\">App Store Connect में आगे बढ़ें</a>, स्टेप बाय स्टेप।",

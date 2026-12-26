@@ -44,8 +44,6 @@
   "builder_app_store_alt": "VpnHood! BUILDER 中为 App Store 构建的 .ipa 文件，显示其大小、指纹和下载按钮",
   "builder_android_alt": "VpnHood! BUILDER 中为网站构建的 Android 应用（.apk），显示其大小、指纹、下载按钮和“发布”按钮",
   "builder_windows_alt": "VpnHood! BUILDER 中已构建的 Windows 安装文件（.exe），显示没有签名的提示、下载按钮和“发布”按钮",
-  "builder_linux_alt": "VpnHood! BUILDER 中已构建的 Linux 安装程序（.run），显示其大小、指纹、下载按钮和“发布”按钮",
-  "builder_routers_alt": "VpnHood! BUILDER 中已构建的路由器软件包（.zip），显示其大小、指纹、下载按钮和“发布”按钮",
   "builder_signature_alt": "VpnHood! BUILDER 的“签名”对话框，填有一家虚构公司的签名账号的六个值",
   "builder_download_alt": "VpnHood! BUILDER 中的“您的下载页面”卡片，带有“打开我的商店”按钮",
   "builder_shop_alt": "某个虚构品牌商店的下载页面：访问者自己的设备 Windows 排在最前，带有下载按钮，旁边是 Android，可选 Google Play、Galaxy Store 或安装文件",

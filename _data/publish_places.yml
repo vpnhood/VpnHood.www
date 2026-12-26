@@ -1,16 +1,14 @@
 # Where a VPN app can go, in the order BUILDER's docs list it (_includes/publish/places.html), in the owner's two kinds
 # (2026-12-23): a store, which reviews the app, and a web build, a file that its owner hands out on their own website.
-# Each has a page under /vpnhood-builder/docs/ at its path. The path's last part names its hero, which is its picture in the
-# lists. Its words are place_<key>_name and _title in _data/i18n/<lang>/vpnhood_builder_docs_shared.json.
+# The Apple TV is no store: its app is a second version of the iPhone's in the App Store, with a page under that store's (owner, 2026-12-25).
+# Each has a page under /vpnhood-builder/docs/ at its path. The path's last part, or its `part`, names its picture in the
+# lists. A `part` is a place's own spot on its page: Linux and routers have no page of their own, as nothing is left for the maker to do there. Its words are place_<key>_name and _title in _data/i18n/<lang>/vpnhood_builder_docs_shared.json.
 - key: google_play
   kind: store
   path: google-play
 - key: app_store
   kind: store
   path: app-store
-- key: apple_tv
-  kind: store
-  path: apple-tv
 - key: galaxy_store
   kind: store
   path: galaxy-store
@@ -25,7 +23,9 @@
   path: your-website/windows
 - key: linux
   kind: web
-  path: your-website/linux
+  path: your-website
+  part: linux
 - key: routers
   kind: web
-  path: your-website/routers
+  path: your-website
+  part: routers

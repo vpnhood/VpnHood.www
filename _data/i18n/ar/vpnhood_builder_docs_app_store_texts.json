@@ -24,7 +24,7 @@
   "app_store_notes_title": "ملاحظات إصدار iPhone",
   "app_store_notes_desc": "وفيها إجابات <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">الأسئلة الثلاثة التي تطرحها Apple على تطبيقات VPN</a>.",
   "apple_tv_notes_title": "ملاحظات إصدار Apple TV",
-  "apple_tv_notes_desc": "يُراجَع <a href=\"/vpnhood-builder/docs/apple-tv/\">إصدار Apple TV</a> وحده، ولا تنتقل إليه إجابات iPhone.",
+  "apple_tv_notes_desc": "يُراجَع <a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">إصدار Apple TV</a> وحده، ولا تنتقل إليه إجابات iPhone.",
   "app_store_reply_title": "رد، إذا سألوا رغم ذلك",
   "app_store_reply_desc": "في App Store Connect، تحت رسالتهم. <a href=\"/vpnhood-builder/docs/app-store/rejected/#reply\">لا ترسل التطبيق إلى المراجعة من جديد لأجل ذلك</a>.",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/#steps\">تابع في App Store Connect</a>، خطوة بخطوة.",

@@ -44,8 +44,6 @@
   "builder_app_store_alt": "VpnHood! BUILDER'da App Store için derlenmiş .ipa dosyası; boyutu, parmak izi ve indirme düğmesiyle birlikte",
   "builder_android_alt": "VpnHood! BUILDER'da web sitesi için derlenmiş Android uygulaması, bir .apk dosyası; boyutu, parmak izi, indirme düğmesi ve Yayınla düğmesiyle birlikte",
   "builder_windows_alt": "VpnHood! BUILDER'da derlenmiş Windows kurulum dosyası, bir .exe dosyası; imzasının olmadığını belirten not, indirme düğmesi ve Yayınla düğmesiyle birlikte",
-  "builder_linux_alt": "VpnHood! BUILDER'da derlenmiş Linux yükleyicisi, bir .run dosyası; boyutu, parmak izi, indirme düğmesi ve Yayınla düğmesiyle birlikte",
-  "builder_routers_alt": "VpnHood! BUILDER'da derlenmiş yönlendirici paketleri, bir .zip dosyası; boyutu, parmak izi, indirme düğmesi ve Yayınla düğmesiyle birlikte",
   "builder_signature_alt": "VpnHood! BUILDER'ın İmza penceresi, hayali bir şirketin imzalama hesabına ait altı değerle birlikte",
   "builder_download_alt": "VpnHood! BUILDER'daki İndirme sayfanız kartı ve üzerindeki Mağazamı aç düğmesi",
   "builder_shop_alt": "Hayali bir markanın mağazasındaki indirme sayfası: ziyaretçinin kendi cihazı olan Windows, indirme düğmesiyle en başta; yanında da Google Play, Galaxy Store ve dosya seçenekleriyle Android",

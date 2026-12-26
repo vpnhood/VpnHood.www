@@ -40,7 +40,7 @@
   "steps_2_title": "Upload the first build as a test",
   "steps_2_desc": "Play takes <a href=\"[g_bundle]\">an app bundle</a>, a file that ends in <code>[c_aab]</code>. Put it under <b>Internal testing</b> and install it on a real phone. Let Google keep the app's signing key: if you ever lose the key you upload with, <a href=\"[g_signing]\">Google can give you a new one</a>.",
   "steps_3_title": "Write the store page",
-  "steps_3_desc": "A short and a long description, an icon of 512 x 512 pixels, a banner of 1024 x 500 and <a href=\"[g_pictures]\">at least two screenshots</a>. Leave out “number one”, prices and other apps' names. <a href=\"/vpnhood-builder/docs/google-play/texts/#store-page\">Texts to copy</a>.",
+  "steps_3_desc": "A short and a long description, an icon of 512 x 512 pixels, a banner of 1024 x 500 and <a href=\"[g_pictures]\">at least two screenshots</a>. Leave out “number one”, prices and other apps' names. <a href=\"/vpnhood-builder/docs/google-play/texts/\">Texts to copy</a>.",
   "steps_4_title": "Fill in the forms under App content",
   "steps_4_desc": "The privacy policy, data safety, ads, the content rating, the target age, the VPN declaration, and <a href=\"[g_content]\"><b>App access</b></a>: how a reviewer gets in. That field takes 500 characters. A longer key goes on a page the reviewer can open, and the link to it into the field. <a href=\"/vpnhood-builder/docs/google-play/texts/#google-play-access\">A text to copy</a>.",
   "steps_5_title": "Choose the countries",

@@ -53,9 +53,9 @@
   "steps_4_title": "Upload the build and try it",
   "steps_4_desc": "BUILDER can <a href=\"#send\">send it there for you</a>. Apple's own app for it is <a href=\"[a_upload]\">Transporter</a>, and it runs on a Mac. The build then comes to your own phone through TestFlight. Use it there for a few days.",
   "steps_5_title": "Add the pictures and the texts",
-  "steps_5_desc": "<a href=\"[a_pictures]\">At least one screenshot</a> for the iPhone, and one for the iPad if the app runs on it, as one from VpnHood! BUILDER does. No Android phone in them, and no other store. <a href=\"/vpnhood-builder/docs/app-store/texts/#store-page\">Texts to copy</a>.",
+  "steps_5_desc": "<a href=\"[a_pictures]\">At least one screenshot</a> for the iPhone, and one for the iPad if the app runs on it, as one from VpnHood! BUILDER does. No Android phone in them, and no other store. <a href=\"/vpnhood-builder/docs/app-store/texts/\">Texts to copy</a>.",
   "steps_6_title": "Write the review notes",
-  "steps_6_desc": "A working account or key, each step to connect, and the answers to <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">the three questions App Review asks VPN apps</a>. <a href=\"/vpnhood-builder/docs/app-store/texts/#review\">Notes to copy</a>.",
+  "steps_6_desc": "A working account or key, each step to connect, and the answers to <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">the three questions App Review asks VPN apps</a>. <a href=\"/vpnhood-builder/docs/app-store/texts/#app-store-notes\">Notes to copy</a>.",
   "steps_7_title": "Submit",
   "steps_7_desc": "Pick the build and send it in. If the app sells subscriptions, put them into the same submission: the first one is reviewed together with the app.",
   "signing_title": "The certificate and the profiles, step by step",
@@ -136,6 +136,6 @@
   "builder_2": "It has no ads, no accounts and no purchases, and it takes no code, as Apple allows none. <a href=\"#selling\">Which access key it needs</a>",
   "builder_3": "App Privacy: declare User ID, Coarse Location, Other Usage Data and Other Diagnostic Data, as the file does. Each is used for App Functionality and Analytics, is linked to the user, and is not used for tracking. Add what your servers keep beyond that. Analytics means here what your own servers count: there is no analytics kit in the app",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/rejected/\">Read what App Review asks VPN apps</a>, and how to answer.",
-  "next_2": "<a href=\"/vpnhood-builder/docs/apple-tv/\">Add the Apple TV</a> to the same app.",
+  "next_2": "<a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">Add the Apple TV</a> to the same app.",
   "selling_desc": "The first three points are for an app with purchases in it. One from VpnHood! BUILDER has none, so the last one is for you."
 }

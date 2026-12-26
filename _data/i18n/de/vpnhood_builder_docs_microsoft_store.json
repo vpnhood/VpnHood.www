@@ -63,7 +63,7 @@
   "steps_6_title": "Paket hochladen",
   "steps_6_desc": "Das Partner Center warnt, dass die VPN-Berechtigung genehmigt werden muss. So soll es sein.",
   "steps_7_title": "Store-Eintrag schreiben",
-  "steps_7_desc": "Eine Beschreibung in jeder Sprache, die die App hat, und <a href=\"[m_pictures]\">mindestens ein Screenshot</a> mit 1366 x 768 Pixeln oder mehr. Braucht die App etwas, das sie nicht mitbringt, etwa einen eigenen VPN-Server, sagen Sie das in den ersten Zeilen. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#store-page\">Texte zum Kopieren</a>.",
+  "steps_7_desc": "Eine Beschreibung in jeder Sprache, die die App hat, und <a href=\"[m_pictures]\">mindestens ein Screenshot</a> mit 1366 x 768 Pixeln oder mehr. Braucht die App etwas, das sie nicht mitbringt, etwa einen eigenen VPN-Server, sagen Sie das in den ersten Zeilen. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Texte zum Kopieren</a>.",
   "steps_8_title": "Dem Tester helfen und einreichen",
   "steps_8_desc": "Wie man sich verbindet, Schritt für Schritt, mit einem Konto oder einem Code, der funktioniert. Dann beginnt die <a href=\"[m_certification]\">Zertifizierung</a>. <a href=\"/vpnhood-builder/docs/microsoft-store/texts/#microsoft-store-notes\">Anmerkungen zum Kopieren</a>.",
   "steps_alt": "Ein für drei Monate reservierter Name in der Konsole eines Stores, dann Preis, Eigenschaften, Alter, Paket und Store-Eintrag, alles abgehakt",

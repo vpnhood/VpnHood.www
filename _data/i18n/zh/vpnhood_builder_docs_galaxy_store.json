@@ -69,7 +69,7 @@
   "steps_2_title": "上传 APK",
   "steps_2_desc": "选择 <b>Upload APK binary</b>（上传 APK 文件），因为您的文件已经签名。随后，Samsung 会询问应用是否使用 Google 移动服务。如果应用含有 Google 登录、Google 广告或 Firebase，答案就是“是”。VpnHood! BUILDER 的应用也是如此：它的文件中包含 Google 登录，尽管应用从不使用。",
   "steps_3_title": "撰写商店页面",
-  "steps_3_desc": "标题、两段描述、截图、最多五个搜索词、Samsung 自有分级中的年龄，以及 512 × 512 像素的图标。应用商店会原样显示图标，因此请自行将图标做成圆角。<a href=\"/vpnhood-builder/docs/galaxy-store/texts/#store-page\">可复制的文本</a>。",
+  "steps_3_desc": "标题、两段描述、截图、最多五个搜索词、Samsung 自有分级中的年龄，以及 512 × 512 像素的图标。应用商店会原样显示图标，因此请自行将图标做成圆角。<a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">可复制的文本</a>。",
   "steps_4_title": "选择国家和地区以及价格",
   "steps_4_desc": "起初，所有国家和地区都已勾选。<a href=\"/vpnhood-builder/docs/countries/\">请去掉您不得提供 VPN 的那些</a>。如果应用保留俄罗斯，就需要俄语的商店页面。",
   "steps_5_title": "回答数据安全问题",

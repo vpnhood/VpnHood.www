@@ -24,7 +24,7 @@
   "app_store_notes_title": "Le note per la versione iPhone",
   "app_store_notes_desc": "Con le risposte alle <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">tre domande che Apple fa alle app VPN</a>.",
   "apple_tv_notes_title": "Le note per la versione Apple TV",
-  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/apple-tv/\">La versione per Apple TV</a> viene esaminata a parte, e le risposte date per l'iPhone non valgono anche per questa.",
+  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">La versione per Apple TV</a> viene esaminata a parte, e le risposte date per l'iPhone non valgono anche per questa.",
   "app_store_reply_title": "Una risposta, se chiedono lo stesso",
   "app_store_reply_desc": "In App Store Connect, sotto il loro messaggio. <a href=\"/vpnhood-builder/docs/app-store/rejected/#reply\">Non inviare di nuovo l'app per questo</a>.",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/#steps\">Continua in App Store Connect</a>, passo dopo passo.",

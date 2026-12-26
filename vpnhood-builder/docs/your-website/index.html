@@ -10,18 +10,14 @@ image: /assets/images/vpnhood-builder/docs/og/your-website.jpg
 {% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
   What every web build needs, whatever it runs on: a page where people get it, updates, selling. The first way is the download page of the
-  person's shop at VpnHood! SELLER, which BUILDER's panel leads to; a website of their own is the second. It leads to a page for each of the four
-  (owner, 2026-12-23: "for router, mention it is web build, not store. also we need windows web, and linux too. create for all
-  of our output"), and each of those leads back here for these parts (publish/web-parts.html).
+  person's shop at VpnHood! SELLER, which BUILDER's panel leads to; a website of their own is the second. Linux and routers have no page of their own, as nothing is left for the maker
+  to do there (owner, 2026-12-25: "there is no store, and they should just upload in their web page"); Android and Windows have one for what
+  only the maker's company can do, and each leads back here for these parts (publish/web-parts.html).
 {%- endcomment -%}
 {% capture vh_article %}
 {% include publish/hero.html art="your-website" kind="web" %}
 {% include publish/facts.html %}
-<section class="vh-docs-part">
-  <h2 id="builds">{{ t.builds_title | default: t_en.builds_title }}</h2>
-  <p>{{ t.builds_desc | default: t_en.builds_desc }}</p>
-  {% include publish/places.html kind="web" %}
-</section>
+{% include publish/web-builds.html %}
 {% capture vh_shot %}{% include publish/shot.html shot="download" %}
 {% include publish/shot.html shot="shop" address="harborvpn.example" %}{% endcapture %}
 {% include publish/section.html id="download" art="website-download" points=4 steps=true after=vh_shot %}

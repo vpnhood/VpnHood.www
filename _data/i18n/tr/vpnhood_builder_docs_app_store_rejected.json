@@ -57,7 +57,7 @@
   "silent_3_title": "Birincil kategori",
   "silent_3_desc": "Boş olduğuna hiçbir şey dikkat çekmez. VPN için Utilities (izlenceler) kategorisini seçin.",
   "silent_4_title": "Apple TV uygulaması için ayrıca",
-  "silent_4_desc": "Gizlilik politikasının metni. Eksik olduğu sürece <a href=\"/vpnhood-builder/docs/apple-tv/#field\">iPhone sürümü de bekletilir</a>.",
+  "silent_4_desc": "Gizlilik politikasının metni. Eksik olduğu sürece <a href=\"/vpnhood-builder/docs/app-store/apple-tv/#field\">iPhone sürümü de bekletilir</a>.",
   "silent_alt": "Bir mağazanın konsolunda, boş olduğu hâlde bunu söylemeyen üç alan: fiyat, gizlilik yanıtlarının yayınlama düğmesi, kategori",
   "reply_title": "Nasıl yanıt vermeli",
   "reply_desc": "Mesaj App Store Connect'tedir ve yazdığınız yanıtı bir insan okur. Sonra ne yapacağınız, <a href=\"[a_status]\">ne bulduklarına</a> bağlıdır.",

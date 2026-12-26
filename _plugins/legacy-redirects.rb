@@ -36,6 +36,12 @@ module VhLegacyRedirects
     # rename it as Vpnhood! CLOUD"), to the word of the console's own page; the terms stay, as a /legal/ address is never renamed.
     "/vpnhood-manager/docs/rent-servers/" => "/vpnhood-manager/docs/cloud-servers/",
     "/vpnhood-manager/docs/hosted-servers/" => "/vpnhood-manager/docs/cloud-servers/",
+    # The Apple TV has no store of its own, so its page went under the App Store's (owner, 2026-12-25). BUILDER's panel leads to the old address.
+    "/vpnhood-builder/docs/apple-tv/" => "/vpnhood-builder/docs/app-store/apple-tv/",
+    # Linux and routers have no store, and BUILDER does the rest, so their pages were install steps that our own pages and a
+    # shop's download page have already. BUILDER's panel still leads to these addresses.
+    "/vpnhood-builder/docs/your-website/linux/" => "/vpnhood-builder/docs/your-website/#linux",
+    "/vpnhood-builder/docs/your-website/routers/" => "/vpnhood-builder/docs/your-website/#routers",
     # Addresses of the old site that Google still crawled in November 2026 and
     # reported as 404s: its home alias and CONNECT's product page.
     "/home/" => "/",
@@ -125,9 +131,9 @@ module VhLegacyRedirects
           <head>
             <meta charset="utf-8" />
             <title>Redirecting&hellip;</title>
-            <link rel="canonical" href="#{absolute(site, target)}" />
+            <link rel="canonical" href="#{absolute(site, target.split("#").first)}" />
             <meta name="robots" content="noindex" />
-            <script>location.replace(#{target.to_json} + location.hash)</script>
+            <script>location.replace(#{target.include?("#") ? target.to_json : "#{target.to_json} + location.hash"})</script>
             <meta http-equiv="refresh" content="0; url=#{target}" />
           </head>
           <body>

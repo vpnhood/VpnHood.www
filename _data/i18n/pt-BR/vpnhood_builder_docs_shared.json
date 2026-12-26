@@ -44,8 +44,6 @@
   "builder_app_store_alt": "O VpnHood! BUILDER com o arquivo gerado para a App Store, um .ipa, com o tamanho, a impressão digital e um botão de download",
   "builder_android_alt": "O VpnHood! BUILDER com o aplicativo para Android gerado para um site, um .apk, com o tamanho, a impressão digital, um botão de download e o botão Publicar",
   "builder_windows_alt": "O VpnHood! BUILDER com o instalador para Windows gerado, um .exe, com o aviso de que ele não tem assinatura digital, um botão de download e o botão Publicar",
-  "builder_linux_alt": "O VpnHood! BUILDER com o instalador para Linux gerado, um arquivo .run, com o tamanho, a impressão digital, um botão de download e o botão Publicar",
-  "builder_routers_alt": "O VpnHood! BUILDER com os pacotes para roteadores gerados, um arquivo .zip, com o tamanho, a impressão digital, um botão de download e o botão Publicar",
   "builder_signature_alt": "A janela Assinatura digital do VpnHood! BUILDER com os seis valores da conta de assinatura digital de uma empresa fictícia",
   "builder_download_alt": "O cartão Sua página de download no VpnHood! BUILDER, com o botão Abrir minha loja",
   "builder_shop_alt": "A página de download da loja de uma marca fictícia: o Windows, o dispositivo do visitante, aparece primeiro com um botão de download e, ao lado, o Android com o Google Play, a Galaxy Store e o arquivo",

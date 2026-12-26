@@ -17,7 +17,7 @@ const OUT = path.join(IMAGES, 'vpnhood-builder/docs/og');
 const COPY = path.join(ROOT, '_data/i18n/en');
 const SHARED = JSON.parse(fs.readFileSync(path.join(COPY, 'vpnhood_builder_docs_shared.json'), 'utf8'));
 // the overview shows no numbers of its own; the docs' start page shares its picture
-const HUB = [['5', 'stores, which review your app'], ['4', 'web builds, for your own website']];
+const HUB = [['4', 'stores, which review your app'], ['4', 'web builds, for your own website']];
 
 const dataUrl = (file, type) => `data:${type};base64,${fs.readFileSync(path.join(IMAGES, file)).toString('base64')}`;
 const plain = s => s.replace(/<[^>]+>/g, '').replace(/&/g, '&amp;');
@@ -31,12 +31,14 @@ function pages(folder) {
     if (/docs-index\.html/.test(source)) return [];
     const copy = JSON.parse(fs.readFileSync(path.join(COPY, get(/^i18n: (\S+)/m) + '.json'), 'utf8'));
     const kind = get(/publish\/hero\.html [^%]*kind="(\w+)"/);
+    const templates = path.basename(folder) === 'texts' && get(/publish\/templates\.html keys="([^"]+)"/).split(',');
     return [{
       name: path.basename(get(/^image: (\S+)/m), '.jpg'),
       art: get(/publish\/hero\.html art="([\w-]+)"/),
       eyebrow: kind ? SHARED['kind_' + kind] : 'Documentation',
       title: copy.title,
-      points: copy.fact_1 ? [1, 2].map(i => [copy['fact_' + i], copy[`fact_${i}_label`]]) : HUB,
+      points: copy.fact_1 ? [1, 2].map(i => [copy['fact_' + i], copy[`fact_${i}_label`]])
+        : templates ? [[String(templates.length), 'templates to copy and fill in']] : HUB,
     }];
   });
 }

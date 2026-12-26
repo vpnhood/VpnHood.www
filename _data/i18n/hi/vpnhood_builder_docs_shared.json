@@ -44,8 +44,6 @@
   "builder_app_store_alt": "VpnHood! BUILDER में App Store के लिए बिल्ड की गई .ipa फ़ाइल, उसका साइज़, उसका फ़िंगरप्रिंट और डाउनलोड बटन",
   "builder_android_alt": "VpnHood! BUILDER में वेबसाइट के लिए बिल्ड किया गया Android ऐप (.apk), उसका साइज़, उसका फ़िंगरप्रिंट, डाउनलोड बटन और “पब्लिश करें” बटन",
   "builder_windows_alt": "VpnHood! BUILDER में बिल्ड किया गया Windows सेटअप (.exe), यह नोट कि इसमें सिग्नेचर नहीं है, डाउनलोड बटन और “पब्लिश करें” बटन",
-  "builder_linux_alt": "VpnHood! BUILDER में बिल्ड किया गया Linux इंस्टॉलर (.run फ़ाइल), उसका साइज़, उसका फ़िंगरप्रिंट, डाउनलोड बटन और “पब्लिश करें” बटन",
-  "builder_routers_alt": "VpnHood! BUILDER में बिल्ड किए गए राउटर के पैकेज (.zip फ़ाइल), उसका साइज़, उसका फ़िंगरप्रिंट, डाउनलोड बटन और “पब्लिश करें” बटन",
   "builder_signature_alt": "VpnHood! BUILDER का “सिग्नेचर” डायलॉग, जिसमें एक काल्पनिक कंपनी के साइनिंग अकाउंट की छह वैल्यू भरी हैं",
   "builder_download_alt": "VpnHood! BUILDER में “आपका डाउनलोड पेज” कार्ड, “मेरी शॉप खोलें” बटन के साथ",
   "builder_shop_alt": "एक काल्पनिक ब्रांड की शॉप का डाउनलोड पेज: सबसे पहले Windows, यानी विज़िटर का अपना डिवाइस, डाउनलोड बटन के साथ, और उसके बगल में Android, Google Play, Galaxy Store और फ़ाइल के साथ",

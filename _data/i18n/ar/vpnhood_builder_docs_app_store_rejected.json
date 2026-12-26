@@ -57,7 +57,7 @@
   "silent_3_title": "الفئة الأساسية",
   "silent_3_desc": "ما دامت فارغة، لا شيء ينبّهك إليها. لتطبيق VPN، اختر Utilities (أدوات).",
   "silent_4_title": "وفي تطبيق Apple TV",
-  "silent_4_desc": "نص سياسة الخصوصية. وما دام غائبًا، <a href=\"/vpnhood-builder/docs/apple-tv/#field\">يتوقف إصدار iPhone أيضًا</a>.",
+  "silent_4_desc": "نص سياسة الخصوصية. وما دام غائبًا، <a href=\"/vpnhood-builder/docs/app-store/apple-tv/#field\">يتوقف إصدار iPhone أيضًا</a>.",
   "silent_alt": "لوحة تحكم متجر فيها ثلاثة حقول فارغة لا تنبّه إلى شيء: السعر، وزر نشر إجابات الخصوصية، والفئة",
   "reply_title": "كيف تجيب",
   "reply_desc": "تجد الرسالة في App Store Connect، ويقرأ ردّك شخص حقيقي. وما تفعله بعد ذلك يتوقف على <a href=\"[a_status]\">ما وجدوه</a>.",

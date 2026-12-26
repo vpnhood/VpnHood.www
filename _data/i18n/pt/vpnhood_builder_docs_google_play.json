@@ -40,7 +40,7 @@
   "steps_2_title": "Carregue a primeira versão como teste",
   "steps_2_desc": "O Play aceita <a href=\"[g_bundle]\">um app bundle</a>, um ficheiro que termina em <code>[c_aab]</code>. Coloque-o em <b>Internal testing</b> (testes internos) e instale a app num telemóvel verdadeiro. Deixe que a Google guarde a chave de assinatura da app: se um dia perder a chave com que carrega os ficheiros, <a href=\"[g_signing]\">a Google pode dar-lhe uma nova</a>.",
   "steps_3_title": "Crie a página na loja",
-  "steps_3_desc": "Uma descrição curta e uma longa, um ícone de 512 x 512 píxeis, um banner de 1024 x 500 e <a href=\"[g_pictures]\">pelo menos duas capturas de ecrã</a>. Não inclua «número um», preços nem nomes de outras apps. <a href=\"/vpnhood-builder/docs/google-play/texts/#store-page\">Textos para copiar</a>.",
+  "steps_3_desc": "Uma descrição curta e uma longa, um ícone de 512 x 512 píxeis, um banner de 1024 x 500 e <a href=\"[g_pictures]\">pelo menos duas capturas de ecrã</a>. Não inclua «número um», preços nem nomes de outras apps. <a href=\"/vpnhood-builder/docs/google-play/texts/\">Textos para copiar</a>.",
   "steps_4_title": "Preencha os formulários em App content (conteúdo da app)",
   "steps_4_desc": "A política de privacidade, a segurança dos dados, os anúncios, a classificação de conteúdo, a idade do público-alvo, a declaração de VPN e <a href=\"[g_content]\"><b>App access</b></a> (acesso à app): como entra na app quem a analisa. Esse campo aceita 500 caracteres. Uma chave mais longa vai para uma página que essa pessoa possa abrir, e o link dessa página vai para o campo. <a href=\"/vpnhood-builder/docs/google-play/texts/#google-play-access\">Um texto para copiar</a>.",
   "steps_5_title": "Escolha os países",

@@ -69,7 +69,7 @@
   "steps_2_title": "APK'yi yükleyin",
   "steps_2_desc": "Dosyanız zaten imzalı olduğu için <b>Upload APK binary</b> (APK dosyasını yükle) seçeneğini seçin. Samsung sonra uygulamanın Google'ın mobil hizmetlerini kullanıp kullanmadığını sorar. Uygulamada Google ile giriş, Google reklamları veya Firebase varsa kullanıyordur. VpnHood! BUILDER ile yapılan bir uygulama için de yanıt evettir: Uygulama hiç kullanmasa da Google ile giriş, dosyasının içindedir.",
   "steps_3_title": "Mağaza sayfasını yazın",
-  "steps_3_desc": "Bir başlık, iki açıklama, ekran görüntüleri, en fazla beş arama sözcüğü, Samsung'un kendi ölçeğinden bir yaş ve 512 x 512 piksellik bir simge. Mağaza simgeyi olduğu gibi gösterir, bu yüzden köşelerini kendiniz yuvarlatın. <a href=\"/vpnhood-builder/docs/galaxy-store/texts/#store-page\">Kopyalanacak metinler</a>.",
+  "steps_3_desc": "Bir başlık, iki açıklama, ekran görüntüleri, en fazla beş arama sözcüğü, Samsung'un kendi ölçeğinden bir yaş ve 512 x 512 piksellik bir simge. Mağaza simgeyi olduğu gibi gösterir, bu yüzden köşelerini kendiniz yuvarlatın. <a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Kopyalanacak metinler</a>.",
   "steps_4_title": "Ülkeleri ve fiyatı seçin",
   "steps_4_desc": "Başta bütün ülkeler işaretlidir. <a href=\"/vpnhood-builder/docs/countries/\">VPN sunmanıza izin verilmeyenleri çıkarın</a>. Rusya'da kalan bir uygulama için Rusça bir mağaza sayfası gerekir.",
   "steps_5_title": "Veri güvenliği sorularını yanıtlayın",

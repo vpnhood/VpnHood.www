@@ -40,7 +40,7 @@
   "steps_2_title": "İlk derlemeyi test olarak yükleyin",
   "steps_2_desc": "Play, <a href=\"[g_bundle]\">uygulama paketi (app bundle)</a> ister; bu, <code>[c_aab]</code> ile biten bir dosyadır. Dosyayı <b>Internal testing</b> (dahili test) altına koyun ve uygulamayı gerçek bir telefona kurun. Uygulamanın imzalama anahtarını Google saklasın: Yükleme anahtarınızı bir gün kaybederseniz <a href=\"[g_signing]\">Google size yenisini verebilir</a>.",
   "steps_3_title": "Mağaza sayfasını yazın",
-  "steps_3_desc": "Kısa ve uzun birer açıklama, 512 x 512 piksellik bir simge, 1024 x 500 piksellik bir banner ve <a href=\"[g_pictures]\">en az iki ekran görüntüsü</a>. “Bir numara” gibi sözlere, fiyatlara ve başka uygulamaların adlarına yer vermeyin. <a href=\"/vpnhood-builder/docs/google-play/texts/#store-page\">Kopyalanacak metinler</a>.",
+  "steps_3_desc": "Kısa ve uzun birer açıklama, 512 x 512 piksellik bir simge, 1024 x 500 piksellik bir banner ve <a href=\"[g_pictures]\">en az iki ekran görüntüsü</a>. “Bir numara” gibi sözlere, fiyatlara ve başka uygulamaların adlarına yer vermeyin. <a href=\"/vpnhood-builder/docs/google-play/texts/\">Kopyalanacak metinler</a>.",
   "steps_4_title": "App content (uygulama içeriği) formlarını doldurun",
   "steps_4_desc": "Gizlilik politikası, veri güvenliği, reklamlar, içerik derecelendirmesi, hedef yaş, VPN beyanı ve <a href=\"[g_content]\"><b>App access</b></a> (uygulama erişimi), yani inceleme görevlisinin uygulamaya nasıl gireceği. Bu alan 500 karakter alır. Daha uzun bir anahtarı inceleme görevlisinin açabileceği bir sayfaya koyun, alana da o sayfanın bağlantısını yazın. <a href=\"/vpnhood-builder/docs/google-play/texts/#google-play-access\">Kopyalanacak bir metin</a>.",
   "steps_5_title": "Ülkeleri seçin",

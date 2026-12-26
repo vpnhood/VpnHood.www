@@ -24,7 +24,7 @@
   "app_store_notes_title": "یادداشت‌های نسخه آیفون",
   "app_store_notes_desc": "همراه با پاسخ <a href=\"/vpnhood-builder/docs/app-store/rejected/#questions\">سه سؤالی که اپل از اپلیکیشن‌های VPN می‌پرسد</a>.",
   "apple_tv_notes_title": "یادداشت‌های نسخه اپل تی‌وی",
-  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/apple-tv/\">نسخه اپل تی‌وی</a> جداگانه بررسی می‌شود و پاسخ‌های آیفون به آن منتقل نمی‌شود.",
+  "apple_tv_notes_desc": "<a href=\"/vpnhood-builder/docs/app-store/apple-tv/\">نسخه اپل تی‌وی</a> جداگانه بررسی می‌شود و پاسخ‌های آیفون به آن منتقل نمی‌شود.",
   "app_store_reply_title": "پاسخی برای وقتی که باز هم بپرسند",
   "app_store_reply_desc": "در App Store Connect، زیر پیامشان. <a href=\"/vpnhood-builder/docs/app-store/rejected/#reply\">برای این کار اپلیکیشن را دوباره نفرستید</a>.",
   "next_1": "<a href=\"/vpnhood-builder/docs/app-store/#steps\">کار را در App Store Connect ادامه دهید</a>، گام‌به‌گام.",
