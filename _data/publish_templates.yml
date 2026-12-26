@@ -94,7 +94,7 @@ app_store_notes: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. Our servers also count [WHAT YOU COUNT, AND WHAT FOR].
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. We also count how many devices connect, from which countries and with which versions of the app, and how much traffic they have. That tells us how much the service is used and how to improve it.
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
@@ -119,7 +119,7 @@ apple_tv_notes: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. Our servers also count [WHAT YOU COUNT, AND WHAT FOR].
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. We also count how many devices connect, from which countries and with which versions of the app, and how much traffic they have. That tells us how much the service is used and how to improve it.
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
@@ -135,7 +135,7 @@ app_store_reply: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. Our servers also count [WHAT YOU COUNT, AND WHAT FOR].
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. We also count how many devices connect, from which countries and with which versions of the app, and how much traffic they have. That tells us how much the service is used and how to improve it.
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
@@ -257,7 +257,7 @@ privacy_policy: |
   1. What the app sends
   To connect, the app sends our servers the access it uses, a Client ID, the app's ID and version, your operating system, and the rating you last gave in the app, if any. Like any server on the internet, ours also see the IP address you connect from.
 
-  The Client ID is made by the app. It is not your name, but it stays the same on your device, and on some devices after a new installation too. The app never sends your name, your email address or your contacts.
+  The Client ID is made by the app. It is not your name, but it stays the same on your device, and on some devices after a new installation too. The app never sends these servers your name, your email address or your contacts.
 
   2. What our servers keep
   [WHAT YOUR SERVERS KEEP, SUCH AS: For 7 days we keep your IP address and the times you connect, to find faults and to stop abuse.]
@@ -265,13 +265,33 @@ privacy_policy: |
   3. What we use it for
   To run the connection, to keep to the limits of your plan, to find faults and to stop abuse.
 
+  We also count how many devices connect, from which countries and with which versions of the app, and how much traffic they have. That tells us how much the service is used and how to improve it.
+
   4. Who else gets it
   We don't sell your data, and don't share it for advertising. Companies that host our servers or our pages process it for us, under a contract, and use it for nothing else. We give data to an authority only where the law obliges us to.
 
-  [IF PEOPLE GET THE APP FROM YOUR PAGE, NOT ONLY FROM STORES: The company that builds the app for us also keeps its files at an address of its own. When you download the app from our page and not from a store, your device asks there, and that app looks there for new versions of itself. That company's storage provider sees the IP address your device asks from. The company keeps no record of it.]
+  [IF PEOPLE GET THE APP FROM YOUR PAGE, NOT ONLY FROM STORES: The company that builds the app for us also keeps its files at an address of its own. An app that you didn't get from a store looks there for new versions of itself, and your device asks there too when a download page of ours takes the app's file from there. That company's storage provider sees the IP address your device asks from. The company keeps no record of it.]
 
-  5. When you buy from us
-  If you buy from us, we keep your email address and what you bought, for as long as the law on taxes wants it. A payment company handles the payment, and we never see the number of your card. If our shop asks you to sign in, the account is one of the service that runs the shop's sign-in, which has a privacy policy of its own.
+  5. Your account, and when you buy from us
+  [IF YOUR APP HAS ACCOUNTS: Where the app offers it, you can sign in with an account at our shop. The app opens the shop's sign-in page for it.] [IF NOT: If our shop asks you to sign in, you make an account there.]
+
+  [THE REST OF THIS SECTION IS ABOUT A SHOP AT VPNHOOD! SELLER. IF YOU SELL SOMEWHERE ELSE, SAY WHAT IS KEPT THERE.]
+
+  An account has your email address, your language, the time when it was made, and a name and a picture if you give them. Your password is kept in a form that nobody can read. If you use a passkey or a second step to sign in, the account has what is needed to check it. The sign-in pages use cookies to keep you signed in, to protect their forms and to remember your language. They use your IP address for a short while, to stop anyone who tries many passwords. Cloudflare may check for us that it is a person who makes an account.
+
+  [IF YOUR APP HAS ACCOUNTS: For each device that you sign in on, we keep which app it is, when you signed in and when the app last used your account. We delete that when you sign out, or after 400 days without use. An access code that you type into the app is kept with your account, encrypted.]
+
+  If you buy from us, we keep your email address, what you bought, its price and the time. A payment company handles the payment, and we never see the number of your card. It keeps the payment and the invoice, and your way to pay only if you want that.
+
+  [IF YOUR APP HAS ACCOUNTS: If you buy in the app through Google Play or the App Store, that store takes the payment. It tells us what you bought, the number of the order, its state, its price and currency, and until when it is paid. It also gives us a token for the purchase, which we keep encrypted. We give the store a random number that stands for your account, never your name or your email address.]
+
+  [IF YOUR APP HAS ACCOUNTS: You can delete your account at any time. The app leads you to the page for it, which is also here: [LINK TO DELETE AN ACCOUNT]] [IF NOT: You can delete your account at any time, on the page where you manage it.]
+
+  When you delete it, you are signed out everywhere at once. For 30 days you can bring the account back by signing in. After that it is deleted for good. A code that you paid for works to the end of its time. We charge nothing more ourselves, but a subscription at Google Play or the App Store goes on until you cancel it at that store.
+
+  After the deletion we keep the sale without your name and your email address. The payment and its invoice stay for as long as the law on taxes wants it, and an invoice may name you. A record of the deletion, and copies in our backups, stay for some weeks.
+
+  [IF YOUR APP HAS ACCOUNTS: What you bought through Google Play or the App Store stays in the same way, without your name and your email address, and with the store's token for it. So you can bring a subscription that still runs to a new account, and no purchase can be used twice.]
 
   6. Why we may do this
   To give you the service you asked for, and because we have a legitimate interest in a service that is safe and works.
@@ -308,12 +328,14 @@ terms_of_use: |
   4. What you may not do
   Don't use the Service to break the law, to attack, spam or defraud anyone, to spread harmful software, or to copy or share what you have no right to. Don't get around its limits or its protections, and don't resell it, or give your code to others, without our agreement. If you do, we may limit or end your use of it, and give no money back.
 
-  5. When you buy from us
+  5. Your account, and when you buy from us
+  [IF YOUR APP HAS ACCOUNTS: Where the app offers it, you can sign in with an account at our shop. Keep your password to yourself, and write to [EMAIL] if somebody else uses your account. You can delete the account at any time: [LINK TO DELETE AN ACCOUNT]]
+
   Where we sell something for the app, such as a premium code, we show its price, how long it runs, and whether it renews by itself, before you pay. You can stop one that renews at any time, and it runs to the end of the time that is paid for.
 
   [IF YOU GIVE MONEY BACK: We give your money back if you ask for it within [NUMBER] days of the purchase.] [IF NOT: We give money back where the law gives you that right.]
 
-  What you bought in a store, such as Google Play or the App Store, is paid for and given back by that store's rules.
+  What you bought in a store, such as Google Play or the App Store, is paid for and given back by that store's rules. A subscription there goes on until you cancel it at that store, also when you delete the app or your account.
 
   6. Keep the app up to date
   We may change the app and the Service, and an old version of the app may stop connecting. Install its updates.
