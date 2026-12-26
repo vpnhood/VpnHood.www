@@ -402,6 +402,11 @@
     font-size: clamp(2rem, 4vw, 2.75rem);
     line-height: 1.2;
     background-size: 100% 1lh;
+
+    // Hindi's marks stand above and below a line this low, where the title's gradient cut them off
+    &:lang(hi){
+        line-height: 1.5;
+    }
 }
 
 .vh-docs-article h2,
