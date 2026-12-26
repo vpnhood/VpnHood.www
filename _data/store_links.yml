@@ -103,7 +103,6 @@ m_pictures: https://learn.microsoft.com/windows/apps/publish/publish-your-app/ms
 m_agreement: https://go.microsoft.com/fwlink/?linkid=528905
 m_smartscreen: https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation
 m_signing: https://learn.microsoft.com/windows/apps/package-and-deploy/code-signing-options
-m_timestamp: https://learn.microsoft.com/windows/win32/seccrypto/time-stamping-authenticode-signatures
 m_smart_app: https://support.microsoft.com/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
 m_submission: https://www.microsoft.com/wdsi/filesubmission
 

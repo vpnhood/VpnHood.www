@@ -2,7 +2,7 @@
   "kind_store": "Mağaza",
   "kind_store_text": "Uygulamanızı insanlara ulaşmadan önce inceler.",
   "kind_web": "Web sitesi için derleme",
-  "kind_web_text": "Mağaza değildir: İnsanlar onu kendi sayfanızdan alır ve kimse incelemez.",
+  "kind_web_text": "Mağaza değildir: İnsanlar onu kendi sayfanızdan alır ve hiçbir mağaza incelemez.",
   "group_store": "Mağazalar",
   "group_store_desc": "Uygulamanızı inceler, arayanların karşısına çıkarır ve güncel tutarlar.",
   "group_web": "Web sitesi için derlemeler",
@@ -15,8 +15,6 @@
   "place_google_play_title": "Google Play'de VPN uygulaması yayınlama",
   "place_app_store_name": "App Store",
   "place_app_store_title": "App Store'da VPN uygulaması yayınlama",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "Apple TV'de VPN uygulaması yayınlama",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "Galaxy Store'da VPN uygulaması yayınlama",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "VpnHood! BUILDER'da bir uygulamanın koşulları için açılan pencere; hayali bir şirketin adı, adresi, e-posta adresi, ülkesi, telefon numarası ve para iadesi için gün sayısıyla doldurulmuş",
   "help_title": "Yardım için buradayız.",
   "help_desc": "Bir adım işe yaramazsa veya bir mağazanın sizden ne istediğini bilemezseniz <a href=\"/contact-us/\">bize yazın</a>.",
-  "texts_how": "Metni köşesindeki düğmeyle kopyalayın, [BRACKETS] gibi köşeli parantez içindeki yerleri doldurun ve sizin için doğru olmayanları çıkarın. Mağazalar metni uygulamanızla, formlarınızla ve gizlilik politikanızla karşılaştırır. İnceleme görevlilerinin okuyacaklarını İngilizce bırakın, müşterilerinizin okuyacaklarını çevirin."
+  "texts_how": "Mağazalar yazdıklarınızı uygulamanızla, formlarınızla ve gizlilik politikanızla karşılaştırır. İnceleme görevlilerinin okuyacaklarını İngilizce bırakın, müşterilerinizin okuyacaklarını çevirin.",
+  "texts_fill": "[BRACKETS] gibi köşeli parantez içindeki yerleri doldurun ve yalnızca sizin için doğru olanları bırakın."
 }

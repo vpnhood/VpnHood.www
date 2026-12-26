@@ -1,6 +1,6 @@
 {
   "meta_title": "Publishing a VPN App for Windows: Setup and Signature | VpnHood!",
-  "meta_description": "Hand out your VPN app for Windows as a setup on your own website. We can sign it for you, or your company signs it: what each way needs, and what it costs.",
+  "meta_description": "Hand out your VPN app for Windows from your own website. We sign it for you, or your company does: what each way needs and costs, and what SmartScreen shows.",
   "title": "Publishing a VPN app for Windows",
   "lead": "This page is about the web build, a setup that you hand out yourself. No store reviews it. All it needs is a signature, and we can take care of that. <a href=\"/vpnhood-builder/docs/microsoft-store/\">The Microsoft Store</a> is the other way.",
   "hero_alt": "A PC with the VPN app's setup running on it, and a seal for the signature",
@@ -15,16 +15,15 @@
   "signature_title": "We can sign it for you",
   "signature_desc": "A signature tells Windows, and the people who install your app, which company signed it. You have two ways to get one, and we help you with both.",
   "signature_1_title": "We sign it: the easy way",
-  "signature_1_desc": "<a href=\"/contact-us/\">Write to us</a>, and we sign the app that VpnHood! BUILDER builds for you, with our certificate. You need no account at Microsoft and no papers. We look at your app first. When people install it, Windows shows the name of our company, <b>OmegaHood LLC</b>, so say on your download page that we sign it for you. The VPN and its customers stay yours.",
+  "signature_1_desc": "<a href=\"/contact-us/\">Write to us</a>, and we sign the app that VpnHood! BUILDER builds for you, with our certificate. You need no account at Microsoft and no papers. We look at your app first. When people install it, Windows names our company, <b>OmegaHood LLC</b>, as its signer, so say on your download page that we sign it for you. In the app and in Windows's list of apps your own name stands, and the VPN and its customers stay yours.",
   "signature_2_title": "Your company signs it: only your name",
   "signature_2_desc": "Windows shows your company's name and no other. You open an account for <a href=\"[m_artifact_home]\">Azure Artifact Signing</a>, Microsoft's service for signing apps, and BUILDER then signs every version with it. <a href=\"#sign\">Step by step</a>.",
   "signature_3_title": "The first weeks",
-  "signature_3_desc": "Windows may ask people to confirm a new app, whoever signed it. That is normal, and <a href=\"[m_smartscreen]\">it goes away once enough people have installed it</a>. A new version may bring it back for a while.",
+  "signature_3_desc": "Windows may show people “Windows protected your PC” for a new app, whoever signed it. They choose <b>More info</b>, then <b>Run anyway</b>. That is normal, and <a href=\"[m_smartscreen]\">it goes away once enough people have installed it</a>. A new version may bring it back for a while.",
   "signature_4_title": "Please don't skip the signature",
   "signature_4_desc": "Without one, Windows asks people to confirm each new version again, and <a href=\"[m_smart_app]\">some Windows 11 PCs don't open the app</a>. So press <b>Publish</b> only for a version that is signed.",
   "signature_alt": "A setup file that gets a signature with a time stamp, and its properties in Windows, where the company's name stands",
   "sign_title": "Sign it in your company's name, step by step",
-  "sign_caption": "Microsoft's own example. The time stamp's address comes from whoever gave you the certificate.",
   "sign_alt": "A warning window for an unsigned setup, and beside it a signed one whose trust grows with each version",
   "choice_title": "Setup or Microsoft Store?",
   "choice_desc": "You may offer both. This is what each gives you.",
@@ -60,5 +59,5 @@
   "sign_6_desc": "On the Publish page, under Windows app, <b>Signature</b>: endpoint, signing account, certificate profile, tenant ID, client ID and client secret.",
   "sign_7_title": "Look at it yourself",
   "sign_7_desc": "Build the app, right-click the file, open Properties, and find your company's name under Digital Signatures. Trust belongs to that name, so stay with it. Microsoft speaks of several weeks and hundreds of installs until a new file is known.",
-  "sign_other": "If Microsoft's service isn't open to you, a certificate from somebody else <a href=\"[m_signing]\">typically costs US$150 to 300 a year</a>. The dearest kind, EV, no longer skips the warning. With any of these certificates you sign the finished setup yourself, by Microsoft's SignTool, and the programs inside stay unsigned. <a href=\"[m_timestamp]\">Without a time stamp</a> the signature ends when the certificate does."
+  "sign_other": "If Microsoft's service isn't open to your company, <a href=\"#signature\">let us sign the app</a>. A certificate from somebody else doesn't help here: you would sign only the setup, by hand, and the programs inside it and BUILDER's updates would stay unsigned."
 }

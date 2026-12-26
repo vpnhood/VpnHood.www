@@ -69,7 +69,7 @@
   "steps_2_title": "Téléversez l'APK",
   "steps_2_desc": "Choisissez <b>Upload APK binary</b> (téléverser le fichier APK), car votre fichier est déjà signé. Samsung demande ensuite si l'application utilise les services mobiles de Google. Si elle contient la connexion avec Google, les publicités de Google ou Firebase, la réponse est oui. C'est aussi le cas d'une application créée avec VpnHood! BUILDER\u00A0: la connexion avec Google se trouve dans son fichier, même si l'application ne s'en sert jamais.",
   "steps_3_title": "Rédigez la fiche de l'application",
-  "steps_3_desc": "Un titre, deux descriptions, des captures d'écran, cinq mots de recherche au maximum, un âge selon l'échelle de Samsung, et une icône de 512 x 512 pixels. Le magasin affiche l'icône telle quelle\u00A0: arrondissez donc ses coins vous-même. <a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Des textes à copier</a>.",
+  "steps_3_desc": "Un titre, deux descriptions, des captures d'écran, cinq mots de recherche au maximum, un âge selon l'échelle de Samsung, et une icône de 512 x 512 pixels. Le magasin affiche l'icône telle quelle\u00A0: arrondissez donc ses coins vous-même. <a href=\"/vpnhood-builder/docs/galaxy-store/texts/#galaxy-store-description\">Des modèles à copier</a>.",
   "steps_4_title": "Choisissez les pays et le prix",
   "steps_4_desc": "Au départ, tous les pays sont cochés. <a href=\"/vpnhood-builder/docs/countries/\">Retirez ceux où vous n'avez pas le droit de proposer un VPN</a>. Une application qui reste proposée en Russie a besoin d'une fiche en russe.",
   "steps_5_title": "Répondez aux questions sur la sécurité des données",

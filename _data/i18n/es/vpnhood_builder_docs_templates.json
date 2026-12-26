@@ -20,7 +20,7 @@
   "privacy_policy_desc": "Tal como la crea BUILDER, con corchetes para tus datos. Lo que dice de la aplicación es cierto para todas las aplicaciones de VpnHood! BUILDER. Lo que conservan tus servidores solo lo sabes tú. Si vendes nuestros servidores con tu marca, toma esa parte de <a href=\"/legal/vpnhood-connect/privacy-policy/\">la política de VpnHood! CONNECT</a>.",
   "terms_of_use_title": "Un acuerdo de licencia y términos de uso",
   "terms_of_use_desc": "Tal como los crea BUILDER, en un solo texto: qué puede hacer la gente con la aplicación, qué no puede hacer nadie con tu VPN, cómo se devuelve el dinero y dónde reclamar.",
-  "stores_title": "Textos para las tiendas",
+  "stores_title": "Plantillas para las tiendas",
   "stores_desc": "Las descripciones, las declaraciones y las notas para los revisores están ordenadas por tienda: <a href=\"/vpnhood-builder/docs/google-play/texts/\">Google Play</a>, <a href=\"/vpnhood-builder/docs/app-store/texts/\">el App Store y Apple TV</a>, <a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Galaxy Store</a> y <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Microsoft Store</a>.",
   "stores_alt": "Una hoja con corchetes por completar, un bolígrafo y la hoja terminada de camino a una tienda",
   "next_1": "<a href=\"/vpnhood-builder/docs/publish-vpn-app/#credentials\">Mira qué te pide BUILDER</a>. Tu política de privacidad es una de esas cosas.",

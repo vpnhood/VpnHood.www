@@ -20,7 +20,7 @@
   "privacy_policy_desc": "كما يُعدّها BUILDER، مع أقواس لبياناتك. ما تقوله عن التطبيق صحيح لكل تطبيق من VpnHood! BUILDER. أما ما تحتفظ به خوادمك فلا يعرفه إلا أنت. وإذا كنت تبيع خدمة خوادمنا باسم علامتك التجارية، فخذ هذا الجزء من <a href=\"/legal/vpnhood-connect/privacy-policy/\">سياسة VpnHood! CONNECT</a>.",
   "terms_of_use_title": "اتفاقية ترخيص وشروط استخدام",
   "terms_of_use_desc": "كما يُعدّها BUILDER، في نص واحد: ما يجوز للناس أن يفعلوه بالتطبيق، وما لا يجوز لأحد أن يفعله بخدمة VPN الخاصة بك، وكيف يُردّ المال، وأين تُقدَّم الشكوى.",
-  "stores_title": "نصوص للمتاجر",
+  "stores_title": "قوالب للمتاجر",
   "stores_desc": "الأوصاف والإقرارات والملاحظات للمراجِعين مرتبة حسب المتجر: <a href=\"/vpnhood-builder/docs/google-play/texts/\">Google Play</a> و<a href=\"/vpnhood-builder/docs/app-store/texts/\">App Store وApple TV</a> و<a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Galaxy Store</a> و<a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Microsoft Store</a>.",
   "stores_alt": "ورقة فيها أقواس تُملأ، وقلم، والورقة بعد إكمالها في طريقها إلى متجر",
   "next_1": "<a href=\"/vpnhood-builder/docs/publish-vpn-app/#credentials\">اطّلع على ما يطلبه منك BUILDER</a>. وسياسة الخصوصية الخاصة بك جزء منه.",

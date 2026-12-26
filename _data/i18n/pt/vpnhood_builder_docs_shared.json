@@ -2,7 +2,7 @@
   "kind_store": "Loja",
   "kind_store_text": "Analisa a sua app antes de as pessoas a poderem obter.",
   "kind_web": "Ficheiro para o site",
-  "kind_web_text": "Não é uma loja: as pessoas obtêm-no numa página sua, e ninguém o analisa.",
+  "kind_web_text": "Não é uma loja: as pessoas obtêm-no numa página sua, e nenhuma loja o analisa.",
   "group_store": "Lojas",
   "group_store_desc": "Analisam a sua app, mostram-na a quem pesquisa e mantêm-na atualizada.",
   "group_web": "Ficheiros para o site",
@@ -15,8 +15,6 @@
   "place_google_play_title": "Publicar uma app de VPN no Google Play",
   "place_app_store_name": "App Store",
   "place_app_store_title": "Publicar uma app de VPN na App Store",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "Publicar uma app de VPN na Apple TV",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "Publicar uma app de VPN na Galaxy Store",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "A caixa de diálogo do VpnHood! BUILDER para os termos de uma app, preenchida com o nome de uma empresa fictícia, a morada, o endereço de e-mail, o país, o número de telefone e os dias para a devolução do dinheiro",
   "help_title": "Estamos aqui para ajudar.",
   "help_desc": "Se um passo não funcionar, ou se não souber o que uma loja quer de si, <a href=\"/contact-us/\">escreva-nos</a>.",
-  "texts_how": "Copie um texto com o botão que está no canto, preencha o que está entre parênteses retos, como [BRACKETS], e retire o que não for verdade no seu caso. As lojas comparam-no com a sua app, os seus formulários e a sua política. Deixe em inglês o que as lojas leem durante a análise e traduza o que os seus clientes leem."
+  "texts_how": "As lojas comparam o que escreve com a sua app, os seus formulários e a sua política. Deixe em inglês o que as lojas leem durante a análise e traduza o que os seus clientes leem.",
+  "texts_fill": "Preencha o que está entre parênteses retos, como [BRACKETS], e deixe só o que for verdade no seu caso."
 }

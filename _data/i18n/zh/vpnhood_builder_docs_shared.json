@@ -2,7 +2,7 @@
   "kind_store": "应用商店",
   "kind_store_text": "应用须先通过它的审核，用户才能获取。",
   "kind_web": "网站安装包",
-  "kind_web_text": "不是应用商店：用户从您自己的页面获取，无人审核。",
+  "kind_web_text": "不是应用商店：用户从您自己的页面获取，没有应用商店审核它。",
   "group_store": "应用商店",
   "group_store_desc": "它们审核您的应用，将其展示给搜索的用户，并使其保持最新。",
   "group_web": "网站安装包",
@@ -15,8 +15,6 @@
   "place_google_play_title": "在 Google Play 上架 VPN 应用",
   "place_app_store_name": "App Store",
   "place_app_store_title": "在 App Store 上架 VPN 应用",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "在 Apple TV 上架 VPN 应用",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "在 Galaxy Store 上架 VPN 应用",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "VpnHood! BUILDER 中用于应用条款的对话框，已填入一家虚构公司的名称、地址、电子邮件地址、国家、电话号码和退款天数",
   "help_title": "我们随时为您提供帮助。",
   "help_desc": "如果某个步骤行不通，或您不清楚应用商店要求您提供什么，请<a href=\"/contact-us/\">联系我们</a>。",
-  "texts_how": "点击文本框一角的按钮即可复制，然后填写 [BRACKETS]（方括号）处的内容，并删去与您的实际情况不符的部分。应用商店会将文本与您的应用、表单和政策进行比对。给审核人员看的内容请保留英文，给客户看的内容请翻译。"
+  "texts_how": "应用商店会将您写的内容与您的应用、表单和政策进行比对。给审核人员看的内容请保留英文，给客户看的内容请翻译。",
+  "texts_fill": "填写 [BRACKETS]（方括号）处的内容，只保留与您的实际情况相符的部分。"
 }

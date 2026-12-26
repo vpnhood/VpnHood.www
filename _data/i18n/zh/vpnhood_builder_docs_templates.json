@@ -20,7 +20,7 @@
   "privacy_policy_desc": "与 BUILDER 生成的相同，方括号处填写您的信息。其中关于应用的内容，对 VpnHood! BUILDER 的每个应用都属实。而您的服务器保留什么，只有您知道。如果您以自己的品牌转售我们的服务器，这一部分请取自 <a href=\"/legal/vpnhood-connect/privacy-policy/\">VpnHood! CONNECT 的隐私政策</a>。",
   "terms_of_use_title": "许可协议和使用条款",
   "terms_of_use_desc": "与 BUILDER 生成的相同，合为一份文本：用户可以用应用做什么，任何人都不得用您的 VPN 做什么，如何退款，以及向哪里投诉。",
-  "stores_title": "用于应用商店的文本",
+  "stores_title": "用于应用商店的模板",
   "stores_desc": "描述、声明和给审核人员的备注，按应用商店分类：<a href=\"/vpnhood-builder/docs/google-play/texts/\">Google Play</a>、<a href=\"/vpnhood-builder/docs/app-store/texts/\">App Store 和 Apple TV</a>、<a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Galaxy Store</a> 和 <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Microsoft Store</a>。",
   "stores_alt": "一张带有待填方括号的文稿、一支笔，以及正送往应用商店的填好的文稿",
   "next_1": "<a href=\"/vpnhood-builder/docs/publish-vpn-app/#credentials\">查看 BUILDER 需要您提供什么</a>。您的隐私政策就是其中之一。",

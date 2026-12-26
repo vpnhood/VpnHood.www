@@ -20,7 +20,7 @@
   "privacy_policy_desc": "В том виде, в каком её составляет BUILDER, со скобками для ваших данных. То, что в ней сказано о приложении, верно для любого приложения из VpnHood! BUILDER. Что хранят ваши серверы, знаете только вы. Если вы продаёте наши серверы под своим брендом, возьмите эту часть из <a href=\"/legal/vpnhood-connect/privacy-policy/\">политики VpnHood! CONNECT</a>.",
   "terms_of_use_title": "Лицензионное соглашение и условия использования",
   "terms_of_use_desc": "В том виде, в каком их составляет BUILDER, одним текстом: что люди могут делать с приложением, чего никому нельзя делать с вашим VPN, как возвращают деньги и куда жаловаться.",
-  "stores_title": "Тексты для магазинов",
+  "stores_title": "Шаблоны для магазинов",
   "stores_desc": "Описания, декларации и примечания для проверяющих разложены по магазинам: <a href=\"/vpnhood-builder/docs/google-play/texts/\">Google Play</a>, <a href=\"/vpnhood-builder/docs/app-store/texts/\">App Store и Apple TV</a>, <a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Galaxy Store</a> и <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Microsoft Store</a>.",
   "stores_alt": "Лист со скобками, которые нужно заполнить, ручка и готовый лист на пути в магазин",
   "next_1": "<a href=\"/vpnhood-builder/docs/publish-vpn-app/#credentials\">Посмотрите, что BUILDER попросит у вас</a>. Политика конфиденциальности — в этом списке.",

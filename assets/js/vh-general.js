@@ -565,7 +565,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (link && link.hash === location.hash && link.pathname === location.pathname)
             openTarget(); // the address stays the same, so no hashchange comes
     });
-    window.addEventListener("load", openTarget); // Bootstrap's script is deferred
+    document.addEventListener("DOMContentLoaded", openTarget); // once Bootstrap's script has run, which is deferred
 })();
 
 // A long text that closes above the one just opened would pull that one off the screen, so its title is held where it was until both have moved.

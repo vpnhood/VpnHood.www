@@ -2,7 +2,7 @@
   "kind_store": "Loja",
   "kind_store_text": "Ela analisa seu aplicativo antes que as pessoas possam baixá-lo.",
   "kind_web": "Arquivo para o site",
-  "kind_web_text": "Não é uma loja: as pessoas o baixam da sua própria página, e ninguém o analisa.",
+  "kind_web_text": "Não é uma loja: as pessoas o baixam da sua própria página, e nenhuma loja o analisa.",
   "group_store": "Lojas",
   "group_store_desc": "Elas analisam seu aplicativo, fazem com que ele apareça nas pesquisas e o mantêm atualizado.",
   "group_web": "Arquivos para o site",
@@ -15,8 +15,6 @@
   "place_google_play_title": "Como publicar um aplicativo de VPN no Google Play",
   "place_app_store_name": "App Store",
   "place_app_store_title": "Como publicar um aplicativo de VPN na App Store",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "Como publicar um aplicativo de VPN na Apple TV",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "Como publicar um aplicativo de VPN na Galaxy Store",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "A janela do VpnHood! BUILDER para os termos de um aplicativo, preenchida com os dados de uma empresa fictícia: nome, endereço, e-mail, país, telefone e prazo em dias para a devolução do dinheiro",
   "help_title": "Estamos aqui para ajudar.",
   "help_desc": "Se um passo não funcionar, ou se você não souber o que uma loja quer de você, <a href=\"/contact-us/\">escreva para nós</a>.",
-  "texts_how": "Copie um texto com o botão no canto dele, preencha o que está entre colchetes, como [BRACKETS], e retire o que não vale para você. As lojas comparam o texto com seu aplicativo, seus formulários e sua política. Deixe em inglês o que os analistas das lojas leem e traduza o que seus clientes leem."
+  "texts_how": "As lojas comparam o que você escreve com seu aplicativo, seus formulários e sua política. Deixe em inglês o que os analistas das lojas leem e traduza o que seus clientes leem.",
+  "texts_fill": "Preencha o que está entre colchetes, como [BRACKETS], e deixe só o que vale para você."
 }

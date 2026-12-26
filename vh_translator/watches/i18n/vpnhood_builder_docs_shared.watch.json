@@ -4,7 +4,7 @@
     "kind_store": "Store",
     "kind_store_text": "It reviews your app before people can get it.",
     "kind_web": "Web build",
-    "kind_web_text": "Not a store: people get it from your own page, and nobody reviews it.",
+    "kind_web_text": "Not a store: people get it from your own page, and no store reviews it.",
     "group_store": "Stores",
     "group_store_desc": "They review your app, list it for people who search, and keep it up to date.",
     "group_web": "Web builds",
@@ -17,8 +17,6 @@
     "place_google_play_title": "Publishing a VPN app on Google Play",
     "place_app_store_name": "App Store",
     "place_app_store_title": "Publishing a VPN app on the App Store",
-    "place_apple_tv_name": "Apple TV",
-    "place_apple_tv_title": "Publishing a VPN app on Apple TV",
     "place_galaxy_store_name": "Galaxy Store",
     "place_galaxy_store_title": "Publishing a VPN app on the Galaxy Store",
     "place_microsoft_store_name": "Microsoft Store",
@@ -46,14 +44,13 @@
     "builder_app_store_alt": "VpnHood! BUILDER with the built file for the App Store, an .ipa, its size, its fingerprint and a download button",
     "builder_android_alt": "VpnHood! BUILDER with the built Android app for a website, an .apk, its size, its fingerprint, a download button and the button Publish",
     "builder_windows_alt": "VpnHood! BUILDER with the built Windows setup, an .exe, the note that it has no signature, a download button and the button Publish",
-    "builder_linux_alt": "VpnHood! BUILDER with the built Linux installer, a .run file, its size, its fingerprint, a download button and the button Publish",
-    "builder_routers_alt": "VpnHood! BUILDER with the built router packages, a .zip file, its size, its fingerprint, a download button and the button Publish",
     "builder_signature_alt": "The Signature dialog of VpnHood! BUILDER with the six values of a made-up company's signing account",
     "builder_download_alt": "The card Your download page in VpnHood! BUILDER, with the button Open my shop",
     "builder_shop_alt": "The download page of a made-up brand's shop: Windows, the visitor's own device, stands first with a download button, and Android beside it with Google Play, the Galaxy Store and the file",
     "builder_documents_alt": "The dialog of VpnHood! BUILDER for an app's terms, filled in with a made-up company's name, address, email address, country, phone number and days for money back",
     "help_title": "We are here to help.",
     "help_desc": "If a step doesn't work, or you don't know what a store wants from you, <a href=\"/contact-us/\">write to us</a>.",
-    "texts_how": "Copy a text with the button in its corner, fill in what stands in [BRACKETS], and take out what isn't true for you. The stores compare it with your app, your forms and your policy. Leave what the reviewers read in English, and translate what your customers read."
+    "texts_how": "The stores compare what you write with your app, your forms and your policy. Leave what the reviewers read in English, and translate what your customers read.",
+    "texts_fill": "Fill in what stands in [BRACKETS], and keep only what is true for you."
   }
 }

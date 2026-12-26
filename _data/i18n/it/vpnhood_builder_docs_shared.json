@@ -2,7 +2,7 @@
   "kind_store": "Store",
   "kind_store_text": "Esamina la tua app prima che le persone possano scaricarla.",
   "kind_web": "Download web",
-  "kind_web_text": "Non è uno store: le persone lo scaricano dalla tua pagina, e nessuno lo esamina.",
+  "kind_web_text": "Non è uno store: le persone lo scaricano dalla tua pagina, e nessuno store lo esamina.",
   "group_store": "Store",
   "group_store_desc": "Esaminano la tua app, la mostrano a chi cerca e la tengono aggiornata.",
   "group_web": "Download web",
@@ -15,8 +15,6 @@
   "place_google_play_title": "Pubblicare un'app VPN su Google Play",
   "place_app_store_name": "App Store",
   "place_app_store_title": "Pubblicare un'app VPN sull'App Store",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "Pubblicare un'app VPN su Apple TV",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "Pubblicare un'app VPN su Galaxy Store",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "La finestra di VpnHood! BUILDER per i termini di un'app, compilata con nome, indirizzo, email, paese, numero di telefono e giorni per il rimborso di un'azienda immaginaria",
   "help_title": "Siamo qui per aiutarti.",
   "help_desc": "Se un passaggio non funziona, o non sai che cosa vuole da te uno store, <a href=\"/contact-us/\">scrivici</a>.",
-  "texts_how": "Copia un testo con il pulsante nell'angolo, completa le parti tra parentesi quadre, come [BRACKETS], e togli ciò che per te non è vero. Gli store lo confrontano con la tua app, i tuoi moduli e la tua informativa. Lascia in inglese ciò che leggono i revisori, e traduci ciò che leggono i tuoi clienti."
+  "texts_how": "Gli store confrontano ciò che scrivi con la tua app, i tuoi moduli e la tua informativa. Lascia in inglese ciò che leggono i revisori, e traduci ciò che leggono i tuoi clienti.",
+  "texts_fill": "Completa le parti tra parentesi quadre, come [BRACKETS], e lascia solo ciò che per te è vero."
 }

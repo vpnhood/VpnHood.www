@@ -2,7 +2,7 @@
   "kind_store": "متجر",
   "kind_store_text": "يراجع تطبيقك قبل أن يصل إلى الناس.",
   "kind_web": "ملف للموقع",
-  "kind_web_text": "ليس متجرًا: يحصل عليه الناس من صفحتك أنت، ولا يراجعه أحد.",
+  "kind_web_text": "ليس متجرًا: يحصل عليه الناس من صفحتك أنت، ولا يراجعه أي متجر.",
   "group_store": "المتاجر",
   "group_store_desc": "تراجع تطبيقك، وتعرضه لمن يبحث، وتُبقيه محدّثًا.",
   "group_web": "ملفات الموقع",
@@ -15,8 +15,6 @@
   "place_google_play_title": "نشر تطبيق VPN على Google Play",
   "place_app_store_name": "App Store",
   "place_app_store_title": "نشر تطبيق VPN على App Store",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "نشر تطبيق VPN على Apple TV",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "نشر تطبيق VPN على Galaxy Store",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "نافذة حوار شروط التطبيق في VpnHood! BUILDER، وقد مُلئت ببيانات شركة متخيَّلة: الاسم والعنوان والبريد الإلكتروني والبلد ورقم الهاتف وعدد أيام استرداد المال",
   "help_title": "نحن هنا لمساعدتك.",
   "help_desc": "إذا لم تنجح معك خطوة، أو لم تعرف ما الذي يريده منك أحد المتاجر، <a href=\"/contact-us/\">فراسلنا</a>.",
-  "texts_how": "انسخ النص بالزر الموجود في زاويته، واملأ ما بين الأقواس [BRACKETS]، واحذف ما لا ينطبق عليك. فالمتاجر تقارن النص بتطبيقك ونماذجك وسياستك. اترك ما يقرؤه المراجِعون بالإنجليزية، وترجم ما يقرؤه عملاؤك."
+  "texts_how": "تقارن المتاجر ما تكتبه بتطبيقك ونماذجك وسياستك. اترك ما يقرؤه المراجِعون بالإنجليزية، وترجم ما يقرؤه عملاؤك.",
+  "texts_fill": "املأ ما بين الأقواس [BRACKETS]، ولا تُبقِ إلا ما ينطبق عليك."
 }

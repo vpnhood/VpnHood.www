@@ -20,7 +20,7 @@
   "privacy_policy_desc": "BUILDER'ın hazırladığı gibi, bilgileriniz için köşeli parantezlerle. Uygulama hakkında söyledikleri, VpnHood! BUILDER ile yapılan her uygulama için doğrudur. Sunucularınızın ne sakladığını ise yalnızca siz bilirsiniz. Bizim sunucularımızı kendi markanızla satıyorsanız o bölümü <a href=\"/legal/vpnhood-connect/privacy-policy/\">VpnHood! CONNECT'in politikasından</a> alın.",
   "terms_of_use_title": "Lisans sözleşmesi ve kullanım koşulları",
   "terms_of_use_desc": "BUILDER'ın hazırladığı gibi, tek metinde: insanların uygulamayla ne yapabileceği, VPN'inizle kimsenin ne yapamayacağı, paranın nasıl iade edildiği ve nereye şikâyet edileceği.",
-  "stores_title": "Mağazalar için metinler",
+  "stores_title": "Mağazalar için şablonlar",
   "stores_desc": "Açıklamalar, beyanlar ve inceleme görevlilerine notlar mağazalara göre ayrılmıştır: <a href=\"/vpnhood-builder/docs/google-play/texts/\">Google Play</a>, <a href=\"/vpnhood-builder/docs/app-store/texts/\">App Store ve Apple TV</a>, <a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Galaxy Store</a> ve <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Microsoft Store</a>.",
   "stores_alt": "Doldurulacak köşeli parantezleri olan bir kâğıt, bir kalem ve bir mağazaya doğru yola çıkan tamamlanmış kâğıt",
   "next_1": "<a href=\"/vpnhood-builder/docs/publish-vpn-app/#credentials\">BUILDER'ın sizden istediklerine bakın</a>. Gizlilik politikanız bunlardan biridir.",

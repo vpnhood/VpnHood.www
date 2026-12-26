@@ -2,7 +2,7 @@
   "kind_store": "Store",
   "kind_store_text": "Er prüft Ihre App, bevor Nutzer sie bekommen.",
   "kind_web": "Website-Download",
-  "kind_web_text": "Kein Store: Nutzer holen sich die App auf Ihrer eigenen Seite, und niemand prüft sie.",
+  "kind_web_text": "Kein Store: Nutzer holen sich die App auf Ihrer eigenen Seite, und kein Store prüft sie.",
   "group_store": "Stores",
   "group_store_desc": "Sie prüfen Ihre App, machen sie in der Suche auffindbar und halten sie aktuell.",
   "group_web": "Website-Downloads",
@@ -15,8 +15,6 @@
   "place_google_play_title": "VPN-App bei Google Play veröffentlichen",
   "place_app_store_name": "App Store",
   "place_app_store_title": "VPN-App im App Store veröffentlichen",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "VPN-App für Apple TV veröffentlichen",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "VPN-App im Galaxy Store veröffentlichen",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "Der Dialog von VpnHood! BUILDER für die Nutzungsbedingungen einer App, ausgefüllt mit Name, Anschrift, E-Mail-Adresse, Land und Telefonnummer eines erfundenen Unternehmens und mit der Zahl der Tage für „Geld zurück“",
   "help_title": "Wir helfen Ihnen gern.",
   "help_desc": "Wenn ein Schritt nicht klappt oder Sie nicht wissen, was ein Store von Ihnen will, <a href=\"/contact-us/\">schreiben Sie uns</a>.",
-  "texts_how": "Kopieren Sie einen Text mit der Schaltfläche in seiner Ecke, füllen Sie die Stellen in [BRACKETS] aus und streichen Sie, was auf Sie nicht zutrifft. Die Stores vergleichen den Text mit Ihrer App, Ihren Formularen und Ihrer Datenschutzerklärung. Lassen Sie auf Englisch, was die Prüfer lesen, und übersetzen Sie, was Ihre Kunden lesen."
+  "texts_how": "Die Stores vergleichen Ihre Texte mit Ihrer App, Ihren Formularen und Ihrer Datenschutzerklärung. Lassen Sie auf Englisch, was die Prüfer lesen, und übersetzen Sie, was Ihre Kunden lesen.",
+  "texts_fill": "Füllen Sie die Stellen in [BRACKETS] aus und behalten Sie nur, was auf Sie zutrifft."
 }

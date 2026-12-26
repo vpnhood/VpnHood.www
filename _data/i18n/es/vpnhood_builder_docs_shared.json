@@ -2,7 +2,7 @@
   "kind_store": "Tienda",
   "kind_store_text": "Revisa tu aplicación antes de que la gente pueda descargarla.",
   "kind_web": "Descarga web",
-  "kind_web_text": "No es una tienda: la gente la obtiene en tu propia página y nadie la revisa.",
+  "kind_web_text": "No es una tienda: la gente la obtiene en tu propia página y ninguna tienda la revisa.",
   "group_store": "Tiendas",
   "group_store_desc": "Revisan tu aplicación, la muestran a quien busca y la mantienen actualizada.",
   "group_web": "Descargas web",
@@ -15,8 +15,6 @@
   "place_google_play_title": "Publicar una aplicación VPN en Google Play",
   "place_app_store_name": "App Store",
   "place_app_store_title": "Publicar una aplicación VPN en el App Store",
-  "place_apple_tv_name": "Apple TV",
-  "place_apple_tv_title": "Publicar una aplicación VPN en Apple TV",
   "place_galaxy_store_name": "Galaxy Store",
   "place_galaxy_store_title": "Publicar una aplicación VPN en Galaxy Store",
   "place_microsoft_store_name": "Microsoft Store",
@@ -50,5 +48,6 @@
   "builder_documents_alt": "El cuadro de diálogo de VpnHood! BUILDER para los términos de una aplicación, con los datos de una empresa inventada: nombre, dirección, correo electrónico, país, número de teléfono y días para la devolución del dinero",
   "help_title": "Estamos aquí para ayudarte.",
   "help_desc": "Si un paso no funciona o no sabes qué te pide una tienda, <a href=\"/contact-us/\">escríbenos</a>.",
-  "texts_how": "Copia un texto con el botón de su esquina, completa lo que está entre corchetes, como [BRACKETS], y quita lo que no sea cierto en tu caso. Las tiendas lo comparan con tu aplicación, tus formularios y tu política. Deja en inglés lo que leen los revisores y traduce lo que leen tus clientes."
+  "texts_how": "Las tiendas comparan lo que escribes con tu aplicación, tus formularios y tu política. Deja en inglés lo que leen los revisores y traduce lo que leen tus clientes.",
+  "texts_fill": "Completa lo que está entre corchetes, como [BRACKETS], y deja solo lo que sea cierto en tu caso."
 }

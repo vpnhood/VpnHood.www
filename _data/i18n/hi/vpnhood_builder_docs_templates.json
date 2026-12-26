@@ -20,7 +20,7 @@
   "privacy_policy_desc": "वैसी ही जैसी BUILDER बनाता है, बस आपकी जानकारी की जगह ब्रैकेट हैं। ऐप के बारे में इसमें जो लिखा है, वह VpnHood! BUILDER से बने हर ऐप के लिए सही है। आपके सर्वर क्या रखते हैं, यह सिर्फ़ आप जानते हैं। अगर आप हमारे सर्वर अपने ब्रांड के नाम से बेचते हैं, तो वह हिस्सा <a href=\"/legal/vpnhood-connect/privacy-policy/\">VpnHood! CONNECT की नीति</a> से लें।",
   "terms_of_use_title": "लाइसेंस समझौता और उपयोग की शर्तें",
   "terms_of_use_desc": "वैसी ही जैसी BUILDER बनाता है, एक ही टेक्स्ट में: लोग ऐप से क्या कर सकते हैं, आपके VPN से कोई क्या नहीं कर सकता, पैसे कैसे लौटाए जाते हैं, और शिकायत कहाँ करें।",
-  "stores_title": "स्टोर के लिए टेक्स्ट",
+  "stores_title": "स्टोर के लिए टेम्पलेट",
   "stores_desc": "विवरण, घोषणाएं और रिव्यूअर के लिए नोट्स स्टोर के हिसाब से अलग-अलग रखे हैं: <a href=\"/vpnhood-builder/docs/google-play/texts/\">Google Play</a>, <a href=\"/vpnhood-builder/docs/app-store/texts/\">App Store और Apple TV</a>, <a href=\"/vpnhood-builder/docs/galaxy-store/texts/\">Galaxy Store</a> और <a href=\"/vpnhood-builder/docs/microsoft-store/texts/\">Microsoft Store</a>।",
   "stores_alt": "भरने के लिए ब्रैकेट वाला एक पन्ना, एक पेन, और भरा हुआ पन्ना जो स्टोर की ओर जा रहा है",
   "next_1": "<a href=\"/vpnhood-builder/docs/publish-vpn-app/#credentials\">देखें कि BUILDER आपसे क्या माँगता है</a>। आपकी गोपनीयता नीति भी इनमें से एक है।",

@@ -19,7 +19,6 @@ image: /assets/images/vpnhood-builder/docs/og/windows.jpg
 {% capture vh_after %}
 {% include publish/shot.html shot="signature" %}
 <p>{% assign vh_text = t.sign_other | default: t_en.sign_other %}{% include publish/copy.html s=vh_text %}</p>
-{% assign vh_caption = t.sign_caption | default: t_en.sign_caption %}{% include terminal.html caption=vh_caption cmd="signtool sign /fd SHA256 /tr https://timestamp.example.com /td SHA256 /a MyApp.exe" %}
 {% endcapture %}
 {% include publish/section.html id="sign" art="website-windows" points=7 steps=true after=vh_after %}
 {% include publish/section.html id="choice" art="windows-choice" points=2 %}
