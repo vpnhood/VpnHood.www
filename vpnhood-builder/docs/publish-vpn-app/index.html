@@ -34,7 +34,7 @@ image: /assets/images/vpnhood-builder/docs/og/hub.jpg
   <table class="vh-docs-prose-table vh-docs-cards">
     <thead><tr>{% for vh_col in vh_cols %}{% assign vh_key = "credentials_col_" | append: vh_col %}<th scope="col">{{ t[vh_key] | default: t_en[vh_key] }}</th>{% endfor %}</tr></thead>
     <tbody>
-      {%- for vh_i in (1..6) %}
+      {%- for vh_i in (1..7) %}
       <tr>
         {%- for vh_col in vh_cols %}
         {%- capture vh_key %}credentials_{{ vh_i }}_{{ vh_col }}{% endcapture %}

@@ -30,7 +30,7 @@ LEFT, RIGHT, TOP = 264, 768, 182   # the cards of the built files: two columns, 
 # shot: (page, part). A part is a box of the picture, the column of the one card to show under the app's name, or another page,
 # whose first row of cards goes under this one's.
 SHOTS = {
-    "publish": ("publish-visitor-whole", (240, 56, 1280, 1074)),   # to the last place, before the line on keys
+    "publish": ("publish-visitor-whole", (240, 56, 1280, 1230)),   # to the last place, before the line on keys
     "design": ("design", PAGE),
     "design-phone": ("design", PREVIEW),
     "design-tv": ("design-tv", (658, 167, 1272, 767)),
@@ -38,6 +38,7 @@ SHOTS = {
     "google-play": ("build-ready-galaxy-store", LEFT),
     "galaxy-store": ("build-ready-galaxy-store", RIGHT),
     "app-store": ("build-ready-apple", LEFT),
+    "microsoft-store": ("build-ready-microsoft-store", LEFT),
     "android": ("build-ready-website", LEFT),
     "windows": ("build-ready-website", RIGHT),
     "signature": ("signature", (312, 30, 968, 768)),   # a dialog, with some of the page behind it

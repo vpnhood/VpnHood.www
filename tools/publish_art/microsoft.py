@@ -126,32 +126,4 @@ def refused():
     return b
 
 
-def source():
-    """Two files from two hands: a developer makes the Store's package, the builder makes your website's setup."""
-    b = Board("microsoft-source", "A developer's code becomes the .msix file for the Store; a design made in the browser becomes the .exe file for one's own website")
-    # the Store's
-    b.terminal(48, 82, 290, 226, (), size=26)
-    b.path("M126 186 L 92 220 L 126 254 M260 186 L 294 220 L 260 254 M208 172 L 178 268", c=D_LAV, w=11)
-    b.arrow("M362 196 H 384", (404, 196), 0, c=LAV)
-    b.file(430, 104, 150, ".msix", c=LAV)
-    b.arrow("M604 196 H 626", (646, 196), 0, c=LAV)
-    b.bag(676, 118, 170, 180)
-    b.brand("windows", 726, 172, 70, c=D_LAV)
-    b.path("M70 390 H 830", c=LAV, w=5, dash="2 22", o=.5)
-    # your website's
-    b.window(48, 470, 290, 234, address=False)
-    b.line(80, 552, 120, h=16, o=.75)
-    for i, c in enumerate((VIOLET, TEAL, ROSE)):
-        b.add(f'<circle cx="{98 + i * 50}" cy="616" r="18" fill="{c}"/>')
-    b.add(f'<circle cx="98" cy="616" r="25" fill="none" stroke="{MINT}" stroke-width="5"/>')
-    b.app(240, 584, 66)
-    b.arrow("M362 588 H 384", (404, 588), 0)
-    b.file(430, 496, 150, ".exe", c=MINT)
-    b.arrow("M604 588 H 626", (646, 588), 0)
-    b.window(672, 496, 180, 186, bar=44, address=False)
-    b.app(728, 552, 68)
-    b.add(f'<rect x="708" y="636" width="108" height="26" rx="13" fill="{TEAL}"/>')
-    return b
-
-
-ALL = (permission, package, console, refused, checkout, source)
+ALL = (permission, package, console, refused, checkout)
