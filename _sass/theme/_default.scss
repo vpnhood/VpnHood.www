@@ -1832,6 +1832,12 @@ h1, .h1, h2, .h2{
     .accordion-collapse.collapse{
         display: block;
     }
+    .accordion-button{
+        pointer-events: none;
+    }
+    .accordion-button::after{
+        display: none;
+    }
 }
 .accordion .accordion-item:not(:last-child){
     padding-bottom: 15px;

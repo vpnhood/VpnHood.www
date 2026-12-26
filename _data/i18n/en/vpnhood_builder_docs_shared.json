@@ -2,7 +2,7 @@
   "kind_store": "Store",
   "kind_store_text": "It reviews your app before people can get it.",
   "kind_web": "Web build",
-  "kind_web_text": "Not a store: people get it from your own page, and nobody reviews it.",
+  "kind_web_text": "Not a store: people get it from your own page, and no store reviews it.",
   "group_store": "Stores",
   "group_store_desc": "They review your app, list it for people who search, and keep it up to date.",
   "group_web": "Web builds",

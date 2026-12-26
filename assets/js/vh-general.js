@@ -570,7 +570,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // A long text that closes above the one just opened would pull that one off the screen, so its title is held where it was until both have moved.
 document.querySelectorAll(".vh-docs-templates").forEach((list) => list.addEventListener("show.bs.collapse", (event) => {
-    if (!list.querySelector(".accordion-collapse.show"))
+    const open = list.querySelector(".accordion-collapse.show");
+    if (!open || !(open.compareDocumentPosition(event.target) & Node.DOCUMENT_POSITION_FOLLOWING))
         return;
 
     const item = event.target.closest(".accordion-item");

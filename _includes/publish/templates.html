@@ -6,7 +6,8 @@
 
   keys  the texts in _data/publish_templates.yml, English on every page. A key is also the beginning of the text's words in the page's file,
         app_store_notes_title and app_store_notes_desc, and with dashes its anchor. A link to it opens it (vh-general.js). The box is the
-        site's one copy box (terminal.html), without a terminal's look.
+        site's one copy box (terminal.html), without a terminal's look. In a key that ends in _search each line has a button of its own, as the
+        store has a field for each word.
   level the titles' heading level (3): 2 on a page of templates alone, whose own title is the h1 over them
 {%- endcomment -%}
 {%- assign vh_gt_keys = include.keys | split: "," %}
@@ -29,7 +30,7 @@
         {%- if vh_gt_text contains "[" %}
         <p class="vh-docs-templates-fill">{{ vh_gs.texts_fill | default: vh_gs_en.texts_fill }}</p>
         {%- endif %}
-        <div lang="en">{% include terminal.html code=vh_gt_text %}</div>
+        <div lang="en">{% if vh_gt_key contains "_search" %}{% include terminal.html cmd=vh_gt_text %}{% else %}{% include terminal.html code=vh_gt_text %}{% endif %}</div>
       </div>
     </div>
   </div>

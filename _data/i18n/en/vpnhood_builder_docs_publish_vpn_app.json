@@ -75,7 +75,7 @@
   "microsoft_store_review": "Up to 3 business days, longer for a VPN",
   "microsoft_store_file": ".msix",
   "microsoft_store_special": "A VPN permission that a person grants. BUILDER doesn't make this package",
-  "android_cost": "Free. From 2027 a check: US$25, once",
+  "android_cost": "Free. From 2027 a check: US$25, once, if you have no Play account",
   "android_who": "Anyone",
   "android_review": "None",
   "android_file": ".apk",

@@ -1566,10 +1566,11 @@
     .vh-terminal pre{
         max-height: min(44rem, 75vh);
         overflow: auto;
-        // a shadow at the lower edge while there is more below, which the text's own end covers
+        // a shadow at the lower edge while there is more below, which the text's own end covers. It stands a pixel above the edge: where the
+        // edge falls between two pixels, Chrome leaves the last one uncovered, a stray line
         background:
             linear-gradient(transparent, var(--vh-surface-raised) 60%) bottom / 100% 3rem no-repeat local,
-            linear-gradient(transparent, var(--vh-border-strong)) bottom / 100% .9rem no-repeat scroll;
+            linear-gradient(transparent, var(--vh-border-strong)) left 0 bottom 1px / 100% .9rem no-repeat scroll;
         font-size: 15px;
         text-align: left;
     }

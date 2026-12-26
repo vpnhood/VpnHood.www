@@ -19,7 +19,7 @@
   "signature_2_title": "Your company signs it: only your name",
   "signature_2_desc": "Windows shows your company's name and no other. You open an account for <a href=\"[m_artifact_home]\">Azure Artifact Signing</a>, Microsoft's service for signing apps, and BUILDER then signs every version with it. <a href=\"#sign\">Step by step</a>.",
   "signature_3_title": "The first weeks",
-  "signature_3_desc": "Windows may ask people to confirm a new app, whoever signed it. That is normal, and <a href=\"[m_smartscreen]\">it goes away once enough people have installed it</a>.",
+  "signature_3_desc": "Windows may ask people to confirm a new app, whoever signed it. That is normal, and <a href=\"[m_smartscreen]\">it goes away once enough people have installed it</a>. A new version may bring it back for a while.",
   "signature_4_title": "Please don't skip the signature",
   "signature_4_desc": "Without one, Windows asks people to confirm each new version again, and <a href=\"[m_smart_app]\">some Windows 11 PCs don't open the app</a>. So press <b>Publish</b> only for a version that is signed.",
   "signature_alt": "A setup file that gets a signature with a time stamp, and its properties in Windows, where the company's name stands",

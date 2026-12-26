@@ -94,7 +94,7 @@ app_store_notes: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse.
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. Our servers also count [WHAT YOU COUNT, AND WHAT FOR].
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
@@ -119,7 +119,7 @@ apple_tv_notes: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse.
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. Our servers also count [WHAT YOU COUNT, AND WHAT FOR].
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
@@ -135,7 +135,7 @@ app_store_reply: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse.
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. Our servers also count [WHAT YOU COUNT, AND WHAT FOR].
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.

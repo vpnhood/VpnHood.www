@@ -66,7 +66,7 @@
   "brands_1_title": "One falls, all fall",
   "brands_1_desc": "A serious breach by one app can take down every app in the account.",
   "brands_2_title": "Each brand with its own account",
-  "brands_2_desc": "Then each one appears under its own company's name, and a problem with one app is less likely to reach the others. <a href=\"[g_related]\">Google can still close accounts that it sees as related</a>.",
+  "brands_2_desc": "Then each one appears under its own company's name, and a problem with one app is less likely to reach the others. But when Google closes an account for good, <a href=\"[g_related]\">it closes those that it sees as related too</a>.",
   "brands_3_title": "Each app with its own page",
   "brands_3_desc": "A store page written for that brand, with its own pictures. The same words on ten pages are a reason to be refused.",
   "brands_alt": "Four apps in one account, where a problem with one stops them all; below, four apps in accounts of their own, where the other three stay up",
