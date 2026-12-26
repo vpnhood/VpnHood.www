@@ -13,8 +13,8 @@ image: /assets/images/vpnhood-builder/docs/og/app-store-texts.jpg
   (owner, 2026-12-25). They are in _data/publish_templates.yml.
 {%- endcomment -%}
 {% capture vh_article %}
-{% include publish/hero.html art="app-store-texts" kind="store" %}
-{% include publish/templates.html keys="app_store_subtitle,app_store_keywords,app_store_promo,app_store_description,app_store_notes,apple_tv_notes,app_store_reply" %}
+{% include publish/hero.html art="app-store-texts" %}
+{% include publish/templates.html keys="app_store_subtitle,app_store_keywords,app_store_promo,app_store_description,app_store_notes,apple_tv_notes,app_store_reply" level=2 %}
 <p>{% assign vh_text = vh_gs.texts_how | default: vh_gs_en.texts_how %}{% include publish/copy.html s=vh_text %}</p>
 {% include publish/next.html count=2 %}
 {% endcapture %}

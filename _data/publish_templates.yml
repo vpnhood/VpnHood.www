@@ -94,13 +94,13 @@ app_store_notes: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. For nothing else.
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse.
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
 
   HOW IT WORKS
-  The app uses NEVPNManager with a Network Extension. It has no analytics and no advertising. Its privacy policy is at [LINK], and can be opened in the app.
+  The app uses NEVPNManager with a Network Extension. It has no analytics kit and no advertising. Its privacy policy is at [LINK], and can be opened in the app.
 
   CONTACT
   [NAME], [EMAIL], [PHONE]
@@ -119,12 +119,12 @@ apple_tv_notes: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. For nothing else.
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse.
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
 
-  The app sells nothing, takes no codes, and has no ads and no analytics.
+  The app sells nothing, takes no codes, and has no ads and no analytics kit.
 
   CONTACT
   [NAME], [EMAIL], [PHONE]
@@ -135,7 +135,7 @@ app_store_reply: |
   To connect, the app sends our servers a Client ID that the app has made, the app's ID and version, the operating system, and the rating the user last gave in the app, if any. The servers also see the IP address the user connects from. They keep [WHAT YOUR SERVERS KEEP] for [NUMBER] days. [ONLY IF IT IS TRUE: They keep no record of the websites people visit.]
 
   2. For what purposes do you collect this information?
-  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse. For nothing else.
+  To run the connection, to keep to the limits of a plan, to find faults and to stop abuse.
 
   3. Will the data be shared with any third parties? Where will it be stored?
   It is not sold, and not shared with third parties. It is stored on our servers in [COUNTRIES]. [HOSTING COMPANY] hosts them for us under a contract, and doesn't use the data.
@@ -201,7 +201,7 @@ microsoft_store_search: |
   online security
   encrypted tunnel
 microsoft_store_reason: |
-  [COMPANY] publishes this VPN app: [WEBSITE], [SUPPORT EMAIL]. It uses networkingVpnProvider for its Windows VPN plug-in, which sends the device's traffic through an encrypted tunnel to our servers once the user presses Connect. The app runs in an AppContainer, where this capability is the only way to provide a VPN. It is used for nothing else.
+  [COMPANY], [ADDRESS], publishes this VPN app: [WEBSITE], [SUPPORT EMAIL]. It uses networkingVpnProvider for its Windows VPN plug-in, which sends the device's traffic through an encrypted tunnel to our servers once the user presses Connect. The app runs in an AppContainer, where this capability is the only way to provide a VPN. It is used for nothing else.
 microsoft_store_notes: |
   [COMPANY], [ADDRESS], publishes this app.
   Website: [WEBSITE]

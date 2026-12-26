@@ -13,8 +13,8 @@ image: /assets/images/vpnhood-builder/docs/og/microsoft-store-texts.jpg
   (owner, 2026-12-25). They are in _data/publish_templates.yml.
 {%- endcomment -%}
 {% capture vh_article %}
-{% include publish/hero.html art="microsoft-store-texts" kind="store" %}
-{% include publish/templates.html keys="microsoft_store_reason,microsoft_store_short,microsoft_store_description,microsoft_store_search,microsoft_store_notes,microsoft_store_question" %}
+{% include publish/hero.html art="microsoft-store-texts" %}
+{% include publish/templates.html keys="microsoft_store_reason,microsoft_store_short,microsoft_store_description,microsoft_store_search,microsoft_store_notes,microsoft_store_question" level=2 %}
 <p>{% assign vh_text = vh_gs.texts_how | default: vh_gs_en.texts_how %}{% include publish/copy.html s=vh_text %}</p>
 {% include publish/next.html count=2 %}
 {% endcapture %}

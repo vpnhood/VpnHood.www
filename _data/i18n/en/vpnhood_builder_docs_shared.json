@@ -48,5 +48,6 @@
   "builder_documents_alt": "The dialog of VpnHood! BUILDER for an app's terms, filled in with a made-up company's name, address, email address, country, phone number and days for money back",
   "help_title": "We are here to help.",
   "help_desc": "If a step doesn't work, or you don't know what a store wants from you, <a href=\"/contact-us/\">write to us</a>.",
-  "texts_how": "Open a text, copy it with the button in its corner, fill in what stands in [BRACKETS], and take out what isn't true for you. The stores compare it with your app, your forms and your policy. Leave what the reviewers read in English, and translate what your customers read."
+  "texts_how": "The stores compare what you write with your app, your forms and your policy. Leave what the reviewers read in English, and translate what your customers read.",
+  "texts_fill": "Fill in what stands in [BRACKETS], and keep only what is true for you."
 }

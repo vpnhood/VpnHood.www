@@ -2,14 +2,16 @@
   Ready-made texts to copy, one under the other, as the site's FAQ (_includes/faq.html): a title opens its text with the same slide, and closes
   the one that was open (owner, 2026-12-25).
 
-    {% include publish/templates.html keys="app_store_subtitle,app_store_notes" %}
+    {% include publish/templates.html keys="app_store_subtitle,app_store_notes" level=2 %}
 
   keys  the texts in _data/publish_templates.yml, English on every page. A key is also the beginning of the text's words in the page's file,
         app_store_notes_title and app_store_notes_desc, and with dashes its anchor. A link to it opens it (vh-general.js). The box is the
         site's one copy box (terminal.html), without a terminal's look.
+  level the titles' heading level (3): 2 on a page of templates alone, whose own title is the h1 over them
 {%- endcomment -%}
 {%- assign vh_gt_keys = include.keys | split: "," %}
-<div class="accordion accordion-flush vh-docs-templates" id="texts">
+{%- assign vh_gt_level = include.level | default: 3 %}
+<div class="accordion accordion-flush vh-docs-templates" id="template-list">
   {%- for vh_gt_key in vh_gt_keys %}
   {%- assign vh_gt_id = vh_gt_key | replace: "_", "-" -%}
   {%- capture vh_g_key %}{{ vh_gt_key }}_title{% endcapture -%}
@@ -17,13 +19,17 @@
   {%- capture vh_g_key %}{{ vh_gt_key }}_desc{% endcapture -%}
   {%- assign vh_g_text = t[vh_g_key] | default: t_en[vh_g_key] %}
   <div class="accordion-item" id="{{ vh_gt_id }}">
-    <h3 class="accordion-header">
+    <h{{ vh_gt_level }} class="accordion-header">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#{{ vh_gt_id }}-text" aria-expanded="false" aria-controls="{{ vh_gt_id }}-text">{{ vh_g_title }}</button>
-    </h3>
-    <div id="{{ vh_gt_id }}-text" class="accordion-collapse collapse" data-bs-parent="#texts">
+    </h{{ vh_gt_level }}>
+    <div id="{{ vh_gt_id }}-text" class="accordion-collapse collapse" data-bs-parent="#template-list">
       <div class="accordion-body">
+        {%- assign vh_gt_text = site.data.publish_templates[vh_gt_key] %}
         <p>{% include publish/copy.html s=vh_g_text %}</p>
-        {% assign vh_gt_text = site.data.publish_templates[vh_gt_key] %}{% include terminal.html code=vh_gt_text %}
+        {%- if vh_gt_text contains "[" %}
+        <p class="vh-docs-templates-fill">{{ vh_gs.texts_fill | default: vh_gs_en.texts_fill }}</p>
+        {%- endif %}
+        <div lang="en">{% include terminal.html code=vh_gt_text %}</div>
       </div>
     </div>
   </div>

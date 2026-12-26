@@ -35,6 +35,7 @@ g_japan: https://support.google.com/paymentscenter/answer/17595997
 g_families: https://support.google.com/googleplay/android-developer/answer/9867159
 g_ages: https://support.google.com/googleplay/android-developer/answer/16569691
 g_tax: https://support.google.com/googleplay/android-developer/answer/138000
+g_related: https://support.google.com/googleplay/android-developer/answer/9899234
 g_enforcement: https://support.google.com/googleplay/android-developer/answer/2477981
 g_bundle: https://developer.android.com/guide/app-bundle
 g_tv: https://developer.android.com/training/tv/publishing/distribute
@@ -149,6 +150,7 @@ dev_microsoft: https://github.com/vpnhood/VpnHood/blob/develop/docs/publish-your
 m_artifact_home: https://azure.microsoft.com/en-us/products/artifact-signing/
 m_artifact: https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart
 m_artifact_roles: https://learn.microsoft.com/en-us/azure/artifact-signing/tutorial-assign-roles
+m_entra_secret: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials
 m_entra_app: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app
 an_register: https://support.google.com/android-developer-console/answer/16640821
 a_appid: https://developer.apple.com/help/account/identifiers/register-an-app-id/
@@ -162,7 +164,7 @@ n_india_apps: https://techcrunch.com/2025/01/02/cloudflares-vpn-app-among-half-d
 c_package: com.example.myvpn
 c_vpnservice: VpnService
 c_capability: networkingVpnProvider
-c_linux_run: sudo bash MyVPN-linux.run
+c_linux_run: sudo bash MyVPN-1.0.3-linux.run
 c_aab: .aab
 c_group: group.com.example.myvpn.ios
 c_extension: .networkextension

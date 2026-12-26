@@ -13,8 +13,8 @@ image: /assets/images/vpnhood-builder/docs/og/galaxy-store-texts.jpg
   (owner, 2026-12-25). They are in _data/publish_templates.yml.
 {%- endcomment -%}
 {% capture vh_article %}
-{% include publish/hero.html art="galaxy-store-texts" kind="store" %}
-{% include publish/templates.html keys="galaxy_store_request,galaxy_store_description,galaxy_store_search,galaxy_store_notes" %}
+{% include publish/hero.html art="galaxy-store-texts" %}
+{% include publish/templates.html keys="galaxy_store_request,galaxy_store_description,galaxy_store_search,galaxy_store_notes" level=2 %}
 <p>{% assign vh_text = vh_gs.texts_how | default: vh_gs_en.texts_how %}{% include publish/copy.html s=vh_text %}</p>
 {% include publish/next.html count=2 %}
 {% endcapture %}

@@ -13,8 +13,8 @@ image: /assets/images/vpnhood-builder/docs/og/google-play-texts.jpg
   (owner, 2026-12-25). They are in _data/publish_templates.yml.
 {%- endcomment -%}
 {% capture vh_article %}
-{% include publish/hero.html art="google-play-texts" kind="store" %}
-{% include publish/templates.html keys="google_play_short,google_play_description,google_play_declaration,google_play_video,google_play_access,google_play_appeal" %}
+{% include publish/hero.html art="google-play-texts" %}
+{% include publish/templates.html keys="google_play_short,google_play_description,google_play_declaration,google_play_video,google_play_access,google_play_appeal" level=2 %}
 <p>{% assign vh_text = vh_gs.texts_how | default: vh_gs_en.texts_how %}{% include publish/copy.html s=vh_text %}</p>
 {% include publish/next.html count=2 %}
 {% endcapture %}

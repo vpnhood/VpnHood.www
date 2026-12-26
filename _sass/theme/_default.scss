@@ -1827,6 +1827,12 @@ h1, .h1, h2, .h2{
 .accordion-collapse.collapse[hidden="until-found"]{
     display: block;
 }
+// Without scripts nothing would ever open one, so all of them are open.
+@media (scripting: none){
+    .accordion-collapse.collapse{
+        display: block;
+    }
+}
 .accordion .accordion-item:not(:last-child){
     padding-bottom: 15px;
     margin-bottom: 15px;

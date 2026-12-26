@@ -8,17 +8,15 @@
   <h2 id="builds">{{ t.builds_title | default: t_en.builds_title }}</h2>
   <p>{% assign vh_gb_text = t.builds_desc | default: t_en.builds_desc %}{% include publish/copy.html s=vh_gb_text %}</p>
   <ul class="vh-docs-builds">
-    {%- assign vh_gb_i = 0 %}
     {%- for vh_gb in site.data.publish_places %}
     {%- unless vh_gb.kind == "web" %}{% continue %}{% endunless %}
-    {%- assign vh_gb_i = vh_gb_i | plus: 1 -%}
-    {%- capture vh_gb_title %}builds_{{ vh_gb_i }}_title{% endcapture -%}
-    {%- capture vh_gb_desc %}builds_{{ vh_gb_i }}_desc{% endcapture -%}
+    {%- capture vh_gb_title %}place_{{ vh_gb.key }}_name{% endcapture -%}
+    {%- capture vh_gb_desc %}builds_{{ vh_gb.key }}{% endcapture -%}
     {%- assign vh_gb_text = t[vh_gb_desc] | default: t_en[vh_gb_desc] %}
     <li id="{{ vh_gb.key }}">
       <img src="/assets/images/vpnhood-builder/docs/{{ vh_gb.key }}.svg" data-vh-light-src="/assets/images/vpnhood-builder/docs/{{ vh_gb.key }}-light.svg" alt="" width="96" height="96" loading="lazy" />
       <div>
-        <h3>{{ t[vh_gb_title] | default: t_en[vh_gb_title] }}</h3>
+        <h3>{{ vh_gs[vh_gb_title] | default: vh_gs_en[vh_gb_title] }}</h3>
         <p>{% include publish/copy.html s=vh_gb_text %}</p>
       </div>
     </li>

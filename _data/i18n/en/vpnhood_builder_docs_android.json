@@ -2,7 +2,7 @@
   "meta_title": "Publishing a VPN App for Android on Your Website (APK) | VpnHood!",
   "meta_description": "Hand out your VPN app as an APK, without Google Play: why it is allowed, the signing key to keep safe, and what Google asks of your company from 2027.",
   "title": "Publishing a VPN app for Android on your website",
-  "lead": "An APK is Android's own kind of app file. On your website it needs no store and no review. Your company has one thing to do, and it comes in 2027: Google wants to know who is behind each app.",
+  "lead": "An APK is Android's own kind of app file. On your website it needs no store and no review. Your company has one thing to do: <a href=\"#verification\">register the app with Google</a>, best before anybody has it, as Android asks for that from 2027.",
   "hero_alt": "An APK file going into an Android phone that has the VPN app on it",
   "fact_1": ".apk",
   "fact_1_label": "the file you hand out",

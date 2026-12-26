@@ -553,7 +553,7 @@ document.addEventListener('DOMContentLoaded', function () {
 // A link to a ready-made text of BUILDER's docs (_includes/publish/templates.html) opens it: on arrival, and from the same page.
 (function () {
     function openTarget() {
-        const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        const target = location.hash && document.getElementById(location.hash.slice(1));
         const text = target && target.matches(".vh-docs-templates > .accordion-item") && target.querySelector(".accordion-collapse");
         if (text)
             bootstrap.Collapse.getOrCreateInstance(text, { toggle: false }).show();
@@ -567,3 +567,17 @@ document.addEventListener('DOMContentLoaded', function () {
     });
     window.addEventListener("load", openTarget); // Bootstrap's script is deferred
 })();
+
+// A long text that closes above the one just opened would pull that one off the screen, so its title is held where it was until both have moved.
+document.querySelectorAll(".vh-docs-templates").forEach((list) => list.addEventListener("show.bs.collapse", (event) => {
+    if (!list.querySelector(".accordion-collapse.show"))
+        return;
+
+    const item = event.target.closest(".accordion-item");
+    const top = item.getBoundingClientRect().top;
+    requestAnimationFrame(function hold() {
+        window.scrollBy({ top: item.getBoundingClientRect().top - top, behavior: "instant" });
+        if (list.querySelector(".collapsing"))
+            requestAnimationFrame(hold);
+    });
+}));
