@@ -48,7 +48,7 @@
   "apps_unreachable": "Sunucuya ulaşılamıyor: <b>[manager_mode]</b> değeri <b>[manager_public_in_token]</b> olan adreslerin sunucularınızın genel IP adresleri olduğunu ve sunucunun ya da bulutunuzun güvenlik duvarının bu adreslerin TCP portuna izin verdiğini kontrol edin. Uygulama bazı ağlarda bağlanıp diğerlerinde bağlanamıyorsa, o ağlar sunucuyu engelliyordur: <a href=\"/vpnhood-server/docs/ip-blocking/\">Sunucunuzun IP adresinin engellenmesini önleyin</a> sayfasına bakın.",
   "ask_title": "Desteğimize sorun",
   "ask_how": "Buradakilerin hiçbiri işe yaramadı mı? Proje menüsünün sonunda <b>[manager_support]</b> öğesini, ardından <b>[manager_new_ticket]</b> öğesini seçin. Hangi sunucu, çiftlik veya anahtarla ilgili olduğunu ve ne gördüğünüzü yazın; varsa bir resim ya da günlüğü ekleyin. Anahtarların kendisini ve parolaları yazmayın.",
-  "ask_answer": "Yanıt size e-postayla gelir ve aynı sayfada da görünür; menüde <b>[manager_support]</b> yanındaki sayı yanıtın geldiğini gösterir. Rolünüz <b>[manager_project_writer]</b> veya daha üstü olmalıdır.",
+  "ask_answer": "Yanıt size e-postayla gelir ve aynı sayfada da görünür; menüde <b>[manager_support]</b> yanındaki sayı yanıtın geldiğini gösterir. O e-postayı doğrudan da yanıtlayabilirsiniz. Rolünüz <b>[manager_project_writer]</b> veya daha üstü olmalıdır.",
   "next_title": "Sonraki adımlar",
   "next_domain": "Güvenilir bir sertifika ile kendi alan adınızı kullanın",
   "next_blocking": "Sunucunuzun IP adresinin engellenmesini önleyin"
