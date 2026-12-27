@@ -182,6 +182,9 @@ jobs:
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
+        with:
+          # without it the action leaves out every dot-folder, and /.well-known/security.txt (RFC 9116) answered 404
+          include-hidden-files: true
 
   deploy:
     needs: build
