@@ -1,0 +1,83 @@
+---
+layout: none
+i18n: hall_of_fame
+noindex: true    # the hall of fame gives no search ranking, to us or through its links
+sitemap: false
+extra_css:
+  - /assets/css/custom.css
+nav_active: resources
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+<main id="vhMain">
+  <div class="container">
+    <div class="section-start-text pb-2" data-aos="fade-up" data-aos-duration="1000">
+      <div class="section-label">
+        <p class="vh-txt-grad-purple-400">{{ t.eyebrow }}</p>
+      </div>
+      <h1 class="section-title vh-txt-grad-purple-400">{{ t.page_title }}</h1>
+      <p class="section-desc mb-0">{{ t.page_desc }}</p>
+    </div>
+
+    {%- comment -%} The names appear once someone is credited, never as an empty list (_data/security_researchers.yml). {%- endcomment -%}
+    {%- assign credited_count = 0 -%}
+    {%- for group in site.data.security_researchers.years -%}
+      {%- assign credited_count = credited_count | plus: group.researchers.size -%}
+    {%- endfor -%}
+    {%- if credited_count > 0 %}
+    <div class="section-start-text mt-5 pt-lg-4" data-aos="fade-up" data-aos-duration="1000">
+      <div class="section-label">
+        <p class="vh-txt-grad-purple-400">{{ t.list_label }}</p>
+      </div>
+      <h2 id="names" class="section-title vh-txt-grad-purple-400">{{ t.list_title }}</h2>
+      <p class="section-desc">{{ t.list_desc }}</p>
+    </div>
+    <div class="vh-card-light rounded-4 p-4 p-md-5" data-aos="fade-up" data-aos-duration="1000">
+      {%- for group in site.data.security_researchers.years %}
+      {%- if group.researchers.size > 0 %}
+      <h3 class="h5 mb-3">{{ group.year }}</h3>
+      <ul class="vh-hof-names">
+        {%- for researcher in group.researchers %}
+        <li>{% if researcher.url %}<a href="{{ researcher.url }}" target="_blank" rel="nofollow noopener"><bdi>{{ researcher.name }}</bdi><span class="visually-hidden"> {{ tc.new_tab }}</span></a>{% else %}<bdi>{{ researcher.name }}</bdi>{% endif %}{% if researcher.product %}<span class="vh-hof-product"> · {{ t[researcher.product] }}</span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    {%- endif %}
+
+    <div class="section-start-text mt-5 pt-5" data-aos="fade-up" data-aos-duration="1000">
+      <div class="section-label">
+        <p class="vh-txt-grad-purple-400">{{ t.report_label }}</p>
+      </div>
+      <h2 id="report" class="section-title vh-txt-grad-purple-400">{{ t.report_title }}</h2>
+      <p class="section-desc">{{ t.report_desc }}</p>
+    </div>
+    <div class="vh-card-light rounded-4 p-4 p-md-5" data-aos="fade-up" data-aos-duration="1000">
+      <dl class="vh-facts">
+        <dt>{{ t.fact_where }}</dt>
+        <dd>{{ t.fact_where_value }}</dd>
+        <dt>{{ t.fact_what }}</dt>
+        <dd>{{ t.fact_what_value }}</dd>
+        <dt>{{ t.fact_reward }}</dt>
+        <dd>{{ t.fact_reward_value }}</dd>
+      </dl>
+      <div class="d-flex flex-wrap gap-4 mt-4">
+        <a class="vh-text-btn vh-txt-purple-300" href="https://github.com/vpnhood/VpnHood/security/advisories/new" target="_blank" rel="noopener">
+          <span>{{ t.report_link }}</span><span class="visually-hidden"> {{ tc.new_tab }}</span>
+          <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+        <a class="vh-text-btn vh-txt-purple-300" href="https://github.com/vpnhood/VpnHood/security/policy" target="_blank" rel="noopener">
+          <span>{{ t.policy_link }}</span><span class="visually-hidden"> {{ tc.new_tab }}</span>
+          <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+        <a class="vh-text-btn vh-txt-purple-300" href="{{ vh_base }}/security-audit/">
+          <span>{{ t.audit_link }}</span>
+          <svg class="vh-rtl-mirror" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+{% include footer.html %}

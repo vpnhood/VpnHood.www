@@ -23,5 +23,6 @@
   "fact_by_value": "开放技术基金会（Open Technology Fund）红队实验室",
   "fact_report": "评估报告",
   "fact_report_value": "全文公开",
-  "results_link": "前往开放技术基金会（Open Technology Fund）阅读完整结果"
+  "results_link": "前往开放技术基金会（Open Technology Fund）阅读完整结果",
+  "hof_text": "发现了安全问题？请私下报告，您的名字就有机会出现在我们的<a href=\"/hall-of-fame/\">名人堂</a>中。"
 }

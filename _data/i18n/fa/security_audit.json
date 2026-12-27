@@ -23,5 +23,6 @@
   "fact_by_value": "Red Team Lab در Open Technology Fund",
   "fact_report": "گزارش",
   "fact_report_value": "منتشرشده به‌طور کامل",
-  "results_link": "مشاهده نتایج در Open Technology Fund"
+  "results_link": "مشاهده نتایج در Open Technology Fund",
+  "hof_text": "مشکلی امنیتی پیدا کرده‌اید؟ محرمانه گزارش بدهید تا نام شما در <a href=\"/hall-of-fame/\">تالار افتخار</a> ما بیاید."
 }

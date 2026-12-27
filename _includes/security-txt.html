@@ -9,9 +9,9 @@
 
   The contacts and the policy are VpnHood's SECURITY.md in the vpnhood/VpnHood
   repo, which is where researchers already find them: change the two together.
-  Credit goes in the GitHub advisory, as SECURITY.md promises, so
-  `Acknowledgments:` points at the repo's advisories. It is the RFC 9116
-  spelling, American, with no middle "e"; parsers do not match the British one.
+  Credit goes on /hall-of-fame/ (and in a code fix's GitHub advisory, as
+  SECURITY.md promises), so `Acknowledgments:` points at that page. It is the
+  RFC 9116 spelling, American, with no middle "e"; parsers do not match the British one.
 
   Expires is REQUIRED and must be a future RFC 3339 timestamp. It is the build
   time plus one year, so every deploy refreshes it; a hardcoded date would lapse
@@ -21,7 +21,7 @@ Contact: https://github.com/vpnhood/VpnHood/security/advisories/new
 Contact: mailto:support@vpnhood.com
 Expires: {{ site.time | date: '%s' | plus: 31536000 | date: '%Y-%m-%dT%H:%M:%S%:z' }}
 Policy: https://github.com/vpnhood/VpnHood/security/policy
-Acknowledgments: https://github.com/vpnhood/VpnHood/security/advisories
+Acknowledgments: {{ '/hall-of-fame/' | absolute_url }}
 Preferred-Languages: en
 Canonical: {{ '/.well-known/security.txt' | absolute_url }}
 Canonical: {{ '/security.txt' | absolute_url }}

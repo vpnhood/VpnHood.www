@@ -1,0 +1,26 @@
+# Security researchers credited on /hall-of-fame/, as on paymenthood.com's /disclosure/.
+#
+# Rendered by hall-of-fame/index.html and pointed at by the `Acknowledgments:` field
+# of _includes/security-txt.html. Adding a name here is the whole publication step.
+#
+# Only add someone once the report is accepted and its fix has shipped: a name here
+# says publicly that we agreed the finding was real. Use the exact name the person
+# asked to be credited under; ask if they did not say. Anyone who asked to stay
+# anonymous is left out, never listed as "Anonymous": a count of unnamed entries
+# would tell how many problems we had.
+#
+# `url` is the page the person asked us to link, left out where they named none; the
+# page links it with rel="nofollow", and the page itself is noindex, so it passes no
+# search ranking. `product` is a key of _data/i18n/en/hall_of_fame.json
+# (product_connect, product_client, product_server, product_manager, product_website,
+# product_store).
+#
+# No severity, no kind of flaw, no date beyond the year: a list of what broke and when
+# is a map for the next attacker, and someone may still run the old version.
+#
+# Newest year first; within a year, in the order they were credited. A year with no
+# names is skipped, and with no names at all the list is not shown.
+
+years:
+  - year: 2026
+    researchers: []

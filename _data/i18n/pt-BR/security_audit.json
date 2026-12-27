@@ -23,5 +23,6 @@
   "fact_by_value": "Red Team Lab do Open Technology Fund",
   "fact_report": "Relatório",
   "fact_report_value": "Publicado na íntegra",
-  "results_link": "Confira os resultados no Open Technology Fund"
+  "results_link": "Confira os resultados no Open Technology Fund",
+  "hof_text": "Encontrou um problema de segurança? Relate em particular, e seu nome pode entrar no nosso <a href=\"/hall-of-fame/\">hall da fama</a>."
 }

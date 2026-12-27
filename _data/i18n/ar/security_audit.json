@@ -23,5 +23,6 @@
   "fact_by_value": "مختبر الفريق الأحمر التابع لـ Open Technology Fund",
   "fact_report": "التقرير",
   "fact_report_value": "منشور بالكامل",
-  "results_link": "اقرأ النتائج على موقع Open Technology Fund"
+  "results_link": "اقرأ النتائج على موقع Open Technology Fund",
+  "hof_text": "وجدت مشكلة أمنية؟ أبلغ عنها بشكل خاص، ويمكن أن يظهر اسمك في <a href=\"/hall-of-fame/\">قاعة الشرف</a> لدينا."
 }

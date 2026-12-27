@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "items": {
+    "meta_title": "VpnHood! Security Hall of Fame",
+    "meta_description": "The people who found a security problem in VpnHood!, reported it privately, and gave us time to fix it. How to report one, and what you get.",
+    "eyebrow": "Security",
+    "page_title": "Hall of fame",
+    "page_desc": "Find a security problem in VpnHood!, tell us privately, and give us time to fix it. Once the fix is out, your name goes on this page, just as you ask for it.",
+    "list_label": "Thank you",
+    "list_title": "They told us first",
+    "list_desc": "Everyone here found something real, reported it privately, and waited for our fix before telling anyone else. Names appear as each one asked to be credited; anyone who preferred to stay anonymous is not listed.",
+    "product_connect": "VpnHood! CONNECT",
+    "product_client": "VpnHood! CLIENT",
+    "product_server": "VpnHood! SERVER",
+    "product_manager": "VpnHood! MANAGER",
+    "product_website": "our website",
+    "product_store": "our store",
+    "report_label": "Report a problem",
+    "report_title": "Found something?",
+    "report_desc": "Report it privately, never in a public issue or discussion, so nobody can use it before the fix is out.",
+    "fact_where": "Where",
+    "fact_where_value": "GitHub's private report, or an email to support@vpnhood.com with \"Security\" in the subject",
+    "fact_what": "What to send",
+    "fact_what_value": "What is affected and its version, how to reproduce it, and what it lets an attacker do",
+    "fact_reward": "What you get",
+    "fact_reward_value": "An answer to every report, a real fix, and your name here if you want it. We don't run a paid bug bounty.",
+    "report_link": "Report on GitHub",
+    "policy_link": "Our security policy",
+    "audit_link": "Our security audit"
+  }
+}

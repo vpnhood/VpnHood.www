@@ -1976,6 +1976,31 @@ a.vh-feature-chip:hover{
     opacity: .75;
 }
 
+// The hall of fame's names: one pill each, wrapping as the row fills, the product they
+// reported on dimmed beside the name. A year's heading sits above its pills.
+.vh-hof-names{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin: 0 0 2rem;
+    padding: 0;
+    list-style: none;
+}
+
+.vh-hof-names:last-child{
+    margin-bottom: 0;
+}
+
+.vh-hof-names li{
+    padding: .45rem 1rem;
+    border: 1px solid var(--vh-hairline);
+    border-radius: 999px;
+}
+
+.vh-hof-product{
+    color: var(--vh-text-dim);
+}
+
 // Facts as a spec table (the audit's scope, the company on About us): a narrow label
 // column so the values line up, hairlines between rows, and one column on a phone.
 .vh-facts{
