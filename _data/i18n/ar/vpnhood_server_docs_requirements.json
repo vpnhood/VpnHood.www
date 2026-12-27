@@ -9,7 +9,7 @@
   "th_versions": "الإصدارات",
   "arch_rolling": "إصدار متجدد",
   "linux_needs": "يحتاج أمر التثبيت إلى صلاحيات root وإلى systemd الذي يشغّل الخادم كخدمة. وإن لم تكن في النظام ICU، وهي مكتبة يحتاجها الخادم، يثبّتها الأمر. وبدون صلاحيات root، يظل بإمكانك <a href=\"/vpnhood-server/docs/without-root/\">تثبيت الخادم بحساب المستخدم الخاص بك</a>، مع بعض القيود.",
-  "linux_tun": "يحتاج محوّل VPN في الخادم إلى جهاز TUN وإلى الأمرين <code>[cmd_ip]</code> و <code>[cmd_iptables]</code>، وهي متوفرة في كل الخوادم تقريبًا. وبدونها تظل التطبيقات تتصل، لكنها تعمل دائمًا في <a href=\"/features/cloak-mode/\">وضع التخفي</a>.",
+  "linux_tun": "يحتاج محوّل VPN في الخادم إلى جهاز TUN وإلى الأمرين <code>[cmd_ip]</code> و <code>[cmd_iptables]</code>، وهي متوفرة في كل الخوادم تقريبًا. وإن لم يكن <code>[cmd_iptables]</code> في النظام، يثبّته أمر التثبيت. وبدونها تظل التطبيقات تتصل، لكنها تعمل دائمًا في <a href=\"/features/cloak-mode/\">وضع التخفي</a>.",
   "linux_unsupported": "غير مدعومة: Alpine والتوزيعات الأخرى المبنية على musl بدلًا من glibc، حيث يمكنك تشغيل الخادم في Docker، والتوزيعات الأقدم من glibc 2.27 مثل CentOS 7.",
   "docker_title": "Docker",
   "docker_desc": "تعمل صورة Docker الخاصة بالخادم على أي جهاز Linux فيه Docker وإضافة compose الخاصة به، على x64 أو ARM64، بما في ذلك Alpine: راجع <a href=\"/vpnhood-server/docs/install/docker/\">تثبيت VpnHood! SERVER باستخدام Docker</a>. لا تحتوي الحاوية على جهاز TUN، لذا تستخدم التطبيقات فيها وضع التخفي دائمًا، وهذا يكلّف قليلًا من السرعة والبطارية.",

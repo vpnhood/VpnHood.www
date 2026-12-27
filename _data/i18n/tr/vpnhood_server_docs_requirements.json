@@ -9,7 +9,7 @@
   "th_versions": "Sürümler",
   "arch_rolling": "Sürekli sürüm (rolling release)",
   "linux_needs": "Kurulum komutu root erişimi ve sunucuyu bir servis olarak çalıştıran systemd gerektirir. Sistemde sunucunun ihtiyaç duyduğu bir kütüphane olan ICU yoksa komut onu kurar. Root erişimi olmadan da, birkaç sınırlamayla <a href=\"/vpnhood-server/docs/without-root/\">sunucuyu kendi kullanıcı hesabınızla kurabilirsiniz</a>.",
-  "linux_tun": "Sunucunun VPN adaptörü bir TUN aygıtı ile <code>[cmd_ip]</code> ve <code>[cmd_iptables]</code> komutlarına ihtiyaç duyar; bunlar neredeyse her sunucuda vardır. Bunlar olmadan uygulamalar yine bağlanır, ancak her zaman <a href=\"/features/cloak-mode/\">Kamufle Modu</a> kullanılır.",
+  "linux_tun": "Sunucunun VPN adaptörü bir TUN aygıtı ile <code>[cmd_ip]</code> ve <code>[cmd_iptables]</code> komutlarına ihtiyaç duyar; bunlar neredeyse her sunucuda vardır. Sistemde <code>[cmd_iptables]</code> yoksa kurulum komutu onu kurar. Bunlar olmadan uygulamalar yine bağlanır, ancak her zaman <a href=\"/features/cloak-mode/\">Kamufle Modu</a> kullanılır.",
   "linux_unsupported": "Desteklenmeyenler: Alpine ve glibc yerine musl üzerine kurulu diğer dağıtımlar (bunlarda sunucuyu Docker'da çalıştırabilirsiniz) ve CentOS 7 gibi glibc 2.27'den eski dağıtımlar.",
   "docker_title": "Docker",
   "docker_desc": "Sunucunun Docker imajı, Docker ve compose eklentisi olan her Linux makinede, x64 veya ARM64 üzerinde, Alpine dahil çalışır: <a href=\"/vpnhood-server/docs/install/docker/\">Docker ile VpnHood! SERVER Kurulumu</a> sayfasına bakın. Konteynerde TUN aygıtı yoktur, bu yüzden orada uygulamalar her zaman Kamufle Modu'nu kullanır; bu da biraz hıza ve pile mal olur.",
