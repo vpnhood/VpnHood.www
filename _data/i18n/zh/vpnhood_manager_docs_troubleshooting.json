@@ -13,6 +13,7 @@
   "st_lost": "<b>[manager_lost]</b>：服务器已停止向 MANAGER 上报。",
   "st_error": "<b>[manager_error]</b>：服务器无法应用其设置。",
   "status_new": "新连接只会分配给状态为 <b>[manager_idle]</b>、<b>[manager_active]</b> 或 <b>[manager_configuring]</b> 的服务器。",
+  "status_find": "服务器较多时，打开 <b>[manager_servers]</b>，在列表上方的 <b>[manager_status]</b> 中选择一种状态，即可只查看这些服务器。点击列名（例如 <b>[manager_memory]</b>），占用最多的服务器会排在最前面。在 <b>[manager_overview]</b> 中，点击 <b>[manager_live_status]</b> 下的数字，即可查看对应的服务器。",
   "ssh_title": "通过 SSH 安装失败",
   "ssh_desc": "当 MANAGER 无法登录机器时，会立即显示错误信息，并在 <b>[manager_details]</b> 中列出它收到的全部返回内容。登录成功后，安装对话框会实时跟踪安装程序的进度；如果安装程序失败，对话框会显示 <b>[manager_failed_after]</b>、失败原因以及安装程序输出的内容。常见消息如下：",
   "ssh_no_public": "<b>[manager_err_no_public]</b>：MANAGER 通过互联网访问服务器，因此请输入服务器的公网 IP 地址或指向它的域名。",

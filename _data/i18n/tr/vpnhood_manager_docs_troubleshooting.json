@@ -13,6 +13,7 @@
   "st_lost": "<b>[manager_lost]</b>: Sunucu MANAGER'a rapor göndermeyi bıraktı.",
   "st_error": "<b>[manager_error]</b>: Sunucu ayarlarını uygulayamadı.",
   "status_new": "Yeni bağlantılar yalnızca durumu <b>[manager_idle]</b>, <b>[manager_active]</b> veya <b>[manager_configuring]</b> olan bir sunucuya gider.",
+  "status_find": "Çok sayıda sunucunuz varsa <b>[manager_servers]</b> sayfasını açın ve listenin üstündeki <b>[manager_status]</b> filtresinden bir durum seçerek yalnızca o sunucuları görün. En çok kullanan sunucuların başta gelmesi için <b>[manager_memory]</b> gibi bir sütunun adını seçin. <b>[manager_overview]</b> sayfasında <b>[manager_live_status]</b> altındaki bir sayıyı seçerek o sunucuları görün.",
   "ssh_title": "SSH üzerinden kurulum başarısız oluyor",
   "ssh_desc": "MANAGER makineye giriş yapamadığında bunu hemen bildirir; aldığı yanıtın tamamı <b>[manager_details]</b> altında yer alır. Giriş yaptıktan sonra kurulum iletişim kutusu yükleyicinin çalışmasını izler; yükleyici başarısız olursa iletişim kutusu <b>[manager_failed_after]</b> ifadesini, nedenini ve yükleyicinin çıktısını gösterir. En sık karşılaşılan mesajlar:",
   "ssh_no_public": "<b>[manager_err_no_public]</b>: MANAGER sunucuya internet üzerinden ulaşır; bu yüzden sunucunun genel IP adresini veya sunucuyu gösteren bir alan adını girin.",

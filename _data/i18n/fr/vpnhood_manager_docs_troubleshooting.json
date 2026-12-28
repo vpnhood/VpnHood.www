@@ -13,6 +13,7 @@
   "st_lost": "<b>[manager_lost]</b> : il n'envoie plus de rapports à MANAGER.",
   "st_error": "<b>[manager_error]</b> : il n'a pas pu appliquer ses paramètres.",
   "status_new": "Seul un serveur <b>[manager_idle]</b>, <b>[manager_active]</b> ou <b>[manager_configuring]</b> reçoit de nouvelles connexions.",
+  "status_find": "Si vous avez beaucoup de serveurs, ouvrez <b>[manager_servers]</b> et choisissez un état dans <b>[manager_status]</b>, au-dessus de la liste, pour ne voir que ces serveurs. Sélectionnez le nom d'une colonne, comme <b>[manager_memory]</b>, pour afficher d'abord les serveurs qui en utilisent le plus. Dans <b>[manager_overview]</b>, sélectionnez un nombre sous <b>[manager_live_status]</b> pour voir ces serveurs.",
   "ssh_title": "L'installation via SSH échoue",
   "ssh_desc": "Lorsque MANAGER ne parvient pas à se connecter à la machine, il le signale aussitôt, avec, sous <b>[manager_details]</b>, tout ce qu'il a reçu en retour. Une fois la connexion établie, la boîte de dialogue d'installation suit en direct le programme d'installation et, si celui-ci échoue, elle indique <b>[manager_failed_after]</b>, la raison et ce qu'il a affiché. Les messages les plus courants :",
   "ssh_no_public": "<b>[manager_err_no_public]</b> : MANAGER joint le serveur via Internet ; saisissez donc l'adresse IP publique du serveur, ou un nom qui pointe vers lui.",

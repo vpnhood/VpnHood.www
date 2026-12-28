@@ -13,6 +13,7 @@
   "st_lost": "<b>[manager_lost]</b>: it has stopped reporting to MANAGER.",
   "st_error": "<b>[manager_error]</b>: it could not use its settings.",
   "status_new": "New connections go only to a server that is <b>[manager_idle]</b>, <b>[manager_active]</b> or <b>[manager_configuring]</b>.",
+  "status_find": "With many servers, open <b>[manager_servers]</b> and choose a status in <b>[manager_status]</b> above the list, to see those servers alone. Select a column's name, such as <b>[manager_memory]</b>, to list the servers that use the most first. On <b>[manager_overview]</b>, select a number under <b>[manager_live_status]</b> to see those servers.",
   "ssh_title": "Installing over SSH fails",
   "ssh_desc": "When MANAGER cannot sign in to the machine, it says so at once, with everything it got back under <b>[manager_details]</b>. Once it has, the install dialog follows the installer, and if the installer fails, the dialog says <b>[manager_failed_after]</b>, why, and what the installer printed. The usual messages:",
   "ssh_no_public": "<b>[manager_err_no_public]</b>: MANAGER reaches the server over the internet, so enter the server's public IP address, or a name that points to it.",

@@ -13,6 +13,7 @@
   "st_lost": "<b>[manager_lost]</b>: ha smesso di inviare report a MANAGER.",
   "st_error": "<b>[manager_error]</b>: non è riuscito ad applicare le sue impostazioni.",
   "status_new": "Le nuove connessioni vanno solo a un server in stato <b>[manager_idle]</b>, <b>[manager_active]</b> o <b>[manager_configuring]</b>.",
+  "status_find": "Se hai molti server, apri <b>[manager_servers]</b> e scegli uno stato in <b>[manager_status]</b>, sopra l'elenco, per vedere solo quei server. Seleziona il nome di una colonna, come <b>[manager_memory]</b>, per vedere per primi i server che ne usano di più. In <b>[manager_overview]</b>, seleziona un numero sotto <b>[manager_live_status]</b> per vedere quei server.",
   "ssh_title": "L'installazione via SSH non riesce",
   "ssh_desc": "Quando MANAGER non riesce ad accedere alla macchina, lo segnala subito, con tutto ciò che ha ricevuto in risposta sotto <b>[manager_details]</b>. Una volta effettuato l'accesso, la finestra di dialogo di installazione segue l'avanzamento del programma di installazione e, se questo fallisce, mostra <b>[manager_failed_after]</b>, il motivo e l'output del programma. Ecco i messaggi più comuni:",
   "ssh_no_public": "<b>[manager_err_no_public]</b>: MANAGER raggiunge il server via internet, quindi inserisci il suo indirizzo IP pubblico, o un nome che punti al server.",
