@@ -58,8 +58,10 @@ jobs:
       # wiki-era file name so the page templates did not have to change.
       - name: Sync legal pages
         run: |
+          # GitHub's raw server answers 503 now and then (2 of these 14 at once, 2026-12-27): --retry asks again after 1, 2, 4, ...
+          # seconds on such an answer or a timeout, and a file that isn't there still fails at once
           sync_repo() {
-            curl -sfL "https://raw.githubusercontent.com/vpnhood/VpnHood/develop/docs/legal/end-user/$1.md" \
+            curl -sfL --retry 6 "https://raw.githubusercontent.com/vpnhood/VpnHood/develop/docs/legal/end-user/$1.md" \
               -o "_includes/legals/$2.md"
             echo "synced $2 (VpnHood repo)"
           }
