@@ -26,7 +26,7 @@ Smart Proxies = Smart Proxies (the feature page's own title)
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 reverse proxy = reverse proxy (le; never proxy inverse)
-farm / server farm = ferme / ferme de serveurs (never cluster)
+fleet / server fleet = flotte / flotte de serveurs (never ferme, never cluster)
 access key = clé d'accès · certificate = certificat · container = conteneur · firewall = pare-feu
 premium code = code Premium (never code d'accès)
 standalone = autonome · managed = géré · web panel = interface web (never panneau web)

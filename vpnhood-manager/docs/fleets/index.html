@@ -1,0 +1,111 @@
+---
+layout: none
+i18n: vpnhood_manager_docs_fleets
+nav_active: self-hosted
+extra_css:
+  - /assets/css/custom.css
+---
+{% include header.html %}
+{% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
+{%- comment -%}
+  Written for the MANAGER of 2026-10-28 and read from both sources: the access server's
+  develop (v4.0.426, published to production on 2026-10-25; origin/main holds v4.0.419, the
+  same for fleets) and its console's, which differs from main only in build files. Every
+  project starts with Server Fleet 1 (ProjectService); a new fleet takes only a name, gets the
+  project's default profile, PushTokenToClient on and a self-signed PublicInToken certificate
+  with a made-up name, and has no token until a server reports a PublicInToken address
+  (FleetTokenBuilder, TokenError in red under Name). The Server Fleet field of Add a Server and
+  of a new key shows only with more than one fleet. A server with its own certificates can't
+  move (ServerService); a moved server or key refuses the old fleet's keys with an
+  AccessError, on which nothing is pushed (SessionService). Push sends the key rebuilt from
+  the fleet's token on every reply but AccessError and AccessLocked, once every server with a
+  PublicInToken address is Idle or Active, or at once for a key with only a domain
+  (BuildResponseAccessKey). Fleet token URLs: the encrypted token at each Publish Url, which
+  keys carry; apps read them only after a failed connect (VpnHoodApp); Auto Upload Off,
+  POST, PUT or PUT & POST, filled in from a GitHub, GitLab or Bitbucket Publish Url. A fleet
+  with a server can't be deleted; its keys go with it. The plan's fleet and repo quotas are
+  left out: production may set its own. The screenshot is real app UI, with a light
+  copy since 2026-12-20: the test project's Server Fleet 1 (Vh/.user/docs/manager-test-projects.md), its
+  Server Fleet card 800px wide in MANAGER's dark theme, captured at 2x and cropped below
+  Allow Premium Code by .tmp/mgr-fleet-shot.js. MANAGER's screen text is a placeholder from
+  _data/code.yml, filled in by copy.html. No links to the GitHub wiki.
+  The speed test (2026-12-14, MANAGER's fleet switch and its servers' links, owner's orders of that day): a fleet's
+  SpeedTestKey (null off), set in its own dialog, 4 to 64 letters, digits, - or _, random by default (Rotate); each
+  server's key an HMAC of its GUID under it; the links from ServerSpeedTest (SpeedTestService): the server's own CA-signed
+  or DomainOnly domains, the fleet's while it is the fleet's only server, then its public addresses. Its pictures are
+  the local build's dialogs at 2x, the links' one with a light copy since 2026-12-20 and the speed test's dark alone, as no script
+  takes it any more, in the 13 languages, taken on 2026-12-14 from demo data (example domains and
+  documentation addresses).
+{%- endcomment -%}
+{% capture vh_article %}
+{% include docs-hero.html art="vpnhood-manager/docs/hero-fleets.svg" %}
+
+<h2 id="where">{{ t.where_title }}</h2>
+<p>{% include copy.html s=t.where_desc %}</p>
+<p>{% include copy.html s=t.where_page %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="fleet" light=true alt=t.shot_alt %}
+  <figcaption>{% include copy.html s=t.shot_caption %}</figcaption>
+</figure>
+
+<h2 id="when">{{ t.why_title }}</h2>
+<p>{% include copy.html s=t.why_desc %}</p>
+
+<h2 id="create">{{ t.create_title }}</h2>
+<p>{% include copy.html s=t.create_how %}</p>
+<p>{% include copy.html s=t.create_starts %}</p>
+<p>{{ t.create_empty }}</p>
+
+<h2 id="servers">{{ t.servers_title }}</h2>
+<p>{% include copy.html s=t.servers_add %}</p>
+<p>{% include copy.html s=t.servers_move %}</p>
+<p>{{ t.servers_last }}</p>
+
+<h2 id="keys">{{ t.keys_title }}</h2>
+<p>{% include copy.html s=t.keys_fleet %}</p>
+<p>{% include copy.html s=t.keys_carry %}</p>
+<p>{% include copy.html s=t.keys_move %}</p>
+
+<h2 id="push">{{ t.push_title }}</h2>
+<p>{% include copy.html s=t.push_desc %}</p>
+<p>{% include copy.html s=t.push_wait %}</p>
+<p>{% include copy.html s=t.push_reach %}</p>
+
+<h2 id="token-urls">{{ t.urls_title }}</h2>
+<p>{{ t.urls_desc }}</p>
+<p>{% include copy.html s=t.urls_more %}</p>
+<p>{% include copy.html s=t.urls_add %}</p>
+<ul>
+  <li>{% include copy.html s=t.urls_off %}</li>
+  <li>{% include copy.html s=t.urls_upload %}</li>
+</ul>
+<p>{{ t.urls_status }}</p>
+<p>{% include copy.html s=t.urls_keys %}</p>
+
+<h2 id="speed-test">{{ t.speed_title }}</h2>
+<p>{% include copy.html s=t.speed_desc %}</p>
+<p>{% include copy.html s=t.speed_on %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="speed-test" light=true alt=t.speed_shot_alt %}
+  <figcaption>{% include copy.html s=t.speed_shot_caption %}</figcaption>
+</figure>
+<p>{{ t.speed_key }}</p>
+<h3 id="speed-test-links">{{ t.links_title }}</h3>
+<p>{% include copy.html s=t.links_where %}</p>
+<figure class="vh-docs-shot">
+  {% include manager-shot.html name="speed-test-links" light=true alt=t.links_shot_alt %}
+  <figcaption>{% include copy.html s=t.links_shot_caption %}</figcaption>
+</figure>
+<p>{{ t.links_domains }}</p>
+<p>{% include copy.html s=t.links_off %}</p>
+<h2 id="delete">{{ t.delete_title }}</h2>
+<p>{% include copy.html s=t.delete_desc %}</p>
+
+<h2 id="next-steps">{{ t.next_title }}</h2>
+<ul>
+  <li><a href="{{ vh_base }}/vpnhood-manager/docs/certificates/#domain">{{ t.next_domain }}</a></li>
+  <li><a href="{{ vh_base }}/vpnhood-manager/docs/server-profiles/">{{ t.next_profile }}</a></li>
+</ul>
+{% endcapture %}
+{% include docs.html article=vh_article %}
+{% include footer.html %}

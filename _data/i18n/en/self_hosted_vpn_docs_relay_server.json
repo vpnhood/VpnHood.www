@@ -56,7 +56,7 @@
   "diagram_keys_relay": "The relay's address",
   "diagram_keys_caption": "The app connects through whichever answers",
   "mgr_box_title": "Easily add a relay to your keys with VpnHood! MANAGER",
-  "mgr_box_desc": "Add the relay's address to your server in the web panel, and every key of the farm carries it.",
+  "mgr_box_desc": "Add the relay's address to your server in the web panel, and every key of the fleet carries it.",
   "mgr_box_cta": "Add the relay in MANAGER",
   "keys_standalone": "On a standalone server, add the relay's address to <code>[setting_public_endpoints]</code>, as <a href=\"/vpnhood-server/docs/ip-addresses/\">Set your server's IP addresses</a> shows, keep your server's own address there too, and restart the server.",
   "keys_existing": "Keys you have already given out get the relay's address the next time their app connects to your server. An app that can no longer reach your server needs a new key from you.",

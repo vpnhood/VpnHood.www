@@ -17,7 +17,7 @@
   "key_new": "Yeni bir anahtar, eski anahtarla hâlâ süren testleri sonlandırır ve daha önce gönderdiğiniz linkler çalışmaz olur.",
   "key_apps": "Hız testi açıkken sunucunun erişim anahtarlarından birine sahip olan herkes de, erişim anahtarının taşıdığı gizli paroladan üretilen bir anahtarla testi çalıştırabilir.",
   "mgr_box_title": "VpnHood! MANAGER ile tüm sunucularınızın hız testini açın",
-  "mgr_box_desc": "Her sunucunun dosyasına bir anahtar yazmak yerine hız testini web panelinde çiftlik için bir kez açın: Her sunucu kendine ait bir anahtar alır ve sunucunun sayfası, linklerini kopyalamaya hazır olarak listeler.",
+  "mgr_box_desc": "Her sunucunun dosyasına bir anahtar yazmak yerine hız testini web panelinde filo için bir kez açın: Her sunucu kendine ait bir anahtar alır ve sunucunun sayfası, linklerini kopyalamaya hazır olarak listeler.",
   "mgr_box_cta": "Hız testini MANAGER'da açın",
   "file_title": "Bağımsız bir sunucuda",
   "file_settings": "<code>[server_appsettings]</code> dosyasındaki <code>[setting_file_access_manager]</code> altında <code>[setting_speed_test_key]</code> ayarına bir anahtar yazın.",

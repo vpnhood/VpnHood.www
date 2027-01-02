@@ -56,7 +56,7 @@
   "diagram_keys_relay": "IP do retransmissor",
   "diagram_keys_caption": "A app liga-se através do que responder",
   "mgr_box_title": "Adicione facilmente um retransmissor às suas chaves com o VpnHood! MANAGER",
-  "mgr_box_desc": "Adicione o endereço do retransmissor ao seu servidor no painel web, e todas as chaves do farm passam a contê-lo.",
+  "mgr_box_desc": "Adicione o endereço do retransmissor ao seu servidor no painel web, e todas as chaves da frota passam a contê-lo.",
   "mgr_box_cta": "Adicionar o retransmissor no MANAGER",
   "keys_standalone": "Num servidor independente, adicione o endereço do retransmissor a <code>[setting_public_endpoints]</code>, como mostra <a href=\"/vpnhood-server/docs/ip-addresses/\">Defina os endereços IP do seu servidor</a>, mantenha lá também o endereço do próprio servidor e reinicie o servidor.",
   "keys_existing": "As chaves que já distribuiu recebem o endereço do retransmissor da próxima vez que a respetiva app se ligar ao seu servidor. Uma app que já não consegue chegar ao seu servidor precisa que lhe dê uma nova chave.",

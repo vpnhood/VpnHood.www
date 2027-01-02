@@ -15,7 +15,7 @@
   "traffic_title": "流量",
   "traffic_desc": "<b>[manager_rented_servers]</b> 会显示每台服务器的已用流量；如果有上限，旁边还会显示每月流量，服务器自己的页面则显示当月剩余的流量。统计方式与您的报告相同，从每月 1 日（UTC）起计：用户下载的加上上传的，各计一次，并包含传输所需的加密和数据包头，主机服务商也会计入这部分。每月流量用完的服务器会停止，并在下个月 1 日自动恢复运行。",
   "address_title": "如果地址变更",
-  "address_desc": "当主机服务商出现故障或不再接受 VPN 服务器时，我们可能会将您的服务器迁移到另一台机器上，IP 地址也会随之改变。请为其服务器集群添加<a href=\"/vpnhood-manager/docs/farm-token/\">集群 Token</a> URL，这样您用户的访问密钥就会自动跟随新地址。如果某个国家或某个网络封锁了服务器，我们不会因此更换服务器或其地址。",
+  "address_desc": "当主机服务商出现故障或不再接受 VPN 服务器时，我们可能会将您的服务器迁移到另一台机器上，IP 地址也会随之改变。请为其服务器集群添加<a href=\"/vpnhood-manager/docs/fleet-token/\">集群 Token</a> URL，这样您用户的访问密钥就会自动跟随新地址。如果某个国家或某个网络封锁了服务器，我们不会因此更换服务器或其地址。",
   "manage_title": "重启或取消",
   "manage_desc": "在 CLOUD 服务器的菜单中，您可以重启其机器，或选择 <b>[manager_cancel_server]</b> 将其取消：服务器会一直工作到付费期结束，然后被删除；在此之前，可选择 <b>[manager_keep_server]</b> 撤销取消。已付费的时间不予退款。",
   "terms": "CLOUD 服务器须遵守<a href=\"/legal/vpnhood-manager/hosted-servers-terms/\">《VpnHood! CLOUD 使用条款》</a>以及 MANAGER 的使用条款。",

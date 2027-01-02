@@ -31,11 +31,11 @@ extra_css:
   that meets another stops before signing in (SshHostKeyChangedException), unless the install
   trusts the new key (trustNewHostKey), which the console always sends: a key changes when its
   machine is rebuilt or replaced, so the console never asks. An install command stays valid: the server's
-  authorization changes only when it is deleted. A farm whose token cannot be built keeps its old
-  one and shows FarmTokenBuilder's message under its name; a farm that never had one gives every
-  key "The server farm token has not been initialized properly." (GetRequiredServerToken): both
-  checked on production's test project on 2026-10-28 with a throwaway farm, deleted after. The
-  wiki's "Could not find any public access point for the ServerFarm" is that case; its message
+  authorization changes only when it is deleted. A fleet whose token cannot be built keeps its old
+  one and shows FleetTokenBuilder's message under its name; a fleet that never had one gives every
+  key "The server fleet token has not been initialized properly." (GetRequiredServerToken): both
+  checked on production's test project on 2026-10-28 with a throwaway fleet, deleted after. The
+  wiki's "Could not find any public access point for the ServerFleet" is that case; its message
   no longer exists. MANAGER's labels and messages are placeholders from _data/code.yml, filled in
   by copy.html. No screenshot: each state needs a broken server. No links to the GitHub wiki.
   The list of problems under the lead links to each one; each has a character drawn by
@@ -54,7 +54,7 @@ extra_css:
     <li><a class="vh-docs-toc-link" href="#never-connects"><img src="/assets/images/vpnhood-manager/docs/trouble-never-connects.svg" alt="" width="64" height="64">{{ t.never_title }}</a></li>
     <li><a class="vh-docs-toc-link" href="#error"><img src="/assets/images/vpnhood-manager/docs/trouble-error.svg" alt="" width="64" height="64">{{ t.error_title }}</a></li>
     <li><a class="vh-docs-toc-link" href="#lost"><img src="/assets/images/vpnhood-manager/docs/trouble-lost.svg" alt="" width="64" height="64">{{ t.lost_title }}</a></li>
-    <li><a class="vh-docs-toc-link" href="#farm"><img src="/assets/images/vpnhood-manager/docs/trouble-farm.svg" alt="" width="64" height="64">{{ t.farm_title }}</a></li>
+    <li><a class="vh-docs-toc-link" href="#fleet"><img src="/assets/images/vpnhood-manager/docs/trouble-fleet.svg" alt="" width="64" height="64">{{ t.fleet_title }}</a></li>
     <li><a class="vh-docs-toc-link" href="#key"><img src="/assets/images/vpnhood-manager/docs/trouble-key.svg" alt="" width="64" height="64">{{ t.key_title }}</a></li>
     <li><a class="vh-docs-toc-link" href="#apps"><img src="/assets/images/vpnhood-manager/docs/trouble-apps.svg" alt="" width="64" height="64">{{ t.apps_title }}</a></li>
   </ul>
@@ -106,9 +106,9 @@ extra_css:
 <p>{% include copy.html s=t.lost_desc %}</p>
 <p>{% include copy.html s=t.lost_fix %}</p>
 
-<h2 id="farm" class="vh-docs-problem"><img src="/assets/images/vpnhood-manager/docs/trouble-farm.svg" alt="" width="48" height="48" loading="lazy">{{ t.farm_title }}</h2>
-<p>{{ t.farm_desc }}</p>
-<p>{% include copy.html s=t.farm_self_signed %}</p>
+<h2 id="fleet" class="vh-docs-problem"><span id="farm"></span><img src="/assets/images/vpnhood-manager/docs/trouble-fleet.svg" alt="" width="48" height="48" loading="lazy">{{ t.fleet_title }}</h2>
+<p>{{ t.fleet_desc }}</p>
+<p>{% include copy.html s=t.fleet_self_signed %}</p>
 
 <h2 id="key" class="vh-docs-problem"><img src="/assets/images/vpnhood-manager/docs/trouble-key.svg" alt="" width="48" height="48" loading="lazy">{{ t.key_title }}</h2>
 <p>{% include copy.html s=t.key_desc %}</p>

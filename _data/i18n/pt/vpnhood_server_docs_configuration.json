@@ -6,7 +6,7 @@
   "how_title": "Como um servidor obtém as suas definições",
   "how_desc": "Uma definição omitida assume o seu valor predefinido. Um servidor independente lê as suas definições de um ficheiro no próprio servidor. Um servidor gerido obtém-nas do respetivo <a href=\"/vpnhood-manager/docs/server-profiles/\">perfil de servidor</a> no VpnHood! MANAGER, cuja edição avançada usa os mesmos nomes que as tabelas abaixo.",
   "mgr_box_title": "Altere facilmente as definições de todos os seus servidores com o VpnHood! MANAGER",
-  "mgr_box_desc": "Em vez de editar um ficheiro em cada servidor, altere as definições uma única vez no painel web: um perfil de servidor envia-as para todos os servidores dos farms que o usam.",
+  "mgr_box_desc": "Em vez de editar um ficheiro em cada servidor, altere as definições uma única vez no painel web: um perfil de servidor envia-as para todos os servidores das frotas que o usam.",
   "mgr_box_cta": "Configurar no MANAGER",
   "file_title": "O ficheiro de definições",
   "file_where": "Um servidor independente lê as suas definições de <code>[server_appsettings]</code>. Uma nova instalação não tem esse ficheiro: crie-o e, a partir daí, o servidor usa-o na íntegra, em vez das definições com que foi instalado. Coloque nele apenas o que alterar.",

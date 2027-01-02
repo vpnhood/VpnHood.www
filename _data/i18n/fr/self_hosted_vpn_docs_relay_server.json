@@ -56,7 +56,7 @@
   "diagram_keys_relay": "L'adresse du relais",
   "diagram_keys_caption": "L'application se connecte par celle qui répond",
   "mgr_box_title": "Ajoutez facilement un relais à vos clés avec VpnHood! MANAGER",
-  "mgr_box_desc": "Ajoutez l'adresse du relais à votre serveur dans l'interface web, et chaque clé de la ferme la contiendra.",
+  "mgr_box_desc": "Ajoutez l'adresse du relais à votre serveur dans l'interface web, et chaque clé de la flotte la contiendra.",
   "mgr_box_cta": "Ajouter le relais dans MANAGER",
   "keys_standalone": "Sur un serveur autonome, ajoutez l'adresse du relais à <code>[setting_public_endpoints]</code>, comme l'indique <a href=\"/vpnhood-server/docs/ip-addresses/\">Définir les adresses IP de votre serveur</a>, conservez-y aussi l'adresse propre de votre serveur, puis redémarrez le serveur.",
   "keys_existing": "Les clés déjà distribuées reçoivent l'adresse du relais la prochaine fois que leur application se connecte à votre serveur. Une application qui ne peut plus joindre votre serveur a besoin d'une nouvelle clé de votre part.",

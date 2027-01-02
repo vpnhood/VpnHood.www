@@ -26,7 +26,7 @@ Undetectable = non rilevabile (never invisibile or irrintracciabile; invisibile 
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 reverse proxy = reverse proxy (never proxy inverso)
-farm / server farm = farm / server farm
+fleet / server fleet = flotta / flotta di server (never farm)
 access key = chiave di accesso · certificate = certificato · container = container · firewall = firewall
 premium code = codice Premium (never codice di accesso)
 standalone = standalone (never autonomo) · managed = gestito · web panel = pannello web

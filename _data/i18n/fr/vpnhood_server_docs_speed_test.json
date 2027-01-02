@@ -17,7 +17,7 @@
   "key_new": "Une nouvelle clé met fin aux tests encore en cours avec l'ancienne, et les liens que vous avez envoyés auparavant cessent de fonctionner.",
   "key_apps": "Tant que le test de débit est activé, toute personne disposant de l'une des clés d'accès du serveur peut aussi le lancer, avec une clé tirée du secret que contient la clé d'accès.",
   "mgr_box_title": "Activez le test de débit de chaque serveur avec VpnHood! MANAGER",
-  "mgr_box_desc": "Au lieu d'une clé dans le fichier de chaque serveur, activez-le une seule fois pour la ferme dans le panneau web : chaque serveur reçoit sa propre clé, et sa page liste ses liens, prêts à copier.",
+  "mgr_box_desc": "Au lieu d'une clé dans le fichier de chaque serveur, activez-le une seule fois pour la flotte dans le panneau web : chaque serveur reçoit sa propre clé, et sa page liste ses liens, prêts à copier.",
   "mgr_box_cta": "L'activer dans MANAGER",
   "file_title": "Sur un serveur autonome",
   "file_settings": "Indiquez une clé dans <code>[setting_speed_test_key]</code>, sous <code>[setting_file_access_manager]</code> dans <code>[server_appsettings]</code>.",

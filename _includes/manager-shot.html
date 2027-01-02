@@ -7,9 +7,9 @@
   own shows the English one. `light=true` adds the picture of the console's light scheme, `<name>-light`, for a
   light page, where that language has one: the MANAGER page's console pictures, and the docs' since 2026-12-20.
 
-  `alt` goes through copy.html, so it names a console label by its placeholder ([manager_farm_token]).
+  `alt` goes through copy.html, so it names a console label by its placeholder ([manager_fleet_token]).
 
-  {% include manager-shot.html name="farm" alt=t.shot_alt %}
+  {% include manager-shot.html name="fleet" alt=t.shot_alt %}
 {%- endcomment -%}
 {%- assign vh_mshot = site.data.manager_shots[include.name] -%}
 {%- assign vh_mshot_lang = vh_lang | default: 'en' -%}

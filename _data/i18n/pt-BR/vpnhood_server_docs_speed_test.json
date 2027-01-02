@@ -17,7 +17,7 @@
   "key_new": "Uma nova chave encerra os testes ainda em andamento com a antiga, e os links que você enviou antes deixam de funcionar.",
   "key_apps": "Enquanto o teste de velocidade estiver ativado, qualquer pessoa com uma das chaves de acesso do servidor também pode executá-lo, com uma chave gerada a partir do segredo que a chave de acesso contém.",
   "mgr_box_title": "Ative o teste de velocidade de todos os seus servidores com o VpnHood! MANAGER",
-  "mgr_box_desc": "Em vez de uma chave no arquivo de cada servidor, ative-o uma vez para o farm no painel web: cada servidor recebe uma chave própria, e a página dele lista os links, prontos para copiar.",
+  "mgr_box_desc": "Em vez de uma chave no arquivo de cada servidor, ative-o uma vez para a frota no painel web: cada servidor recebe uma chave própria, e a página dele lista os links, prontos para copiar.",
   "mgr_box_cta": "Ativar no MANAGER",
   "file_title": "Em um servidor independente",
   "file_settings": "Coloque uma chave em <code>[setting_speed_test_key]</code> sob <code>[setting_file_access_manager]</code> em <code>[server_appsettings]</code>.",

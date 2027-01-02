@@ -26,7 +26,7 @@ Smart Proxies = Akıllı Proxy'ler (the feature page's own title)
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 reverse proxy = ters proxy
-farm / server farm = çiftlik / sunucu çiftliği (never havuz / grup)
+fleet / server fleet = filo / sunucu filosu (never çiftlik / havuz / grup)
 access key = erişim anahtarı · certificate = sertifika · firewall = güvenlik duvarı
 premium code = premium kod (never erişim kodu)
 container = konteyner (never kapsayıcı)

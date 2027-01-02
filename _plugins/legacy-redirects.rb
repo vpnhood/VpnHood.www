@@ -36,6 +36,10 @@ module VhLegacyRedirects
     # rename it as Vpnhood! CLOUD"), to the word of the console's own page; the terms stay, as a /legal/ address is never renamed.
     "/vpnhood-manager/docs/rent-servers/" => "/vpnhood-manager/docs/cloud-servers/",
     "/vpnhood-manager/docs/hosted-servers/" => "/vpnhood-manager/docs/cloud-servers/",
+    # A server farm is a server fleet since 2027-01 (owner: "i want fleet"), and its token a fleet token. The MANAGER's console of
+    # before links to these, with #token-urls and #push.
+    "/vpnhood-manager/docs/farms/" => "/vpnhood-manager/docs/fleets/",
+    "/vpnhood-manager/docs/farm-token/" => "/vpnhood-manager/docs/fleet-token/",
     # The Apple TV has no store of its own, so its page went under the App Store's (owner, 2026-12-25). BUILDER's panel leads to the old address.
     "/vpnhood-builder/docs/apple-tv/" => "/vpnhood-builder/docs/app-store/apple-tv/",
     # Linux and routers have no store, and BUILDER does the rest, so their pages were install steps that our own pages and a

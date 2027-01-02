@@ -56,7 +56,7 @@
   "diagram_keys_relay": "Indirizzo del relay",
   "diagram_keys_caption": "L'app si connette tramite quello che risponde",
   "mgr_box_title": "Aggiungi facilmente un relay alle tue chiavi con VpnHood! MANAGER",
-  "mgr_box_desc": "Aggiungi l'indirizzo del relay al tuo server nel pannello web, e ogni chiave della farm lo conterrà.",
+  "mgr_box_desc": "Aggiungi l'indirizzo del relay al tuo server nel pannello web, e ogni chiave della flotta lo conterrà.",
   "mgr_box_cta": "Aggiungi il relay in MANAGER",
   "keys_standalone": "Su un server standalone, aggiungi l'indirizzo del relay a <code>[setting_public_endpoints]</code>, come mostrato in <a href=\"/vpnhood-server/docs/ip-addresses/\">Imposta gli indirizzi IP del tuo server</a>, mantieni lì anche l'indirizzo del tuo server e riavvia il server.",
   "keys_existing": "Le chiavi che hai già distribuito ricevono l'indirizzo del relay la prossima volta che la loro app si connette al tuo server. Un'app che non riesce più a raggiungere il tuo server ha bisogno di una nuova chiave da parte tua.",

@@ -6,7 +6,7 @@
   "how_title": "Woher ein Server seine Einstellungen bezieht",
   "how_desc": "Eine weggelassene Einstellung erhält ihren Standardwert. Ein eigenständiger Server liest seine Einstellungen aus einer Datei auf dem Server. Ein verwalteter Server übernimmt sie aus seinem <a href=\"/vpnhood-manager/docs/server-profiles/\">Serverprofil</a> in VpnHood! MANAGER, dessen erweiterte Bearbeitung dieselben Namen verwendet wie die Tabellen unten.",
   "mgr_box_title": "Die Einstellungen aller Server ganz einfach festlegen – mit VpnHood! MANAGER",
-  "mgr_box_desc": "Statt auf jedem Server eine Datei zu bearbeiten, ändern Sie die Einstellungen einmalig im Web-Panel: Ein Serverprofil sendet sie an jeden Server der Farmen, die es nutzen.",
+  "mgr_box_desc": "Statt auf jedem Server eine Datei zu bearbeiten, ändern Sie die Einstellungen einmalig im Web-Panel: Ein Serverprofil sendet sie an jeden Server der Flotten, die es nutzen.",
   "mgr_box_cta": "Einstellungen im MANAGER festlegen",
   "file_title": "Die Einstellungsdatei",
   "file_where": "Ein eigenständiger Server liest seine Einstellungen aus <code>[server_appsettings]</code>. Nach einer Neuinstallation gibt es diese Datei noch nicht: Erstellen Sie sie, und ab dann nutzt der Server sie vollständig anstelle der Einstellungen, mit denen er installiert wurde. Tragen Sie nur ein, was Sie ändern.",

@@ -6,7 +6,7 @@
   "how_title": "Comment un serveur obtient ses paramètres",
   "how_desc": "Un paramètre omis prend sa valeur par défaut. Un serveur autonome lit ses paramètres dans un fichier sur le serveur. Un serveur géré les reçoit de son <a href=\"/vpnhood-manager/docs/server-profiles/\">profil de serveur</a> dans VpnHood! MANAGER, dont l'édition avancée utilise les mêmes noms que les tableaux ci-dessous.",
   "mgr_box_title": "Définissez facilement les paramètres de chaque serveur avec VpnHood! MANAGER",
-  "mgr_box_desc": "Au lieu de modifier un fichier sur chaque serveur, changez les paramètres une seule fois dans l'interface web : un profil de serveur les envoie à chaque serveur des fermes qui l'utilisent.",
+  "mgr_box_desc": "Au lieu de modifier un fichier sur chaque serveur, changez les paramètres une seule fois dans l'interface web : un profil de serveur les envoie à chaque serveur des flottes qui l'utilisent.",
   "mgr_box_cta": "Définir les paramètres dans MANAGER",
   "file_title": "Le fichier de paramètres",
   "file_where": "Un serveur autonome lit ses paramètres dans <code>[server_appsettings]</code>. Une nouvelle installation n'a pas ce fichier : créez-le, et le serveur l'utilisera dès lors en entier, à la place des paramètres avec lesquels il a été installé. N'y mettez que ce que vous changez.",

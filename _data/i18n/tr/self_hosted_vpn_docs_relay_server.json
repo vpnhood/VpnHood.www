@@ -56,7 +56,7 @@
   "diagram_keys_relay": "Aktarıcının adresi",
   "diagram_keys_caption": "Uygulama, yanıt veren adres üzerinden bağlanır",
   "mgr_box_title": "VpnHood! MANAGER ile anahtarlarınıza kolayca aktarıcı ekleyin",
-  "mgr_box_desc": "Aktarıcının adresini web panelinde sunucunuza ekleyin; çiftliğin tüm anahtarları bu adresi taşısın.",
+  "mgr_box_desc": "Aktarıcının adresini web panelinde sunucunuza ekleyin; filonun tüm anahtarları bu adresi taşısın.",
   "mgr_box_cta": "Aktarıcıyı MANAGER'da Ekleyin",
   "keys_standalone": "Bağımsız bir sunucuda, <a href=\"/vpnhood-server/docs/ip-addresses/\">Sunucunuzun IP adreslerini belirleyin</a> sayfasında gösterildiği gibi aktarıcının adresini <code>[setting_public_endpoints]</code> alanına ekleyin, sunucunuzun kendi adresini de orada tutun ve sunucuyu yeniden başlatın.",
   "keys_existing": "Daha önce dağıttığınız anahtarlar, uygulamaları sunucunuza bir sonraki bağlanışında aktarıcının adresini alır. Sunucunuza artık ulaşamayan bir uygulamanın sizden yeni bir anahtar alması gerekir.",

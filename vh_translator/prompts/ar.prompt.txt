@@ -26,9 +26,9 @@ Smart Proxies = البروكسيات الذكية (the feature page's own title)
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 proxy = بروكسي (never وكيل) · reverse proxy = بروكسي عكسي
-farm / server farm = مزرعة / مزرعة خوادم
+fleet / server fleet = أسطول / أسطول خوادم (never مزرعة)
 access key = مفتاح الوصول (plural مفاتيح الوصول)
-premium code = رمز مميز (definite الرمز المميز, plural رموز مميزة; never رمز الوصول) · farm token = رمز المزرعة (never رمز مميز, which is the premium code) · server token = رمز الخادم
+premium code = رمز مميز (definite الرمز المميز, plural رموز مميزة; never رمز الوصول) · fleet token = رمز الأسطول (never رمز مميز, which is the premium code) · server token = رمز الخادم
 certificate = شهادة · container = حاوية · firewall = جدار الحماية
 standalone = مستقل · managed = مُدار · web panel = لوحة تحكم ويب
 installer = برنامج التثبيت (never المثبّت: without its marks it reads as المثبَّت, installed)

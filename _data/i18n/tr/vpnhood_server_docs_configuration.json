@@ -6,7 +6,7 @@
   "how_title": "Sunucu ayarlarını nereden alır?",
   "how_desc": "Belirtilmeyen bir ayar varsayılan değerini alır. Bağımsız bir sunucu ayarlarını sunucudaki bir dosyadan okur. Yönetilen bir sunucu ise bunları VpnHood! MANAGER'daki <a href=\"/vpnhood-manager/docs/server-profiles/\">sunucu profilinden</a> alır; profilin gelişmiş düzenleme ekranı aşağıdaki tablolarla aynı adları kullanır.",
   "mgr_box_title": "VpnHood! MANAGER ile tüm sunucularınızın ayarlarını kolayca yapın",
-  "mgr_box_desc": "Her sunucudaki bir dosyayı düzenlemek yerine ayarları web panelinde bir kez değiştirin: Bir sunucu profili bu ayarları, kendisini kullanan çiftliklerin tüm sunucularına gönderir.",
+  "mgr_box_desc": "Her sunucudaki bir dosyayı düzenlemek yerine ayarları web panelinde bir kez değiştirin: Bir sunucu profili bu ayarları, kendisini kullanan filoların tüm sunucularına gönderir.",
   "mgr_box_cta": "Ayarları MANAGER'da yapın",
   "file_title": "Ayar dosyası",
   "file_where": "Bağımsız bir sunucu ayarlarını <code>[server_appsettings]</code> dosyasından okur. Yeni bir kurulumda bu dosya bulunmaz: Dosyayı oluşturduğunuzda sunucu, o andan itibaren kurulumdaki ayarların yerine bu dosyanın tamamını kullanır. Dosyaya yalnızca değiştirdiklerinizi yazın.",

@@ -26,7 +26,7 @@ Smart Proxies = 智能代理 (the feature page's own title)
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 reverse proxy = 反向代理 · proxy = 代理
-farm / server farm = 集群 / 服务器集群 (never 服务器组)
+fleet / server fleet = 集群 / 服务器集群 (never 服务器组)
 access key = 访问密钥 · certificate = 证书 · container = 容器 · firewall = 防火墙
 premium code = 高级代码 (never 访问码)
 standalone = 独立 · managed = 受管 (never 托管: it reads as hosting, and self-hosted is 自托管)

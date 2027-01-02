@@ -55,8 +55,8 @@ vpnhood-manager:
       - url: /vpnhood-manager/docs/troubleshooting/
   - group: reference
     pages:
-      - url: /vpnhood-manager/docs/farms/
-      - url: /vpnhood-manager/docs/farm-token/
+      - url: /vpnhood-manager/docs/fleets/
+      - url: /vpnhood-manager/docs/fleet-token/
       - url: /vpnhood-manager/docs/access-points/
       - url: /vpnhood-manager/docs/certificates/
       - url: /vpnhood-manager/docs/server-profiles/

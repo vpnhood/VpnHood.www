@@ -6,7 +6,7 @@
   "how_title": "Cómo obtiene un servidor sus ajustes",
   "how_desc": "Un ajuste que se omite toma su valor predeterminado. Un servidor independiente lee sus ajustes de un archivo en el propio servidor. Un servidor administrado los toma de su <a href=\"/vpnhood-manager/docs/server-profiles/\">perfil de servidor</a> en VpnHood! MANAGER, cuya edición avanzada usa los mismos nombres que las tablas de abajo.",
   "mgr_box_title": "Configura fácilmente los ajustes de todos tus servidores con VpnHood! MANAGER",
-  "mgr_box_desc": "En lugar de editar un archivo en cada servidor, cambia los ajustes una sola vez en el panel web: un perfil de servidor los envía a todos los servidores de las granjas que lo usan.",
+  "mgr_box_desc": "En lugar de editar un archivo en cada servidor, cambia los ajustes una sola vez en el panel web: un perfil de servidor los envía a todos los servidores de las flotas que lo usan.",
   "mgr_box_cta": "Configurarlos en MANAGER",
   "file_title": "El archivo de ajustes",
   "file_where": "Un servidor independiente lee sus ajustes de <code>[server_appsettings]</code>. Una instalación nueva no incluye este archivo: créalo y, a partir de ese momento, el servidor lo usará completo en lugar de los ajustes con los que se instaló. Incluye solo lo que cambies.",

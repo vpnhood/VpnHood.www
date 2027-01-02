@@ -22,7 +22,7 @@ extra_css:
   PublicInToken for the first (BuildServerAccessPoints). QUIC runs on a UDP port (Configure's
   GetFreeUdpPort). An app looks a key's name up only when the key marks it a valid host name
   (EndPointResolver.ResolveHostEndPoints), which MANAGER does only for a validated
-  certificate (FarmTokenBuilder), and then tries the name's answers and the key's addresses
+  certificate (FleetTokenBuilder), and then tries the name's answers and the key's addresses
   alike. Port 80 answers Let's Encrypt on each TLS endpoint's address, so forwarding it to the
   machine is enough (Http01ChallengeService). A standalone server looks its address up only at
   start, and with IsValidHostName its keys carry the name too (FileAccessManager).

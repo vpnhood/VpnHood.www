@@ -17,7 +17,7 @@
   "key_new": "Ein neuer Schlüssel beendet die Tests, die noch mit dem alten laufen, und Links, die Sie zuvor verschickt haben, funktionieren nicht mehr.",
   "key_apps": "Solange der Geschwindigkeitstest eingeschaltet ist, kann ihn auch jeder ausführen, der einen der Zugangsschlüssel des Servers hat, und zwar mit einem Schlüssel, der aus dem Geheimnis des Zugangsschlüssels gebildet wird.",
   "mgr_box_title": "Den Geschwindigkeitstest aller Server einschalten – mit VpnHood! MANAGER",
-  "mgr_box_desc": "Statt eines Schlüssels in der Datei jedes Servers schalten Sie ihn einmal für die Farm im Webpanel ein: Jeder Server erhält einen eigenen Schlüssel, und seine Seite listet seine Links zum Kopieren auf.",
+  "mgr_box_desc": "Statt eines Schlüssels in der Datei jedes Servers schalten Sie ihn einmal für die Flotte im Webpanel ein: Jeder Server erhält einen eigenen Schlüssel, und seine Seite listet seine Links zum Kopieren auf.",
   "mgr_box_cta": "Im MANAGER einschalten",
   "file_title": "Auf einem eigenständigen Server",
   "file_settings": "Tragen Sie einen Schlüssel bei <code>[setting_speed_test_key]</code> unter <code>[setting_file_access_manager]</code> in <code>[server_appsettings]</code> ein.",

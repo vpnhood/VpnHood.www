@@ -338,7 +338,7 @@ dynamic-ip-ports:
   ru: [1600, 610]
   tr: [1600, 610]
   zh: [1600, 568]
-farm-light:
+fleet-light:
   en: [1600, 1052]
   ar: [1600, 1052]
   de: [1600, 1052]
@@ -352,7 +352,7 @@ farm-light:
   ru: [1600, 1086]
   tr: [1600, 1052]
   zh: [1600, 1052]
-farm-token-light:
+fleet-token-light:
   en: [1200, 936]
   ar: [1200, 896]
   de: [1200, 936]
@@ -366,7 +366,7 @@ farm-token-light:
   ru: [1200, 976]
   tr: [1200, 936]
   zh: [1200, 896]
-farm-token:
+fleet-token:
   en: [1200, 936]
   ar: [1200, 896]
   de: [1200, 936]
@@ -380,7 +380,7 @@ farm-token:
   ru: [1200, 976]
   tr: [1200, 936]
   zh: [1200, 896]
-farm:
+fleet:
   en: [1600, 1052]
   ar: [1600, 1052]
   de: [1600, 1052]

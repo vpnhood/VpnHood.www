@@ -8,7 +8,7 @@
     "how_title": "How a server gets its settings",
     "how_desc": "A setting left out takes its default. A standalone server reads its settings from a file on the server. A managed server takes them from its <a href=\"/vpnhood-manager/docs/server-profiles/\">server profile</a> in VpnHood! MANAGER, whose advanced edit uses the same names as the tables below.",
     "mgr_box_title": "Easily set every server's settings with VpnHood! MANAGER",
-    "mgr_box_desc": "Instead of editing a file on each server, change the settings once in the web panel: a server profile sends them to every server of the farms that use it.",
+    "mgr_box_desc": "Instead of editing a file on each server, change the settings once in the web panel: a server profile sends them to every server of the fleets that use it.",
     "mgr_box_cta": "Set them in MANAGER",
     "file_title": "The settings file",
     "file_where": "A standalone server reads its settings from <code>[server_appsettings]</code>. A new install has no such file: create it, and from then on the server uses it whole, in place of the settings it was installed with. Put in only what you change.",

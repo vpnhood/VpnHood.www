@@ -33,7 +33,7 @@ A MANAGER label printed by a [manager_*] placeholder stays English; give it a Po
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 reverse proxy = proxy reverso
-farm / server farm = o farm / o farm de servidores (masculine; never cluster, never fazenda)
+fleet / server fleet = a frota / a frota de servidores (feminine; never farm, never cluster, never fazenda)
 access key = chave de acesso · certificate = certificado · trusted certificate = certificado fidedigno · container = contentor · firewall = firewall
 premium code = código Premium (never código de acesso)
 standalone = independente (never autónomo, never avulso) · managed = gerido · management = gestão · web panel = painel web

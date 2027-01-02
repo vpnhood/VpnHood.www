@@ -19,7 +19,7 @@ extra_css:
   chains to an authority for the name, else the hash in its key, and looks the domain up
   only when the key marks it a valid host name; the domain's answers and the key's
   addresses are tried in a shuffled order, so an address left in the key is used as often
-  as the proxy. A failed lookup falls back to the key's addresses. MANAGER builds a farm
+  as the proxy. A failed lookup falls back to the key's addresses. MANAGER builds a fleet
   key with no address only from a validated certificate; a standalone server always puts
   its addresses in its keys. Behind a proxy that sends X-Forwarded-For, the server
   withholds its UDP and QUIC ports, whether it trusts the proxy or not. It takes the user's

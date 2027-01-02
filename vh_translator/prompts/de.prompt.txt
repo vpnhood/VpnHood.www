@@ -26,7 +26,7 @@ Android's always-on VPN setting = „Durchgehend aktives VPN“ (Android's own l
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 reverse proxy = Reverse-Proxy (der; plural Reverse-Proxys)
-farm / server farm = Farm / Serverfarm (never Server-Farm)
+fleet / server fleet = Flotte / Serverflotte (never Farm, never Server-Flotte)
 access key = Zugangsschlüssel (never Zugriffsschlüssel)
 premium code = Premium-Code (never Zugangscode)
 certificate = Zertifikat · container = Container · firewall = Firewall

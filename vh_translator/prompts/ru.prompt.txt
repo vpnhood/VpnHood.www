@@ -27,7 +27,7 @@ Smart Proxies = Умные прокси (the feature page's own title)
 
 TERMS — the docs' technical words: one rendering per concept, in every string.
 reverse proxy = обратный прокси (never reverse proxy, never реверс-прокси)
-farm / server farm = ферма / ферма серверов
+fleet / server fleet = парк / парк серверов (never ферма, never флот)
 access key = ключ доступа · certificate = сертификат · container = контейнер
 premium code = премиум-код (never код доступа)
 firewall = брандмауэр (never файрвол / фаервол)

@@ -24,7 +24,7 @@
   "shot_cert_caption": "配置完成后的域名证书：已由 Let's Encrypt 签名，并包含在该集群的每个密钥中。",
   "ddns_trusted": "关键在于签名：只有证书为 <b>[manager_ca_signed]</b> 时，应用才会解析域名。使用自签名证书时，应用只会尝试密钥中的地址。",
   "urls_title": "集群 Token URL",
-  "urls_desc": "集群 Token URL 指向网络上的一个文件，MANAGER 每次变更后都会在其中发布集群当前的地址。无法连接的应用会读取该文件，并用找到的信息重试。这不需要域名，也不需要额外端口，只需要一个您的用户能够访问的网络位置，例如 GitHub 仓库。添加方法请参见<a href=\"/vpnhood-manager/docs/farms/#token-urls\">集群 Token URL</a>。请将 <b>[manager_auto_upload]</b> 设为 <b>[manager_off]</b> 以外的选项，这样 MANAGER 才会自动更新该文件。",
+  "urls_desc": "集群 Token URL 指向网络上的一个文件，MANAGER 每次变更后都会在其中发布集群当前的地址。无法连接的应用会读取该文件，并用找到的信息重试。这不需要域名，也不需要额外端口，只需要一个您的用户能够访问的网络位置，例如 GitHub 仓库。添加方法请参见<a href=\"/vpnhood-manager/docs/fleets/#token-urls\">集群 Token URL</a>。请将 <b>[manager_auto_upload]</b> 设为 <b>[manager_off]</b> 以外的选项，这样 MANAGER 才会自动更新该文件。",
   "keys_title": "已分发的密钥处理",
   "keys_desc": "从现在起您从 MANAGER 复制的密钥都包含该域名或这些 URL。持有旧密钥的应用会在下次连接时获取新密钥，因为 <b>[manager_push_token]</b> 默认开启，所以请趁其密钥中的地址仍然有效时完成设置。已无法访问服务器的应用需要您提供新密钥。",
   "limits_title": "注意事项",

@@ -22,7 +22,7 @@
   "profile_desc": "Öffnen Sie unter <b>[manager_access_tokens]</b> die Option <b>[manager_access_token_profiles]</b>, dann ein Profil, und wählen Sie über das Stiftsymbol dessen <b>[manager_policy_set]</b>. Jeder Zugangsschlüssel des Profils folgt dem Richtliniensatz, und eine Änderung am Richtliniensatz gilt für jedes Profil, das ihn nutzt. Solange Sie keinen wählen, nutzt ein Profil den Standard für seine Art. Auch die Liste der Profile zeigt den Richtliniensatz jedes Profils.",
   "profile_alt": "Die Seite eines Zugangsschlüssel-Profils in VpnHood! MANAGER mit markiertem Feld „[manager_policy_set]“: „Free, with ads“",
   "profile_caption": "<b>[manager_policy_set]</b> auf der Seite eines Profils: Wählen Sie den Namen, um den Richtliniensatz zu öffnen, oder das Stiftsymbol, um einen anderen auszuwählen",
-  "where_apply": "Ihre Server wenden Änderungen bei der nächsten Verbindung des Nutzers an. Die App zeigt die neuen Optionen nach erfolgreicher Verbindung an, sofern <b>[manager_push_token]</b> der Farm aktiv ist: So wird der gespeicherte Schlüssel aktualisiert.",
+  "where_apply": "Ihre Server wenden Änderungen bei der nächsten Verbindung des Nutzers an. Die App zeigt die neuen Optionen nach erfolgreicher Verbindung an, sofern <b>[manager_push_token]</b> der Flotte aktiv ist: So wird der gespeicherte Schlüssel aktualisiert.",
   "decide_title": "Was Nutzern angeboten wird",
   "decide_desc": "Drei Faktoren bestimmen die Auswahloptionen an einem Standort:",
   "decide_country": "<b>Das Land:</b> Es bestimmt die Richtlinie, welche die Angebote und deren Gültigkeitsdauer festlegt.",

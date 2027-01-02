@@ -6,7 +6,7 @@
   "how_title": "Come un server ottiene le sue impostazioni",
   "how_desc": "Un'impostazione omessa assume il valore predefinito. Un server standalone legge le impostazioni da un file sul server stesso. Un server gestito le prende dal suo <a href=\"/vpnhood-manager/docs/server-profiles/\">profilo server</a> in VpnHood! MANAGER, la cui modifica avanzata usa gli stessi nomi delle tabelle seguenti.",
   "mgr_box_title": "Configura facilmente le impostazioni di tutti i tuoi server con VpnHood! MANAGER",
-  "mgr_box_desc": "Invece di modificare un file su ciascun server, cambia le impostazioni una sola volta nel pannello web: un profilo server le invia a ogni server delle farm che lo usano.",
+  "mgr_box_desc": "Invece di modificare un file su ciascun server, cambia le impostazioni una sola volta nel pannello web: un profilo server le invia a ogni server delle flotte che lo usano.",
   "mgr_box_cta": "Configurale in MANAGER",
   "file_title": "Il file delle impostazioni",
   "file_where": "Un server standalone legge le impostazioni da <code>[server_appsettings]</code>. In una nuova installazione questo file non esiste: crealo e da quel momento il server lo userà per intero, al posto delle impostazioni con cui è stato installato. Inserisci solo ciò che modifichi.",

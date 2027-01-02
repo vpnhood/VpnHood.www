@@ -65,7 +65,7 @@
   "caption_probe": "Só as apps no VpnHood 9.1 ou posterior se podem ligar",
   "probe_warn": "As apps mais antigas deixam então de se poder ligar, e nada as avisa para atualizarem. Espere até que os seus utilizadores tenham atualizado: até lá, deixe a definição no valor predefinido, <code>[min_protocol_default]</code>, que aceita todas as apps.",
   "mgr_box_title": "Aplique facilmente estas definições a todos os seus servidores com o VpnHood! MANAGER",
-  "mgr_box_desc": "Em vez de editar o ficheiro de cada servidor abaixo, defina-as uma única vez no painel web: um perfil de servidor envia-as para todos os servidores dos farms que o usam.",
+  "mgr_box_desc": "Em vez de editar o ficheiro de cada servidor abaixo, defina-as uma única vez no painel web: um perfil de servidor envia-as para todos os servidores das frotas que o usam.",
   "mgr_box_cta": "Configurar no MANAGER",
   "file_title": "Num servidor independente",
   "censored_standalone": "Coloque as <a href=\"#dpi-resistance\">definições de resistência à DPI</a> dentro de <code>[setting_file_access_manager]</code> em <code>[server_appsettings]</code> e reinicie o servidor.",

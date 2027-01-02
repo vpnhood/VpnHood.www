@@ -8,24 +8,24 @@ extra_css:
 {% include header.html %}
 {% assign vh_lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[vh_lang][page.i18n] %}
 {%- comment -%}
-  The first page of the MANAGER docs (owner, 2026-10-19): what a farm's certificates are and
+  The first page of the MANAGER docs (owner, 2026-10-19): what a fleet's certificates are and
   what each setting does, so the server pages keep only their short steps and link here.
   Written for the MANAGER of 2026-10-19 (access server v4.0.414, origin/development; the
   console's develop) and read from both sources: Add creates a self-signed certificate,
   Public and Manual, and binds it to the server it was added from; Upload takes a PFX with
   an exportable key, defaults to Public in the console as Add does (Private until the
-  console of 2026-10-29), and is always farm-wide; a new
-  certificate for a domain the farm has replaces the old one and keeps its visibility if
+  console of 2026-10-29), and is always fleet-wide; a new
+  certificate for a domain the fleet has replaces the old one and keeps its visibility if
   higher; every non-DomainOnly certificate goes to its servers whatever its visibility, and
-  a server picks one by SNI; a DomainOnly name in the keys (4.0.434, FarmTokenBuilder) comes
+  a server picks one by SNI; a DomainOnly name in the keys (4.0.434, FleetTokenBuilder) comes
   with no server address, and apps reach it on 443; the token carries the PublicInToken certificate's name and
   hash, with IsValidHostName from its CA signature; a self-signed token certificate needs a
   PublicInToken address; Push token to clients sends a key that carries only the domain when
   an app connects, and one with addresses once every server in it is ready (the agent's
   197dffdd, on production since 4.0.419); Priority only orders redirect domains; AutoSign uses Let's Encrypt
-  over HTTP-01 on port 80 through any farm server, MANAGER checks the token first, renews 30
+  over HTTP-01 on port 80 through any fleet server, MANAGER checks the token first, renews 30
   days before expiry on a daily job, and falls back to Manual after six failures in a row.
-  Its screenshots are the MANAGER docs test farm as it is (Vh/.user/docs/
+  Its screenshots are the MANAGER docs test fleet as it is (Vh/.user/docs/
   manager-test-projects.md), in MANAGER's dark theme, each with a light copy since 2026-12-20. "Use your own domain" moved here from
   the SERVER docs' domain/ page, whose MANAGER promo now links to it (owner, 2026-10-22),
   with its screenshot: that certificate is self-signed for a made-up name, so the values of
@@ -106,7 +106,7 @@ extra_css:
 
 <h2 id="upload">{{ t.upload_title }}</h2>
 <p>{% include copy.html s=t.upload_how %}</p>
-<p>{% include copy.html s=t.upload_farm %}</p>
+<p>{% include copy.html s=t.upload_fleet %}</p>
 
 <h2 id="keys">{{ t.keys_title }}</h2>
 <p>{% include copy.html s=t.keys_carry %}</p>

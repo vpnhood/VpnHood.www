@@ -717,7 +717,7 @@ def server_certificates() -> None:
 
 
 def certificates() -> None:
-    """Certificates: two certificates of a farm, the front one sealed - the one its keys carry."""
+    """Certificates: two certificates of a fleet, the front one sealed - the one its keys carry."""
     a = Art("dhCerts")
     a.ambient(cy=470)
     # the one behind, dim
@@ -818,7 +818,7 @@ def dynamic_ip() -> None:
 
 
 def server_profiles() -> None:
-    """Server profiles: one card of settings, and the servers of a farm it reaches, each lit."""
+    """Server profiles: one card of settings, and the servers of a fleet it reaches, each lit."""
     a = Art("dhMgrProf")
     a.ambient(cy=470)
     # the profile: a heading and its settings as switches, one of them off
@@ -828,7 +828,7 @@ def server_profiles() -> None:
         y = 372 + n * 100
         switch(a, 160, y, on)
         a.bar(310, y + 22, 170 - n * 30, 18, fill=LILAC, opacity=.4)
-    # its settings reach every server of the farm
+    # its settings reach every server of the fleet
     for y in (300, 470, 640):
         a.add(f'<path d="M 548 470 C 585 470 575 {y} 612 {y}" fill="none" stroke="{MINT}" stroke-width="10" stroke-dasharray="2 22" stroke-linecap="round" opacity=".9"/>')
     for y in (235, 405, 575):
@@ -837,11 +837,11 @@ def server_profiles() -> None:
     a.render("server-profiles", product="vpnhood-manager")
 
 
-def farms() -> None:
-    """Server farms: a farm's servers, framed as one group, and the one key that reaches them all."""
-    a = Art("dhMgrFarms")
+def fleets() -> None:
+    """Server fleets: a fleet's servers, framed as one group, and the one key that reaches them all."""
+    a = Art("dhMgrFleets")
     a.ambient(cy=480)
-    # the farm: a dashed frame around its servers, every one of them up
+    # the fleet: a dashed frame around its servers, every one of them up
     a.add(f'<rect x="595" y="185" width="325" height="590" rx="48" fill="{INDIGO_DEEP}" fill-opacity=".12" stroke="{LILAC}" stroke-opacity=".6" stroke-width="7" stroke-dasharray="26 18" stroke-linecap="round"/>')
     for y in (230, 400, 570):
         a.server_unit(625, y, 265, 120, rim=False, lit=True)
@@ -851,16 +851,16 @@ def farms() -> None:
     a.solid(key, width=9)
     a.add(f'<circle cx="190" cy="500" r="24" fill="{INDIGO_DEEP}" stroke="{VIOLET}" stroke-opacity=".6" stroke-width="5"/>')
     a.led(190, 500, r=8)
-    # one key, every server of the farm
+    # one key, every server of the fleet
     for y in (290, 460, 630):
         a.add(f'<path d="M 465 500 C 540 500 540 {y} 612 {y}" fill="none" stroke="{MINT}" stroke-width="10" stroke-dasharray="2 22" stroke-linecap="round" opacity=".9"/>')
     a.ambient(cy=870, rx=320, ry=60, opacity=.45)
-    a.render("farms", product="vpnhood-manager")
+    a.render("fleets", product="vpnhood-manager")
 
 
-def farm_token() -> None:
-    """Farm token: a token that holds a farm's addresses, on its way into a key."""
-    a = Art("dhMgrFarmToken")
+def fleet_token() -> None:
+    """Fleet token: a token that holds a fleet's addresses, on its way into a key."""
+    a = Art("dhMgrFleetToken")
     a.ambient(cy=470)
     # the token: a disc, its addresses inside, one of them lit
     a.solid('<circle cx="640" cy="400" r="245" {fill} {stroke}/>', width=10)
@@ -868,7 +868,7 @@ def farm_token() -> None:
     a.bar(520, 318, 240, 26, fill=LILAC, opacity=.35)
     a.bar(520, 387, 240, 26, fill=MINT, glow=True)
     a.bar(520, 456, 170, 26, fill=LILAC, opacity=.35)
-    # the key that carries it, as on the farms page, its bow on the left
+    # the key that carries it, as on the fleets page, its bow on the left
     key = ('<path d="M 258.9 687.5 H 432.5 A 12.5 12.5 0 0 1 432.5 712.5 H 430 V 737.5 H 410 V 712.5 H 395 V 747.5 H 375 V 712.5 '
            'H 258.9 A 70 70 0 1 1 258.9 687.5 Z" {fill} {stroke}/>')
     a.solid(key, width=9)
@@ -876,7 +876,7 @@ def farm_token() -> None:
     a.led(190, 700, r=8)
     a.add(f'<path d="M 470 690 C 520 650 540 640 556 622" fill="none" stroke="{MINT}" stroke-width="10" stroke-dasharray="4 22" stroke-linecap="round"/>')
     a.ambient(cy=880, rx=300, ry=55, opacity=.45)
-    a.render("farm-token", product="vpnhood-manager")
+    a.render("fleet-token", product="vpnhood-manager")
 
 
 def roles() -> None:
@@ -1154,9 +1154,9 @@ def trouble_tv_lost() -> None:
     a.render("tv-lost", product="vpnhood-client", prefix="trouble")
 
 
-def trouble_farm() -> None:
-    """A farm with a red message: a barn, worried, a red flag on its roof."""
-    a = Art("tsFarm")
+def trouble_fleet() -> None:
+    """A fleet with a red message: a barn, worried, a red flag on its roof."""
+    a = Art("tsFleet")
     a.ambient(cy=580, opacity=.8)
     a.add(f'<path d="M 500 270 V 70" stroke="{LILAC}" stroke-width="24" stroke-linecap="round"/>',
           f'<path d="M 512 62 L 700 115 L 512 172 Z" fill="{RED}" filter="{a.url("Soft")}" opacity=".5"/>',
@@ -1168,7 +1168,7 @@ def trouble_farm() -> None:
     eyes(a, 500, 515, gap=220, r=42)
     stroke(a, "M 335 430 L 415 410 M 585 410 L 665 430", color=LILAC, width=24, glow=False)
     stroke(a, "M 445 625 Q 500 590 555 625", width=30)
-    a.render("farm", product="vpnhood-manager", prefix="trouble")
+    a.render("fleet", product="vpnhood-manager", prefix="trouble")
 
 
 def trouble_key() -> None:
@@ -1404,15 +1404,15 @@ if __name__ == "__main__":
     dynamic_ip()
     certificates()
     server_profiles()
-    farms()
-    farm_token()
+    fleets()
+    fleet_token()
     policies()
     roles()
     plans()
     troubleshooting()
     manager_promo()
     for problem in (trouble_status, trouble_ssh, trouble_never_connects, trouble_error,
-                    trouble_lost, trouble_farm, trouble_key, trouble_apps):
+                    trouble_lost, trouble_fleet, trouble_key, trouble_apps):
         problem()
     server_troubleshooting()
     trouble_port_in_use()

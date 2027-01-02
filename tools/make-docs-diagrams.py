@@ -22,8 +22,8 @@ Writes, under `_includes/diagrams/`:
   dynamic-ip-follow.svg, dynamic-ip-follow-tall.svg,
   dynamic-ip-find.svg, dynamic-ip-find-tall.svg,
   dynamic-ip-urls.svg, dynamic-ip-urls-tall.svg  /vpnhood-manager/docs/dynamic-ip/
-  farm-token-key.svg, farm-token-key-tall.svg,  
-  farm-token-new.svg, farm-token-new-tall.svg  /vpnhood-manager/docs/farm-token/
+  fleet-token-key.svg, fleet-token-key-tall.svg,  
+  fleet-token-new.svg, fleet-token-new-tall.svg  /vpnhood-manager/docs/fleet-token/
   policies-options.svg, policies-options-tall.svg  /vpnhood-manager/docs/policies/
   cloak-mode.svg, cloak-mode-tall.svg            /features/cloak-mode/, and
                                                  /self-hosted-vpn/docs/vpn-detection/, which
@@ -113,11 +113,11 @@ Each diagram states one idea and no more:
                   cloak-mode's bumpy tunnel and the firewall can drop it, and with Block QUIC
                   the device stops QUIC, inside the phone, and the app's TCP goes smooth.
 
-  farm-token-key  MANAGER builds one farm token and every key of the farm carries it, beside a
+  fleet-token-key  MANAGER builds one fleet token and every key of the fleet carries it, beside a
                   part of its own: only the whole key connects.
-  farm-token-new  a new token reaches an app by two roads: from your server while it can connect,
-                  and from the file at a farm token URL when it cannot.
-  manager-how     your users' apps connect, each with its key, to the least busy server of your farm;
+  fleet-token-new  a new token reaches an app by two roads: from your server while it can connect,
+                  and from the file at a fleet token URL when it cannot.
+  manager-how     your users' apps connect, each with its key, to the least busy server of your fleet;
                   every server checks keys with MANAGER and reports what they use, and the traffic
                   goes only to your servers, never through MANAGER.
   policies-options  the user's country, the location and the app decide the choices, and where
@@ -1723,13 +1723,13 @@ def block_quic() -> None:
 
 
 # ===========================================================================
-# farm-token-key - one farm token, in every key of the farm, beside each key's own part
+# fleet-token-key - one fleet token, in every key of the fleet, beside each key's own part
 # ===========================================================================
-FARM_TOKEN = ("vpnhood_manager_docs_farm_token", "vh_farmtoken_en")
+FLEET_TOKEN = ("vpnhood_manager_docs_fleet_token", "vh_fleettoken_en")
 
 
 def key_cells(x, y, w_token, w_own, h, T, size):
-    """One access key as two cells: the farm token, the same in every key, and its own ID and secret."""
+    """One access key as two cells: the fleet token, the same in every key, and its own ID and secret."""
     gap = 8
     base = y + h / 2 + size * .36
     return [box(x, y, w_token, h, MINT, 3.0), box(x + w_token + gap, y, w_own, h, VIOLET, 3.0),
@@ -1742,8 +1742,8 @@ def small_key(cx, cy, scale):
     return '<g transform="translate(%.1f %.1f) scale(%.2f)">%s</g>' % (cx, cy, scale, access_key(0, 0))
 
 
-def farm_token_key() -> None:
-    T, _ = strings(FARM_TOKEN[1])
+def fleet_token_key() -> None:
+    T, _ = strings(FLEET_TOKEN[1])
 
     # --- left to right: MANAGER, then two keys, each its two cells and the key they make --------
     seed(41)
@@ -1762,7 +1762,7 @@ def farm_token_key() -> None:
         parts.append(elbow([(x0, Y), (xm, Y), (xm, mid), (XC - 12, mid)], MINT))
         parts.append(small_key(XK, mid - 8, .8))
     parts += [txt(W / 2, H - 56, T("diagram_key_caption_1"), 19, AMBER), txt(W / 2, H - 28, T("diagram_key_caption_2"), 19, AMBER)]
-    render("farm-token-key", *FARM_TOKEN, W, H, "vhFarmTokenKey", parts, "diagram_key")
+    render("fleet-token-key", *FLEET_TOKEN, W, H, "vhFleetTokenKey", parts, "diagram_key")
 
     # --- top to bottom: MANAGER above the two keys, each key's picture beside its cells ---------
     seed(41)
@@ -1777,14 +1777,14 @@ def farm_token_key() -> None:
         parts += key_cells(XC, top, WT, WO, CH, T, 18)
         parts.append(small_key(58, top + CH / 2 - 5, .55))
     parts += [txt(W / 2, H - 76, T("diagram_key_caption_1"), 18, AMBER), txt(W / 2, H - 46, T("diagram_key_caption_2"), 18, AMBER)]
-    render("farm-token-key-tall", *FARM_TOKEN, W, H, "vhFarmTokenKeyTall", parts, "diagram_key")
+    render("fleet-token-key-tall", *FLEET_TOKEN, W, H, "vhFleetTokenKeyTall", parts, "diagram_key")
 
 
 # ===========================================================================
-# farm-token-new - the two roads a new farm token takes to an app
+# fleet-token-new - the two roads a new fleet token takes to an app
 # ===========================================================================
-def farm_token_new() -> None:
-    T, CODE = strings(FARM_TOKEN[1])
+def fleet_token_new() -> None:
+    T, CODE = strings(FLEET_TOKEN[1])
 
     # --- left to right: MANAGER, then your server over the file, then the app -------------------
     seed(43)
@@ -1805,7 +1805,7 @@ def farm_token_new() -> None:
               elbow([(XN + FILE_HALF_W + 26, Y2), (xa, Y2), (xa, Y + PHONE_H / 2 + 14)], MINT),
               txt((xr + xa) / 2, Y1 - 14, T("diagram_can"), 16), txt((XN + FILE_HALF_W + 26 + xa) / 2, Y2 + 26, T("diagram_cannot"), 16)]
     parts.append(txt(W / 2, H - 26, T("diagram_new_caption"), 19, AMBER))
-    render("farm-token-new", *FARM_TOKEN, W, H, "vhFarmTokenNew", parts, "diagram_new")
+    render("fleet-token-new", *FLEET_TOKEN, W, H, "vhFleetTokenNew", parts, "diagram_new")
 
     # --- top to bottom: MANAGER, your server beside the file, then the app ----------------------
     seed(43)
@@ -1825,7 +1825,7 @@ def farm_token_new() -> None:
               elbow([(XR, yl), (XR, YA), (X + PHONE_W / 2 + 14, YA)], MINT),
               txt(XL - 112, YA + 28, T("diagram_can"), 15, CHALK, "start"), txt(XR + 112, YA + 28, T("diagram_cannot"), 15, CHALK, "end")]
     parts.append(txt(W / 2, H - 30, T("diagram_new_caption"), 17, AMBER))
-    render("farm-token-new-tall", *FARM_TOKEN, W, H, "vhFarmTokenNewTall", parts, "diagram_new")
+    render("fleet-token-new-tall", *FLEET_TOKEN, W, H, "vhFleetTokenNewTall", parts, "diagram_new")
 
 
 # ===========================================================================
@@ -2054,7 +2054,7 @@ def openwrt_server_home() -> None:
 # manager-how - the MANAGER page: your servers carry the traffic, MANAGER runs the service
 # ===========================================================================
 MGR = ("vpnhood_manager", "vh_mgr_en")
-FARM_LOADS = (0.82, 0.34, 0.66)          # how busy the farm's three servers are: the middle one least
+FLEET_LOADS = (0.82, 0.34, 0.66)          # how busy the fleet's three servers are: the middle one least
 
 
 def load_meter(x, y, w, h, share, horizontal):
@@ -2073,19 +2073,19 @@ def load_meter(x, y, w, h, share, horizontal):
 def manager_how() -> None:
     T, _ = strings(MGR[1])
 
-    # --- left to right: your users, the farm's servers with their loads, MANAGER ------------------------
+    # --- left to right: your users, the fleet's servers with their loads, MANAGER ------------------------
     seed(107)
     W, H = 1040, 520
     XU, XF, XM = 128, 512, 904
-    ys = (150, 265, 380)                                  # the farm's servers, top to bottom
+    ys = (150, 265, 380)                                  # the fleet's servers, top to bottom
     YU = YM = ys[1]
     a, b = XU + 60, XF - 52 - 14
     parts = [people(XU, YU - 4), txt(XU, YU + 62, T("diagram_users"), 21), txt(XU, YU + 86, T("diagram_users_sub"), 16, CHALK_DIM),
              tunnel(a, YU, b, YU), txt((a + b) / 2, YU - 26, T("diagram_traffic"), 19, MINT),
              txt((a + b) / 2, YU + 36, T("diagram_traffic_sub"), 16, CHALK_DIM),
-             txt(XF, ys[0] - 42 - 30, T("diagram_farm"), 21), txt(XF, ys[2] + 42 + 34, T("diagram_farm_sub"), 16, CHALK_DIM)]
+             txt(XF, ys[0] - 42 - 30, T("diagram_fleet"), 21), txt(XF, ys[2] + 42 + 34, T("diagram_fleet_sub"), 16, CHALK_DIM)]
     xa, xb = XF + 52 + 42, XM - HOOD_W / 2 - 16
-    for y, share in zip(ys, FARM_LOADS):
+    for y, share in zip(ys, FLEET_LOADS):
         parts += [rack(XF, y), load_meter(XF + 52 + 12, y - 30, 16, 60, share, False),
                   arrow(xa, y, xb, YM + (y - YM) * 0.22, VIOLET)]
     parts += [txt((xa + xb) / 2, ys[0] - 42, T("diagram_check"), 18, VIOLET),
@@ -2093,7 +2093,7 @@ def manager_how() -> None:
     parts.append(txt(W / 2, H - 26, T("diagram_caption"), 20, AMBER))
     render("manager-how", *MGR, W, H, "vhManagerHow", parts)
 
-    # --- top to bottom: your users, the farm's servers in a row, MANAGER under them ----------------------
+    # --- top to bottom: your users, the fleet's servers in a row, MANAGER under them ----------------------
     seed(107)
     W, H = 560, 960
     X, YU, YF, YM = 280, 92, 420, 742
@@ -2102,9 +2102,9 @@ def manager_how() -> None:
     parts = [people(X, YU), txt(X, YU + 64, T("diagram_users"), 20), txt(X, YU + 88, T("diagram_users_sub"), 15, CHALK_DIM),
              tunnel(X, a + 64, X, b), txt(X + 28, (a + 64 + b) / 2 - 4, T("diagram_traffic"), 18, MINT, "start"),
              txt(X + 28, (a + 64 + b) / 2 + 20, T("diagram_traffic_sub"), 15, CHALK_DIM, "start")]
-    for x, share in zip(xs, FARM_LOADS):
+    for x, share in zip(xs, FLEET_LOADS):
         parts += [rack(x, YF), load_meter(x - 32, YF + 42 + 12, 64, 16, share, True)]
-    parts += [txt(X, YF + 42 + 66, T("diagram_farm"), 20), txt(X, YF + 42 + 90, T("diagram_farm_sub"), 15, CHALK_DIM),
+    parts += [txt(X, YF + 42 + 66, T("diagram_fleet"), 20), txt(X, YF + 42 + 90, T("diagram_fleet_sub"), 15, CHALK_DIM),
               arrow(X, YF + 42 + 112, X, YM - HOOD_H / 2 - 14, VIOLET),
               txt(X + 22, (YF + 42 + 112 + YM - HOOD_H / 2 - 14) / 2 + 6, T("diagram_check"), 16, VIOLET, "start"),
               manager_hood(X, YM), txt(X, YM + 84, T("diagram_manager"), 20), txt(X, YM + 108, T("diagram_manager_sub"), 15, CHALK_DIM)]
@@ -2129,8 +2129,8 @@ if __name__ == "__main__":
     openwrt_network()
     openwrt_server_home()
     block_quic()
-    farm_token_key()
-    farm_token_new()
+    fleet_token_key()
+    fleet_token_new()
     policies_options()
     manager_how()
     relay_route()

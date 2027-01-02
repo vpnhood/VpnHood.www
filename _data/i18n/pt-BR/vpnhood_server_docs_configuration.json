@@ -6,7 +6,7 @@
   "how_title": "Como um servidor recebe suas configurações",
   "how_desc": "Uma configuração omitida assume o valor padrão. Um servidor independente lê suas configurações de um arquivo no próprio servidor. Um servidor gerenciado as recebe do seu <a href=\"/vpnhood-manager/docs/server-profiles/\">perfil de servidor</a> no VpnHood! MANAGER, cuja edição avançada usa os mesmos nomes das tabelas abaixo.",
   "mgr_box_title": "Defina facilmente as configurações de todos os seus servidores com o VpnHood! MANAGER",
-  "mgr_box_desc": "Em vez de editar um arquivo em cada servidor, altere as configurações uma única vez no painel web: um perfil de servidor as envia para todos os servidores dos farms que o usam.",
+  "mgr_box_desc": "Em vez de editar um arquivo em cada servidor, altere as configurações uma única vez no painel web: um perfil de servidor as envia para todos os servidores das frotas que o usam.",
   "mgr_box_cta": "Configurar no MANAGER",
   "file_title": "O arquivo de configurações",
   "file_where": "Um servidor independente lê suas configurações de <code>[server_appsettings]</code>. Uma nova instalação não tem esse arquivo: crie-o e, a partir daí, o servidor passa a usá-lo por inteiro, no lugar das configurações com que foi instalado. Inclua nele apenas o que você alterar.",
