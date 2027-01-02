@@ -21,6 +21,7 @@
   "manager_idle": "بیکار",
   "manager_active": "فعال",
   "manager_access_tokens": "کلیدهای دسترسی",
+  "manager_labels": "برچسب‌ها",
   "manager_access_points": "نقاط دسترسی",
   "manager_auto_config": "پیکربندی خودکار",
   "manager_tcp_port": "پورت TCP",

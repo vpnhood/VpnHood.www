@@ -21,6 +21,7 @@
   "manager_idle": "خامل",
   "manager_active": "نشط",
   "manager_access_tokens": "مفاتيح الوصول",
+  "manager_labels": "التصنيفات",
   "manager_access_points": "نقاط الوصول",
   "manager_auto_config": "التهيئة التلقائية",
   "manager_tcp_port": "منفذ TCP",

@@ -21,6 +21,7 @@
   "manager_idle": "Ocioso",
   "manager_active": "Ativo",
   "manager_access_tokens": "Chaves de acesso",
+  "manager_labels": "Etiquetas",
   "manager_access_points": "Pontos de acesso",
   "manager_auto_config": "Configuração automática",
   "manager_tcp_port": "Porta TCP",

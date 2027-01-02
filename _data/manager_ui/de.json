@@ -21,6 +21,7 @@
   "manager_idle": "Leerlauf",
   "manager_active": "Aktiv",
   "manager_access_tokens": "Zugangsschlüssel",
+  "manager_labels": "Labels",
   "manager_access_points": "Access Points",
   "manager_auto_config": "Automatische Konfiguration",
   "manager_tcp_port": "TCP-Port",

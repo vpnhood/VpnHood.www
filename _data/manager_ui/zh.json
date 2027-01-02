@@ -21,6 +21,7 @@
   "manager_idle": "空闲",
   "manager_active": "活跃",
   "manager_access_tokens": "访问密钥",
+  "manager_labels": "标签",
   "manager_access_points": "接入点",
   "manager_auto_config": "自动配置",
   "manager_tcp_port": "TCP 端口",

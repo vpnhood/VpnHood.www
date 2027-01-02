@@ -21,6 +21,7 @@
   "manager_idle": "आइडल",
   "manager_active": "सक्रिय",
   "manager_access_tokens": "एक्सेस कीज़",
+  "manager_labels": "लेबल",
   "manager_access_points": "एक्सेस पॉइंट्स",
   "manager_auto_config": "ऑटोमैटिक कॉन्फ़िगरेशन",
   "manager_tcp_port": "TCP पोर्ट",

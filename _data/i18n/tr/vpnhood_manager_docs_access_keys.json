@@ -4,7 +4,7 @@
   "title": "Erişim anahtarları: Son kullanma tarihi ve sınırlar",
   "lead": "Her kullanıcınız bir erişim anahtarıyla bağlanır. Bir anahtara son kullanma tarihi verin, anahtar o gün durur; kullanıcı yenilediğinde tarihi ileri alın, aynı anahtar yeniden çalışır ve kullanıcının hiçbir şeyi değiştirmesi gerekmez.",
   "where_title": "Nerede bulunur?",
-  "where_desc": "Projenin menüsünde <b>[manager_access_tokens]</b> öğesini seçin. Liste her anahtarın destek kodunu, adını, profilini ve grubunu, en son ne zaman kullanıldığını ve trafiğini gösterir. <b>[manager_add]</b> anahtar oluşturur: Profillerini seçin, bir ad verin ve kaç tane olacağını <b>[manager_count]</b> alanına yazın. Bir anahtarı açmak için adını seçin; orada <b>[manager_access_key]</b>, kullanıcısına göndereceğiniz anahtarı gösterir.",
+  "where_desc": "Projenin menüsünde <b>[manager_access_tokens]</b> öğesini seçin. Liste her anahtarın destek kodunu, adını, profilini ve etiketlerini, en son ne zaman kullanıldığını ve trafiğini gösterir. <b>[manager_add]</b> anahtar oluşturur: Profillerini seçin, bir ad verin ve kaç tane olacağını <b>[manager_count]</b> alanına yazın. Bir anahtarı açmak için adını seçin; orada <b>[manager_access_key]</b>, kullanıcısına göndereceğiniz anahtarı gösterir.",
   "list_alt": "VpnHood! MANAGER'daki Erişim Anahtarları listesi: Her biri destek kodu, profili, son kullanımı ve trafiğiyle birlikte iki anahtar, Private 1 ve Public",
   "list_caption": "Erişim Anahtarları listesi: Anahtarı açmak için adını seçin",
   "expire_title": "Bir anahtarı belirli bir tarihte durdurun",
@@ -21,6 +21,12 @@
   "traffic_title": "Trafik sınırları",
   "traffic_desc": "Profilinin <b>[manager_availability]</b> değeri <b>[manager_private]</b> olan bir anahtarın, ikisi de megabayt (MB) cinsinden iki ayarı daha vardır: <b>[manager_max_cycle_traffic]</b>, anahtarın her ayın ilk gününden (UTC) itibaren yeniden sayılan aylık trafiğidir; <b>[manager_max_total_traffic]</b> ise tüm ömrü boyunca trafiğidir. Boş bırakılırsa profilin değeri geçerli olur; 0 ise sınır yok demektir. Bir sınıra ulaşan anahtar, siz sınırı yükseltene kadar ya da aylık sınırda bir sonraki aya kadar bağlanamaz. Trafik, anahtarı kullananların indirdikleri artı yükledikleridir; onları taşıyan şifreleme ve paket başlıkları için sabit %12 eklenir.",
   "traffic_server": "Kendi sunucunuzun da bir sınırı olabilir. Sayfasında <b>[manager_max_month_traffic]</b> ayarına, barındırma şirketinizin ona her ay verdiği trafiği gigabayt (GB) cinsinden girin. Tükendiğinde sunucu bir sonraki ayı başlayana kadar durur ve kullanıcıları çiftliğin diğer sunucularına geçer. Ay, ayın 1'inde (UTC) başlar. Barındırma şirketiniz onu başka bir günde, örneğin sunucuyu satın aldığınız günde başlatıyorsa, <b>[manager_traffic_reset_day]</b> ayarına o günü girin. Bir VpnHood! CLOUD sunucusunun aylık trafiği, satın alındığı trafiktir.",
+  "labels_title": "Anahtarları ve sunucuları etiketlerle bulma",
+  "labels_desc": "Etiket, size ait bir sözcüktür; örneğin bir müşteri veya bir yer. Her erişim anahtarının ve her sunucunun en fazla 50 etiketi olabilir ve bunları yalnızca projenizin ekibi görür. Anahtarı veya sunucuyu açın ve <b>[manager_labels]</b> yanındaki kalem simgesini seçin; ardından bir etiket seçin ya da eklemek için yeni bir etiket yazın.",
+  "labels_find": "Erişim anahtarı ve sunucu listeleri etiketleri gösterir. Bir etikete sahip olan her şeyi görmek için listede o etiketi seçin. <b>[manager_labels]</b> filtresinde birden fazla etiket seçebilirsiniz; filtre yalnızca hepsine sahip olanları gösterir.",
+  "labels_page": "Projenin menüsündeki <b>[manager_labels]</b>, tüm etiketleri ve her birine kaç anahtarın ve sunucunun sahip olduğunu listeler. Orada bir etiketi yeniden adlandırabilir veya silebilirsiniz: Anahtarları ve sunucuları yerinde kalır ve çalışmaya devam eder.",
+  "many_title": "Birçok anahtarı tek seferde silme",
+  "many_desc": "Listede anahtarları işaretleyin ve <b>[manager_delete]</b> seçeneğini belirleyin. Üstteki kutu tüm sayfayı işaretler; ardından <b>Tümünü seç</b>, aramanın ve filtrelerin gösterdiği tüm anahtarları ekler. Silinen bir anahtar artık bağlanmaz ve geri getirilemez.",
   "next_title": "Sonraki adımlar",
   "next_client": "Kullanıcılarınızdan VpnHood! CLIENT uygulamasını yükleyip anahtarlarını eklemelerini isteyin"
 }

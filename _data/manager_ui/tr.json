@@ -21,6 +21,7 @@
   "manager_idle": "Boşta",
   "manager_active": "Aktif",
   "manager_access_tokens": "Erişim Anahtarları",
+  "manager_labels": "Etiketler",
   "manager_access_points": "Erişim Noktaları",
   "manager_auto_config": "Otomatik Yapılandırma",
   "manager_tcp_port": "TCP Portu",

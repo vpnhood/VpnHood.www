@@ -21,6 +21,7 @@
   "manager_idle": "En veille",
   "manager_active": "Actif",
   "manager_access_tokens": "Clés d'accès",
+  "manager_labels": "Libellés",
   "manager_access_points": "Points d'accès",
   "manager_auto_config": "Configuration automatique",
   "manager_tcp_port": "Port TCP",

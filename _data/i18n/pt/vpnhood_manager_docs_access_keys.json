@@ -4,7 +4,7 @@
   "title": "Chaves de acesso: expiração e limites",
   "lead": "Cada um dos seus utilizadores liga-se com uma chave de acesso. Dê a uma chave uma data de expiração e ela deixa de funcionar nesse dia; quando o utilizador renovar, altere a data e a mesma chave volta a funcionar, sem que ele tenha de mudar nada.",
   "where_title": "Onde encontrá-las",
-  "where_desc": "Selecione <b>[manager_access_tokens]</b> no menu do projeto. A lista mostra, para cada chave, o código de suporte, o nome, o perfil e o grupo, quando foi usada pela última vez e o respetivo tráfego. <b>[manager_add]</b> cria chaves: escolha o perfil, dê-lhes um nome e indique quantas pretende em <b>[manager_count]</b>. Selecione o nome de uma chave para a abrir; aí, <b>[manager_access_key]</b> mostra a chave a enviar ao respetivo utilizador.",
+  "where_desc": "Selecione <b>[manager_access_tokens]</b> no menu do projeto. A lista mostra, para cada chave, o código de suporte, o nome, o perfil e as etiquetas, quando foi usada pela última vez e o respetivo tráfego. <b>[manager_add]</b> cria chaves: escolha o perfil, dê-lhes um nome e indique quantas pretende em <b>[manager_count]</b>. Selecione o nome de uma chave para a abrir; aí, <b>[manager_access_key]</b> mostra a chave a enviar ao respetivo utilizador.",
   "list_alt": "A lista Chaves de acesso do VpnHood! MANAGER: duas chaves, Private 1 e Public, cada uma com o código de suporte, o perfil, a última utilização e o tráfego",
   "list_caption": "A lista Chaves de acesso: selecione um nome para abrir a chave",
   "expire_title": "Fazer expirar uma chave numa data",
@@ -21,6 +21,12 @@
   "traffic_title": "Limites de tráfego",
   "traffic_desc": "Uma chave cujo perfil tenha a opção <b>[manager_availability]</b> em <b>[manager_private]</b> tem mais duas definições, ambas em megabytes (MB): <b>[manager_max_cycle_traffic]</b>, o tráfego da chave num mês, contado de novo a partir do dia 1 de cada mês (UTC), e <b>[manager_max_total_traffic]</b>, o tráfego ao longo de toda a vida da chave. Um campo vazio usa o valor do perfil, e 0 significa sem limite. Uma chave que atinja um limite deixa de se ligar até que o aumente ou, no caso do limite mensal, até ao mês seguinte. O tráfego é o que os utilizadores da chave transferem mais o que enviam, mais 12% fixos pela cifragem e pelos cabeçalhos dos pacotes que o transportam.",
   "traffic_server": "Um servidor seu também pode ter um limite. Na página dele, defina <b>[manager_max_month_traffic]</b> com o tráfego que o seu fornecedor de alojamento lhe dá por mês, em gigabytes (GB). Quando se esgota, o servidor para até começar o seu mês seguinte, e os utilizadores dele passam para os outros servidores da farm. O mês começa no dia 1 (UTC). Se o seu fornecedor de alojamento o começa noutro dia, como o dia em que comprou o servidor, defina <b>[manager_traffic_reset_day]</b> com esse dia. Um servidor VpnHood! CLOUD tem o tráfego mensal com que foi comprado.",
+  "labels_title": "Encontrar chaves e servidores com etiquetas",
+  "labels_desc": "Uma etiqueta é uma palavra sua, como um cliente ou um local. Cada chave de acesso e cada servidor pode ter até 50 etiquetas, e só a equipa do seu projeto as vê. Abra a chave ou o servidor e selecione o lápis ao lado de <b>[manager_labels]</b>; depois, escolha uma etiqueta ou escreva uma nova para a adicionar.",
+  "labels_find": "As listas de chaves de acesso e de servidores mostram as etiquetas. Selecione uma para ver tudo o que a tem. No filtro <b>[manager_labels]</b> pode escolher várias: mostra apenas o que as tem todas.",
+  "labels_page": "<b>[manager_labels]</b>, no menu do projeto, lista todas as etiquetas, com o número de chaves e de servidores que têm cada uma. Aí pode mudar o nome de uma etiqueta ou eliminá-la: as suas chaves e os seus servidores mantêm-se e continuam a funcionar.",
+  "many_title": "Eliminar muitas chaves de uma vez",
+  "many_desc": "Assinale as chaves na lista e selecione <b>[manager_delete]</b>. A caixa no topo assinala a página inteira e, depois, <b>Selecionar tudo</b> acrescenta todas as chaves que a pesquisa e os filtros mostram. Uma chave eliminada deixa de se ligar e não pode ser recuperada.",
   "next_title": "Próximos passos",
   "next_client": "Peça aos seus utilizadores que instalem o VpnHood! CLIENT e adicionem a respetiva chave"
 }

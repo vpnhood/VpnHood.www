@@ -19,6 +19,8 @@ extra_css:
   SessionResponseService). A key that is off connects with its Description, less #message, as the error when it
   holds #message. CLIENT says "Your access key has expired." for an expired key (ErrorMessages.cs). The two traffic
   limits show only for a key of a private profile; a cycle is a calendar month in UTC (UsageCycleService).
+  Labels took the place of the key groups (owner, 2027-01-01): 50 on a key or a server (LabelsService), never in an
+  access key, an app or a downloaded file. The console's "?" on its page Labels leads to #labels (UiPath.LabelsDocs).
   The pictures come from production's console, the docs test project's two keys, 800 px wide at 2x in the dark
   scheme and a light copy, in every language (www/.tmp/mgr-lang-shots/shots.mjs access-keys,access-key; .user/docs/
   manager-test-projects.md); the key's date is set in the answers only. The hero is tools/make-docs-heroes.py's
@@ -53,6 +55,14 @@ extra_css:
 <h2 id="traffic">{{ t.traffic_title }}</h2>
 <p>{% include copy.html s=t.traffic_desc %}</p>
 <p>{% include copy.html s=t.traffic_server %}</p>
+
+<h2 id="labels">{{ t.labels_title }}</h2>
+<p>{% include copy.html s=t.labels_desc %}</p>
+<p>{% include copy.html s=t.labels_find %}</p>
+<p>{% include copy.html s=t.labels_page %}</p>
+
+<h2 id="delete-many">{{ t.many_title }}</h2>
+<p>{% include copy.html s=t.many_desc %}</p>
 
 <h2 id="next-steps">{{ t.next_title }}</h2>
 <ul>

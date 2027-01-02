@@ -21,6 +21,7 @@
   "manager_idle": "Простаивает",
   "manager_active": "Активен",
   "manager_access_tokens": "Ключи доступа",
+  "manager_labels": "Метки",
   "manager_access_points": "Точки доступа",
   "manager_auto_config": "Автоматическая настройка",
   "manager_tcp_port": "TCP-порт",
