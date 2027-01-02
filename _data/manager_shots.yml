@@ -285,7 +285,7 @@ console-profile:
 console-servers-light:
   en: [2400, 1120]
   ar: [2400, 1120]
-  de: [2540, 1188]
+  de: [2548, 1188]
   es: [2400, 1188]
   fa: [2400, 1120]
   fr: [2400, 1220]
@@ -299,7 +299,7 @@ console-servers-light:
 console-servers:
   en: [2400, 1120]
   ar: [2400, 1120]
-  de: [2540, 1188]
+  de: [2548, 1188]
   es: [2400, 1188]
   fa: [2400, 1120]
   fr: [2400, 1220]
