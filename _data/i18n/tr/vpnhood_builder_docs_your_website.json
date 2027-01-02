@@ -62,7 +62,7 @@
   "handout_desc": "Bunların uygulamaları <a href=\"/vpnhood-builder/docs/app-store/\">App Store'dan</a> gelir ve sayfanız insanları oraya yönlendirir. Apple, Avrupa Birliği'nde bazı şirketlerin <a href=\"[a_web]\">kendi web sitelerinden</a> uygulama sunmasına, kendi katı koşullarıyla izin verir.",
   "handout_alt": "Android, Windows, Linux ve bir yönlendirici için uygulama dağıtan bir web sayfası; iPhone'unki Apple'ın mağazasından geçiyor",
   "builder_title": "Tek tasarımdan web sitesi için dört derleme",
-  "builder_desc": "VpnHood! BUILDER dördünü de sizin adınızla hazırlar: Android için APK bir dakikadan kısa sürede; Windows kurulum dosyası, Linux yükleyicisi ve yönlendirici paketleri ise her biri üç ila beş dakikada. Her dosyayla birlikte SHA-256 parmak izini de gösterir.",
+  "builder_desc": "VpnHood! BUILDER dördünü de sizin adınıza hazırlar: Android için APK'yı bir dakikadan kısa sürede, Windows kurulumunu, Linux yükleyicisini ve yönlendirici paketlerini ise üç ila beş dakika içinde oluşturur. Üstelik her dosyada SHA-256 parmak izini de gösterir.",
   "builder_1": "Her biri sattığınız premium kodları kabul eder; sunucularınızın erişim anahtarında mağazanız belirtilmişse oraya da yönlendirir",
   "builder_2": "Hiçbirinde reklam, hesap veya analiz yoktur",
   "builder_3": "Android uygulamasını herkes ücretsiz derleyip yayınlayabilir. Diğer üçü uygulamanızın ücretli planını gerektirir, ayda 49 $: Yayınlama sayfasında <b>Ücretli planı al</b> düğmesine basın"
