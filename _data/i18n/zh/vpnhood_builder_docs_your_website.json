@@ -62,7 +62,7 @@
   "handout_desc": "它们的应用来自 <a href=\"/vpnhood-builder/docs/app-store/\">App Store</a>，您的页面会将用户引导到那里。在欧盟，Apple 允许部分公司<a href=\"[a_web]\">从自己的网站</a>提供应用，但要遵守 Apple 自己的严格条件。",
   "handout_alt": "一个网页为 Android、Windows、Linux 和路由器分发应用；iPhone 的应用则通过 Apple 的应用商店",
   "builder_title": "一个设计，四种网站安装包",
-  "builder_desc": "VpnHood! BUILDER 会以您的名称制作全部四种：用于 Android 的 APK 不到一分钟，Windows 安装文件、Linux 安装程序和路由器软件包各约三分钟。每个文件都会显示 SHA-256 指纹。",
+  "builder_desc": "VpnHood! BUILDER 会以您的名称制作全部四种：用于 Android 的 APK 不到一分钟，Windows 安装文件、Linux 安装程序和路由器软件包各需三到五分钟。每个文件都会显示 SHA-256 指纹。",
   "builder_1": "每种都接受您销售的高级代码；如果您服务器的访问密钥中指定了商店，还会将用户引导到您自己的商店",
   "builder_2": "都没有广告、账号和统计分析",
   "builder_3": "所有人都可以免费构建并发布 Android 应用。其他三种需要您应用的付费套餐，每月 49 美元：请在“发布”页面点击<b>获取付费套餐</b>"

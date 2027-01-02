@@ -62,7 +62,7 @@
   "handout_desc": "Os aplicativos deles vêm da <a href=\"/vpnhood-builder/docs/app-store/\">App Store</a>, e sua página leva as pessoas até lá. Na União Europeia, a Apple permite que algumas empresas ofereçam aplicativos <a href=\"[a_web]\">no próprio site</a>, sob condições rígidas dela.",
   "handout_alt": "Uma página da web que distribui um aplicativo para Android, Windows, Linux e um roteador; o do iPhone passa pela loja da Apple",
   "builder_title": "Quatro arquivos para o site a partir de um só design",
-  "builder_desc": "O VpnHood! BUILDER gera os quatro com o seu nome: o APK para Android em menos de um minuto, e o instalador para Windows, o instalador para Linux e os pacotes para roteadores em cerca de três minutos cada um. Com cada arquivo, ele mostra a impressão digital SHA-256.",
+  "builder_desc": "O VpnHood! BUILDER gera os quatro com o seu nome: o APK para Android em menos de um minuto, e o instalador para Windows, o instalador para Linux e os pacotes para roteadores em três a cinco minutos cada um. Com cada arquivo, ele mostra a impressão digital SHA-256.",
   "builder_1": "Cada um aceita os códigos Premium que você vende e leva à sua própria loja, se a chave de acesso dos seus servidores indicar uma",
   "builder_2": "Nenhum tem anúncios, contas ou estatísticas de uso",
   "builder_3": "Todos podem gerar e publicar gratuitamente o aplicativo para Android. Os outros três requerem o plano pago do seu aplicativo, US$ 49 por mês: na página Publicar, clique em <b>Obter plano pago</b>"
